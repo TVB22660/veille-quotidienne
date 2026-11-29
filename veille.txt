@@ -1,16 +1,22 @@
-VEILLE — généré le 2026-11-29 13:02 (heure de Paris)
+VEILLE — généré le 2026-11-29 14:14 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [29/11 12:35] Le Figaro — Espagne : les bureaux de vote ouvrent pour les législatives anticipées
-  https://www.lefigaro.fr/international/espagne-les-bureaux-de-vote-ouvrent-pour-les-legislatives-anticipees-20261129
-  Le résultat sera observé de près dans l’Union européenne, à quelques mois d’autres échéances électorales importantes, notamment en France, en Pologne et en Italie.
+- [29/11 14:01] franceinfo — En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont constaté leurs "profondes divergences" lors de négociations en vue de former un gouvernement
+  https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]
+  Gadi Eisenkot avait récemment affirmé qu'il refusait de partager le pouvoir avec son rival. Les tractations se sont achevées dimanche sans annonce d'accord gouvernemental.
+- [29/11 13:53] franceinfo — Elections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?
+  https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-[lestitres]
+  En Espagne, le Premier ministre Pedro Sánchez parviendra-t-il à se maintenir à la tête du pays ? Le verdict tombera dimanche 29 novembre dans la soirée après une journée de vote qui sera très observée partout en Europe.…
+- [29/11 13:48] Le Monde — En Israël, de « profondes divergences » persistent entre Benyamin Nétanyahou et Gadi Eisenkot sur un gouvernement d’union
+  https://www.lemonde.fr/international/article/2026/11/29/en-israel-de-profondes-divergences-persistent-entre-benyamin-netanyahou-et-gadi-eisenkot-sur-un-gouvernement-d-union_6816327_3211.html
+  Samedi soir, Benyamin Nétanyahou a proposé à Gadi Eisenkot de prendre le premier la tête d’un gouvernement d’union avant de lui céder la place. Après leur entretien dimanche, une réunion prévue entre les équipes de négo…
+- [29/11 13:08] Le Figaro — «Nous sommes prêts à une telle mesure» : Zelensky propose un cessez-le-feu sur la ligne de contact
+  https://www.lefigaro.fr/international/nous-sommes-prets-a-une-telle-mesure-zelensky-propose-un-cessez-le-feu-sur-la-ligne-de-contact-20261129
+  Le président ukrainien affirme cependant que Vladimir Poutine «ne veut pas se retirer de notre territoire» et voudra «aller plus loin».
 - [29/11 12:21] franceinfo — Sept nouveaux jihadistes français ont été condamnés à la perpétuité en Irak, dont Quentin Le Brun
   https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-ont-ete-condamnes-a-la-perpetuite-en-irak-dont-quentin-le-brun_8305548.html#xtor=RSS-3-[lestitres]
   Ces condamnations ont été prononcées dimanche dans le cadre du procès de 47 islamistes radicaux français transférés de Syrie en 2025.
-- [29/11 12:17] Le Figaro — Belgique : l’Hôtel de Ville de Namur ravagé par un incendie
-  https://www.lefigaro.fr/international/belgique-l-hotel-de-ville-de-namur-ravage-par-un-incendie-20261129
-  L’incendie, qui n’a pas fait de victimes, s’est déclenché dans la nuit de samedi à dimanche pour une raison encore inconnue, selon les pompiers.
 - [29/11 12:07] franceinfo — Refoulée par le Costa Rica, la rapporteure de l'ONU pour les Palestiniens dénonce des "pressions"
   https://www.franceinfo.fr/monde/palestine/refoulee-par-le-costa-rica-la-rapporteure-de-l-onu-pour-les-palestiniens-denonce-des-pressions_8305473.html#xtor=RSS-3-%5Bmonde%5D
   Francesca Albanese suscite de vives attaques pour avoir dénoncé le fait qu'Israël commet un "génocide" à Gaza et en Cisjordanie occupée.
@@ -18,15 +24,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/palestine/l-armee-israelienne-a-abattu-un-civil-palestinien-en-cisjordanie_8305467.html#xtor=RSS-3-%5Bmonde%5D
   Les violences en Cisjordanie, un territoire palestinien occupé illégalement par Israël depuis 1967, se sont fortement intensifiées depuis le début de la guerre à Gaza en octobre 2023.
 - [29/11 11:59] franceinfo — L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html#xtor=RSS-3-%5Bmonde%5D
   Le pays estime que ces informations sur les dégâts ou l'emplacement des frappes russes peuvent aider l'armée russe à cibler ses futures attaques.
 - [29/11 11:51] franceinfo — Des dizaines de milliers de pro-européens ont manifesté dans les rues de la capitale géorgienne
   https://www.franceinfo.fr/monde/europe/georgie/des-dizaines-de-milliers-de-pro-europeens-ont-manifeste-dans-les-rues-de-la-capitale-georgienne_8305638.html#xtor=RSS-3-%5Bmonde%5D
   Les partisans de l'opposition géorgienne se sont rassemblés samedi à l'occasion du deuxième anniversaire des manifestations de masse déclenchées par la décision du gouvernement de suspendre les pourparlers d'adhésion à…
-- [29/11 11:46] franceinfo — En Israël, Benyamin Nétanyahou rencontre Gadi Eisenkot dimanche pour négocier en vue de former un gouvernement
-  https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]
-  Gadi Eisenkot avait récemment affirmé qu'il refusait de partager le pouvoir avec son rival.
-- [29/11 11:30] Le Monde — EN DIRECT, élections en Espagne : l’ère Pedro Sanchez, au pouvoir depuis huit ans, touche-t-elle à sa fin ? Suivez les législatives anticipées
+- [29/11 11:30] Le Monde — EN DIRECT, élections en Espagne : ces législatives « sont aussi importantes que celles de 1977 », après la mort de Franco
   https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-l-ere-pedro-sanchez-au-pouvoir-depuis-huit-ans-touche-t-elle-a-sa-fin-suivez-les-legislatives-anticipees_6816331_3210.html
   Le premier ministre socialiste espère déjouer, lors du scrutin du dimanche 29 novembre, les sondages annonçant une victoire au Parti populaire (droite), qui pourrait gouverner avec le soutien de Vox (extrême droite).
 - [29/11 11:00] Le Figaro — Sonam Wangchuk, l’homme qui marche sur les pas de Gandhi
@@ -41,9 +44,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 10:21] Le Monde — En Irak, sept nouveaux djihadistes français condamnés à la prison à perpétuité pour leur appartenance à l’EI
   https://www.lemonde.fr/international/article/2026/11/29/en-irak-sept-nouveaux-djihadistes-francais-condamnes-a-la-prison-a-perpetuite-pour-leur-appartenance-a-l-ei_6816328_3210.html
   Ces condamnations s’inscrivent dans le cadre du procès de 47 islamistes radicaux français transférés de Syrie l’an dernier, qui s’est ouvert en septembre.
-- [29/11 10:08] Le Monde — En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont commencé les négociations dimanche matin en vue de la formation d’un gouvernement d’union nationale
-  https://www.lemonde.fr/international/article/2026/11/29/en-israel-benyamin-netanyahou-et-gadi-eisenkot-ont-debute-les-negociations-dimanche-matin-en-vue-d-un-gouvernement-d-union-nationale_6816327_3210.html
-  Ces discussions interviennent après une offre surprise, samedi soir, de M. Nétanyahou, qui a proposé à M. Eisenkot d’être le premier à diriger un gouvernement à la tête duquel les deux hommes se succéderaient.
 - [29/11 09:10] franceinfo — Médecins sans frontières : deux employés tués à Gaza dans une frappe israélienne
   https://www.franceinfo.fr/monde/palestine/gaza/medecins-sans-frontieres-deux-employes-tues-a-gaza-dans-une-frappe-israelienne_8305503.html#xtor=RSS-3-%5Bmonde%5D
   L'ONG Médecins sans frontières a fait part de son indignation après qu'une frappe israélienne sur une clinique de la ville de Gaza a fait deux morts parmi ses employés.
@@ -59,12 +59,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 07:00] Le Monde — « Mahmoud Abbas est devenu le président de la division palestinienne et du refus des élections »
   https://www.lemonde.fr/un-si-proche-orient/article/2026/11/29/mahmoud-abbas-est-devenu-le-president-de-la-division-palestinienne-et-du-refus-des-elections_6816286_6116995.html
   Le président palestinien, désormais nonagénaire, a largement dilapidé l’héritage politique de Yasser Arafat, auquel il a succédé en 2005.
-- [29/11 06:57] franceinfo — VIDEO. "La mer est au cœur des transformations stratégiques en cours" : l'amiral Bernard Rogel, ancien chef d'état-major de la marine, revient sur les différents enjeux qui se jouent dans les océans
-  https://www.franceinfo.fr/monde/conflit-israel-iran/video-la-mer-est-au-c-ur-des-transformations-strategiques-en-cours-l-amiral-bernard-rogel-ancien-chef-d-etat-major-de-la-marine-revient-sur-les-differents-enjeux-qui-se-jouent-dans-les-oceans_8195108.html#xtor=RSS-3-%5Bmonde%5D
-  France 5 diffuse dimanche soir un numéro spécial de "C dans l'air" consacré au domaine maritime, avec la diffusion d'une enquête qui décrypte comment les mers et les océans sont redevenus des espaces particulièrement co…
-- [29/11 06:55] franceinfo — Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html#xtor=RSS-3-%5Bmonde%5D
-  Le piratage de l'agence nationale des statistiques russe par des hackers pro-ukrainiens permet d'éclairer l'effroyable bilan humain de la guerre initiée par Vladimir Poutine en février 2022.
 - [29/11 06:00] Le Monde — A Djibouti, l’incessant chassé-croisé migratoire des naufragés de la mer Rouge
   https://www.lemonde.fr/afrique/article/2026/11/29/a-djibouti-l-incessant-chasse-croise-migratoire-des-naufrages-de-la-mer-rouge_6816242_3212.html
   A Obock, sur les rivages djiboutiens, des Ethiopiens prennent la route de l’Arabie saoudite par la mer Rouge et le Yémen en guerre, tandis que des familles yéménites viennent chercher refuge pour échapper aux combats. E…
@@ -95,62 +89,65 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [28/11 08:30] Le Figaro — Pressenti à la tête de la BCE, Pablo Hernández de Cos va-t-il faire basculer définitivement la zone euro dans une «union de la dette» ?
   https://www.lefigaro.fr/international/pressenti-a-la-tete-de-la-bce-pablo-hernandez-de-cos-va-t-il-faire-basculer-definitivement-la-zone-euro-dans-une-union-de-la-dette-20261128
   ANALYSE - Alors que la dette française ne cesse de s’alourdir, Pablo Hernández de Cos est partisan d’une politique monétaire accommodante. Une telle orientation pourrait coûter cher aux épargnants allemands.
-- [28/11 07:15] Le Figaro — Anna Unger : la directrice du bureau chargé de retrouver les milliards détournés par l’équipe d’Orbán
-  https://www.lefigaro.fr/international/anna-unger-la-directrice-du-bureau-charge-de-retrouver-les-milliards-detournes-par-l-equipe-d-orban-20261128
-  ENTRETIEN - Anna Unger dirige l’Office national de recouvrement et de protection des biens (NVVH), créé cet été par le Parlement hongrois.
 
 ## France
-- [29/11 12:58] Le Figaro — Affaire Robert Boulin : le corps de l’ancien ministre exhumé pour être autopsié, 47 ans après sa mort
+- [29/11 14:07] Le Figaro — EN DIRECT - Présidentielle 2027 : Sébastien Chenu dénonce «le chantage à la violence de la gauche»
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-des-militants-antifascistes-perturbent-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-20261129
+  Le patron des députés RN Sébastien Chenu a dénoncé dimanche une gauche qui «veut effacer ceux qui célèbrent la France», après que plusieurs personnes ont été blessées par des opposants au banquet du Canon français à Bia…
+- [29/11 14:03] franceinfo — La Marine nationale a intercepté plus d'une tonne d'amphétamines au large de Mayotte
+  https://www.franceinfo.fr/societe/drogue/la-marine-nationale-a-intercepte-plus-d-une-tonne-d-amphetamines-au-large-de-mayotte_8305764.html#xtor=RSS-3-[lestitres]
+  Cette opération s'ajoute à d'autres interventions récentes contre le trafic de drogue de la Marine nationale en mer.
+- [29/11 14:00] Ouest-France — Tourisme, voyage professionnel… : à Paris, la fin du ticket de métro papier va-t-elle être un enfer pour les provinciaux ? Témoignez
+  https://www.ouest-france.fr/economie/transports/metro/tourisme-voyage-professionnel-a-paris-la-fin-du-ticket-de-metro-papier-va-t-elle-etre-un-enfer-pour-les-provinciaux-temoignez-9ee76960-eb12-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  À Paris, le ticket en carton sera supprimé le 14 décembre 2026. Les usagers vont devoir se reporter sur les passes à puces ou l’application sur smartphone. Pour les visiteurs occasionnels dans la capitale, cela risque d…
+- [29/11 13:42] franceinfo — Frayeur à Los Angeles après un séisme de magnitude 5
+  https://www.franceinfo.fr/replay-jt/france-2/13-heures/etats-unis-frayeur-a-los-angeles-apres-un-seisme-de-magnitude-5_8305767.html#xtor=RSS-3-[lestitres]
+  Aux États-Unis, la côte ouest a été secouée, samedi 28 novembre au matin, par un séisme de magnitude 5. L’aéroport de Los Angeles a notamment été touché. Un avion a dû renoncer à s’y poser.
+- [29/11 13:34] Le Figaro — Affaire Robert Boulin : le corps de l’ancien ministre exhumé pour être autopsié, 47 ans après sa mort
   https://www.lefigaro.fr/flash-actu/affaire-robert-boulin-le-corps-de-l-ancien-ministre-a-ete-exhume-pour-etre-autopsie-20261129
   Le 30 octobre 1979, le corps de ce gaulliste historique avait été retrouvé dans un étang de la forêt de Rambouillet dans les Yvelines.
+- [29/11 13:33] Le Figaro — Les produits dérivés du loup d’Intermarché déjà revendus à prix d’or sur Vinted et Leboncoin
+  https://www.lefigaro.fr/conso/les-produits-derives-du-loup-d-intermarche-deja-revendus-a-prix-d-or-sur-vinted-et-leboncoin-20261129
+  À peine commercialisés, les porte-clés, pin’s, cartes à collectionner et même sacs de courses à l’effigie du loup se retrouvent sur les plateformes de revente par des spéculateurs qui espèrent en tirer une plus-value.
+- [29/11 13:31] franceinfo — "Je n’ai jamais vu ça" : une péniche heurte un pont sur la Seine, à Paris
+  https://www.franceinfo.fr/replay-jt/france-2/13-heures/je-n-ai-jamais-vu-ca-une-peniche-heurte-un-pont-sur-la-seine-a-paris_8305749.html#xtor=RSS-3-[lestitres]
+  Samedi 28 novembre dans la soirée, à Paris, une péniche qui circulait sur la Seine a heurté le pont de Bir-Hakeim. La barge qui transportait du métal menaçait de couler à cause d’une brèche dans la coque.
+- [29/11 13:30] Ouest-France — « Un burn-out intérieur » : Fabienne Carat explique les raisons qui l’ont poussée à quitter « Plus belle la vie »
+  https://programmetv.ouest-france.fr/feuilleton/realiste/plus-belle-la-vie-encore-plus-belle-m294219938/un-burn-out-interieur-fabienne-carat-explique-les-raisons-qui-lont-poussee-a-quitter-plus-belle-la-vie-203424c0-ea7f-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Plus de cinq après son départ de « Plus belle la vie », Fabienne Carat a révélé comment elle en est arrivée à prendre cette décision.
+- [29/11 13:26] Ouest-France — Affaire Robert Boulin : le corps de l’ancien ministre du Travail exhumé pour être autopsié
+  https://www.ouest-france.fr/societe/justice/affaire-robert-boulin-le-corps-de-lancien-ministre-du-travail-exhume-pour-etre-autopsie-23c63e28-ebee-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’ancien ministre de Georges Pompidou a été retrouvé mort en 1979 dans un étang, dans des circonstances troubles. Depuis cet été, le pôle « cold cases » du parquet de Nanterre avait repris l’affaire.
+- [29/11 13:22] Le Monde — Affaire Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses
+  https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html
+  Depuis quarante-sept ans, Fabienne Boulin-Burgeat tente de prouver que son père ne s’est pas suicidé mais qu’il a été victime d’un « assassinat politique ». Saisi de l’affaire depuis l’été, le pôle national des « cold c…
+- [29/11 13:16] franceinfo — Présidentielle 2027 : "Il n'y a pas d'antisémites" au Rassemblement national, assure le chef des députés du parti
+  https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]
+  La campagne du RN est marquée par des accusations visant son président Jordan Bardella, soupçonné d'être l'auteur d'écrits antisémites passés, et par des révélations sur de possibles "fuites" au profit du parti.
+- [29/11 13:07] Ouest-France — Nouvelle-Calédonie : deux morts et trois blessés par balles dans un conflit au sein d’une tribu, les autorités appellent au calme
+  https://www.ouest-france.fr/nouvelle-caledonie/nouvelle-caledonie-deux-morts-et-trois-blesses-par-balles-dans-un-conflit-au-sein-dune-tribu-les-autorites-appellent-au-calme-0977c428-ebea-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une femme de 52 ans et un homme de 28 ans ont été tués tandis que deux frères âgés d’une quarantaine d’années ont été interpellés.
 - [29/11 12:45] Le Monde — En Guadeloupe, des toxines identifiées dans l’algue rouge qui a empoisonné la pêche locale en 2026
   https://www.lemonde.fr/planete/article/2026/11/29/en-guadeloupe-des-toxines-identifiees-dans-l-algue-rouge-qui-a-empoisonne-la-peche-locale-en-2026_6816336_3244.html
   La prolifération de cette algue avait éloigné les poissons et provoqué des malaises et des nausées chez des professionnels de la pêche.
 - [29/11 12:44] franceinfo — Le RN reste "un parti refuge pour les identitaires", selon le patron du Conseil représentatif des institutions juives de France
-  https://www.franceinfo.fr/politique/front-national/le-rn-reste-un-parti-refuge-pour-les-identitaires-selon-le-patron-du-conseil-representatif-des-institutions-juives-de-france_8305545.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/politique/front-national/le-rn-reste-un-parti-refuge-pour-les-identitaires-selon-le-patron-du-conseil-representatif-des-institutions-juives-de-france_8305545.html#xtor=RSS-3-%5Bpolitique%5D
   D'après Yonathan Arfi, le parti d'extrême droite met la dénonciation de l'antisémitisme "au service d'un agenda politique".
-- [29/11 12:33] Le Figaro — EN DIRECT - Présidentielle 2027 : des militants antifascistes perturbent la soirée de lancement du mouvement de jeunesse de Marine Le Pen
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-des-militants-antifascistes-perturbent-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-20261129
-  Des militants du Rassemblements national ont été ciblés par des militants d’ultragauche samedi soir au bois de Vincennes, à Paris, aux alentours de 19h30 en marge d’un évènement organisé par leur parti.
 - [29/11 12:31] Le Monde — Douze interpellations après des heurts aux abords de la convention des jeunes du RN à Paris
   https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html
   Un policier blessé à la mâchoire a été hospitalisé, deux membres du service de sécurité du RN et plusieurs autres personnes ont été légèrement blessés, selon la préfecture de police.
-- [29/11 12:30] Ouest-France — Malgré la sécheresse, il y aura bien des sapins à Noël et même des bio
-  https://www.ouest-france.fr/societe/fetes/noel/malgre-la-secheresse-il-y-aura-bien-des-sapins-a-noel-et-meme-des-bio-a85e56f6-e8bb-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  4,5 millions de sapins de Noël naturels ont été achetés l’an dernier, selon une étude du cabinet Kantar, commandée par la profession. Huit sur dix sont cultivés en France. Une poignée de producteurs ont fait le choix du…
-- [29/11 12:28] Ouest-France — « Rétablir la confiance entre locataires et propriétaires » : il crée une appli pour en finir avec les dossiers à rallonge et les fraudes
-  https://www.ouest-france.fr/societe/logement/retablir-la-confiance-entre-locataires-et-proprietaires-il-cree-une-appli-pour-en-finir-avec-les-dossiers-a-rallonge-et-les-fraudes-98733774-e83a-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Pour faciliter les échanges entre locataires et propriétaires, Youenn Darsel, originaire de Loudéac (Côtes-d’Armor) et fondateur de la société Stivo.ai, basée à Rennes (Ille-et-Vilaine), a créé un passeport locatif paya…
 - [29/11 12:26] Le Figaro — «La haute fonction publique est totalement résignée» : comment l’appareil d’État anticipe une élection de Marine Le Pen en 2027
   https://www.lefigaro.fr/elections/presidentielles/la-haute-fonction-publique-est-totalement-resignee-comment-l-appareil-d-etat-anticipe-une-election-de-marine-le-pen-en-2027-20261128
   ENQUÊTE - Alors que des hauts fonctionnaires sont accusés d’être des «taupes» du RN, la potentielle victoire de Marine Le Pen à l’élection présidentielle pousse la haute fonction publique à s’interroger sur les ressourc…
-- [29/11 12:26] Ouest-France — « Je suis passé de la protection des hommes à celle du monde marin » : ancien commando marine, il est devenu photographe animalier
-  https://www.ouest-france.fr/mer/je-suis-passe-de-la-protection-des-hommes-a-celle-du-monde-marin-ancien-commando-marine-il-est-devenu-photographe-animalier-4ccc4a12-e4df-11f1-bd4e-6f30b8f49e21?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Ancien commando marine à Lorient (Morbihan), Kellian Bier s’est reconverti dans la photographie animalière. Ses expéditions aquatiques font un carton sur les réseaux sociaux.
-- [29/11 12:25] Ouest-France — « Nous puisons dans nos économies » : face aux blocus des lycées, les cours particuliers ont le vent en poupe
-  https://www.ouest-france.fr/education/ecole/nous-puisons-dans-nos-economies-face-aux-blocus-des-lycees-les-cours-particuliers-ont-le-vent-en-poupe-5ee4793e-e8b5-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le mouvement de contestation lycéenne s’essouffle. Mais une vingtaine de lycées restent bloqués. Exaspérés, les parents sont de plus en plus nombreux à se tourner vers les cours particuliers. Les demandes ont bondi de 2…
 - [29/11 12:24] franceinfo — Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz
   https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html#xtor=RSS-3-[lestitres]
   La manifestation contre le banquet du Canon français a dégénéré en affrontements avec les forces de l'ordre, samedi à Biarritz.
-- [29/11 12:19] Ouest-France — Présidentielle 2027. Douze personnes interpellées et des blessés samedi soir lors de heurts en marge de la Convention des jeunes du RN
-  https://www.ouest-france.fr/societe/faits-divers/presidentielle-2027-douze-personnes-interpellees-et-des-blesses-samedi-soir-lors-de-heurts-en-marge-de-la-convention-des-jeunes-du-rn-71643998-ebe2-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La préfecture de police a indiqué dimanche 29 novembre que douze personnes ont été interpellées lors de heurts, samedi soir, aux abords de la convention des jeunes du Rassemblement National. Celle-ci se déroulait à Vinc…
 - [29/11 12:00] franceinfo — Alexis Corbière appelle à une "trêve générale" à gauche "jusqu'à la victoire totale"
   https://www.franceinfo.fr/politique/la-france-insoumise/alexis-corbiere-appelle-a-une-treve-generale-a-gauche-jusqu-a-la-victoire-totale_8305626.html#xtor=RSS-3-[lestitres]
   Alexis Corbière, député de la 7e circonscription de Seine-Saint-Denis, fondateur de L’Après
-- [29/11 11:44] franceinfo — "On grignote nos marges pendant les années inflationnistes", assure la déléguée générale de la Fédération du commerce et de la distribution
-  https://www.franceinfo.fr/economie/commerce/on-grignote-nos-marges-pendant-les-annees-inflationnistes-assure-la-deleguee-generale-de-la-federation-du-commerce-et-de-la-distribution_8305644.html#xtor=RSS-3-[lestitres]
-  Alors que les négociations commerciales annuelles vont débuter, Judith Jiguet estime que c'est aux industriels plus qu'aux distributeurs de faire des efforts.
-- [29/11 11:37] franceinfo — Les prix des produits alimentaires vont augmenter, avertit le ministre du Commerce
-  https://www.franceinfo.fr/economie/pouvoir-achat/les-prix-des-produits-alimentaires-vont-augmenter-avertit-le-ministre-du-commerce_8305458.html#xtor=RSS-3-[lestitres]
-  Serge Papin avait déjà reconnu vendredi que les prix des produits alimentaires pourraient augmenter de l'ordre de 4% début 2027.
 - [29/11 11:28] franceinfo — Marine Le Pen appelle les jeunes militants du RN à "ne jamais se présenter comme des victimes"
-  https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-%5Bpolitique%5D
   Alors que la campagne du parti d'extrême droite est assombrie par plusieurs révélations impliquant ses dirigeants, la candidate à la présidentielle a exhorté son mouvement de jeunesse à ne pas "tomber" dans les "provoca…
-- [29/11 11:02] franceinfo — Le coup de pouce au smic sera d'"au moins 0,6 %", confirme le ministre du Travail
-  https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-[lestitres]
-  Le 9 novembre, le gouvernement avait annoncé une hausse de 1,6% du salaire minimum au 1er décembre, se décomposant entre environ 1% de hausse automatique liée à l'inflation et 0,6% de coup de pouce.
 - [29/11 10:54] Le Figaro — Violences contre le banquet du «Canon français» : craignez-vous que la violence politique n'entrave le bon déroulement de la campagne présidentielle
   https://www.lefigaro.fr/actualite-france/violences-contre-le-banquet-du-canon-francais-craignez-vous-que-la-violence-politique-n-entrave-le-bon-deroulement-de-la-campagne-presidentielle-20261129
 - [29/11 10:04] Le Figaro — PMA : derrière le débat sur le diagnostic des embryons, un redoutable lobbying des industriels de la fertilité
@@ -168,6 +165,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 09:00] franceinfo — Soupçons de fuites au ministère de l'Intérieur : un proche de Marine Le Pen perquisitionné
   https://www.franceinfo.fr/politique/marine-le-pen/soupcons-de-fuites-au-ministere-de-l-interieur-un-proche-de-marine-le-pen-perquisitionne_8305491.html#xtor=RSS-3-%5Bpolitique%5D
   Marine Le Pen et son coordinateur de programme présidentiel ont fait l'objet d'une perquisition vendredi 27 novembre. Les enquêteurs suspectent Ambroise de Rancourt d'être le destinataire d'une fuite supposée du ministè…
+- [29/11 09:00] Le Monde — Vincent Delecroix : « La philosophie, en un sens, est un genre littéraire »
+  https://www.lemonde.fr/livres/article/2026/11/29/vincent-delecroix-la-philosophie-en-un-sens-est-un-genre-litteraire_6816323_3260.html
+  Philosophe ou romancier ? Il est l’un et l’autre, chaque pratique se nourrissant mutuellement. Cet automne, il signe « Depuis Caïn », véritable somme dans lequel il scrute les multiples dimensions du récit que fait la B…
 - [29/11 08:00] Le Monde — Avec la fin du cumul AAH-ASS, des personnes en situation de handicap vont perdre un tiers de leur allocation en 2027 : « J’ai peur d’atterrir dans la rue »
   https://www.lemonde.fr/societe/article/2026/11/29/avec-la-fin-du-cumul-aah-ass-des-personnes-en-situation-de-handicap-vont-perdre-un-tiers-de-leur-allocation-en-2027-j-ai-peur-d-atterrir-dans-la-rue_6816320_3224.html
   Le cumul de l’allocation aux adultes handicapés et de l’allocation de solidarité spécifique va prendre fin après dix ans de dérogation, faisant perdre 600 euros par mois à près de 8 000 bénéficiaires, souvent âgés et él…
@@ -189,9 +189,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 06:00] Le Monde — D’Oslo à Copenhague ou Helsinki, d’îles en fjords, 12 hôtels nordiques authentiques
   https://www.lemonde.fr/m-styles/article/2026/11/29/d-oslo-a-copenhague-ou-helsinki-d-iles-en-fjords-12-hotels-nordiques-authentiques_6816244_4497319.html
   En centre-ville, en pleine campagne ou face à la Baltique, ces adresses hôtelières cultivent cet art de vivre dedans-dehors, façonné par le rude climat et la puissante nature de la Scandinavie. Entre épicurisme cosy (le…
-- [29/11 06:00] Le Monde — Sara Harakat, l’artiste et architecte qui « construit des liens » entre les réfugiés et les habitants de la Lozère
-  https://www.lemonde.fr/societe/article/2026/11/29/sara-harakat-l-artiste-et-architecte-qui-construit-des-liens-entre-les-refugies-et-les-habitants-de-la-lozere_6816243_3224.html
-  Architecte de formation, Sara Harakat préfère désormais bâtir des relations plutôt que des maisons. Depuis 2021, en Lozère, elle aide à l’intégration des familles de réfugiés en usant de l’art, de la poésie et de la cui…
 - [29/11 06:00] Le Monde — Fraude sur Airbnb : enquête sur les milliers d’annonces illégales que la plateforme laisse prospérer
   https://www.lemonde.fr/societe/video/2026/11/29/fraude-sur-airbnb-enquete-sur-les-milliers-d-annonces-illegales-que-la-plateforme-laisse-prosperer_6816241_3224.html
   Alors qu’une grave crise du logement touche la France, « Le Monde » a enquêté sur la fraude aux meublés touristiques, et dénombré pour la première fois les annonces illégales dans la capitale. Grâce à la complicité pass…
@@ -207,18 +204,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 05:45] Le Monde — Comment les mots de l’extrême droite ont contaminé peu à peu le reste de l’échiquier politique
   https://www.lemonde.fr/les-decodeurs/article/2026/11/29/comment-les-mots-de-l-extreme-droite-ont-contamine-peu-a-peu-le-reste-de-l-echiquier-politique_6816229_4355770.html
   « Français de papier », « anti-France », « submersion migratoire »… Des notions historiquement xénophobes sont de plus en plus régulièrement reprises par des figures politiques qui disent combattre l’extrême droite.
-- [29/11 05:30] Le Monde — La Chine, « partenaire magnifique » de Jean-Luc Mélenchon
-  https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html
-  Pour le candidat à la présidentielle de La France insoumise, la Chine occupe une place de choix dans sa diplomatie « non alignée ». Le mouvement a multiplié les signaux à l’égard de ce potentiel allié tandis que Jean-Lu…
 - [29/11 05:30] Le Monde — Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »
   https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html
-  Marine Le Pen n’a pas fondamentalement bouleversé le parti hérité de son père, que ce soit sur l’antisémitisme, ou l’inventivité financière, n’opérant ni introspection sur les fondamentaux culturels du parti, ni contrit…
+  La candidate du RN à l’élection présidentielle 2027 n’a pas fondamentalement bouleversé le parti hérité de son père, que ce soit sur l’antisémitisme, ou l’inventivité financière, n’opérant ni introspection sur les fonda…
+- [29/11 05:30] Le Monde — La Chine, « partenaire magnifique » de Jean-Luc Mélenchon
+  https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html
+  Pour le candidat LFI à l’élection présidentielle, la Chine occupe une place de choix dans sa diplomatie « non alignée ». Le mouvement a multiplié les signaux à l’égard de ce potentiel allié tandis que Jean-Luc Mélenchon…
 - [29/11 00:59] Le Monde — Budget 2027 : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales
   https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html
   Remaniant la copie du gouvernement, les sénateurs se sont notamment opposés à l’une des mesures les plus décriées par les élus locaux : la réduction de près de 2,1 milliards d’euros du fonds de compensation pour la TVA,…
-- [28/11 23:12] franceinfo — "Si dénoncer des discriminations, c'est politique, oui nous sommes politiques", répond la présidente du Planning familial à Marine Le Pen
-  https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html#xtor=RSS-3-%5Bpolitique%5D
-  "On sait très bien qu'il y a des mesures conservatrices ou d'extrême droite qui attaquent le droit des femmes, attaquent le droit à l'avortement", justifie Sarah Durocher, samedi sur franceinfo.
 - [28/11 22:22] Le Monde — Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html
   En marge d’un déplacement à Verdun, le candidat Renaissance a fustigé les « petites négociations d’arrière-boutique et les désistements qui sont négociés en catimini, dans les couloirs, à l’abri du regard des Français »…
@@ -233,23 +227,26 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   REPORTAGE - La promesse de campagne d’Emmanuel Grégoire de créer 4000 places d’hébergement sur la durée de son mandat se concrétise. La mairie défend «un rééquilibrage géographique», en installant des lieux d’accueil da…
 
 ## Gendarmerie-police-justice
-- [29/11 12:52] franceinfo — Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 45 ans après son décès
+- [29/11 13:29] Le Figaro — La convention des jeunes du RN à Paris perturbée : plusieurs blessés, 12 interpellations
+  https://www.lefigaro.fr/faits-divers/convention-des-jeunes-du-rn-a-paris-des-heurts-font-plusieurs-blesses-12-interpellations-20261129
+  Une soixantaine de personnes cagoulées ont semé le trouble autour du rassemblement des «Jeunes Bleu Marine».
+- [29/11 13:29] franceinfo — Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, plus de 45 ans après son décès
   https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]
-  Le corps de Robert Boulin a été exhumé jeudi. Une autopsie a été menée le lendemain, a annoncé le parquet de Nanterre, qui attend les résultats des expertises toxicologiques.
+  Une autopsie a été menée vendredi, a annoncé le parquet de Nanterre, qui attend les résultats des expertises toxicologiques.
+- [29/11 13:20] Zone Militaire — L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros
+  https://www.opex360.com/2026/11/29/lukraine-commande-des-radars-de-surveillance-aerienne-giraffe-1x-a-la-suede-pour-450-millions-deuros/
+  Après avoir annoncé, en septembre, la mise en service d’au moins l’un des deux avions de détection et de commandement aéroportés ASC 890 [encore appelés Saab 340 AEW&C] cédés par la Suède, l’Ukraine va renforcer ses cap…
+- [29/11 13:12] Ouest-France — Mort de Robert Boulin : autopsie d’une enquête parsemée « d’erreurs graves »
+  https://www.ouest-france.fr/faits-divers/meurtres/mort-de-robert-boulin-autopsie-dune-enquete-parsemee-derreurs-graves-fe8612aa-c159-11f1-97ef-829bf84bf59f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Comment est mort l’ancien ministre Robert Boulin ? Suicide ou meurtre ? Dans un livre très documenté, le député européen Gilles Boyer décortique cette affaire complexe. Et l’incroyable série « d’erreurs graves » durant…
 - [29/11 12:45] Ouest-France — À Paris, une péniche heurte le pont de Bir-Hakeim, au pied de la Tour Eiffel, et menace de couler : « aucune victime à déplorer »
   https://www.ouest-france.fr/faits-divers/accidents/a-paris-une-peniche-heurte-le-pont-de-bir-hakeim-au-pied-de-la-tour-eiffel-et-menace-de-couler-aucune-victime-a-deplorer-579a63e8-ebe7-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Une péniche de transport de matériaux a heurté samedi 28 novembre vers 20 heures un pilier du pont de Bir-Hakeim, au pied de la Tour Eiffel à Paris, sans faire de blessés, a indiqué dimanche la préfecture de police.
 - [29/11 12:26] Zone Militaire — La Direction générale de l’armement envisage d’utiliser des robots humanoïdes pour assurer la maintenance à bord des sous-marins
   https://www.opex360.com/2026/11/29/la-direction-generale-de-larmement-envisage-dutiliser-des-robots-humanoides-pour-assurer-la-maintenance-a-bord-des-sous-marins/
   Organisée en août dernier à Pékin, la seconde édition des Jeux mondiaux des robots humanoïdes a permis de mesurer les progrès extrêmement rapides réalisés en seulement un an dans le domaine de la robotique. Ainsi, un ro…
-- [29/11 12:19] Le Figaro — Paris : une péniche heurte le pont de Bir-Hakeim
-  https://www.lefigaro.fr/faits-divers/paris-une-peniche-heurte-le-pont-de-bir-hakeim-20261129
-  Le bateau qui transportait une cargaison de métal a heurté un pilier du pont. Il a fallu colmater la brèche sur sa coque et pomper l’eau qui s’est infiltrée pour éviter qu’elle coule.
-- [29/11 12:18] Le Figaro — Convention des jeunes du RN à Paris : des heurts font plusieurs blessés, 12 interpellations
-  https://www.lefigaro.fr/faits-divers/convention-des-jeunes-du-rn-a-paris-des-heurts-font-plusieurs-blesses-12-interpellations-20261129
-  Une soixantaine de personnes cagoulées ont semé le trouble autour du rassemblement des «Jeunes Bleu Marine».
 - [29/11 11:51] franceinfo — Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen
-  https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-%5Bpolitique%5D
   Au cours de l'intervention, un policier a été "blessé à la mâchoire" et deux membres du service de sécurité du RN ont été "légèrement blessés", selon la préfecture de police de Paris.
 - [29/11 08:33] franceinfo — TEMOIGNAGES. "J'appréhende de le revoir, la dernière fois j'avais des yeux d'enfant" : à Bordeaux, d'anciennes élèves se préparent au procès de leur instituteur jugé pour viols et agressions sexuelles
   https://www.franceinfo.fr/societe/pedocriminalite/temoignages-j-apprehende-de-le-revoir-la-derniere-fois-j-avais-des-yeux-d-enfant-a-bordeaux-d-anciennes-eleves-se-preparent-au-proces-de-leur-instituteur-juge-pour-viols-et-agressions-sexuelles_8304687.html#xtor=RSS-3-%5Bfaits-divers%5D
@@ -257,9 +254,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 08:00] franceinfo — Les voleurs trahis par leurs empreintes dans la neige
   https://www.franceinfo.fr/faits-divers/les-voleurs-trahis-par-leurs-empreintes-dans-la-neige_8305092.html#xtor=RSS-3-%5Bfaits-divers%5D
   Cette enquête de gendarmerie des plus rapides à Chamonix après un cambriolage dans l’entrepôt d’un magasin de sport d'hiver. Les individus ont laissé des traces de pas dans la neige.
-- [29/11 06:14] Le Figaro — Manifestations contre le «Canon français» à Biarritz : des policiers blessés, Laurent Nuñez condamne la «violence extrême» de certains protestataires
-  https://www.lefigaro.fr/faits-divers/banquet-du-canon-francais-a-biarritz-au-moins-8-policiers-blesses-dont-un-par-arme-blanche-20261128
-  Les forces de l’ordre ont fait usage de lacrymogènes ce samedi à l’encontre des opposants au banquet, dont certains, masqués et cagoulés, ont riposté avec des tirs tendus de mortiers d’artifice.
 - [29/11 06:00] Le Monde — Nicolas Sarkozy, après deux procès et vingt jours de prison, sera-t-il de nouveau condamné dans l’affaire libyenne ?
   https://www.lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html
   L’ancien chef de l’Etat, qui avait effectué vingt jours de détention à l’automne 2025, avait interjeté appel de sa condamnation pour « association de malfaiteurs » dans l’affaire du financement de sa campagne présidenti…
@@ -272,9 +266,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [28/11 18:04] franceinfo — Cinq personnes mises en examen pour "meurtre en bande organisée" après la mort d'un jeune homme non loin des Champs-Elysées lors du sacre européen du PSG
   https://www.franceinfo.fr/societe/justice/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-jeune-homme-aux-abords-des-champs-elysees_8304834.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le jeune homme avait été retrouvé par les policiers vers 4 heures du matin dans la nuit du 30 au 31 mai, "saignant abondamment du visage".
-- [28/11 17:41] franceinfo — Une information judiciaire ouverte pour assassinat après la mort d'un homme de 28 ans à Saint-Vivien-de-Médoc, en Gironde, un suspect interpellé
-  https://www.franceinfo.fr/faits-divers/une-information-judiciaire-ouverte-pour-assassinat-apres-la-mort-d-un-homme-de-28-ans-a-saint-vivien-de-medoc-en-gironde-un-suspect-interpelle_8304861.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Un suspect de 34 ans a été interpellé jeudi et déféré samedi matin. Une arme de chasse ainsi que d'autres munitions ont été retrouvées à son domicile.
 - [28/11 17:23] Le Monde — Violences après le sacre du PSG : cinq personnes mises en examen pour « meurtre en bande organisée » d’un homme près des Champs-Elysées
   https://www.lemonde.fr/societe/article/2026/11/28/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-homme-pres-des-champs-elysees_6816127_3224.html
   L’homme, roué de coups, avait été retrouvé par les policiers vers 4 heures du matin dans la nuit du 30 au 31 mai, après la victoire du PSG face à Arsenal en finale de la Ligue des champions, « saignant abondamment du vi…
@@ -283,10 +274,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Plusieurs ministères, dont celui de Gérald Darmanin, ont été mis au courant, par un haut fonctionnaire du Quai d’Orsay, en octobre 2017, d’une réquisition judiciaire du Parquet national financier et de l’existence d’une…
 - [28/11 15:49] Zone Militaire — La Roumanie accélère l’achat de véhicules de combat d’infanterie KF-41 Lynx auprès de Rheinmetall
   https://www.opex360.com/2026/11/28/la-roumanie-accelere-lachat-de-vehicules-de-combat-dinfanterie-kf-41-lynx-aupres-de-rheinmetall/
-  En mai dernier, Bucarest notifia au groupe allemand Rheinmetall, via sa Rheinmetall Automecanica SRL, sa filiale roumaine, un accord-cadre d’une valeur de 3,34 milliards d’euros pour se procurer un total de 298 véhicule…
-- [28/11 15:45] franceinfo — Plus de 500 000 cartouches de protoxyde d'azote saisies dans un entrepôt en Seine-Saint-Denis
-  https://www.franceinfo.fr/faits-divers/police/plus-de-500-000-cartouches-de-protoxyde-d-azote-saisies-dans-un-entrepot-en-seine-saint-denis_8304681.html#xtor=RSS-3-%5Bfaits-divers%5D
-  "Nous le savons, la consommation de protoxyde d’azote est nocive. Luttons contre ce fléau !" a déclaré le ministre de l'Intérieur sur le réseau social X.
+  En mai dernier, Bucarest notifia au groupe allemand Rheinmetall, via Rheinmetall Automecanica SRL, sa filiale roumaine, un accord-cadre d’une valeur de 3,34 milliards d’euros pour se procurer un total de 298 véhicules d…
 - [28/11 15:19] Le Monde — Cinq euros par jour de prison : le Sénat vote en faveur d’une contribution pour les détenus
   https://www.lemonde.fr/politique/article/2026/11/28/cinq-euros-par-jour-de-prison-le-senat-vote-en-faveur-d-une-contribution-pour-les-detenus_6816114_823448.html
   Cette « contribution forfaitaire aux frais d’incarcération », proposée par plusieurs sénateurs Les Républicains, cible tous les détenus exécutant une condamnation définitive qui travaillent ou qui disposent de ressource…
@@ -301,4 +289,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Les enquêtes relatives aux blessés atteints par erreur lors de fusillades étant rarement prioritaires, le chemin vers une réparation pécuniaire se révèle long et complexe.
 
 ## Diagnostic
-- Tri : 11 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 17 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
