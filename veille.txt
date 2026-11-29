@@ -1,7 +1,22 @@
-VEILLE — généré le 2026-11-29 16:51 (heure de Paris)
+VEILLE — généré le 2026-11-29 17:28 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [29/11 17:09] franceinfo — La justice israélienne va demander la peine de mort contre le meurtrier palestinien présumé d'un colon, une première
+  https://www.franceinfo.fr/monde/israel/la-justice-israelienne-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_8305911.html#xtor=RSS-3-[lestitres]
+  Le Parquet militaire va déposer un acte d'inculpation en vertu d'une loi prévoyant la peine capitale obligatoire, adoptée en mars dernier sous l'impulsion du ministre d'extrême droite Itamar Ben Gvir.
+- [29/11 17:05] Le Monde — EN DIRECT, guerre en Ukraine : les dernières informations
+  https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html
+  L’état-major de l’armée ukrainienne a rapporté avoir frappé trois camions-citernes transportant du carburant vers le front, dans l’oblast de Briansk, ainsi que des entrepôts de matériel dans les oblasts de Donetsk et Lo…
+- [29/11 17:02] Le Monde — En Turquie, des milliers de personnes manifestent à Istanbul pour dénoncer la pauvreté et la corruption
+  https://www.lemonde.fr/international/article/2026/11/29/en-turquie-des-milliers-de-personnes-manifestent-a-istanbul-pour-denoncer-la-pauvrete-et-la-corruption_6816362_3210.html
+  Le gouvernement et le parti islamo-conservateur au pouvoir (AKP) sont fragilisés par un vaste scandale boursier qui a relancé le débat sur l’impunité des élites. Le pouvoir se voit aussi reprocher une inflation autour d…
+- [29/11 17:02] Le Figaro — Israël : pour la première fois, la peine de mort sera requise contre le meurtrier palestinien présumé d'un colon
+  https://www.lefigaro.fr/flash-actu/israel-pour-la-premiere-fois-la-peine-de-mort-sera-requise-contre-le-meurtrier-palestinien-presume-d-un-colon-20261129
+  Ce nouveau dispositif est entré en vigueur en mai dernier, sous l’impulsion du ministre sortant de la Sécurité intérieure, Itamar Ben Gvir. Il salue une décision «historique».
+- [29/11 17:00] Le Monde — Royaume-Uni : la future reine, en rémission de cancer, expose ses fragilités comme rarement chez les « Royals »
+  https://www.lemonde.fr/international/article/2026/11/29/royaume-uni-la-future-reine-en-remission-de-cancer-expose-ses-fragilites-comme-rarement-chez-les-royals_6816360_3210.html
+  Katherine, princesse de Galles, se livre sur son combat contre la maladie dans un documentaire, diffusé sur la BBC à partir de dimanche 29 novembre. Un rare exercice de franchise, pour une future reine très populaire au…
 - [29/11 16:30] Le Monde — Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première
   https://www.lemonde.fr/international/article/2026/11/29/israel-la-justice-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_6816356_3210.html
   Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure de l’extrême droite.
@@ -11,9 +26,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 16:13] Le Figaro — Dans les terres rouges du Mississippi, le réveil inattendu des démocrates dans l’ombre de l’histoire
   https://www.lefigaro.fr/international/dans-les-terres-rouges-du-mississippi-le-reveil-inattendu-des-democrates-dans-l-ombre-de-l-histoire-20261128
   REPORTAGE - La première élection d’un sénateur noir depuis cent cinquante ans a été un véritable séisme dans cet État très conservateur où l’histoire pèse encore douloureusement dans la politique locale.
-- [29/11 15:58] Ouest-France — Israël : pas d’annonce d’accord gouvernemental à l’issue des tractations entre Benjamin Netanyahu et son rival Gadi Eisenkot
-  https://www.ouest-france.fr/monde/israel/israel-pas-dannonce-daccord-gouvernemental-a-lissue-des-tractations-entre-benjamin-netanyahu-et-son-rival-gadi-eisenkot-5de23e3e-ebff-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Malgré un entretien de deux heures à Tel Aviv, Yashar et Likoud ne font pas état de progrès ni de seconde rencontre à ce stade. Le délai initial fixé à Gadi Eisenkot pour former un gouvernement expire le 6 décembre.
 - [29/11 15:53] franceinfo — Les images impressionnantes du séisme à Los Angeles
   https://www.franceinfo.fr/monde/usa/les-images-impressionnantes-du-seisme-a-los-angeles_8305860.html#xtor=RSS-3-%5Bmonde%5D
   Aux États-Unis, la côte ouest a été secouée, samedi 28 novembre, par un séisme de magnitude 5. L’aéroport de Los Angeles a notamment été touché. Aune victime n’est à déplorer.
@@ -39,10 +51,10 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html
   Lors des dernières élections générales, en 2023, le taux de participation s’élevait à 40,84 % à la même heure. Il avait atteint 53,1 % à 18 heures.
 - [29/11 14:01] franceinfo — En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont constaté leurs "profondes divergences" lors de négociations en vue de former un gouvernement
-  https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-%5Bmonde%5D
   Gadi Eisenkot avait récemment affirmé qu'il refusait de partager le pouvoir avec son rival. Les tractations se sont achevées dimanche sans annonce d'accord gouvernemental.
-- [29/11 13:53] franceinfo — Elections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?
-  https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-[lestitres]
+- [29/11 13:53] franceinfo — Élections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?
+  https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-%5Bmonde%5D
   En Espagne, le Premier ministre Pedro Sánchez parviendra-t-il à se maintenir à la tête du pays ? Le verdict tombera dimanche 29 novembre dans la soirée après une journée de vote qui sera très observée partout en Europe.…
 - [29/11 13:47] Le Monde — En Israël, de « profondes divergences » persistent entre Benyamin Nétanyahou et Gadi Eisenkot sur un gouvernement d’union
   https://www.lemonde.fr/international/article/2026/11/29/en-israel-de-profondes-divergences-persistent-entre-benyamin-netanyahou-et-gadi-eisenkot-sur-un-gouvernement-d-union_6816327_3211.html
@@ -71,27 +83,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 11:00] Le Figaro — Sonam Wangchuk, l’homme qui marche sur les pas de Gandhi
   https://www.lefigaro.fr/international/sonam-wangchuk-l-homme-qui-marche-sur-les-pas-de-gandhi-20261129
   PORTRAIT - Cet ingénieur de formation, féru d’environnement et d’éducation, s’impose comme la figure morale du nord de l’Inde, à l’heure où l’Himalaya est de plus en plus exposé aux catastrophes climatiques.
-- [29/11 10:40] franceinfo — "La honte me reste dans la gorge" : à son procès, la "revenante" Emilie König confrontée à ses années de radicalisation et son passé de jihadiste en Syrie
-  https://www.franceinfo.fr/faits-divers/terrorisme/la-honte-me-reste-dans-la-gorge-a-son-proces-la-revenante-emilie-konig-confrontee-a-ses-annees-de-radicalisation-islamiste-jusqu-au-jihad-en-syrie_8305146.html#xtor=RSS-3-%5Bmonde%5D
-  Interrogée samedi pendant plus de cinq heures par le président de la cour d'assises spéciale de Paris, l'accusée de 41 ans, très émue, a dû remonter des années les plus sombres de sa vie. L'ancienne propagandiste de l'E…
-- [29/11 10:32] Le Monde — EN DIRECT, guerre en Ukraine : Volodymyr Zelensky propose à nouveau d’arrêter les combats sur la ligne de front actuelle pour ouvrir des négociations
-  https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-volodymyr-zelensky-propose-a-nouveau-d-arreter-les-combats-sur-la-ligne-de-front-actuelle-pour-ouvrir-des-negociations_6816226_3210.html
-  Dans un extrait diffusé dimanche 29 novembre par la chaîne Al Jazeera, le président ukrainien présente cette proposition comme un « très grand compromis » de la part de Kiev.
-- [29/11 10:21] Le Monde — En Irak, sept nouveaux djihadistes français condamnés à la prison à perpétuité pour leur appartenance à l’EI
-  https://www.lemonde.fr/international/article/2026/11/29/en-irak-sept-nouveaux-djihadistes-francais-condamnes-a-la-prison-a-perpetuite-pour-leur-appartenance-a-l-ei_6816328_3210.html
-  Ces condamnations s’inscrivent dans le cadre du procès de 47 islamistes radicaux français transférés de Syrie l’an dernier, qui s’est ouvert en septembre.
-- [29/11 09:10] franceinfo — Médecins sans frontières : deux employés tués à Gaza dans une frappe israélienne
-  https://www.franceinfo.fr/monde/palestine/gaza/medecins-sans-frontieres-deux-employes-tues-a-gaza-dans-une-frappe-israelienne_8305503.html#xtor=RSS-3-%5Bmonde%5D
-  L'ONG Médecins sans frontières a fait part de son indignation après qu'une frappe israélienne sur une clinique de la ville de Gaza a fait deux morts parmi ses employés.
 - [29/11 09:00] franceinfo — Soupçons de fuites au ministère de l'Intérieur : un proche de Marine Le Pen perquisitionné
   https://www.franceinfo.fr/politique/marine-le-pen/soupcons-de-fuites-au-ministere-de-l-interieur-un-proche-de-marine-le-pen-perquisitionne_8305491.html#xtor=RSS-3-%5Bpolitique%5D
   Marine Le Pen et son coordinateur de programme présidentiel ont fait l'objet d'une perquisition vendredi 27 novembre. Les enquêteurs suspectent Ambroise de Rancourt d'être le destinataire d'une fuite supposée du ministè…
-- [29/11 07:00] Le Monde — « Mahmoud Abbas est devenu le président de la division palestinienne et du refus des élections »
-  https://www.lemonde.fr/un-si-proche-orient/article/2026/11/29/mahmoud-abbas-est-devenu-le-president-de-la-division-palestinienne-et-du-refus-des-elections_6816286_6116995.html
-  Le président palestinien, désormais nonagénaire, a largement dilapidé l’héritage politique de Yasser Arafat, auquel il a succédé en 2005.
-- [29/11 05:00] Le Monde — Au procès d’Emilie König : « La prison m’a beaucoup aidée, je me sens enfin libre intérieurement »
-  https://www.lemonde.fr/societe/article/2026/11/29/au-proces-d-emilie-konig-la-prison-m-a-beaucoup-aidee-je-me-sens-enfin-libre-interieurement_6816222_3224.html
-  Au troisième jour de son procès, la plus médiatique des djihadistes françaises a été interrogée, samedi 28 novembre, sur les ressorts de sa haine et de sa violence. La question de ses nombreux traumatismes sexuels a tra…
 - [28/11 15:30] Le Figaro — À Gijón, les électeurs de Vox réunis pour dénoncer l’immigration favorisée par la gauche espagnole
   https://www.lefigaro.fr/international/a-gijon-les-electeurs-de-vox-reunis-pour-denoncer-l-immigration-favorisee-par-la-gauche-espagnole-20261128
   REPORTAGE - Santiago Abascal, le chef de file du parti d’extrême droite, met en avant un thème qui fédère déçus de la droite et nouveaux électeurs, alors que les élections législatives anticipées, prévues le dimanche 29…
@@ -106,33 +100,42 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - Le sort d’une octogénaire expulsée de son logement et une tragédie ferroviaire ont, parmi d’autres événements, perturbé un match électoral qui ne devait pas échapper à la droite.
 
 ## France
+- [29/11 17:21] Ouest-France — Guerre en Iran, canicule, sécheresse… Pourquoi les prix de l’alimentation vont augmenter dans les rayons des supermarchés en 2027
+  https://www.ouest-france.fr/economie/inflation/guerre-en-iran-canicule-secheresse-pourquoi-les-prix-de-lalimentation-vont-augmenter-dans-les-rayons-des-supermarches-en-2027-44457af0-ebd6-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Conflits géopolitiques et crises climatiques vont avoir des conséquences sur le ticket de caisse des Français. Alors que les négociations commerciales débutent ce mardi 1er décembre entre les industriels et la grande di…
+- [29/11 17:20] Le Figaro — EN DIRECT - Présidentielle 2027 : Sébastien Chenu dénonce «le chantage à la violence de la gauche»
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-des-militants-antifascistes-perturbent-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-20261129
+  Le patron des députés RN Sébastien Chenu a dénoncé dimanche une gauche qui «veut effacer ceux qui célèbrent la France», après que plusieurs personnes ont été blessées par des opposants au banquet du Canon français à Bia…
+- [29/11 17:01] Ouest-France — « Ça faisait longtemps que j’avais envie d’investir ici » : un célèbre youtubeur va créer deux nouveaux commerces dans cette ville d’Anjou
+  https://www.ouest-france.fr/economie/commerce/ca-faisait-longtemps-que-javais-envie-dinvestir-ici-un-celebre-youtubeur-va-creer-deux-nouveaux-commerces-dans-cette-ville-danjou-fd1b24f8-ebe0-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le youtubeur « La Boiserie », fort de 2 millions d’abonnés, a publié une vidéo sur sa chaîne secondaire dans laquelle il annonce se lancer dans un nouveau projet à Saumur (Maine-et-Loire). Il compte développer deux nouv…
+- [29/11 17:00] Le Figaro — «La chasse peut être une vision moderne du rapport à la nature»: comment la fondation François Sommer forme les chasseurs à l’environnement
+  https://www.lefigaro.fr/actualite-france/la-chasse-peut-etre-une-vision-moderne-du-rapport-a-la-nature-comment-la-fondation-francois-sommer-forme-les-chasseurs-a-l-environnement-20261129
+  Au Domaine de Belval, dans les Ardennes, cette institution enseigne comment concilier chasse et préservation de la nature. Une approche qui séduit aussi des ONG, des agents de l’ONF, de l’OFB ou même de la SNCF.
+- [29/11 16:59] Le Figaro — Exclu du cortège à Paris, le collectif «Nous vivrons» porte plainte contre le service d'ordre de la CGT pour «violences en réunion»
+  https://www.lefigaro.fr/actualite-france/exclu-du-cortege-a-paris-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-pour-violences-en-reunion-20261129
+  L’association, qui lutte contre l’antisémitisme, affirme que des hommes ont repoussé ses militantes «avec beaucoup de force et de violence» samedi lors des manifestations contre les violences faites aux femmes. Les orga…
+- [29/11 16:53] franceinfo — Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT après des heurts lors d'une manifestation féministe
+  https://www.franceinfo.fr/societe/le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts-en-manifestation_8305887.html#xtor=RSS-3-[lestitres]
+  Le collectif de lutte contre l'antisémitisme souhaitait participer au rassemblement contre les violences faites aux femmes, samedi, à Paris, malgré l'opposition des organisateurs.
 - [29/11 16:49] Ouest-France — Affaire Robert Boulin : le corps de l’ancien ministre exhumé, cinq questions autour d’une mort énigmatique survenue il y a 47 ans
   https://www.ouest-france.fr/societe/justice/affaire-robert-boulin-cinq-questions-autour-de-la-mort-enigmatique-de-lancien-ministre-du-travail-il-y-a-pres-de-50-ans-5dadb8a2-ebf6-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Le corps de l’ancien ministre du Travail vient d’être exhumé pour être autopsié, annonce ce dimanche 29 novembre le pôle « cold cases » du parquet de Nanterre, qui avait repris l’enquête cet été. Depuis 47 ans, la mort…
-- [29/11 16:46] Le Monde — Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui lutte contre l’antisémitisme, porte plainte contre le service d’ordre de la CGT
+- [29/11 16:46] Le Monde — Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT
   https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html
-  Le syndicat, qui avait appelé à manifester à Paris avec le collectif d’associations Grève féministe, s’est dit « scandalisé » de l’attitude de Nous vivrons, dont des membres ont voulu samedi intégrer le cortège avant de…
-- [29/11 16:43] Le Figaro — EN DIRECT - Présidentielle 2027 : Sébastien Chenu dénonce «le chantage à la violence de la gauche»
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-des-militants-antifascistes-perturbent-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-20261129
-  Le patron des députés RN Sébastien Chenu a dénoncé dimanche une gauche qui «veut effacer ceux qui célèbrent la France», après que plusieurs personnes ont été blessées par des opposants au banquet du Canon français à Bia…
+  Le syndicat, qui avait appelé à manifester, samedi, à Paris avec le collectif d’associations Grève féministe, s’est dit « scandalisé » de l’attitude de Nous vivrons, dont des membres ont voulu intégrer le cortège avant…
 - [29/11 16:36] Le Figaro — L’éditorial de Vincent Trémolet de Villers : «Défendre la liberté contre cette gauche qui la menace»
   https://www.lefigaro.fr/vox/societe/l-editorial-de-vincent-tremolet-de-villers-defendre-la-liberte-contre-cette-gauche-qui-la-menace-20261129
   Les violences contre le banquet du «Canon français» samedi à Biarritz sont révélatrices de la volonté de la gauche de placer cette campagne présidentielle sous le signe de l’interdiction.
 - [29/11 16:25] Le Figaro — PMA : derrière le débat sur le diagnostic des embryons, un redoutable lobbying des industriels de la fertilité
   https://www.lefigaro.fr/actualite-france/pma-derriere-le-debat-sur-le-diagnostic-des-embryons-un-redoutable-lobbying-des-industriels-de-la-fertilite-20261129
   ENQUÊTE - Les députés débattront mercredi de l’autorisation d’un test génétique pour les embryons issus d’une FIV. Le Collectif Bamp !, principale association militant pour légaliser le DPI-A, est très largement financé…
-- [29/11 16:17] Le Figaro — Grève du 1er décembre : SNCF, RATP… Les prévisions de trafic dans les transports
-  https://www.lefigaro.fr/social/greve-du-1er-decembre-sncf-ratp-les-previsions-de-trafic-dans-les-transports-20261129
-  Une nouvelle journée de grève pour les salaires est organisée ce mardi, dans le privé comme dans le public.
 - [29/11 16:15] franceinfo — La mobilisation sociale du 1er décembre n'aura "pas d'impact" sur les transports, selon la SNCF et la RATP
   https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-[lestitres]
   Une journée de manifestations de fonctionnaires et de salariés est prévue pour réclamer de meilleurs salaires.
 - [29/11 16:00] Le Monde — En Occitanie, la contestation des opposants s’organise dans les villes dirigées par l’extrême droite
   https://www.lemonde.fr/politique/article/2026/11/29/en-occitanie-la-contestation-des-opposants-s-organise-dans-les-villes-dirigees-par-l-extreme-droite_6816352_823448.html
   A Carcassonne, Agde, Perpignan, Castres ou encore Moissac, des militants, citoyens, élus et syndicats se regroupent au sein de réseaux informels pour dénoncer les mesures appliquées par les maires RN et organiser l’oppo…
-- [29/11 16:00] Ouest-France — « Cela va en faire partie » : la mort de Cory Monteith et Naya Rivera sera abordée dans le reboot de « Glee »
-  https://programmetv.ouest-france.fr/plateformes/disney-plus/cela-va-en-faire-partie-la-mort-de-cory-monteith-et-naya-rivera-sera-abordee-dans-le-reboot-de-glee-db2b2b28-e8d3-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Alors que « Glee » prépare son retour en coulisses, l’un des co-créateurs de la série a dévoilé que la disparition tragique des acteurs Cory Monteith et Naya Rivera serait intégrée à l’intrigue.
 - [29/11 15:59] franceinfo — Le navire-citerne naufragé en Méditerranée est toujours en cours de remorquage et devrait arriver mercredi à Carthagène
   https://www.franceinfo.fr/environnement/pollution/le-navire-citerne-naufrage-en-mediterranee-est-toujours-en-cours-de-remorquage-et-devrait-arriver-mercredi-a-carthagene_8305818.html#xtor=RSS-3-[lestitres]
   Son chavirement a fait craindre une possible marée noire. A ce stade, aucune nouvelle nappe n'a été détectée pendant le délicat transfert de l'épave vers un port espagnol.
@@ -148,27 +151,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 15:04] Le Figaro — «La haute fonction publique est totalement résignée» : comment l’appareil d’État anticipe une élection de Marine Le Pen en 2027
   https://www.lefigaro.fr/elections/presidentielles/la-haute-fonction-publique-est-totalement-resignee-comment-l-appareil-d-etat-anticipe-une-election-de-marine-le-pen-en-2027-20261128
   ENQUÊTE - Alors que des hauts fonctionnaires sont accusés d’être des «taupes» du RN, la potentielle victoire de Marine Le Pen à l’élection présidentielle pousse la haute fonction publique à s’interroger sur les ressourc…
-- [29/11 14:57] franceinfo — Pour ou contre la vidéoprotection ? Les habitants de Quimperlé invités à se prononcer par référendum
-  https://france3-regions.franceinfo.fr/bretagne/finistere/quimper/pour-ou-contre-la-videoprotection-les-habitants-de-quimperle-invites-a-se-prononcer-par-referendum-3457955.html#xtor=RSS-3-[lestitres]
-  Ce dimanche 29 novembre, la ville de Quimperlé organise un référendum sur l'installation de caméras de vidéoprotection. 9000 habitants sont invités à donner leur avis sur la question.
 - [29/11 14:45] franceinfo — Présidentielle 2027 : "Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles", affirme Marine Le Pen en pleine affaire des "fuites" au profit du RN
   https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]
   La campagne du RN est marquée par des accusations visant son président Jordan Bardella, soupçonné d'être l'auteur d'écrits antisémites, et par des révélations sur de possibles "fuites" au profit du parti.
 - [29/11 14:27] Le Figaro — Banquet du «Canon français» à Biarritz : «La violence est au cœur du projet de l’ultragauche», selon Éric Delbecque
   https://www.lefigaro.fr/actualite-france/eric-delbecque-la-violence-est-au-coeur-du-projet-de-l-ultragauche-20261129
   ENTRETIEN - Après les violences de Biarritz contre le Canon français et celles en marge de la soirée de lancement des jeunes RN, l’expert en sécurité intérieure voit dans ces expressions de la violence une façon de s’ap…
-- [29/11 14:02] franceinfo — "Il y a de beaux espaces et on s'y sent bien" : le maire de Grigny veut recevoir des influenceurs et redorer l'image de sa ville
-  https://www.franceinfo.fr/internet/reseaux-sociaux/reportage-il-y-a-de-beaux-espaces-et-on-s-y-sent-bien-le-maire-de-grigny-veut-recevoir-des-influenceurs-et-redorer-l-image-de-sa-ville_8303553.html#xtor=RSS-3-[lestitres]
-  En attendant la venue d'une vingtaine d'influenceurs, Philippe Rio nous fait visiter Grigny, dans l'Essonne. Avec cette opération, le maire compte montrer un autre visage de sa ville, loin de sa criminalité.
 - [29/11 14:00] Le Monde — Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »
   https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html
   A l’approche des négociations sur les prix des produits alimentaires dans la grande distribution, le secteur agricole craint une année 2027 très compliquée pour ses revenus. Les syndicats d’agriculteurs sont partagés su…
 - [29/11 13:22] Le Monde — Affaire Robert Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses
   https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html
   Depuis quarante-sept ans, Fabienne Boulin-Burgeat tente de prouver que son père ne s’est pas suicidé mais qu’il a été victime d’un « assassinat politique ». Saisi de l’affaire depuis l’été, le pôle national des « cold c…
-- [29/11 12:45] Le Monde — En Guadeloupe, des toxines identifiées dans l’algue rouge qui a empoisonné la pêche locale en 2026
-  https://www.lemonde.fr/planete/article/2026/11/29/en-guadeloupe-des-toxines-identifiees-dans-l-algue-rouge-qui-a-empoisonne-la-peche-locale-en-2026_6816336_3244.html
-  La prolifération de cette algue avait éloigné les poissons et provoqué des malaises et des nausées chez des professionnels de la pêche.
 - [29/11 12:44] franceinfo — Le RN reste "un parti refuge pour les identitaires", selon le patron du Conseil représentatif des institutions juives de France
   https://www.franceinfo.fr/politique/front-national/le-rn-reste-un-parti-refuge-pour-les-identitaires-selon-le-patron-du-conseil-representatif-des-institutions-juives-de-france_8305545.html#xtor=RSS-3-%5Bpolitique%5D
   D'après Yonathan Arfi, le parti d'extrême droite met la dénonciation de l'antisémitisme "au service d'un agenda politique".
@@ -226,11 +220,8 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## Gendarmerie-police-justice
 - [29/11 16:31] franceinfo — "On est sur la piste des tueurs", estime Didier Seban, l'avocat de la famille de Robert Boulin, alors qu'une nouvelle autopsie a été réalisée
-  https://www.franceinfo.fr/faits-divers/on-est-sur-la-piste-des-tueurs-estime-didier-seban-l-avocat-de-la-famille-de-robert-boulin-alors-qu-une-nouvelle-autopsie-a-ete-realisee_8305878.html#xtor=RSS-3-%5Bfaits-divers%5D
+  https://www.franceinfo.fr/faits-divers/on-est-sur-la-piste-des-tueurs-estime-didier-seban-l-avocat-de-la-famille-de-robert-boulin-alors-qu-une-nouvelle-autopsie-a-ete-realisee_8305878.html#xtor=RSS-3-[lestitres]
   "Il ne faut pas être grand clerc pour comprendre qu'on l'a tabassé", avance l'avocat, dimanche sur franceinfo. Le corps de l'ancien ministre du Travail a été exhumé et autopsié vendredi, plus de 45 ans après sa mort.
-- [29/11 16:27] Le Figaro — Essonne : interdiction d’exercer pour trois policiers condamnés pour «violences aggravées» lors d’une intervention
-  https://www.lefigaro.fr/faits-divers/essonne-interdiction-d-exercer-pour-trois-policiers-condamnes-pour-violences-aggravees-lors-d-une-intervention-20261129
-  Les faits ont été enregistrés par la caméra-piéton de l’un des agents, déclenchée par inadvertance.
 - [29/11 15:13] Le Figaro — Violences contre le banquet du «Canon français» : quatre personnes placées en garde à vue
   https://www.lefigaro.fr/faits-divers/violences-contre-le-banquet-du-canon-francais-quatre-personnes-placees-en-garde-a-vue-20261129
   Après des bousculades de convives par des opposants, la contre-manifestation a tourné à l’affrontement samedi entre manifestants et forces de l’ordre, lors duquel un policier a été gravement blessé à un bras avec une «a…
@@ -258,6 +249,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 11:51] franceinfo — Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen
   https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-%5Bpolitique%5D
   Au cours de l'intervention, un policier a été "blessé à la mâchoire" et deux membres du service de sécurité du RN ont été "légèrement blessés", selon la préfecture de police de Paris.
+- [29/11 10:40] franceinfo — "La honte me reste dans la gorge" : à son procès, la "revenante" Emilie König confrontée à ses années de radicalisation et son passé de jihadiste en Syrie
+  https://www.franceinfo.fr/faits-divers/terrorisme/la-honte-me-reste-dans-la-gorge-a-son-proces-la-revenante-emilie-konig-confrontee-a-ses-annees-de-radicalisation-islamiste-jusqu-au-jihad-en-syrie_8305146.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Interrogée samedi pendant plus de cinq heures par le président de la cour d'assises spéciale de Paris, l'accusée de 41 ans, très émue, a dû remonter des années les plus sombres de sa vie. L'ancienne propagandiste de l'E…
 - [29/11 08:33] franceinfo — TEMOIGNAGES. "J'appréhende de le revoir, la dernière fois j'avais des yeux d'enfant" : à Bordeaux, d'anciennes élèves se préparent au procès de leur instituteur jugé pour viols et agressions sexuelles
   https://www.franceinfo.fr/societe/pedocriminalite/temoignages-j-apprehende-de-le-revoir-la-derniere-fois-j-avais-des-yeux-d-enfant-a-bordeaux-d-anciennes-eleves-se-preparent-au-proces-de-leur-instituteur-juge-pour-viols-et-agressions-sexuelles_8304687.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le procès de Gilles Delignac, ex-professeur à l'école catholique Saint-Genès, débute lundi devant la cour criminelle de Bordeaux. Franceinfo a rencontré des victimes et leurs proches dans cette affaire révélée en 2023 l…
@@ -267,6 +261,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 06:00] Le Monde — Nicolas Sarkozy, après deux procès et vingt jours de prison, sera-t-il de nouveau condamné dans l’affaire libyenne ?
   https://www.lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html
   L’ancien chef de l’Etat, qui avait effectué vingt jours de détention à l’automne 2025, avait interjeté appel de sa condamnation pour « association de malfaiteurs » dans l’affaire du financement de sa campagne présidenti…
+- [29/11 05:00] Le Monde — Au procès d’Emilie König : « La prison m’a beaucoup aidée, je me sens enfin libre intérieurement »
+  https://www.lemonde.fr/societe/article/2026/11/29/au-proces-d-emilie-konig-la-prison-m-a-beaucoup-aidee-je-me-sens-enfin-libre-interieurement_6816222_3224.html
+  Au troisième jour de son procès, la plus médiatique des djihadistes françaises a été interrogée, samedi 28 novembre, sur les ressorts de sa haine et de sa violence. La question de ses nombreux traumatismes sexuels a tra…
 - [28/11 21:22] franceinfo — "Ils étaient à 200 mètres environ" : à Chamonix, deux cambrioleurs arrêtés à cause de leurs empreintes dans la neige
   https://www.franceinfo.fr/faits-divers/ils-etaient-a-200-metres-environ-a-chamonix-deux-cambrioleurs-arretes-a-cause-de-leurs-empreintes-dans-la-neige_8305089.html#xtor=RSS-3-%5Bfaits-divers%5D
   À Chamonix, deux hommes ont cambriolé une dépendance d'un magasin de sport et dérobé pour 3 500 euros de matériel. Les gendarmes les ont rapidement retrouvés grâce aux traces laissées dans la neige, jusqu'à leur camion…
@@ -288,9 +285,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [28/11 12:35] Zone Militaire — Le ministère allemand de la Défense peine à dépenser l’intégralité de son budget
   https://www.opex360.com/2026/11/28/le-ministere-allemand-de-la-defense-peine-a-depenser-lintegralite-de-son-budget/
   En 2027, le ministère allemand de la Défense disposera d’un budget de 109,7 milliards d’euros, auquel s’ajouteront 29,7 milliards d’euros prélevés sur le fonds spécial de la Bundeswehr. Ce qui fait un total de 139,4 mil…
-- [28/11 11:00] Le Monde — Pour les victimes de balles perdues, « au mauvais endroit, au mauvais moment », le long chemin vers l’indemnisation
-  https://www.lemonde.fr/societe/article/2026/11/28/balles-perdues-pour-les-victimes-au-mauvais-endroit-au-mauvais-moment-le-long-chemin-vers-l-indemnisation_6816095_3224.html
-  Les enquêtes relatives aux blessés atteints par erreur lors de fusillades étant rarement prioritaires, le chemin vers une réparation pécuniaire se révèle long et complexe.
 
 ## Diagnostic
-- Tri : 20 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
+- Tri : 22 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
