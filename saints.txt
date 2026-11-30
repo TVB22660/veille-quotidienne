@@ -1,19 +1,22 @@
-SAINTS — généré le 2026-11-29 17:29 (heure de Paris)
-Date : dimanche 29 novembre 2026 (2026-11-29)
+SAINTS — généré le 2026-11-30 06:05 (heure de Paris)
+Date : lundi 30 novembre 2026 (2026-11-30)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 1er Dimanche de l'Avent (semaine I du Psautier)
-- Ligne 1 : 1er Dimanche de l'Avent (semaine I du Psautier)
-- Couleur liturgique : violet
-- Temps liturgique : avent
-- Saint du jour (Nominis) : Saint Sernin - ou Saturnin, martyr et évêque de Toulouse (III e siècle)
+- Jour liturgique : S. André, Apôtre
+- Fête / saint : Fête
+- Rang : Fête
+- Ligne 1 : S. André, Apôtre
+- Ligne 2 : Fête
+- Couleur liturgique : rouge
+- Saint du jour (Nominis) : Saint André - Apôtre et martyr (+ 62)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Dominica I Adventus I. classis
-- Martyrologe : Vigile de Saint André, Apôtre.
-- Martyrologe : À Rome, sur la voie Salaria, l’anniversaire des saints Martyrs Saturnin, vieillard et Sisinius, Diacre, sous l’empereur Maximien. Après qu’ils eurent langui longtemps en prison, le préfet de la ville ordonna qu’ils fussent plac…
-- Martyrologe : À Toulouse saint Saturnin, Évêque. Au temps de Dèce, il fut arrêté par les païens dans le capitole de cette ville, et précipité du haut des degrés jusqu’en bas. Ayant eu ainsi la tête brisée, la cervelle répandue, le corps broy…
-- Martyrologe : Le même jour, la passion de saint Paramon et de ses trois cent soixante-quinze compagnons, sous l’empereur Dèce et le préfet Aquilin.
-- Martyrologe : À Ancyre, en Galatie, saint Philomène, Martyr. Durant la persécution de l’empereur Aurélien, sous le préfet Félix, il fut d’abord éprouvé par le feu, eut ensuite les mains, les pieds et la tête percés de clous et il consomma ai…
-- Martyrologe : À Veroli, en Latium, les saints Martyrs Blaise et Démétrius.
-- Martyrologe : À Todi, en Ombrie, sainte Illuminate, Vierge.
+- Jour : S. Andreæ Apostoli II. classis
+- Commemoratio: Feria II infra Hebdomadam I Adventus
+- Martyrologe : À Patras, en Achaïe, l’anniversaire de l’Apôtre saint André, qui prêcha le saint Évangile du Christ dans la Thrace et dans la Scythie. Arrêté par le proconsul Égée, il fut d’abord mis en prison, puis fustigé cruellement, enfin…
+- Martyrologe : À Rome, la passion des saints Castule et Euprépès.
+- Martyrologe : À Constantinople, sainte Maure, Vierge et Martyre.
+- Martyrologe : De plus, sainte Justine, Vierge et Martyre.
+- Martyrologe : À Rome, saint Constance, Confesseur. Il s’opposa fortement au pélagiens, eut à souffrir de la part de leur faction beaucoup de maux qui l’associèrent aux saints Confesseurs.
+- Martyrologe : À Saintes, en France, saint Trojan, Évêque, homme d’une grande sainteté. Enseveli en terre, il manifeste par de nombreux miracles qu’il vit dans les cieux.
+- Martyrologe : En Palestine, le bienheureux Zosime, Confesseur qui, sous l’empereur Justin, se distingua par sa sainteté et ses miracles.
