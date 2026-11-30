@@ -1,44 +1,63 @@
-VEILLE — généré le 2026-11-30 11:44 (heure de Paris)
+VEILLE — généré le 2026-11-30 13:39 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [30/11 11:37] Le Figaro — « C’est un homme de droite dans un territoire de droite » : sur la Côte d’Azur, aux sources de la « Lisnardmania »
-  https://www.lefigaro.fr/nice/c-est-un-homme-de-droite-dans-un-territoire-de-droite-sur-la-cote-d-azur-aux-sources-de-la-lisnardmania-20261130
-  Longtemps cantonné à son statut d’élu local, le maire de Cannes voit désormais ses ambitions nationales prises au sérieux. Dans ce bastion historique de la droite, son ascension suscite autant d’enthousiasme que de cris…
-- [30/11 11:28] Le Monde — EN DIRECT, guerre en Ukraine : sous les bombardements russes la population subit coupures d’électricité et températures négatives
+- [30/11 13:24] Le Figaro — Inde : une collision entre un camion et un autocar fait au moins 26 morts dans le centre du pays
+  https://www.lefigaro.fr/international/inde-une-collision-entre-un-camion-et-un-autocar-fait-au-moins-26-morts-dans-le-centre-du-pays-20261130
+  Le camion, chargé de gravier, a percuté l’autocar avant de se renverser sur ce dernier sur une autoroute du Madhya Pradesh, piégeant plusieurs passagers, «ce qui a entraîné un nombre élevé de victimes», a déclaré à la p…
+- [30/11 13:16] Le Figaro — Suisse : six personnes arrêtées et une mosquée fermée pour soutien présumé à l’État islamique et Al-Qaïda
+  https://www.lefigaro.fr/international/suisse-six-personnes-arretees-et-une-mosquee-fermee-pour-soutien-presume-a-l-etat-islamique-et-al-qaida-20261130
+  L’Office fédéral de la police a annoncé avoir mené lundi «19 perquisitions dans l’environnement d’une mosquée à Neuhausen», dans le canton de Schaffhouse, et a arrêté six personnes (..) «dans le cadre de la lutte contre…
+- [30/11 13:13] Le Figaro — EN DIRECT - Procès en appel de Nicolas Sarkozy : l’ex-président va être fixé sur son sort dans l’affaire du «financement libyen»
+  https://www.lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130
+  Une vingtaine d’années après les faits qui lui sont reprochés, Nicolas Sarkozy joue lundi tant sa liberté que sa postérité de chef de l’État français avec la décision de la cour d’appel de Paris dans l’affaire du financ…
+- [30/11 13:10] Le Figaro — Israël ne devrait pas frapper l'Iran avant d'avoir formé un gouvernement, estime Donald Trump
+  https://www.lefigaro.fr/international/israel-ne-devrait-pas-frapper-l-iran-avant-d-avoir-forme-un-gouvernement-estime-donald-trump-20261130
+  Aucun accord n’a pour l’heure été trouvé entre Benyamin Netanyahou et son rival centriste Gadi Eisenkot pour former un gouvernement. Dans ce contexte, le président américain a appelé à attendre avant toute éventuelle op…
+- [30/11 13:07] Ouest-France — « Elle avait peur de lui » : accusé d’avoir fait le voyage jusqu’aux États-Unis pour assassiner son ex, un Français de 21 ans interpellé
+  https://www.ouest-france.fr/monde/etats-unis/elle-avait-peur-de-lui-accuse-davoir-fait-le-voyage-jusquaux-etats-unis-pour-assassiner-son-ex-un-francais-de-21-ans-interpelle-373663ca-ecac-11f1-9369-66ef1b7e4135?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un Français de 21 ans a été arrêté dans un aéroport du Minnesota (États-Unis), mardi 24 novembre, alors qu’il s’apprêtait à rentrer en France. Il est accusé d’avoir assassiné une jeune femme de 22 ans, avec laquelle il…
+- [30/11 13:04] Le Figaro — «Onde de choc dans toute l’Europe» : la presse internationale analyse la défaite de Sánchez, après la victoire de la droite aux législatives
+  https://www.lefigaro.fr/international/onde-de-choc-dans-toute-l-europe-la-presse-internationale-analyse-la-defaite-de-sanchez-apres-la-victoire-de-la-droite-aux-legislatives-20261130
+  REVUE DE PRESSE - Le premier ministre socialiste a subi un camouflet cinglant lors des législatives espagnoles ce dimanche, qui pourraient porter pour la première fois depuis les années 1970 un parti «d’extrême droite»…
+- [30/11 13:02] franceinfo — Qui est Alberto Nuñez Feijoo, le très discret conservateur qui devrait succéder à Pedro Sanchez au poste de Premier ministre en Espagne ?
+  https://www.franceinfo.fr/monde/espagne/qui-est-alberto-nunez-feijoo-le-tres-discret-conservateur-qui-devrait-succeder-a-pedro-sanchez-au-poste-de-premier-ministre-en-espagne_8306535.html#xtor=RSS-3-[lestitres]
+  Âgé de 65 ans, le président du Parti populaire, prêt à s'allier avec l'extrême droite espagnole pour gouverner, se présente comme un homme aux antipodes de Pedro Sanchez, le Premier ministre socialiste sortant.
+- [30/11 12:56] Le Monde — Kim Jong-un, dirigeant nord-coréen, va réaliser sa première « visite d’Etat » en Chine
+  https://www.lemonde.fr/international/article/2026/11/30/le-dirigeant-nord-coreen-kim-jong-un-va-realiser-sa-premiere-visite-d-etat-en-chine_6816630_3210.html
+  Son homologue chinois, Xi Jinping, se prépare à le recevoir, lundi. Le niveau cérémoniel sera plus élevé que les cinq fois précédentes, les deux dirigeants prévoyant d’échanger sur les relations bilatérales et « des que…
+- [30/11 12:50] Le Figaro — Législatives en Espagne : Pedro Sanchez démissionne de la tête du Parti socialiste après sa défaite
+  https://www.lefigaro.fr/international/espagne-pedro-sanchez-demissionne-de-la-tete-du-parti-socialiste-apres-sa-defaite-aux-legislatives-20261130
+  Le chef du gouvernement espagnol a annoncé son retrait de la direction de sa formation politique, au terme d’un scrutin marqué par un recul important de son camp.
+- [30/11 12:15] franceinfo — Le Premier ministre espagnol Pedro Sanchez démissionne de la tête du Parti socialiste, après sa défaite aux législatives
+  https://www.franceinfo.fr/monde/espagne/apres-sa-defaite-aux-legislatives-le-premier-ministre-espagnol-pedro-sanchez-demissionne-de-la-tete-du-parti-socialiste_8306841.html#xtor=RSS-3-[lestitres]
+  "Je fais tout cela par cohérence, par responsabilité envers le pays et bien sûr aussi envers mon parti", a-t-il déclaré lundi.
+- [30/11 12:13] Le Figaro — Marée de drapeaux, chants : des centaines d’Espagnols laissent exploser leur joie dans les rues de Madrid après les résultats des législatives
+  https://www.lefigaro.fr/flash-actu/maree-de-drapeaux-chants-des-centaines-d-espagnols-laissent-exploser-leur-joie-dans-les-rues-de-madrid-apres-les-resultats-des-legislatives-20261130
+  Les conservateurs du PP ont remporté les législatives espagnoles dimanche 29 novembre et se préparent à gouverner avec le soutien du parti d’extrême droite Vox.
+- [30/11 11:56] Le Monde — Comment la Corée du Nord tente d’affirmer son statut de « puissance nucléaire »
+  https://www.lemonde.fr/international/article/2026/11/30/comment-la-coree-du-nord-tente-d-affirmer-son-statut-de-puissance-nucleaire_6816626_3210.html
+  Mercredi 25 novembre, six jours après l’échec d’une rencontre entre Donald Trump et Kim Jong-un, le leader nord-coréen a médiatisé sa visite de plusieurs sites nucléaires militaires. Une tournée rare, où il a confirmé s…
+- [30/11 11:28] Le Monde — EN DIRECT, guerre en Ukraine : derniers passages entre l’Estonie et la Russie avant la fermeture de la frontière
   https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html
-  Dans la nuit de dimanche à lundi, 22 sites ont été touchés par les drones russes qui ont échappé à la défense aérienne ukrainienne. Selon la compagnie d’énergie Ukrenergo, ces bombardements sont à l’origine de pannes él…
+  L’Estonie laisse passer lundi les derniers voyageurs vers la Russie avant la fermeture de sa frontière orientale ; celle-ci a été décidée après qu’a été déjouée, début novembre, une tentative présumée de sabotage contre…
 - [30/11 11:16] franceinfo — L'ancien président philippin Rodrigo Duterte plaide non coupable à l'ouverture de son procès pour crimes contre l'humanité devant la Cour pénale internationale
   https://www.franceinfo.fr/monde/asie/l-ancien-president-philippin-rodrigo-duterte-plaide-non-coupable-a-l-ouverture-de-son-proces-pour-crimes-contre-l-humanite-devant-la-cour-penale-internationale_8306697.html#xtor=RSS-3-[lestitres]
   L'ex-dirigeant est jugé comme coauteur indirect de meurtres dans le cadre de sa campagne contre les trafiquants et les consommateurs de drogue entre 2011 et 2019.
-- [30/11 11:12] Le Figaro — EN DIRECT - Procès en appel du financement libyen : l’ex-président Nicolas Sarkozy fixé sur son sort ce lundi
-  https://www.lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130
-  Une vingtaine d’années après les faits qui lui sont reprochés, Nicolas Sarkozy joue lundi tant sa liberté que sa postérité de chef de l’État français avec la décision de la cour d’appel de Paris dans l’affaire du financ…
-- [30/11 11:00] Ouest-France — Les trafiquants d’êtres humains visent de plus en plus les jeunes filles selon un rapport de l’Onu, qui pointe du doigt Internet
-  https://www.ouest-france.fr/monde/droits-de-l-homme/les-trafiquants-detres-humains-visent-de-plus-en-plus-les-jeunes-filles-selon-un-rapport-de-lonu-qui-pointe-du-doigt-internet-50938dc8-ec95-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le nombre de jeunes filles identifiées comme victimes de la traite sexuelle a augmenté de plus de 12 % entre 2022 et 2024, alerte l’Organisation des nations unies dans un rapport publié lundi 30 novembre. « Les outils n…
-- [30/11 10:58] Le Monde — EN DIRECT, élections en Espagne : après la défaite de Pedro Sanchez et la victoire des conservateurs, suivez les dernières informations et réactions
+- [30/11 10:58] Le Monde — EN DIRECT, élections en Espagne : après sa défaite, le premier ministre sortant Pedro Sanchez démissionne du poste de secrétaire général de son parti
   https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-defaite-de-pedro-sanchez-et-la-victoire-des-conservateurs-suivez-les-dernieres-informations-et-reactions_6816331_3210.html
-  Le Parti populaire pourrait compter sur 132 députés et l’extrême droite de Vox sur 52, dépassant ainsi les 176 sièges nécessaires pour atteindre la majorité absolue. Le Parti socialiste ouvrier espagnol obtiendrait quan…
-- [30/11 10:37] Le Figaro — Marée de drapeaux, chants: des centaines d’Espagnols laissent exploser leur joie dans les rues de Madrid après les résultats des législatives
-  https://www.lefigaro.fr/flash-actu/maree-de-drapeaux-chants-des-centaines-d-espagnols-laissent-exploser-leur-joie-dans-les-rues-de-madrid-apres-les-resultats-des-legislatives-20261130
-  Les conservateurs du PP ont remporté les législatives espagnoles dimanche 29 novembre et se préparent à gouverner avec le soutien du parti d’extrême droite Vox.
+  Le premier ministre espagnol sortant a annoncé, lors d’une réunion, lundi matin, avec le comité exécutif du Parti socialiste ouvrier espagnol sa démission du poste de secrétaire général du parti après la défaite de son…
 - [30/11 10:34] franceinfo — Français arrêtés au Chili pour avoir pénétré sur un site sacré : que faisaient les 14 sportifs dans le désert ?
   https://www.franceinfo.fr/monde/ameriques/francais-arretes-pour-avoir-penetre-sur-un-site-sacre-au-chili-que-faisaient-les-14-sportifs-dans-le-desert_8306703.html#xtor=RSS-3-%5Bmonde%5D
   Quatorze Français ont été arrêtés au Chili, confirme le Quay d'Orsay ce 30 novembre. Les sportifs, qui participaient à une course dans le désert chilien, ont pénétré sur un site patrimonial protégé, situé dans le désert…
-- [30/11 10:30] Le Figaro — Approuvez-vous le projet d'alliance des droites en Espagne ?
-  https://www.lefigaro.fr/international/approuvez-vous-le-projet-d-alliance-des-droites-en-espagne-20261130
-- [30/11 10:21] franceinfo — Après huit ans de socialisme, le triomphe de la droite rebat les cartes en Espagne
-  https://www.franceinfo.fr/monde/espagne/apres-huit-ans-de-socialisme-en-espagne-le-triomphe-de-la-droite-espagnole-rebat-les-cartes-dans-le-pays_8306685.html#xtor=RSS-3-[lestitres]
+- [30/11 10:21] franceinfo — Après huit ans de socialisme en Espagne, le triomphe de la droite espagnole rebat les cartes dans le pays
+  https://www.franceinfo.fr/monde/espagne/apres-huit-ans-de-socialisme-en-espagne-le-triomphe-de-la-droite-espagnole-rebat-les-cartes-dans-le-pays_8306685.html#xtor=RSS-3-%5Bmonde%5D
   Les Espagnols ont tranché : au pouvoir depuis huit ans, le Premier ministre socialiste Pedro Sánchez a reconnu sa défaite. La droite conservatrice a remporté les élections législatives, dimanche 29 novembre, avec 32,5%…
-- [30/11 10:11] franceinfo — DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse
-  https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Bpolitique%5D
-  Gabriel Attal, David Lisnard, Edouard Philippe et Bruno Retailleau ont été conviés à cette réunion, sans qu'une possible primaire ne soit directement évoquée dans l'invitation du président du Sénat.
 - [30/11 10:07] franceinfo — La droite et l'extrême droite au pouvoir en Espagne
   https://www.franceinfo.fr/monde/espagne/la-droite-et-l-extreme-droite-au-pouvoir-en-espagne_8306682.html#xtor=RSS-3-%5Bmonde%5D
   Salut c’est Sarah, ça dit quoi ? Alberto Nunez Feijoo, le candidat du Parti populaire, la droite conservatrice espagnole, remporte les élections législatives avec 32.5% des voix. Une victoire obtenue notamment grâce à l…
 - [30/11 09:55] franceinfo — Sept nouveaux jihadistes français, dont Adrien Guihal, condamnés à la prison à perpétuité en Irak
-  https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-dont-adrien-guihal-condamnes-a-la-prison-a-perpetuite-en-irak_8306577.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-dont-adrien-guihal-condamnes-a-la-prison-a-perpetuite-en-irak_8306577.html#xtor=RSS-3-%5Bmonde%5D
   Ces jugements portent à 45 le nombre de Français condamnés par la justice irakienne depuis septembre.
 - [30/11 09:38] Le Monde — Adrien Guihal et six autres djihadistes français condamnés à la perpétuité en Irak
   https://www.lemonde.fr/international/article/2026/11/30/adrien-guihal-et-six-autres-djihadistes-francais-condamnes-a-la-perpetuite-en-irak-dans-le-cadre-du-proces-de-47-islamistes-radicaux_6816609_3210.html
@@ -49,15 +68,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 09:18] Le Figaro — Orientation post-bac : en Allemagne, «pas de stress particulier»
   https://www.lefigaro.fr/international/orientation-post-bac-en-allemagne-une-voie-professionnelle-beaucoup-plus-developpee-qu-en-france-20261130
   DÉCRYPTAGE - Outre-Rhin, certains établissements d’enseignement supérieur ont recours à une plateforme nommée Hochschulstart pour gérer leurs procédures d’admission ; d’autres s’organisent de leur côté.
-- [30/11 08:58] franceinfo — Espagne : la droite et l'extrême droite remportent les élections législatives
-  https://www.franceinfo.fr/monde/espagne/espagne-la-droite-et-l-extreme-droite-remportent-les-elections-legislatives_8306544.html#xtor=RSS-3-%5Bmonde%5D
-  La coalition des droites est arrivée en tête des suffrages aux élections législatives en Espagne, dimanche 29 novembre. Le taux de participation est le plus élevé depuis plus de 40 ans.
 - [30/11 08:58] Le Monde — Législatives en Espagne : le résumé en images de la soirée des résultats
   https://www.lemonde.fr/international/video/2026/11/30/legislatives-en-espagne-le-resume-en-images-de-la-soiree-des-resultats_6816606_3210.html
   Au pouvoir depuis huit ans, le premier ministre socialiste, Pedro Sanchez, a reconnu sa défaite. Le Parti populaire d’Alberto Nuñez Feijoo dispose, avec le parti d’extrême droite Vox, d’une confortable majorité absolue.
-- [30/11 08:58] franceinfo — Qui est Alberto Nuñez Feijoo, le chef de la droite conservatrice en Espagne ?
-  https://www.franceinfo.fr/monde/espagne/qui-est-alberto-nunez-feijoo-le-chef-de-la-droite-conservatrice-en-espagne_8306574.html#xtor=RSS-3-%5Bmonde%5D
-  Leader du Parti populaire en Espagne, le conservateur Alberto Nuñez Feijoo a fait de la sécurité et de l'immigration ses priorités. Il souhaite également baisser les impôts, alléger le poids des finances de l'État et ré…
 - [30/11 06:53] Le Monde — La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU
   https://www.lemonde.fr/international/article/2026/11/30/la-papouasie-nouvelle-guinee-ferme-le-bureau-de-representation-de-taiwan-pour-obtenir-le-soutien-de-la-chine-sur-un-dossier-sensible-a-l-onu_6816601_3210.html
   En 2019, les habitants de l’île de Bougainville ont voté pour l’indépendance, que Port Moresby refuse toujours de leur accorder. Pour s’assurer l’appui de Pékin au Conseil de sécurité de l’ONU, le gouvernement papouasie…
@@ -70,15 +83,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 05:30] Le Monde — Elections en Espagne : la victoire des conservateurs ouvre les portes du pouvoir au parti d’extrême droite Vox
   https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html
   Au pouvoir depuis huit ans, le premier ministre socialiste, Pedro Sanchez, a reconnu sa défaite. Le Parti populaire d’Alberto Nuñez Feijoo dispose, avec le parti d’extrême droite Vox, d’une confortable majorité.
-- [30/11 05:15] Le Monde — Les Etats membres de la CPI tentent de s’unir pour contrer les sanctions américaines
-  https://www.lemonde.fr/international/article/2026/11/30/cour-penale-internationale-les-125-pays-signataires-se-reunissent-pour-tenter-de-sauver-l-institution_6816586_3210.html
-  Les Etats-Unis pourraient activer, en avril 2027, les sanctions prises contre la Cour pénale internationale en octobre. Réunis à partir de lundi à La Haye pour leur assemblée annuelle, les 125 Etats membres de l’institu…
-- [30/11 04:14] Le Monde — Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts
-  https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html
-  Les essais de deux vaccins expérimentaux doivent commencer lundi dans l’est du pays, dans un climat de défiance vis-à-vis des hôpitaux et d’insécurité persistante causée par des groupes armés.
-- [30/11 03:30] Le Monde — En Chine, le meurtre de Wu Kai, blogueur qui dénonçait des groupes mafieux chinois
-  https://www.lemonde.fr/international/article/2026/11/30/en-chine-le-meurtre-du-blogueur-qui-denoncait-les-exactions-mafieuses_6816485_3210.html
-  Ses amis avaient perdu tout contact avec l’activiste, connu pour ses investigations sur des centres d’arnaque en ligne de groupes mafieux. C’est par un article de presse qu’ils ont appris les conditions de son exécution…
 - [29/11 22:38] Le Figaro — Espagne : Santiago Abascal, le nationaliste qui veut amener l’extrême droite au pouvoir
   https://www.lefigaro.fr/international/espagne-santiago-abascal-le-nationaliste-qui-veut-amener-l-extreme-droite-au-pouvoir-20261129
   PORTRAIT - Doté d’un sens politique hors pair, le fondateur de Vox est parvenu à faire monter son parti en centrant son discours sur la question de l’immigration.
@@ -88,15 +92,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 21:24] Le Figaro — En Israël, Gadi Eisenkot repousse la main tendue par Benyamin Netanyahou
   https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-repousse-la-main-tendue-par-benyamin-netanyahou-20261129
   DÉCRYPTAGE - Après avoir mis fin aux négociations avec le Likoud, l’ancien chef d’état-major tente de réunir une majorité allant de la droite nationaliste aux islamistes arabes, en passant par les ultraorthodoxes. Au pr…
-- [29/11 21:00] Le Figaro — Christian Krieger : « Chez les protestants, personne ne rêve d’un extrême à l’Élysée, qu’il soit de droite ou de gauche »
-  https://www.lefigaro.fr/actualite-france/christian-krieger-chez-les-protestants-personne-ne-reve-d-un-extreme-a-l-elysee-qu-il-soit-de-droite-ou-de-gauche-20261129
-  ENTRETIEN - Le président de la Fédération protestante de France évoque les enjeux politiques et religieux du dîner des protestants, organisé lundi soir à Paris.
 - [29/11 20:54] franceinfo — 14 Français arrêtés au Chili pour avoir pénétré sur un site archéologique
   https://www.franceinfo.fr/replay-jt/france-2/20-heures/14-francais-arretes-au-chili-pour-avoir-penetre-sur-un-site-archeologique_8306148.html#xtor=RSS-3-%5Bfaits-divers%5D
   Quatorze Français ont été interpellés au Chili. Ils participaient à une course dans le désert d’Atacama et ont pénétré sur un site archéologique. C’est une vidéo publiée par leur sponsor qui est à l’origine de ces arres…
-- [29/11 18:44] franceinfo — "Je ne désespère pas de la justice, c'est la dernière ligne droite", réagit la fille de l'ancien ministre Robert Boulin après une nouvelle autopsie
-  https://www.franceinfo.fr/faits-divers/je-ne-desespere-pas-de-la-justice-c-est-la-derniere-ligne-droite-reagit-la-fille-de-l-ancien-ministre-robert-boulin-apres-une-nouvelle-autopsie_8306040.html#xtor=RSS-3-%5Bfaits-divers%5D
-  "J'ai 75 ans, j'espère qu'on va pouvoir faire émerger la vérité", ajoute Fabienne Boulin-Burgeat, dimanche sur France Inter. Le corps de l'ancien ministre du Travail, dont la mort en 1979 reste non élucidée, a été exhum…
 - [29/11 18:04] Le Figaro — «Nous sommes prêts à une telle mesure» : Zelensky propose un cessez-le-feu sur la ligne de contact
   https://www.lefigaro.fr/international/nous-sommes-prets-a-une-telle-mesure-zelensky-propose-un-cessez-le-feu-sur-la-ligne-de-contact-20261129
   Le président ukrainien affirme cependant que Vladimir Poutine «ne veut pas se retirer de notre territoire» et voudra «aller plus loin».
@@ -111,39 +109,63 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   PORTRAIT - Cet ingénieur de formation, féru d’environnement et d’éducation, s’impose comme la figure morale du nord de l’Inde, à l’heure où l’Himalaya est de plus en plus exposé aux catastrophes climatiques.
 
 ## France
-- [30/11 11:41] Le Figaro — Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme
-  https://www.lefigaro.fr/actualite-france/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-20261130
-  L’eurodéputée LFI était jugée pour un post, supprimé depuis, où elle citait l’un des auteurs de l’attentat de 1972 à l’aéroport de Tel-Aviv, qui avait fait 26 morts. L’inéligibilité a en revanche été écartée du jugement…
+- [30/11 13:38] Ouest-France — Une dispute entre voisins dégénère dans le Nord, un homme tire un coup de feu et provoque l’intervention du Raid
+  https://www.ouest-france.fr/societe/police/nord-une-dispute-entre-voisins-degenere-en-pleine-nuit-un-homme-tire-un-coup-de-feu-et-provoque-lintervention-du-raid-94275af6-ecb8-11f1-9369-66ef1b7e4135?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un différend entre voisins s’est envenimé à Gravelines (Nord), samedi 28 novembre. Un homme aurait tiré un coup de feu en l’air, provoquant l’intervention du Raid. Aucun blessé n’est à déplorer et le suspect a été placé…
+- [30/11 13:36] franceinfo — DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse
+  https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Bpolitique%5D
+  Gabriel Attal, David Lisnard, Edouard Philippe et Bruno Retailleau ont été conviés à cette réunion, sans qu'une possible primaire ne soit directement évoquée dans l'invitation du président du Sénat.
+- [30/11 13:30] franceinfo — Nicolas Sarkozy va-t-il retourner en prison ? L'ex-président est arrivé à la cour d'appel, suivez avec nous la décision dans l'affaire des soupçons de financement libyen
+  https://www.franceinfo.fr/politique/nicolas-sarkozy/direct-nicolas-sarkozy-va-t-il-retourner-en-prison-la-cour-d-appel-de-paris-rend-sa-decision-tres-attendue-dans-l-affaire-des-soupcons-de-financement-libyen_8301552.html#xtor=RSS-3-[lestitres]
+  Dans cette affaire, l'ex-chef de l'Etat avait passé vingt jours en détention, après sa condamnation en première instance à cinq ans de prison ferme, devenant ainsi le premier ancien président de la République à être inc…
+- [30/11 13:28] Le Figaro — Quelles issues possibles pour Nicolas Sarkozy dans l’affaire du «financement libyen» ?
+  https://www.lefigaro.fr/politique/relaxe-aggravation-de-la-peine-retour-en-prison-quelles-issues-possibles-pour-nicolas-sarkozy-apres-deux-proces-sur-l-affaire-libyenne-20261130
+  L’ancien président de la République, condamné en première instance à cinq ans de prison ferme, connaîtra ce lundi le jugement de la Cour d’appel.
+- [30/11 13:23] Ouest-France — Prévenus au dernier moment que la garderie fermerait une heure plus tôt, des parents vont manifester leur colère devant la mairie d’Angers
+  https://www.ouest-france.fr/politique/christophe-bechu/prevenus-au-dernier-moment-que-la-garderie-fermerait-une-heure-plus-tot-des-parents-vont-manifester-leur-colere-devant-la-mairie-dangers-3b328120-ecb1-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Ils ont appris vendredi 27 novembre 2026 que la garderie périscolaire de leurs enfants se terminerait à 17 h 30 au lieu de 18 h 30 dès ce lundi 30 novembre, pendant trois semaines. Des parents se réuniront ce lundi soir…
+- [30/11 13:15] Ouest-France — Il se retranche chez lui et menace de faire exploser son immeuble : le GIGN appelé en renfort dans les Alpes-de-Haute-Provence
+  https://www.ouest-france.fr/societe/faits-divers/alpes-de-haute-provence-en-pleine-nuit-il-se-retranche-chez-lui-et-menace-de-faire-exploser-son-immeuble-le-gign-appele-en-renfort-4f42f950-ecb2-11f1-9369-66ef1b7e4135?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le GIGN est intervenu à Mane (Alpes-de-Haute-Provence) dans la nuit du jeudi 26 au vendredi 27 novembre. Après avoir été aperçu en pleine rue avec un katana, un homme de 35 ans s’est retranché dans son appartement avec…
+- [30/11 13:11] Le Figaro — EN DIRECT - Présidentielle 2027 : Lisnard prend le dessus sur Philippe en cas de candidature unique de la droite et du centre, selon un sondage
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-candidats-du-centre-et-de-la-droite-autour-de-gerard-larcher-pour-sortir-de-l-impasse-20261130
+  Le président du Sénat Gérard Larcher réunit lundi soir les quatre prétendants à l’Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de trouver une solution q…
+- [30/11 13:00] Ouest-France — « Star Academy » : calendrier de l’Avent, Angèle et Soprano invités… Que réserve Mosimann aux élèves pour cette « semaine du musical » ?
+  https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-calendrier-de-lavent-angele-et-soprano-invites-que-reserve-mosimann-aux-eleves-pour-cette-semaine-du-musical-c525f6f4-ec9e-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les académiciens ne vont pas avoir le temps de souffler. Après le départ d’Ydriss, samedi 28 novembre 2026, les dix candidats encore en lice s’apprêtent à vivre une nouvelle semaine exceptionnelle, entre ambiance de Noë…
+- [30/11 13:00] Ouest-France — « Sans le Téléthon, on n’aurait aucun espoir », explique la mère de Jean, 5 ans et demi, ambassadeur de cette 40e édition
+  https://www.ouest-france.fr/sante/telethon/sans-le-telethon-on-naurait-aucun-espoir-explique-la-mere-de-jean-5-ans-et-demi-ambassadeur-de-cette-40e-edition-fbd33292-e830-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le Téléthon se tient vendredi 4 et samedi 5 décembre. Des milliers d’animations locales sont organisées dans toute la France. Objectif : susciter la générosité des Français et récolter un maximum de dons pour financer l…
+- [30/11 12:51] Le Figaro — Alexandre Devecchio : «Ceuta, Vox, alliance… Ce que l’élection espagnole dit des erreurs de la droite française»
+  https://www.lefigaro.fr/vox/monde/alexandre-devecchio-ceuta-vox-alliance-ce-que-l-election-espagnole-dit-des-erreurs-de-la-droite-francaise-20261130
+  LA BATAILLE DES IDÉES - La victoire de la droite espagnole, alliée à Vox, dément le récit d’un reflux populiste. Elle montre aussi que l’union protège la droite classique, quand l’ostracisme la condamne.
+- [30/11 12:45] Le Monde — En Turquie, les lendemains amers de la COP31 sur le climat, l’opposition dénonce « un fiasco complet »
+  https://www.lemonde.fr/planete/article/2026/11/30/en-turquie-les-lendemains-amers-de-la-cop31-sur-le-climat-l-opposition-denonce-un-fiasco-complet_6816629_3244.html
+  Une semaine après la fin de la conférence internationale sur le climat d’Antalya, qui s’est conclue sans accord, les critiques d’ONG turques et de partis d’opposition se multiplient contre le gouvernement. Le coût de l’…
+- [30/11 12:33] Le Monde — Après 43 jours de grève, les agents des Finances publiques encaissent de nouveau les chèques au Trésor
+  https://www.lemonde.fr/politique/article/2026/11/30/apres-43-jours-de-greve-les-agents-des-finances-publiques-encaissent-de-nouveau-les-cheques-au-tresor_6816628_823448.html
+  Le travail a repris lundi 30 novembre dans le dernier centre d’encaissement des chèques au Trésor, à Rennes. Le personnel menacé par la fermeture a obtenu quelques garanties. Les centaines de milliers de chèques en souf…
+- [30/11 12:27] franceinfo — Une "minorité" d'établissements scolaires a mis en place le questionnaire sur les violences sexistes et sexuelles, selon les syndicats
+  https://www.franceinfo.fr/societe/harcelement-sexuel/une-minorite-d-etablissements-scolaires-a-mis-en-place-le-questionnaire-sur-les-violences-sexistes-et-sexuelles-selon-les-syndicats_8306853.html#xtor=RSS-3-[lestitres]
+  Les syndicats estiment que "les conditions ne sont pas réunies" partout pour une bonne mise en place du dispositif et demande sa suspension.
+- [30/11 12:13] franceinfo — Des lycéens signent une tribune pour demander le droit de vote à 16 ans afin de "renouer le lien entre les jeunes et la démocratie"
+  https://www.franceinfo.fr/politique/des-lyceens-signent-une-tribune-pour-demander-le-droit-de-vote-a-16-ans-afin-de-renouer-le-lien-entre-les-jeunes-et-la-democratie_8306796.html#xtor=RSS-3-%5Bpolitique%5D
+  Le signataires estiment que le mouvement lycéen a montré que les plus jeunes étaient bien politisés et qu'ils méritent donc de pouvoir donner leur avis.
+- [30/11 11:46] franceinfo — L'eurodéputée de La France insoumise Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme
+  https://www.franceinfo.fr/politique/l-eurodeputee-de-la-france-insoumise-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_8306805.html#xtor=RSS-3-%5Bpolitique%5D
+  L'eurodéputée LFI Rima Hassan a été condamnée par le tribunal correctionnel de Paris à six mois de prison avec sursis, sans peine d'inéligibilité, pour apologie du terrorisme, lundi 30 novembre, en raison d'un tweet cit…
+- [30/11 11:46] Le Monde — Budget 2027 : avant une réunion à Matignon, Olivier Faure affirme qu’« en l’état », le PS censurera un « projet de budget régressif »
+  https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html
+  Le premier secrétaire du PS doit être reçu lundi soir, avec les présidents des groupes socialistes à l’Assemblée nationale et au Sénat, par le premier ministre. « Je lui demanderais de la justice fiscale », a dit Olivie…
 - [30/11 11:38] Le Monde — A l’Unesco, l’Algérie et le Maroc se disputent la paternité du zellige
   https://www.lemonde.fr/afrique/article/2026/11/30/a-l-unesco-l-algerie-et-le-maroc-se-disputent-la-paternite-du-zellige_6816621_3212.html
   L’Organisation des Nations unies pour l’éducation, la science et la culture doit examiner, à partir de lundi 30 novembre, le dossier déposé par Alger revendiquant « l’art d’ornementation » des carreaux colorés en cérami…
-- [30/11 11:35] Le Figaro — EN DIRECT - Présidentielle 2027 : Sébastien Chenu appelle Emmanuel Macron à s’exprimer après des violences lors d’un banquet du Canon français
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-candidats-du-centre-et-de-la-droite-autour-de-gerard-larcher-pour-sortir-de-l-impasse-20261130
-  «Il y a des moments dans notre histoire ou un Président n’aurait pas accepté ça et se serait exprimé», a indiqué Sébastien Chenu qui a aussi pointé la responsabilité de Jean-Luc Mélenchon.
+- [30/11 11:37] franceinfo — Procès en appel de Nicolas Sarkozy dans l'affaire libyenne : "S'il y a une confirmation de culpabilité, on n'imagine pas une autre peine qu'une décision d'emprisonnement ferme", estime l'avocat Vince…
+  https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-libyenne-s-il-y-a-une-confirmation-de-culpabilite-on-n-imagine-pas-une-autre-peine-qu-une-decision-d-emprisonnement-ferme-estime-l-avocat-vincent-brengarth_8306754.html#xtor=RSS-3-%5Bpolitique%5D
+  Le pénaliste parisien, avocat de l'association anticorruption Sherpa, partie civile dans le procès en appel des soupçons de financement libyen de la campagne présidentielle de 2007 de Nicolas Sarkozy, s'exprime dans "La…
 - [30/11 11:33] Le Monde — Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification
   https://www.lemonde.fr/economie/article/2026/11/30/avec-une-nouvelle-usine-de-pompes-a-chaleur-en-france-atlantic-mise-sur-la-tendance-de-fond-de-l-electrification_6816620_3234.html
   Le groupe français inaugure un nouveau site de production en Saône-et-Loire pour répondre à la demande croissante de pompes à chaleur air-eau.
-- [30/11 11:30] Ouest-France — « Un si grand soleil » : les résumés en avance des épisodes du feuilleton de France 3 du 30 novembre au 4 décembre
-  https://programmetv.ouest-france.fr/feuilleton/policier/un-si-grand-soleil-m136353979/un-si-grand-soleil-les-resumes-en-avance-des-episodes-du-feuilleton-de-france-3-du-30-novembre-au-4-decembre-fd64afc8-e9bb-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Que va-t-il se passer cette semaine à Montpellier ? Voici les résumés des prochains épisodes inédits d’« Un si grand soleil » diffusés du 30 novembre au 4 décembre 2026 sur France 3.
-- [30/11 11:26] Le Figaro — «Le monde, il est méchant» : après ses déclarations sur France 2, Teddy Riner devient la risée des réseaux sociaux
-  https://tvmag.lefigaro.fr/programme-tv/actu-tele/le-monde-il-est-mechant-apres-ses-declarations-sur-france-2-teddy-riner-devient-la-risee-des-reseaux-sociaux-20261130
-  VIDÉO - Dimanche 29 novembre, le quintuple champion olympique de judo et candidat à l’élection présidentielle a assuré sa première interview télévisée face à Laurent Delahousse.
-- [30/11 11:26] Ouest-France — Disparition de Marion Wagon en 1996 : de nouvelles fouilles menées dans une commune du Lot-et-Garonne
-  https://www.ouest-france.fr/societe/faits-divers/disparition-de-marion-wagon-en-1996-de-nouvelles-fouilles-menees-dans-une-commune-du-lot-et-garonne-881caeb0-eca3-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les gendarmes mènent des fouilles ce lundi 30 novembre dans la commune de Sérignac-sur-Garonne, dans le Lot-et-Garonne. Selon « Sud-Ouest », elles seraient en lien avec la disparition de Marion Wagon, 10 ans, en 1996.
-- [30/11 11:21] Ouest-France — Cyberattaque au CHU de Bordeaux : des dossiers informatisés de patients ont été exfiltrés, une plainte déposée
-  https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-au-chu-de-bordeaux-des-dossiers-informatises-de-patients-ont-ete-exfiltres-une-plainte-deposee-7061ce34-eca0-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Une plainte a été déposée par le centre hospitalier universitaire de Bordeaux (Gironde) après avoir détecté une intrusion malveillante dans son « système d’information », d’après un communiqué de l’établissement publié…
-- [30/11 11:19] Ouest-France — Une femme enceinte devient tétraplégique après des négligences et un retard de diagnostic : elle obtient 1,15 million d’euros
-  https://www.ouest-france.fr/europe/espagne/une-femme-enceinte-devient-tetraplegique-apres-des-negligences-et-un-retard-de-diagnostic-elle-obtient-1-15-million-deuros-6f760066-eca6-11f1-9369-66ef1b7e4135?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Après de fortes douleurs au dos, une Espagnole enceinte de 39 semaines s’était rendue à l’hôpital mais avait été renvoyée à son domicile à deux reprises. Elle a finalement été diagnostiquée d’une tétraplégie incomplète…
-- [30/11 11:13] Ouest-France — « Si on ne valide pas notre année, on perd notre titre de séjour » : face aux blocus à répétition, l’angoisse des étudiants étrangers
-  https://www.ouest-france.fr/education/etudiant/mobilisation-face-aux-blocus-langoisse-des-etudiants-etrangers-si-on-ne-valide-pas-notre-annee-on-perd-notre-titre-de-sejour-9bfdd464-ea63-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’université de Nantes compte plus de 4 000 étudiants étrangers venant d’une centaine de pays. Face à une mobilisation étudiante qui dure, ils redoutent de ne pas réussir leur année, avec, comme risque, la perte de leur…
-- [30/11 11:00] Ouest-France — Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d’inéligibilité
-  https://www.ouest-france.fr/politique/la-france-insoumise/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-sans-peine-dineligibilite-7879db08-ec95-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’eurodéputée LFI Rima Hassan a été condamnée lundi 30 novembre à six mois de prison avec sursis pour apologie du terrorisme. Elle avait publié fin mars une citation attribuée au Japonais Jozo Okamoto, seul rescapé d’un…
 - [30/11 10:57] Le Monde — Rima Hassan condamnée à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme
   https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html
   A la fin du mois de mars, sur X, elle avait publié une citation attribuée au Japonais Kozo Okamoto, seul rescapé du commando-suicide d’un attentat meurtrier qui avait tué 26 personnes en 1972 à l’aéroport de Tel-Aviv.
@@ -165,15 +187,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 10:09] Le Monde — EN DIRECT, procès en appel de Nicolas Sarkozy : suivez l’arrêt de la cour d’appel de Paris dans l’affaire du financement libyen
   https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-suivez-l-arret-de-la-cour-d-appel-de-paris-dans-l-affaire-du-financement-libyen_6816615_3224.html
   Le parquet national financier a réclamé une peine de sept ans de prison, 300 000 euros d’amende et cinq ans d’inéligibilité contre l’ancien président. La décision est attendue à 13 h 30 pour Nicolas Sarkozy et ses copré…
-- [30/11 10:05] franceinfo — Qui pour sauver Hubble ? La Nasa a lancé un appel d'offre pour prolonger la vie du célèbre télescope
-  https://www.franceinfo.fr/sciences/espace/qui-pour-sauver-hubble-la-nasa-a-lance-un-appel-d-offre-pour-prolonger-la-vie-du-celebre-telescope_8306565.html#xtor=RSS-3-[lestitres]
-  L'industrie spatiale américaine a jusqu’à lundi soir pour répondre à cet appel d'offre. Si une mission est sélectionnée, elle devra intervenir sur Hubble, qui ne cesse de perdre de l’altitude, d'ici 2032
-- [30/11 10:04] Le Figaro — «La propriété privée, un rêve français qui se fissure» : ces 10 villes où acheter un logement est rentable en moins de 11 ans
-  https://immobilier.lefigaro.fr/article/la-propriete-privee-un-reve-francais-qui-se-fissure-ces-10-villes-ou-acheter-un-logement-est-rentable-en-moins-de-11-ans-20261130
-  DÉCRYPTAGE - Les Français restent entre 11 et 13 ans en moyenne dans leur logement, selon une étude gouvernementale. Mais la durée de rentabilité d’un achat immobilier ne cesse de grimper.
-- [30/11 09:57] franceinfo — En Martinique, les pénuries d'eau se multiplient à cause d'une sécheresse "sans précédent", accentuée par El Niño
-  https://www.franceinfo.fr/france/martinique/en-martinique-les-penuries-d-eau-se-multiplient-a-cause-d-une-secheresse-sans-precedent-accentuee-par-el-nino_8306469.html#xtor=RSS-3-[lestitres]
-  La saison cyclonique, qui s'étire entre juin et novembre, a été "exceptionnellement peu active", selon Météo-France aux Antilles.
 - [30/11 09:50] franceinfo — Affaire libyenne : Nicolas Sarkozy va-t-il retourner en prison ?
   https://www.franceinfo.fr/politique/nicolas-sarkozy/affaire-libyenne-nicolas-sarkozy-va-t-il-retourner-en-prison_8306646.html#xtor=RSS-3-%5Bpolitique%5D
   La cour d'appel de Paris rend sa décision, lundi 30 novembre, dans l'affaire du financement libyen présumé de la campagne présidentielle de Nicolas Sarkozy en 2007. Sept ans de prison ferme, 300 000 euros d'amende et ci…
@@ -189,60 +202,39 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 09:24] franceinfo — Ça n'est pas "une vendetta" contre Edouard Philippe, estime la lanceuse d'alerte dans l'affaire de détournement de fonds publics au Havre
   https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html#xtor=RSS-3-%5Bpolitique%5D
   Cornélia Findeisen, lanceuse d'alerte dans l'affaire qui implique Édouard Philippe pour favoritisme, prise illégale d'intérêt et détournement de fonds publics, estime que l'ex-Premier ministre s'attaque à sa personne po…
-- [30/11 09:23] franceinfo — "Qui est là pendant les canicules, les incendies, les tempêtes, les crises sanitaires, les crises sécuritaires ? Les agents publics. Ça se rémunère", rappelle Sophie Binet
-  https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-30-novembre-2026_8291306.html#xtor=RSS-3-%5Bpolitique%5D
-  Invitée du "7.40" ce 30 novembre, la secrétaire générale de la Confédération générale du travail rappelle notamment, en amont d'une nouvelle journée de mobilisation, que la CGT réclame un dégel du point d'indice des fon…
-- [30/11 09:20] franceinfo — DIRECT. Nicolas Sarkozy va-t-il retourner en prison ? La cour d'appel de Paris rend sa décision très attendue dans l'affaire des soupçons de financement libyen
-  https://www.franceinfo.fr/politique/nicolas-sarkozy/direct-nicolas-sarkozy-va-t-il-retourner-en-prison-la-cour-d-appel-de-paris-rend-sa-decision-tres-attendue-dans-l-affaire-des-soupcons-de-financement-libyen_8301552.html#xtor=RSS-3-%5Bpolitique%5D
-  Dans cette affaire, l'ex-chef de l'Etat a passé vingt jours en prison, après sa condamnation en première instance à cinq ans de prison ferme, devenant ainsi le premier ancien président de la République à être incarcéré.
 - [30/11 08:47] Le Monde — Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui
   https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html
   Une note de 14 pages, que « Le Monde » a pu consulter, a été produite par l’entourage de Jean-Pierre Farandou pour cerner les conséquences des propositions de Marine Le Pen, la candidate du Rassemblement national. La ré…
-- [30/11 08:00] Le Monde — Les grands groupes miniers, soumis à des risques inédits, privilégient la rentabilité aux nouveaux projets
-  https://www.lemonde.fr/economie/article/2026/11/30/soumis-a-des-risques-inedits-les-grands-groupes-miniers-privilegient-la-rentabilite-aux-nouveaux-projets_6816604_3234.html
-  Le cabinet d’audit EY publie son rapport annuel « Top 10 des risques et opportunités du secteur minier ». Il en ressort la forte inquiétude des principales sociétés minières, qui cherchent à sécuriser la production de c…
 - [30/11 07:00] Le Figaro — Haine de la France, défense du niqab, antisémitisme : la dérive islamiste d’un prédicateur salafiste sur les réseaux sociaux
   https://www.lefigaro.fr/actualite-france/haine-de-la-france-defense-du-niqab-antisemitisme-la-derive-islamiste-d-un-predicateur-salafiste-sur-les-reseaux-sociaux-20261130
   ENQUÊTE - Suivi par plus de 700.000 personnes sur TikTok, YouTube et Instagram, l’influenceur Rayane Gouider multiplie les prises de position controversées.
-- [30/11 06:00] Le Monde — IA : comment l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur
+- [30/11 06:00] Le Monde — IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur
   https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html
   L’Institut Paris Région, l’agence d’urbanisme financée par le conseil régional, alerte sur les multiples défis liés aux centres de données pour l’intelligence artificielle, dont la puissance électrique pourrait être pre…
-- [30/11 06:00] Le Monde — Hébergement d’urgence à Paris : la politique à marche forcée d’Emmanuel Grégoire
+- [30/11 06:00] Le Monde — La politique d’hébergement d’urgence d’Emmanuel Grégoire à Paris : trouver des places « partout où c’est possible » au prix de tensions avec riverains et ONG
   https://www.lemonde.fr/politique/article/2026/11/30/hebergement-d-urgence-a-paris-la-politique-a-marche-forcee-d-emmanuel-gregoire_6816596_823448.html
-  Pour tenir ses promesses, le maire socialiste de Paris se targue d’avoir créé près de 2 000 places d’accueil d’urgence depuis son élection, en mars, au prix de tensions avec des riverains, des maires d’arrondissement et…
+  Pour tenir ses promesses, le maire socialiste de Paris se targue d’avoir créé près de 2 000 places d’accueil d’urgence depuis son élection, en mars, avec des mesures à marche forcée.
 - [30/11 05:51] Le Monde — Procès en appel du financement libyen : qu’est-il reproché à Nicolas Sarkozy ? Comprendre en trois minutes
   https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html
   La décision de la cour d’appel est attendue pour le 30 novembre au procès en appel de Nicolas Sarkozy sur les soupçons de financement libyen de sa campagne présidentielle de 2007.
 - [30/11 05:30] Le Monde — Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti
   https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html
   Le président du Rassemblement national commence une visite de cinq jours, du 30 novembre au 4 décembre, à la Martinique puis à la Guadeloupe, afin d’y faire campagne pour Marine Le Pen. Si localement le tabou du vote RN…
-- [30/11 05:30] Le Monde — Mobilisation lycéenne : comment le droit de vote à 16 ans dès 2027 est devenu la revendication phare des jeunes mobilisés
-  https://www.lemonde.fr/societe/article/2026/11/30/mouvement-lyceen-comment-le-droit-de-vote-a-16-ans-est-devenu-la-revendication-phare-des-jeunes-mobilises_6816589_3224.html
-  Pour les organisations lycéennes, cette mesure serait de nature à montrer la force de leur mouvement et à changer la donne pour la jeunesse, en permettant d’ouvrir une autre voie pour sortir de l’impasse d’une crise qui…
-- [30/11 05:30] Le Monde — Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole
-  https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html
-  Les négociations annuelles entre les industriels de l’agroalimentaire et les distributeurs, qui démarrent mardi pour s’achever fin février 2027, s’annoncent une nouvelle fois tendues. Elles vont se traduire par une haus…
 - [30/11 05:00] Le Monde — Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »
   https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html
   Cent quarante associations de solidarité, de santé, de défense des consommateurs, de l’environnement et de l’agriculture, épaulées par plus de 300 chercheurs et experts, publient, lundi 30 novembre, un manifeste portant…
 - [29/11 22:54] Le Figaro — Abandon de Parcoursup : l’impossible sélection après le bac « pour tous »
   https://www.lefigaro.fr/abandon-de-parcoursup-l-impossible-selection-apres-le-bac-pour-tous-20261129
   DÉCRYPTAGE - Huit ans après la mise en place de la plateforme d’orientation, l’exécutif a décrété son « remplacement » pour calmer la grogne lycéenne.
-- [29/11 21:47] Le Monde — Teddy Riner entend « aller au bout » de sa candidature à la présidentielle : « Je n’ai jamais commencé un combat pour ne pas le finir »
-  https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html
-  Le judoka a traversé sa première polémique majeure d’homme politique la semaine dernière, quand il a suggéré de couper l’aide financière à l’Ukraine.
 - [29/11 21:23] Le Figaro — L’alerte des parquets français, belges, espagnols et marocains sur la montée en puissance du djihadisme au Sahel
   https://www.lefigaro.fr/actualite-france/l-alerte-des-parquets-francais-belges-espagnols-et-marocains-sur-la-montee-en-puissance-du-djihadisme-au-sahel-20261128
   DÉCRYPTAGE - Réunis à Nice dans le cadre d’un groupe d’échanges opérationnels créé en 2007, ils ont souligné l’importance de la coopération internationale dans la prévention et la lutte contre le terrorisme sous toutes…
 - [29/11 21:23] Le Figaro — Parcoursup : ce que proposent les candidats à l’élection présidentielle
   https://www.lefigaro.fr/elections/presidentielles/programmes/parcoursup-ce-que-proposent-les-candidats-a-l-election-presidentielle-20261129
   DÉCRYPTAGE - Réforme ou suppression de la plateforme ? Avec parfois des propositions diamétralement opposées, les candidats à l’Élysée alimentent le débat.
-- [29/11 19:57] Le Monde — Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où ont lieu « des agressions » et « des insultes homophobes et racistes »
-  https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html
-  Interrogée par LCI sur ces banquets après des heurts à Biarritz, la députée « insoumise » a affirmé qu’à Caen, « mais dans d’autres villes aussi », des participants auraient, selon elle, commis « des agressions de passa…
-- [29/11 18:53] Le Monde — Budget 2027 : le Sénat adopte la partie « recettes » du PLF, une étape importante à l’aube d’une semaine de négociations cruciales
-  https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html
-  A 194 voix contre 119, les sénateurs ont donné leur accord à cette première partie du budget, qui ambitionne de ramener le déficit à 5 % du produit intérieur brut en 2027, moyennant d’importants efforts.
+- [29/11 21:00] Le Figaro — Christian Krieger : « Chez les protestants, personne ne rêve d’un extrême à l’Élysée, qu’il soit de droite ou de gauche »
+  https://www.lefigaro.fr/actualite-france/christian-krieger-chez-les-protestants-personne-ne-reve-d-un-extreme-a-l-elysee-qu-il-soit-de-droite-ou-de-gauche-20261129
+  ENTRETIEN - Le président de la Fédération protestante de France évoque les enjeux politiques et religieux du dîner des protestants, organisé lundi soir à Paris.
 - [29/11 17:40] Le Figaro — Les protestants de France organisent leur dîner annuel dans un contexte politique crispé
   https://www.lefigaro.fr/actualite-france/les-protestants-de-france-organisent-leur-diner-annuel-dans-un-contexte-politique-crispe-20261129
   RÉCIT - Discrète, attachée à la laïcité, cette religion chrétienne minoritaire dans le pays reste très impliquée dans les grands débats de société sur lesquels elle sait peser.
@@ -257,33 +249,27 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   ENQUÊTE - Alors que des hauts fonctionnaires sont accusés d’être des «taupes» du RN, la potentielle victoire de Marine Le Pen à l’élection présidentielle pousse la haute fonction publique à s’interroger sur les ressourc…
 
 ## Gendarmerie-police-justice
-- [30/11 11:42] Le Figaro — Affaire Marion Wagon : de nouvelles fouilles engagées dans le Lot-et-Garonne, 30 ans après la disparition de la fillette
-  https://www.lefigaro.fr/faits-divers/affaire-marion-wagon-de-nouvelles-fouilles-engagees-dans-le-lot-et-garonne-30-ans-apres-la-disparition-de-la-fillette-20261130
-  Le 14 novembre 1996 à Agen (Lot-et-Garonne), la fillette de dix ans s’était volatilisée alors qu’elle rentrait à pied de l’école. Malgré une mobilisation nationale sans précédent, marquée par la diffusion de son portrai…
-- [30/11 11:37] franceinfo — Procès en appel de Nicolas Sarkozy dans l'affaire libyenne : "S'il y a une confirmation de culpabilité, on n'imagine pas une autre peine qu'une décision d'emprisonnement ferme", estime l'avocat Vince…
-  https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-libyenne-s-il-y-a-une-confirmation-de-culpabilite-on-n-imagine-pas-une-autre-peine-qu-une-decision-d-emprisonnement-ferme-estime-l-avocat-vincent-brengarth_8306754.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Le pénaliste parisien, avocat de l'association anticorruption Sherpa, partie civile dans le procès en appel des soupçons de financement libyen de la campagne présidentielle de 2007 de Nicolas Sarkozy, s'exprime dans "La…
-- [30/11 11:16] Ouest-France — 12 930 € et 115 bijoux avaient été retrouvés dans le Morbihan : les gendarmes racontent les coulisses de l’enquête
-  https://www.ouest-france.fr/faits-divers/cambriolage/12-930-euros-et-115-bijoux-avaient-ete-retrouves-dans-le-morbihan-les-gendarmes-racontent-les-coulisses-de-lenquete-fe85b424-e72c-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le 9 septembre 2026, la gendarmerie déploie d’importants moyens autour d’une location à La Gacilly pour interpeller trois hommes soupçonnés de cambriolages dans le Morbihan, et depuis condamnés. Une opération menée en s…
-- [30/11 11:14] franceinfo — L'eurodéputée de La France insoumise Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d'inéligibilité
+- [30/11 13:07] franceinfo — "Elle n'a pas commis des erreurs, elle a fait des choix" : au procès d'Emilie König, 17 ans de réclusion requis contre l'ex-figure française du jihad
+  https://www.franceinfo.fr/faits-divers/terrorisme/sa-culpabilite-ne-fait-aucun-doute-au-proces-d-emilie-konig-17-ans-de-reclusion-requis-contre-l-ex-figure-francaise-du-jihad_8306760.html#xtor=RSS-3-[lestitres]
+  La Bretonne de 41 ans est jugée depuis jeudi devant la cour d'assises spéciale de Paris pour s'être engagée de 2013 à 2017 aux côtés des jihadistes de l'Etat islamique en Syrie. Elle encourt trente ans de réclusion pour…
+- [30/11 12:52] Zone Militaire — La Turquie envisagerait de proposer ses systèmes russes de défense aérienne S400 à l’Arabie saoudite
+  https://www.opex360.com/2026/11/30/la-turquie-envisagerait-de-proposer-ses-systemes-russes-de-defense-aerienne-s400-a-larabie-saoudite/
+  Durant le premier mandat du président Trump [2017-21], Washington sanctionna Ankara pour avoir acquis quatre systèmes de défense aérienne S-400 auprès de Moscou, au titre de la loi dite CAATSA [Countering America’s Adve…
+- [30/11 12:25] franceinfo — Des fouilles sont en cours dans l'enquête sur la disparition de Marion Wagon en 1996 à Agen
+  https://www.franceinfo.fr/faits-divers/des-fouilles-sont-en-cours-dans-l-enquete-sur-la-disparition-de-marion-wagon-en-1996-a-agen_8306727.html#xtor=RSS-3-[lestitres]
+  Cette petite fille de 10 ans avait disparu à la sortie de son école du centre d'Agen, à 500 mètres environ de chez elle, sans laisser de traces, le 14 novembre 1996. Le pôle "cold cases" avait lancé un appel à témoins e…
+- [30/11 12:09] franceinfo — L'eurodéputée La France insoumise Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d'inéligibilité
   https://www.franceinfo.fr/faits-divers/l-eurodeputee-de-la-france-insoumise-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-sans-peine-d-ineligibilite_8306607.html#xtor=RSS-3-[lestitres]
-  L'élue franco-palestinienne avait publié, fin mars sur X, une citation attribuée au Japonais Kozo Okamoto, seul rescapé d'un commando suicide qui avait tué 26 personnes en 1972 à l'aéroport de Tel-Aviv.
+  L'élue franco-palestinienne avait publié sur X, fin mars, une citation attribuée au Japonais Kozo Okamoto, seul rescapé d'un commando suicide qui avait tué 26 personnes en 1972 à l'aéroport de Tel-Aviv (Israël).
 - [30/11 11:11] franceinfo — Le procès pour viols et agressions sexuelles de Gilles Delignac, ex-enseignant d'une école catholique bordelaise, s'ouvre à Bordeaux
   https://www.franceinfo.fr/faits-divers/justice-proces/il-cachait-bien-son-jeu-gilles-delignac-ex-instituteur-juge-pour-viols-et-agressions-sexuelles-sur-36-anciennes-eleves-a-bordeaux_8306718.html#xtor=RSS-3-[lestitres]
   Lundi 30 novembre s'ouvre le procès de Gilles Delignac devant la cour criminelle de Gironde. L'ancien professeur de l'école catholique Saint-Genès, à Bordeaux, est jugé pour viols, agressions sexuelles et voyeurisme sur…
-- [30/11 10:57] franceinfo — Des fouilles sont en cours dans l'enquête sur la disparition de Marion Wagon en 1996 à Agen
-  https://www.franceinfo.fr/faits-divers/des-fouilles-sont-en-cours-dans-l-enquete-sur-la-disparition-de-marion-wagon-en-1996-a-agen_8306727.html#xtor=RSS-3-[lestitres]
-  Le 14 novembre 1996, peu après midi, la jeune fille âgée de 10 ans, avait disparu à la sortie de son école du centre d'Agen, à 500 mètres environ de chez elle, sans laisser de traces. Une affaire non élucidée depuis en…
 - [30/11 09:51] franceinfo — Un couple placé en garde à vue après un assassinat dans le Doubs, sur fond de trafic de drogue
-  https://www.franceinfo.fr/faits-divers/un-couple-place-en-garde-a-vue-apres-un-assassinat-dans-le-doubs-sur-fond-de-trafic-de-drogue_8306571.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/un-couple-place-en-garde-a-vue-apres-un-assassinat-dans-le-doubs-sur-fond-de-trafic-de-drogue_8306571.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'auteur des coups de feux et la victime ont déjà été condamnés pour trafic de stupéfiants.
 - [30/11 07:33] franceinfo — INFO RADIO FRANCE. La famille d'un homme tué par la police à Ajaccio l'an dernier demande une reconstitution des faits
   https://www.franceinfo.fr/faits-divers/info-radio-france-la-famille-d-un-homme-tue-par-la-police-a-ajaccio-l-an-dernier-demande-une-reconstitution-des-faits_8306514.html#xtor=RSS-3-%5Bfaits-divers%5D
   Mouhamed Gueye, 26 ans, a été tué lors de son interpellation en décembre 2025.
-- [29/11 20:27] franceinfo — Affaire Robert Boulin : "Tout reprendre à zéro", une autopsie ordonnée 47 ans après sa mort
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/affaire-robert-boulin-tout-reprendre-a-zero-une-autopsie-ordonnee-47-ans-apres-sa-mort_8306124.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Après 47 ans de mystère, le corps de Robert Boulin, ancien ministre de Valéry Giscard d’Estaing retrouvé mort en 1979, a été exhumé et autopsié. Sa fille a assisté à cet événement rare diligenté par le pôle "cold cases"…
 - [29/11 19:00] Le Monde — Affaire Saint-Genès : le procès d’un enseignant d’une prestigieuse école privée catholique pour une série de viols et d’agressions sexuelles sur mineurs s’ouvre à Bordeaux
   https://www.lemonde.fr/societe/article/2026/11/29/affaire-saint-genes-le-proces-d-un-enseignant-d-une-prestigieuse-ecole-privee-catholique-pour-une-serie-de-viols-et-d-agressions-sexuelles-sur-mineurs-s-ouvre-a-bordeaux_6816375_3224.html
   Gilles Delignac, ancien professeur des écoles employé par l’établissement bordelais renommé, comparaît à partir de lundi devant la cour criminelle de la Gironde pour, notamment, dix-huit viols sur mineurs et six agressi…
@@ -302,9 +288,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/11 12:26] Zone Militaire — La Direction générale de l’armement envisage d’utiliser des robots humanoïdes pour assurer la maintenance à bord des sous-marins
   https://www.opex360.com/2026/11/29/la-direction-generale-de-larmement-envisage-dutiliser-des-robots-humanoides-pour-assurer-la-maintenance-a-bord-des-sous-marins/
   Organisée en août dernier à Pékin, la seconde édition des Jeux mondiaux des robots humanoïdes a permis de mesurer les progrès extrêmement rapides réalisés en seulement un an dans le domaine de la robotique. Ainsi, un ro…
-- [29/11 06:00] Le Monde — Nicolas Sarkozy, après deux procès et vingt jours de prison, sera-t-il de nouveau condamné dans l’affaire libyenne ?
-  https://www.lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html
-  L’ancien chef de l’Etat, qui avait effectué vingt jours de détention à l’automne 2025, avait interjeté appel de sa condamnation pour « association de malfaiteurs » dans l’affaire du financement de sa campagne présidenti…
 
 ## Diagnostic
-- Tri : 19 article(s) écartés (sport, culture…), 7 renvoyé(s) vers International
+- Tri : 17 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
