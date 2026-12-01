@@ -1,7 +1,37 @@
-VEILLE — généré le 2026-12-01 06:04 (heure de Paris)
+VEILLE — généré le 2026-12-01 06:35 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [01/12 06:30] Le Figaro — Affaire Nvidia : les questions qui attendent Jensen Huang au Congrès
+  https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-les-questions-qui-attendent-jensen-huang-au-congres-20261201
+  Rattrapé par un scandale mêlant adultère, soupçons d’espionnage et trafic présumé de puces vers la Chine, le patron de Nvidia doit s’expliquer mardi devant le Congrès américain.
+- [01/12 06:29] franceinfo — DIRECT. Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas "s'ingérer" dans l'élection française
+  https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bmonde%5D
+  Le président français a fait valoir qu'il ne s'était "jamais ingéré dans la politique américaine".
+- [01/12 06:28] Le Figaro — Le gouvernement canadien affirme avoir été victime d’une cyberattaque menée avec l’aide de l’IA
+  https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201
+  Ottawa a annoncé lundi avoir détecté plusieurs cyberattaques impliquant l’utilisation de l’intelligence artificielle. Celles-ci ont notamment touché un site fédéral chargé des licences d’exportations militaires.
+- [01/12 06:25] franceinfo — À suivre Loïc de la Mornais : l'accord conclu entre les Ecologistes et LFI pour l'élection présidentielle de 2027
+  https://www.franceinfo.fr/elections/a-suivre-loic-de-la-mornais-l-accord-conclu-entre-les-ecologistes-et-lfi-pour-l-election-presidentielle-de-2027_8307993.html#xtor=RSS-3-%5Bpolitique%5D
+  Dans cette première partie, Loïc de la Mornais revient sur l'annonce de Marine Tondelier sur le plateau du 20 Heures de France 2, lundi 30 novembre. En vue de l'élection présidentielle de 2027, la secrétaire nationale d…
+- [01/12 06:23] Le Figaro — Emmanuel Macron appelle Donald Trump à ne pas «s'ingérer» dans l’élection présidentielle française
+  https://www.lefigaro.fr/international/macron-appelle-trump-a-ne-pas-s-ingerer-dans-l-election-presidentielle-francaise-20261201
+  Au média américain Politico, le chef de l’État a exhorté lundi son homologue américain à ne pas interférer dans la prochaine élection présidentielle française, au nom du respect mutuel entre les nations.
+- [01/12 06:22] Le Monde — En Espagne, Santiago Abascal, l’artisan du retour de l’extrême droite aux portes du pouvoir
+  https://www.lemonde.fr/international/article/2026/12/01/en-espagne-santiago-abascal-l-artisan-du-retour-de-l-extreme-droite-aux-portes-du-pouvoir_6817078_3210.html
+  Ancien membre du Parti populaire, le président de Vox, qui a obtenu 16 % des voix aux législatives de dimanche, a bâti sa carrière sur le rejet des nationalismes basque et catalan avant de recentrer son discours sur l’i…
+- [01/12 06:18] Ouest-France — Guerre en Ukraine : un mort et deux blessés à Zaporijjia cette nuit, l’Estonie a fermé sa frontière avec la Russie… Le point sur la nuit
+  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-lestonie-a-ferme-sa-frontiere-avec-la-russie-discussions-de-garanties-de-securite-concretes-le-point-sur-la-nuit-4213512c-ed0b-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une ⁠frappe ‌russe à Zaporijjia, dans ‌le sud-est ⁠de l’Ukraine, a fait un mort et ‌deux blessés mardi, a déclaré le gouverneur de la région, ‌Mykhaïlo Semikine, sur Telegram. Lundi soir, l’Estonie a fermé ses postes-fr…
+- [01/12 06:07] franceinfo — Représentants dans les colloques, lobbying sur les eurodéputés... Quand l'ombre chinoise plane sur Parlement européen
+  https://www.franceinfo.fr/monde/chine/representants-dans-les-colloques-lobbying-sur-les-eurodeputes-quand-l-ombre-chinoise-plane-sur-parlement-europeen_8307522.html#xtor=RSS-3-[lestitres]
+  Du commerce à l’avenir de Taïwan, la Chine cherche à peser sur toutes les décisions de l’Europe. Ce lobbying se joue jusque dans les couloirs du Parlement européen. Comment travaillent les représentants chinois, et quel…
+- [01/12 06:06] Ouest-France — Le Canada ciblé par une cyberattaque menée avec l’aide de l’intelligence artificielle
+  https://www.ouest-france.fr/monde/canada/le-canada-cible-par-une-cyberattaque-menee-avec-laide-de-lintelligence-artificielle-163ba7ce-ed43-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le gouvernement canadien a annoncé lundi avoir détecté une cyberattaque visant ses réseaux menée par des « entités malveillantes » utilisant l’intelligence artificielle, une menace grandissante à l’échelle mondiale.
+- [01/12 06:01] Le Monde — EN DIRECT, guerre en Ukraine : l’Italie et l’Allemagne appellent Kiev à éviter une extension du conflit
+  https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-italie-et-l-allemagne-appellent-kiev-a-eviter-une-extension-du-conflit_6816226_3210.html
+  « Ce serait une erreur de porter [le conflit] en Méditerranée », a déclaré, lundi, la présidente du conseil italien, Giorgia Meloni, après des frappes ukrainiennes contre des cibles russes en Méditerranée et en mer Balt…
 - [01/12 06:00] Ouest-France — PORTRAIT. Jensen Huang, un « parrain de l’IA » au cœur d’un vaudeville mêlant espionnage, adultères et contrebande
   https://www.ouest-france.fr/high-tech/intelligence-artificielle/portrait-jensen-huang-un-parrain-de-lia-au-cur-dun-vaudeville-melant-espionnage-adulteres-et-contrebande-5a3022b8-e80f-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Jensen Huang, revenu à la tête de Nvidia le 23 novembre 2026, est auditionné devant la Chambre des représentants américains ce 1er décembre, à la suite des révélations concernant sa liaison avec une Chinoise soupçonnée…
@@ -14,15 +44,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 05:25] Le Monde — Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec l’aide de l’IA
   https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html
   La ministre des affaires étrangères a notamment fait état d’une « faille de cybersécurité » portant atteinte au portail de contrôle des licences d’exportations d’armes.
-- [01/12 05:03] Le Figaro — Le gouvernement canadien affirme avoir été victime d’une cyberattaque menée avec l’aide de l’IA
-  https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201
-  Ottawa a annoncé lundi avoir détecté plusieurs cyberattaques impliquant l’utilisation de l’intelligence artificielle. Celles-ci ont notamment touché un site fédéral chargé des licences d’exportations militaires.
-- [01/12 04:29] Ouest-France — Guerre en Ukraine : l’Estonie a fermé sa frontière avec la Russie, discussions de « garanties de sécurité » concrètes… Le point sur la nuit
-  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-lestonie-a-ferme-sa-frontiere-avec-la-russie-discussions-de-garanties-de-securite-concretes-le-point-sur-la-nuit-4213512c-ed0b-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Lundi soir, l’Estonie a fermé ses postes-frontières avec la Russie pour une durée de six mois. Le ⁠président ukrainien Volodymyr Zelensky a déclaré ⁠lundi qu’il avait ‌discuté de propositions précises ‌concernant les ga…
-- [01/12 04:06] Le Figaro — Guerre en Ukraine : Zelensky discute de garanties de sécurité «concrètes» avec le chef des forces américaines en Europe
-  https://www.lefigaro.fr/international/guerre-en-ukraine-zelensky-discute-de-garanties-de-securite-concretes-avec-le-chef-des-forces-americaines-en-europe-20261201
-  Le président ukrainien s’est entretenu lundi avec le général Alexus Grynkewich afin d’aborder les garanties de sécurité réclamées par Kiev en cas d’issue diplomatique au conflit.
 - [01/12 03:00] Le Monde — En Inde, un justicier anti-malbouffe devenu star des réseaux sociaux
   https://www.lemonde.fr/international/article/2026/12/01/en-inde-un-justicier-anti-malbouffe-devenu-star-des-reseaux-sociaux_6816847_3210.html
   L’inspecteur des services d’hygiène Tukaram Mundhe, qui cumule plus de 3,8 millions d’abonnés sur Instagram, a fait fermer des Pizza Hut, des établissements emblématiques de Bombay et même des cantines de la Haute Cour…
@@ -32,18 +53,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 01:14] Le Monde — Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection
   https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html
   Le président français a fait valoir, auprès du média américain « Politico », qu’il ne s’était « jamais ingéré dans la politique américaine ».
-- [01/12 00:49] Le Figaro — Macron appelle Trump à ne pas «s'ingérer» dans l’élection présidentielle française
-  https://www.lefigaro.fr/international/macron-appelle-trump-a-ne-pas-s-ingerer-dans-l-election-presidentielle-francaise-20261201
-  Au média américain Politico, le chef de l’État a exhorté lundi son homologue américain à ne pas interférer dans la prochaine élection présidentielle française, au nom du respect mutuel entre les nations.
 - [01/12 00:46] Le Monde — En Israël, le Parlement vote l’abrogation d’une mesure-clé de la réforme judiciaire controversée de Benyamin Nétanyahou
   https://www.lemonde.fr/international/article/2026/12/01/en-israel-le-parlement-vote-l-abrogation-d-une-mesure-cle-de-la-reforme-judiciaire-controversee-de-benyamin-netanyahou_6816715_3210.html
   Le texte adopté lundi à la Knesset, qui doit encore être approuvé en deuxième et en troisième lectures avant d’entrer en vigueur, annule l’amendement de la réforme qui politise la nomination des juges.
-- [01/12 00:35] Ouest-France — La justice américaine suspend l’exécution de l’auteur d’une tuerie sur une base militaire du Texas
-  https://www.ouest-france.fr/monde/etats-unis/la-justice-americaine-suspend-lexecution-de-lauteur-dune-tuerie-sur-une-base-militaire-du-texas-76952d4a-ed14-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un juge fédéral a temporairement suspendu lundi l’exécution de Nidal Hasan, condamné à mort pour avoir tué des soldats américains sur une base militaire en 2009. La mise à mort par un peloton d’exécution de l’armée, pré…
-- [01/12 00:09] Le Monde — EN DIRECT, guerre en Ukraine : l’Estonie ferme sa frontière avec la Russie
-  https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-estonie-ferme-sa-frontiere-avec-la-russie_6816226_3210.html
-  Entrée en vigueur lundi à 19 heures, la fermeture de cette frontière durera six mois. L’Estonie a annoncé sa décision il y a deux semaines, après une attaque de sabotage présumé contre une entreprise de défense estonien…
 - [30/11 23:54] franceinfo — Le Premier ministre canadien Mark Carney dénonce l'annulation de compétitions sportives dans son pays mais maintient sa décision de bannir les athlètes russes
   https://www.franceinfo.fr/monde/canada/le-premier-ministre-canadien-mark-carney-denonce-l-annulation-de-competitions-sportives-en-raison-de-la-decision-du-canada-de-bannir-les-athletes-russes_8307630.html#xtor=RSS-3-[lestitres]
   World Aquatics a pris la décision, vendredi, de déplacer au Mexique une manche de la Coupe du monde de plongeon prévue à Montréal en février et d'enlever du calendrier une manche de natation artistique prévue en avril d…
@@ -53,6 +65,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 23:11] franceinfo — A Gaza, trois personnes ont été tuées lors de tirs israéliens, selon les secours
   https://www.franceinfo.fr/monde/palestine/a-gaza-trois-personnes-ont-ete-tuees-lors-de-tirs-israeliens-selon-les-secours_8307621.html#xtor=RSS-3-[lestitres]
   Une femme et sa nièce ont été tuées "dans des tirs d'artillerie" de l'armée israélienne ayant visé "une maison", dans la ville de Khan Younès, selon la Défense civile. Un adolescent de 14 ans est, lui, mort, dans "une f…
+- [30/11 21:55] franceinfo — Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite "faire campagne pour que Jean-Luc Mélenchon gagne" l'élection présidentielle
+  https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-%5Bpolitique%5D
+  Questionnée sur le fait de se retirer officiellement ou non de l'élection présidentielle, Marine Tondelier a répondu, lundi : "Ce sont les électeurs écologistes qui décideront".
 - [30/11 21:04] Le Monde — A Gaza, trois civils ont été tués lors de tirs israéliens, selon les secours
   https://www.lemonde.fr/international/article/2026/11/30/a-gaza-trois-civils-ont-ete-tues-lors-de-tirs-israeliens-selon-les-secours_6816686_3210.html
   Selon la défense civile, une femme et sa nièce de 3 ans ont été tuées « dans des tirs d’artillerie » de l’armée israélienne à Khan Younès, tandis qu’un adolescent a aussi été tué dans « une frappe de drone » dans la loc…
@@ -71,12 +86,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 20:25] Le Figaro — «Un gros gâteau à se partager» pour «deux partis très soudés» : en Espagne, les droites amorcent les négociations pour gouverner
   https://www.lefigaro.fr/international/un-gros-gateau-a-se-partager-pour-deux-partis-tres-soudes-en-espagne-les-droites-amorcent-les-negociations-pour-gouverner-20261130
   RÉCIT - Au lendemain de leur victoire, les conservateurs du Parti populaire et l’extrême droite de Vox doivent encore définir les modalités d’un partage inédit du pouvoir.
-- [30/11 19:46] Le Monde — En Iran, une blogueuse condamnée à mort pour avoir partagé une photo de missile, selon des ONG
-  https://www.lemonde.fr/international/article/2026/11/30/en-iran-une-blogueuse-condamnee-a-mort-pour-avoir-partage-une-photo-de-missile-selon-des-ong_6816679_3210.html
-  La Cour suprême a confirmé sa condamnation à mort, rendant le risque d’exécution imminent, selon Human Rights Activists News Agency (HRANA) et Dadban, une organisation iranienne de suivi des questions juridiques.
-- [30/11 19:45] Le Monde — Un rapport remis à la Commission européenne prône une accélération de l’usage de l’IA dans l’industrie ou l’agriculture
-  https://www.lemonde.fr/economie/article/2026/11/30/un-rapport-remis-a-la-commission-prone-une-acceleration-de-l-usage-de-l-ia-dans-l-industrie-ou-l-agriculture_6816678_3234.html
-  Jim Hagemann Snabe, président du conseil de surveillance de Siemens et rapporteur spécial de la Commission pour le développement de l’intelligence artificielle dans l’industrie, a rendu son rapport lundi 30 novembre. Po…
 - [30/11 19:30] franceinfo — INFO RADIO FRANCE. Le plan du Conseil de la paix pour Gaza prend forme avec une force multinationale qui va s'installer au sud de l'enclave
   https://www.franceinfo.fr/monde/proche-orient/israel-palestine/info-radio-france-le-plan-du-conseil-de-la-paix-pour-gaza-prend-forme-avec-une-force-multinationale-qui-va-s-installer-au-sud-de-l-enclave_8307429.html#xtor=RSS-3-%5Bmonde%5D
   Ce projet était voulu par Donald Trump. Israël conservera notamment le contrôle de la frontière égyptienne et des marchandises. Ce plan prévoit aussi un gouvernement provisoire palestinien.
@@ -101,12 +110,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 16:55] franceinfo — Quinze salariés français d'un groupe minier international arrêtés en République démocratique du Congo
   https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/quinze-salaries-francais-d-un-groupe-minier-international-arretes-en-republique-democratique-du-congo_8307147.html#xtor=RSS-3-%5Bmonde%5D
   Des agents de l'ambassade de France à Kinshasa leur ont déjà rendu visite pour vérifier leurs conditions de détention et leur état de santé, tandis que le Quai d'Orsay reste en contact avec leurs familles.
-- [30/11 16:53] franceinfo — "Incertitude", "peur", "joie"… Les Espagnols réagissent à la victoire de la droite et de l'extrême droite aux législatives nationales
-  https://www.franceinfo.fr/monde/espagne/incertitude-peur-joie-les-espagnols-reagissent-a-la-victoire-de-la-droite-et-de-l-extreme-droite-aux-legislatives-nationales_8306985.html#xtor=RSS-3-%5Bmonde%5D
-  En Espagne, la droite et l'extrême droite ont remporté les élections législatives, dimanche 29 novembre. Le Parti populaire, mené par Alberto Núñez Feijóo, est arrivé largement en tête. Il pourrait devenir le prochain P…
-- [30/11 16:50] franceinfo — L'entreprise Nvidia annonce renforcer le contrôle de l'utilisation de ses puces à l'étranger, après le scandale autour de son patron
-  https://www.franceinfo.fr/internet/nvidia/l-entreprise-nvidia-annonce-renforcer-le-controle-de-l-utilisation-de-ses-puces-a-l-etranger-apres-le-scandale-autour-de-son-patron_8307141.html#xtor=RSS-3-%5Bmonde%5D
-  Selon le "Wall Street Journal", la société singapourienne Megaspeed, dont l'ex-patronne a eu une liaison avec le PDG de Nvidia, a fait parvenir pour près de 12 milliards de dollars de processeurs Nvidia en Chine entre m…
 - [30/11 15:14] Le Figaro — « Si quelqu’un est blessé ici, on ne peut pas venir le chercher » : une journée à bord d’une ambulance palestinienne, sur les routes cadenassées de Cisjordanie
   https://www.lefigaro.fr/international/si-quelqu-un-est-blesse-ici-on-ne-peut-pas-venir-le-chercher-une-journee-a-bord-d-une-ambulance-palestinienne-sur-les-routes-cadenassees-de-cisjordanie-20261130
   REPORTAGE - Au sud de Naplouse, Le Figaro a suivi l’ambulancier Bachar al-Qaryuti, qui tente de secourir malades et blessés, entre contrôles militaires et violences de colons. Dans son véhicule, chaque intervention comm…
@@ -121,15 +124,54 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   PORTRAIT - Arrivé en tête du scrutin dimanche, le chef du Parti populaire a dû consentir à l’union avec le parti Vox pour convertir ses réussites en victoire.
 
 ## France
+- [01/12 06:30] Ouest-France — TÉMOIGNAGE. « J’ai vu les vignes, j’ai demandé s’il y avait du travail » : venu pour la saison, son chef ne l’a jamais laissé repartir
+  https://www.ouest-france.fr/economie/agriculture/temoignage-jai-vu-les-vignes-jai-demande-sil-y-avait-du-travail-venu-pour-la-saison-son-chef-ne-la-jamais-laisse-repartir-1063934a-ea6c-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Grâce à une formation sur mesure mêlant cours de tracteur et de français, Issam Bennia a signé un CDI au Château La Varière, à Brissac-Loire-Aubance, en Anjou. Pour ce domaine viticole, ce parcours a permis de répondre…
+- [01/12 06:30] Ouest-France — « J’ai été en dépression pendant deux mois » : Manon de « L’amour est dans le pré » se confie sur les conséquences sa rupture avec Kévin
+  https://programmetv.ouest-france.fr/divers/telerealite/l-amour-est-dans-le-pre-m96227566/jai-ete-en-depression-pendant-deux-mois-manon-de-lamour-est-dans-le-pre-se-confie-sur-les-consequences-sa-rupture-avec-kevin-b084a2f2-ea8e-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Alors que les téléspectateurs ont découvert la rupture entre l’éleveuse de chevaux et son prétendant dans le premier épisode du bilan de « L’amour est dans le pré » 2026 ce lundi 30 novembre sur M6, la candidate est rev…
+- [01/12 06:30] Le Figaro — Croire en Dieu rend-il heureux ? Des chercheurs explorent les liens entre spiritualité et qualité de vie chez les seniors
+  https://sante.lefigaro.fr/psychologie/croire-en-dieu-rend-il-heureux-des-chercheurs-explorent-les-liens-entre-spiritualite-et-qualite-de-vie-chez-les-seniors-20261201
+  DÉCRYPTAGE - Réanalysant 21 études publiées sur près de 6000 participants, les chercheurs se sont interrogés sur l’influence de la foi sur le bien-être chez les plus de 60 ans, selon la culture à laquelle ils appartienn…
+- [01/12 06:28] Le Figaro — Nicolas Sarkozy : une condamnation moins sévère sur le plan pénal mais plus dure sur le plan moral
+  https://www.lefigaro.fr/actualite-france/nicolas-sarkozy-une-condamnation-moins-severe-sur-le-plan-penal-mais-intraitable-sur-le-plan-moral-20261130
+  DÉCRYPTAGE - L’ancien président de la République a à nouveau été condamné, lundi, à 5 ans de prison ferme pour « association de malfaiteurs » dans l’affaire du financement libyen.
+- [01/12 06:28] Le Figaro — L’éditorial d’Yves Thréard : «Condamnation de Nicolas Sarkozy, l’étrange logique judiciaire»
+  https://www.lefigaro.fr/vox/politique/l-editorial-d-yves-threard-condamnation-de-nicolas-sarkozy-l-etrange-logique-judiciaire-20261130
+  Peut-on être condamné pour avoir participé à la préparation d’infractions qui n’existent pas, dont on n’a pas la preuve de la réalité matérielle ?
+- [01/12 06:28] Le Figaro — Opération «Sauver Sarko» : en 2027, l’autre périlleux procès qui attend l’ancien président de la République dans l’affaire libyenne
+  https://www.lefigaro.fr/actualite-france/operation-sauver-sarko-en-2027-l-autre-perilleux-proces-qui-attend-l-ancien-president-de-la-republique-dans-l-affaire-libyenne-20261130
+  RÉCIT - Onze prévenus, dont l’ancien chef de l’État Nicolas Sarkozy et son épouse Carla Bruni, doivent comparaître dans un an pour une autre dérivation de l’affaire des financements provenant de la Libye.
+- [01/12 06:27] franceinfo — "A ce stade, les divergences demeurent" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle
+  https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-[lestitres]
+  Edouard Philippe, Bruno Retailleau, David Lisnard et Gabriel Attal ne sont pas parvenus à trouver un accord pour adopter un système de départage afin de désigner un candidat unique à l'Elysée. Le président du Sénat se d…
+- [01/12 06:15] franceinfo — Jordan Bardella continue de contester "formellement les accusations de Mediapart" sur des écrits antisémites et assure n'avoir "jamais douté" de sa stratégie de défense
+  https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/jordan-bardella-continue-de-contester-formellement-les-accusations-de-mediapart-sur-des-ecrits-antisemites-et-assure-n-avoir-jamais-doute-de-sa-strategie-de-defense_8307975.html#xtor=RSS-3-[lestitres]
+  "Les doutes n'ont jamais existé", affirme à franceinfo Jordan Bardella à propos de sa stratégie de défense face aux accusations d'écrits antisémites. "La campagne présidentielle est particulièrement violente et assez sa…
+- [01/12 06:10] Le Figaro — Intelligence artificielle : Anthropic annonce une avancée dans le domaine de la cryptographie
+  https://www.lefigaro.fr/secteur/high-tech/intelligence-artificielle-anthropic-annonce-une-avancee-dans-le-domaine-de-la-cryptographie-20261201
+  La start-up californienne a dévoilé lundi une avancée dans le domaine de la cryptographie, sans risque à court terme pour la protection des données.
 - [01/12 06:01] Ouest-France — Talents de la Sarthe 2026. Quatre nommés à départager à partir de ce mardi dans la catégorie « sport »
   https://www.ouest-france.fr/pays-de-la-loire/talents-de-la-sarthe/talents-de-la-sarthe-2026-quatre-nommes-a-departager-a-partir-de-ce-mardi-dans-la-categorie-sport-8bc67f3c-df74-11f1-b029-43a761592972?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Depuis le mardi 10 novembre, vous êtes invités à voter afin d’élire les Talents de la Sarthe dans plusieurs catégories. Aujourd’hui, vous pouvez voter pour la catégorie « Trophée du sport ». Cet événement, organisé depu…
 - [01/12 06:00] Le Monde — Budget 2027 : les discussions entre le PS et Sébastien Lecornu dans l’impasse
   https://www.lemonde.fr/politique/article/2026/12/01/budget-2027-les-discussions-entre-le-ps-et-sebastien-lecornu-dans-l-impasse_6817046_823448.html
   Les dirigeants socialistes ont été reçus lundi soir à Matignon. Ils restent décidés à censurer un projet de budget jugé « épouvantable ». Faute d’un accord de plus en plus improbable, le premier ministre pourrait promul…
-- [01/12 05:47] franceinfo — "A ce stade, les divergences demeurent" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle
-  https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-[lestitres]
-  Edouard Philippe, Bruno Retailleau, David Lisnard et Gabriel Attal ne sont pas parvenus à trouver un accord pour adopter un système de départage afin de désigner un candidat unique à l'Elysée. Le président du Sénat se d…
+- [01/12 06:00] franceinfo — 53 % des parents vont se priver d'autres achats pour préserver la fête de Noël selon un baromètre de "Dons Solidaires"
+  https://www.franceinfo.fr/economie/53-des-parents-vont-se-priver-d-autres-achats-pour-preserver-la-fete-de-noel-selon-un-barometre-de-dons-solidaires_8307606.html#xtor=RSS-3-[lestitres]
+  Certains vont même jusqu'à réduire les postes alimentaires ou le carburant. Pour faire face à l'inflation, les ménages privilégient les cadeaux utiles, la seconde main et le recours aux associations, dont l'aide est sol…
+- [01/12 06:00] Le Figaro — Femmes et musculation après 40 ans : la révolution silencieuse qui est en train de tout changer
+  https://madame.lefigaro.fr/bien-etre/forme-detente/femmes-et-musculation-apres-40-ans-la-revolution-silencieuse-qui-est-en-train-de-tout-changer-20261201
+  Loin des clichés sur la gonflette, la muscu au féminin forge le corps comme l’esprit et aide à mieux vieillir. Il n’est jamais trop tard pour s’y mettre.
+- [01/12 06:00] Le Figaro — Vols de sapins de Noël municipaux : un phénomène qui vise le «bien commun» et qui frappe déjà cette année
+  https://www.lefigaro.fr/jardin/vols-de-sapins-de-noel-municipaux-un-phenomene-qui-vise-le-bien-commun-et-qui-frappe-deja-cette-annee-20261201
+  Les villages de Vindecy (Saône-et-Loire) et Crespian (Gard) ont vu leurs sapins de Noël dérobés à la fin du mois de novembre. Chaque année, ces vols ciblant ce symbole des fêtes de fin d’année causent un vrai préjudice…
+- [01/12 06:00] Le Figaro — «Envie de pierre, peur du vide» : le marché de l’immobilier suspendu à la présidentielle de 2027
+  https://immobilier.lefigaro.fr/article/envie-de-pierre-peur-du-vide-le-marche-de-l-immobilier-suspendu-a-la-presidentielle-de-2027-20261201
+  Une étude conclut que le candidat qui sortira victorieux de l’élection du printemps aura un impact fort sur le marché de l’immobilier. Une fois son nom connu, un tiers des personnes interrogées pourrait anticiper ou, au…
+- [01/12 05:59] franceinfo — "La notoriété ouvre la porte, elle ne remplit pas l'urne" : on vous raconte les débuts "laborieux" de Teddy Riner sur le tatami politique
+  https://www.franceinfo.fr/elections/la-notoriete-ouvre-la-porte-elle-ne-remplit-pas-l-urne-on-vous-raconte-les-debuts-laborieux-de-teddy-riner-sur-le-tatami-politique_8306604.html#xtor=RSS-3-[lestitres]
+  Le quintuple champion olympique de judo s'est lancé dans l'aventure de la présidentielle début novembre. Il a depuis enchaîné les maladresses et les faux pas, se retrouvant moqué sur les réseaux sociaux.
 - [01/12 05:32] Le Monde — Procès en appel du financement libyen de la campagne de Nicolas Sarkozy : « une extrême gravité des faits, uniques dans l’histoire de la Vᵉ République »
   https://www.lemonde.fr/societe/article/2026/12/01/proces-en-appel-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-une-extreme-gravite-des-faits-uniques-dans-l-histoire-de-la-v-republique_6816984_3224.html
   L’ancien chef de l’Etat a été condamné par la cour d’appel de Paris, lundi, à cinq ans de prison ferme pour l’« association de malfaiteurs » qui a mis en place un pacte de corruption avec le régime libyen de Mouammar Ka…
@@ -142,27 +184,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 05:00] Le Monde — EN DIRECT, grève du 1ᵉʳ décembre : nouvelle journée de mobilisation dans la fonction publique à l’appel de l’intersyndicale
   https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-nouvelle-journee-de-mobilisation-dans-la-fonction-publique-a-l-appel-de-l-intersyndicale_6816914_3224.html
   Porté en particulier par la CGT et la CFDT, cet appel à la mobilisation « pour la revalorisation des grilles indiciaires et du point d’indice », est le quatrième depuis la rentrée, après le 29 septembre, le 5 novembre e…
-- [01/12 04:12] Le Figaro — Intelligence artificielle : Anthropic annonce une avancée dans le domaine de la cryptographie
-  https://www.lefigaro.fr/secteur/high-tech/intelligence-artificielle-anthropic-annonce-une-avancee-dans-le-domaine-de-la-cryptographie-20261201
-  La start-up californienne a dévoilé lundi une avancée dans le domaine de la cryptographie, sans risque à court terme pour la protection des données.
 - [01/12 03:31] Le Monde — Présidentielle 2027 : les « divergences » demeurent entre les candidats du centre et de la droite à l’issue d’une réunion autour de Gérard Larcher
   https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-les-divergences-demeurent-entre-les-candidats-du-centre-et-de-la-droite-a-l-issue-d-une-reunion-autour-de-gerard-larcher_6816880_823448.html
   Le président du Sénat a reçu, lundi soir, Gabriel Attal, David Lisnard, Bruno Retailleau et Edouard Philippe pour tenter d’avancer sur une candidature unique. Ce dernier a confirmé son opposition à une primaire, mais s’…
 - [01/12 02:41] Le Monde — IA : Anthropic annonce ralentir de six semaines le rythme de développement de son nouveau modèle
   https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html
   Ce report est prévu jusqu’à janvier 2027, fait savoir le PDG de l’entreprise californienne, Dario Amodei, qui précise que cette décision n’est pas liée à des incidents. Le groupe procédera ensuite à une évaluation pour…
-- [01/12 01:08] Ouest-France — Présidentielle : « les divergences demeurent », déplore Gérard Larcher, hôte des candidats de la droite et du centre
-  https://www.ouest-france.fr/elections/presidentielle/presidentielle-les-divergences-demeurent-deplore-gerard-larcher-hote-des-candidats-de-la-droite-et-du-centre-c61b1c80-ed19-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  « Les divergences demeurent » sur l’organisation d’une primaire et la tenue de débats entre les candidats de la droite et du centre à la présidentielle, a regretté lundi soir le président du Sénat Gérard Larcher, à l’is…
-- [01/12 00:18] Ouest-France — Anthropic a ralenti le rythme de développement de son nouveau modèle d’intelligence artificielle
-  https://www.ouest-france.fr/high-tech/intelligence-artificielle/anthropic-a-ralenti-le-rythme-de-developpement-de-son-nouveau-modele-dintelligence-artificielle-40065f84-ed13-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Anthropic a ralenti le rythme de développement de son nouveau modèle d’intelligence artificielle (IA) pour prendre le temps de vérifier plus longuement sa sécurité et son respect des garde-fous.
 - [01/12 00:12] Le Figaro — «C’est clairement un échec» : après le dîner des candidats de la droite et du centre autour de Gérard Larcher, l’impasse demeure
   https://www.lefigaro.fr/elections/presidentielles/c-est-clairement-un-echec-apres-le-diner-des-candidats-de-la-droite-et-du-centre-autour-de-gerard-larcher-l-impasse-demeure-20261130
   Le président du Sénat a réuni Bruno Retailleau, David Lisnard, Gabriel Attal et Édouard Philippe lundi soir. Objectif : trouver un mode de départage.
-- [30/11 23:56] franceinfo — Présidentielle 2027 : "Une très bonne nouvelle pour notre pays et notre peuple", déclare Jean-Luc Mélenchon, après l'annonce d'un accord entre les Ecologistes et La France insoumise
-  https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-[lestitres]
-  "Nous sommes tombés d'accord sur une coalition gouvernementale, programmatique, législative", a annoncé Marine Tondelier, lundi.
 - [30/11 23:27] Le Monde — Los Angeles se prépare à une violente tempête, inondations attendues
   https://www.lemonde.fr/planete/article/2026/11/30/los-angeles-se-prepare-a-une-violente-tempete-inondations-attendues_6816693_3244.html
   « Ne prêtez pas attention aux réseaux sociaux qui minimisent l’importance de cette tempête. Il s’agit d’une tempête très grave » dont les « répercussions seront nombreuses », alerte le service météorologique national.
@@ -172,45 +202,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 22:55] franceinfo — "On a beaucoup de pression" : le policier Frédéric Vidal raconte sur France 2 les coulisses de l’enquête sur l’affaire du financement libyen de la campagne de 2007
   https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/affaire-sarkozy-les-confidences-de-frederic-vidal-le-policier-au-coeur-de-l-enquete_8307561.html#xtor=RSS-3-[lestitres]
   Frédéric Vidal a piloté l'enquête sur les soupçons de financement libyen de la campagne de Nicolas Sarkozy pendant dix ans. Une enquête hors norme avec 1 300 procès-verbaux, 60 perquisitions et 180 auditions. Il raconte…
-- [30/11 22:46] Le Figaro — L’avocat de Nicolas Sarkozy évoque une «erreur judiciaire» après la condamnation en appel de l’ancien président à cinq ans de prison ferme
-  https://www.lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130
-  L’ex-président de la République va se pourvoir en cassation. Comme en première instance, le chef d’accusation d’«association de malfaiteurs» a été retenu par la cour d’appel contre Nicolas Sarkozy. Brice Hortefeux et Cl…
 - [30/11 22:26] franceinfo — Eva Joly se dit "fière du système judiciaire français" après la condamnation en appel de Nicolas Sarkozy dans l'affaire du financement libyen
   https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/eva-joly-se-dit-fiere-du-systeme-judiciaire-francais-apres-la-condamnation-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen_8307594.html#xtor=RSS-3-[lestitres]
   L'ancienne magistrate Eva Joly a salué sur franceinfo la résistance de l'institution judiciaire. Elle a également comparé l'annonce du pourvoi en cassation par l'ancien président à l'attitude habituelle des "délinquants…
 - [30/11 21:59] franceinfo — Marine Tondelier : ‘’Nous sommes tombés d’accord sur une coalition" avec LFI
   https://www.franceinfo.fr/elections/marine-tondelier-nous-sommes-tombes-d-accord-sur-une-coalition-avec-lfi_8307582.html#xtor=RSS-3-%5Bpolitique%5D
   "Nous sommes tombés d'accord sur une coalition gouvernementale" avec LFI à déclaré Marine Tondelier, candidate écologiste à l'élection présidentielle, invitée du JT de 20h de France Télévisions. #jt20h #tondelier #presi…
-- [30/11 21:55] franceinfo — Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite "faire campagne pour que Jean-Luc Mélenchon gagne" l'élection présidentielle
-  https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-[lestitres]
-  Questionnée sur le fait de se retirer officiellement ou non de l'élection présidentielle, Marine Tondelier a répondu, lundi : "Ce sont les électeurs écologistes qui décideront".
-- [30/11 21:30] Le Monde — L’historien Michel Winock claque la porte du journal « Sud Ouest »
-  https://www.lemonde.fr/economie/article/2026/11/30/l-historien-michel-winock-claque-la-porte-du-journal-sud-ouest_6816689_3234.html
-  Ce spécialiste des mouvements intellectuels et politiques a mis fin à sa longue collaboration avec le quotidien régional après avoir vu l’une de ses chroniques refusée. La Société civile des journalistes du titre a récl…
-- [30/11 21:26] Le Figaro — Présidentielle 2027 : Marine Tondelier annonce qu’un «accord» a été trouvé avec les Insoumis
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-tondelier-annonce-qu-un-accord-a-ete-trouve-avec-les-insoumis-20261130
-  Invitée ce lundi soir du «20 heures» de France 2, la patronne des Écologistes a annoncé le succès des négociations entre sa formation et LFI, douze jours après avoir tendu la main à Jean-Luc Mélenchon.
 - [30/11 21:12] Le Monde — Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents
   https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html
   La candidate des Ecologistes à la présidentielle a annoncé, lundi soir sur France 2, le succès des négociations entre sa formation et La France insoumise, douze jours après avoir ouvert la porte à un soutien de la candi…
 - [30/11 21:10] franceinfo — "Nicolas Sarkozy est le seul bénéficiaire" : comment la cour d'appel de Paris justifie sa condamnation à cinq ans de prison ferme pour association de malfaiteurs
-  https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html#xtor=RSS-3-%5Bpolitique%5D
   L'ancien président de la République ne sera pas incarcéré dans l'attente de l'examen de son pourvoi en cassation. Il a été condamné pour association de malfaiteurs, mais relaxé de trois autres délits, dans le cadre de l…
-- [30/11 21:09] franceinfo — Nicolas Sarkozy condamné en appel à 5 ans de prison ferme : ira-t-il en prison ?
-  https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme-ira-t-il-en-prison_8307534.html#xtor=RSS-3-%5Bpolitique%5D
-  Nicolas Sarkozy est ressorti libre du palais de justice. Après sa première condamnation, il avait pourtant passé 21 jours à la prison de la Santé. Les juges ont prononcé la même peine, lundi 30 novembre, sans délivrer d…
-- [30/11 20:32] franceinfo — Nicolas Sarkozy condamné en appel à cinq ans de prison ferme
-  https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme_8307489.html#xtor=RSS-3-%5Bpolitique%5D
-  La cour d’appel de Paris a confirmé, lundi 30 novembre, la condamnation de Nicolas Sarkozy a cinq ans de prison ferme pour association de malfaiteurs dans l’affaire libyenne. Elle l’a en revanche relaxé pour le financem…
-- [30/11 20:30] franceinfo — Le "Canon français" est-il un banquet politique, comme l'affirme La France insoumise ?
-  https://www.franceinfo.fr/vrai-ou-fake/le-canon-francais-est-il-un-banquet-politique-comme-l-affirme-la-france-insoumise_8307474.html#xtor=RSS-3-%5Bpolitique%5D
-  Des scènes d’affrontements ont eu lieu en marge d’un banquet organisé par le "Canon français" à Biarritz, samedi 28 novembre. Des manifestants sont venus s’opposer à l’organisation de ce grand repas accusé par certains…
 - [30/11 20:20] Le Figaro — Guillaume Tabard : « Nicolas Sarkozy privé de bulletin de vote mais pas de parole »
   https://www.lefigaro.fr/actualite-france/guillaume-tabard-nicolas-sarkozy-prive-de-bulletin-de-vote-mais-pas-de-parole-20261130
   CONTRE-POINT - La perte pour cinq ans de l’éligibilité et du droit de vote est effective dès maintenant pour l’ancien président de la République. Mais il continuera demain à parler politique, en privé comme en public.
-- [30/11 20:20] Le Figaro — Nicolas Sarkozy : une condamnation moins sévère sur le plan pénal mais plus dure sur le plan moral
-  https://www.lefigaro.fr/actualite-france/nicolas-sarkozy-une-condamnation-moins-severe-sur-le-plan-penal-mais-intraitable-sur-le-plan-moral-20261130
-  DÉCRYPTAGE - L’ancien président de la République a à nouveau été condamné, lundi, à 5 ans de prison ferme pour « association de malfaiteurs » dans l’affaire du financement libyen.
 - [30/11 20:20] Le Figaro — Agnès Buzyn : « Ne pas donner de faux espoirs aux couples engagés dans la PMA »
   https://www.lefigaro.fr/actualite-france/agnes-buzyn-ne-pas-donner-de-faux-espoirs-aux-couples-engages-dans-la-pma-20261130
   ENTRETIEN - L’ancienne ministre de la Santé fait part de ses vives inquiétudes sur le contenu de la proposition de loi qui vise à autoriser le diagnostic permettant de détecter des anomalies chromosomiques chez l’embryo…
@@ -223,15 +229,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 19:34] Le Figaro — Lions, hippopotames, zèbres… La fin des animaux sauvages dans les cirques fait des remous
   https://www.lefigaro.fr/actualite-france/lions-hippopotames-zebres-la-fin-des-animaux-sauvages-dans-les-cirques-fait-des-remous-20261130
   DÉCRYPTAGE - La loi oblige les compagnies à vider leurs cages d’ici 2028. Malgré un délai de sept ans pour y parvenir, de nombreux professionnels peinent à trouver des refuges pour leurs bêtes quand d’autres refusent de…
-- [30/11 19:10] Le Figaro — L’éditorial d’Yves Thréard : «Condamnation de Nicolas Sarkozy, l’étrange logique judiciaire»
-  https://www.lefigaro.fr/vox/politique/l-editorial-d-yves-threard-condamnation-de-nicolas-sarkozy-l-etrange-logique-judiciaire-20261130
-  Peut-on être condamné pour avoir participé à la préparation d’infractions qui n’existent pas, dont on n’a pas la preuve de la réalité matérielle ?
 - [30/11 19:01] Le Figaro — À Reims, Louis de Bourbon dessine les contours d’«une royauté du XXIe siècle» devant «la lassitude des Français»
   https://www.lefigaro.fr/actualite-france/a-reims-louis-de-bourbon-dessine-les-contours-d-une-royaute-du-xxie-siecle-devant-la-lassitude-des-francais-20261130
   REPORTAGE - Après avoir célébré les 800 ans du sacre de Saint Louis, le chef de la maison capétienne et prétendant au trône de France a annoncé la publication d’un «Livre Blanc» pour rassembler les Français sur la quest…
-- [30/11 18:52] Le Figaro — Opération «Sauver Sarko» : en 2027, l’autre périlleux procès qui attend l’ancien président de la République dans l’affaire libyenne
-  https://www.lefigaro.fr/actualite-france/operation-sauver-sarko-en-2027-l-autre-perilleux-proces-qui-attend-l-ancien-president-de-la-republique-dans-l-affaire-libyenne-20261130
-  RÉCIT - Onze prévenus, dont l’ancien chef de l’État Nicolas Sarkozy et son épouse Carla Bruni, doivent comparaître dans un an pour une autre dérivation de l’affaire des financements provenant de la Libye.
 - [30/11 18:37] Le Monde — Mobilisation sociale du 1ᵉʳ décembre : revendications, ampleur à prévoir et conséquence dans les transports… Ce qu’il faut savoir de cette nouvelle journée de manifestations
   https://www.lemonde.fr/politique/article/2026/11/30/mobilisation-sociale-du-1-decembre-revendications-ampleur-a-prevoir-et-consequence-sur-les-transports-ce-qu-il-faut-savoir-de-cette-nouvelle-journee-de-manifestations_6816671_823448.html
   Cette nouvelle journée de mobilisation des fonctionnaires et salariés pour de meilleurs salaires n’aura a priori « pas d’impact » sur le trafic SNCF et RATP, ont assuré dimanche les deux transporteurs.
@@ -261,9 +261,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L’ancien président de la République, condamné en première instance à cinq ans de prison ferme, connaîtra ce lundi le jugement de la Cour d’appel.
 
 ## Gendarmerie-police-justice
-- [30/11 23:47] Le Figaro — «C’est faux, de la pure fiction»: à son procès pour insultes et menaces contre un contrôleur SNCF, Omar Sy met à mal la version de son accusateur
-  https://www.lefigaro.fr/faits-divers/c-est-faux-de-la-pure-fiction-a-son-proces-pour-insultes-et-menaces-contre-un-controleur-sncf-omar-sy-met-a-mal-la-version-de-son-accusateur-20261130
-  COMPTE RENDU D’AUDIENCE - Un contrôleur SNCF accuse l’acteur de l’avoir insulté et d’avoir armé son bras pour le frapper. Sur le quai, il lui avait rappelé que son chien devait porter une muselière. Trois mois de prison…
 - [30/11 23:04] franceinfo — Disparition de Marion Wagon : une nouvelle piste étudiée pour tenter de retrouver le corps de la fillette
   https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-manon-wagon-une-nouvelle-piste-etudiee-pour-tenter-de-retrouver-le-corps-de-la-fillette_8307498.html#xtor=RSS-3-%5Bfaits-divers%5D
   Trente ans après la disparition de Marion Wagon, les gendarmes ont commencé ce lundi 30 novembre à fouiller une propriété agricole près d’Agen dans l’espoir de retrouver le corps de la fillette. Les recherches s’étenden…
@@ -273,11 +270,8 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 22:17] Le Monde — Ce que contient l’arrêt du procès en appel de l’affaire libyenne : « Nicolas Sarkozy a joué un rôle déterminant dans la constitution de l’association de malfaiteurs »
   https://www.lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html
   La cour d’appel de Paris, dans un arrêt de 578 pages, a consacré lundi 30 novembre un long développement à « l’association de malfaiteurs », qui a mis en place le pacte de corruption avec la Libye pour permettre le fina…
-- [30/11 21:55] Le Figaro — Émilie König, l’«égérie de Daech», condamnée à 16 ans de réclusion criminelle
-  https://www.lefigaro.fr/faits-divers/emilie-koenig-l-egerie-de-daesh-condamnee-a-16-ans-de-reclusion-criminelle-20261130
-  COMPTE RENDU D’AUDIENCE - À l’issue de quatre jours intenses de procès, les magistrats ont estimé qu’Émilie König s’était rendue coupable d’association de malfaiteurs terroriste, tout en reconnaissant qu’elle était «sor…
 - [30/11 21:38] franceinfo — 18 mois de prison ferme pour un jeune homme de 21 ans jugé pour l'incendie d'un lycée à Salon-de-Provence
-  https://www.franceinfo.fr/faits-divers/justice-proces/18-mois-de-prison-ferme-pour-un-jeune-homme-de-21-ans-juge-pour-l-incendie-d-un-lycee-a-salon-de-provence_8307564.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/justice-proces/18-mois-de-prison-ferme-pour-un-jeune-homme-de-21-ans-juge-pour-l-incendie-d-un-lycee-a-salon-de-provence_8307564.html#xtor=RSS-3-%5Bfaits-divers%5D
   Il n'a pas su expliquer son geste commis le 3 octobre à l'aube, que son avocat attribue à une influence des réseaux sociaux en pleine mobilisation lycéenne. Parti d'une poubelle, le sinistre a ravagé plusieurs façades e…
 - [30/11 21:32] franceinfo — "Impossible de faire autrement" : la police intervient pour débloquer les facs
   https://www.franceinfo.fr/replay-jt/france-2/20-heures/impossible-de-faire-autrement-la-police-intervient-pour-debloquer-les-facs_8307552.html#xtor=RSS-3-%5Bfaits-divers%5D
@@ -288,6 +282,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 21:12] franceinfo — L'ancien instituteur d'une école catholique de Bordeaux jugé pour viols et agressions sexuelles sur mineurs
   https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-ancien-instituteur-d-une-ecole-catholique-de-bordeaux-juge-pour-viols-et-agressions-sexuelles-sur-mineurs_8307528.html#xtor=RSS-3-%5Bfaits-divers%5D
   À Bordeaux, un ancien instituteur de l’école catholique Saint-Genès est jugé depuis lundi 30 novembre. Gilles Delignac est accusé de viols et d’agressions sexuelles par 36 victimes. Il aurait également filmé des élèves…
+- [30/11 21:09] franceinfo — Nicolas Sarkozy condamné en appel à 5 ans de prison ferme : ira-t-il en prison ?
+  https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme-ira-t-il-en-prison_8307534.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Nicolas Sarkozy est ressorti libre du palais de justice. Après sa première condamnation, il avait pourtant passé 21 jours à la prison de la Santé. Les juges ont prononcé la même peine, lundi 30 novembre, sans délivrer d…
 - [30/11 21:07] franceinfo — Nicolas Sarkozy condamné en appel à 5 ans de prison ferme
   https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme_8307543.html#xtor=RSS-3-%5Bfaits-divers%5D
   Nicolas Sarkozy a été condamné ce lundi par la cour d’appel de Paris à une peine de cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne présidentielle 2007, la mê…
@@ -335,4 +332,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   A la fin du mois de mars, sur X, elle avait publié une citation attribuée au Japonais Kozo Okamoto, seul rescapé du commando-suicide d’un attentat meurtrier qui avait tué 26 personnes en 1972 à l’aéroport de Tel-Aviv.
 
 ## Diagnostic
-- Tri : 10 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
+- Tri : 11 article(s) écartés (sport, culture…), 7 renvoyé(s) vers International
