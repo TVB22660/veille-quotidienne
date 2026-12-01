@@ -1,7 +1,31 @@
-VEILLE — généré le 2026-12-01 22:16 (heure de Paris)
+VEILLE — généré le 2026-12-01 23:29 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [01/12 23:00] Ouest-France — Le Liban durcit sa position sur le Hezbollah, des centaines de sympathisants bloquent des routes
+  https://www.ouest-france.fr/monde/liban/le-liban-durcit-sa-position-sur-le-hezbollah-des-centaines-de-sympathisants-bloquent-des-routes-6fad52b2-edcf-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le Liban a renvoyé mardi l’affaire de la saisie d’une demi-tonne d’explosifs appartenant au Hezbollah devant la plus haute juridiction d’exception du pays. Des centaines de sympathisants du Hezbollah ont manifesté sur l…
+- [01/12 22:53] franceinfo — L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans
+  https://www.franceinfo.fr/monde/ameriques/amazonie/l-amazonie-bresilienne-a-enregistre-en-novembre-son-plus-grand-nombre-d-incendies-depuis-vingt-ans_8310123.html#xtor=RSS-3-%5Bmonde%5D
+  La région connaît une grave sécheresse liée au phénomène climatique El Niño, qui assèche la végétation et favorise la propagation des incendies.
+- [01/12 22:47] Le Figaro — Frappée par une grave sécheresse, l'Amazonie brésilienne connaît ses plus nombreux incendies depuis 20 ans
+  https://www.lefigaro.fr/sciences/frappee-par-une-grave-secheresse-l-amazonie-bresilienne-connait-ses-plus-nombreux-incendies-depuis-20-ans-20261201
+  Plus de 21.600 foyers d’incendie ont été recensés en novembre, du jamais-vu pour ce mois depuis 2004. La région est frappée par une grave sécheresse liée au phénomène climatique El Niño.
+- [01/12 22:46] Ouest-France — Un « colis suspect » signalé sur une base aérienne au Royaume-Uni, annonce le ministère britannique de la Défense
+  https://www.ouest-france.fr/europe/royaume-uni/un-colis-suspect-signale-sur-une-base-aerienne-au-royaume-uni-annonce-le-ministere-britannique-de-la-defense-1332e0fc-edce-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Des signalements concernant un « colis suspect » ont été faits sur la base aérienne militaire de Molesworth (Angleterre), utilisé par l’US Air Force, a annoncé le ministère britannique de la Défense ce mardi 1er décembr…
+- [01/12 22:44] Le Monde — EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin
+  https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html
+  « Nous sommes plus puissants que vous, vous ne pouvez rien contre notre unité, et vous ne pouvez pas vaincre nos forces armées », a assuré le secrétaire général de l’Alliance atlantique lors d’une conférence de presse à…
+- [01/12 22:37] franceinfo — République démocratique du Congo : pourquoi 15 Français ont-ils été arrêtés ?
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/republique-democratique-du-congo-pourquoi-15-francais-ont-ils-ete-arretes_8310114.html#xtor=RSS-3-%5Bmonde%5D
+  14 anciens militaires et un homme d’affaires ont été arrêtés et sont détenus depuis trois semaines à Kinshasa. Les services congolais les soupçonnent de liens avec l’ancien président Joseph Kabila.
+- [01/12 22:26] Le Figaro — «Une véritable honte» : un sacristain d’une église de Bruxelles violemment agressé après avoir demandé à un homme d’arrêter de manger dans l’édifice
+  https://www.lefigaro.fr/international/une-veritable-honte-un-sacristain-d-une-eglise-de-bruxelles-violemment-agresse-apres-avoir-demande-a-un-homme-d-arreter-de-manger-dans-l-edifice-20261201
+  Les faits, qui se sont produits le 22 octobre dernier, ont refait surface lundi 30 novembre après la publication sur les réseaux sociaux des images de vidéosurveillance attestant de la violence des coups portés.
+- [01/12 22:22] franceinfo — Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?
+  https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html#xtor=RSS-3-%5Bmonde%5D
+  Avec 24 euros nets de plus par mois pour les salariés au Smic à temps plein, le salaire minimum est passé, ce mardi 1er décembre, à 1 501 euros et 94 centimes nets. Le gouvernement a avancé d’un mois la revalorisation p…
 - [01/12 22:00] franceinfo — La Russie frappe Kiev en plein jour
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-en-plein-jour_8310048.html#xtor=RSS-3-%5Bmonde%5D
   À Kiev, de puissantes explosions ont retenti en plein jour. Au moins 5 morts et des dizaines de blessés dans la capitale. Selon le président ukrainien, la Russie a lancé 40 missiles et près de 100 drones sur le pays.
@@ -19,7 +43,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Des zones d'ombre subsistent encore sur les circonstances du massacre, le nombre de tirailleurs tués, leur identité, le lieu de leur inhumation.
 - [01/12 21:23] Le Monde — Royaume-Uni : enquête sur un colis suspect dans une base aérienne utilisée par l’armée américaine
   https://www.lemonde.fr/international/article/2026/12/01/royaume-uni-enquete-sur-un-colis-suspect-dans-une-base-aerienne-utilisee-par-l-armee-americaine_6817287_3210.html
-  Exploitée par l’armée de l’air américaine, la base de Molesworth, au nord de Londres, abrite un centre de renseignement de l’OTAN. Les services d’urgence étaient sur place mardi, selon le ministère de la défense britann…
+  Exploitée par l’armée de l’air américaine, la base de Molesworth, au nord de Londres, abrite un centre de renseignement de l’OTAN. « La situation est maîtrisée et ne présente actuellement aucun risque pour le personnel…
 - [01/12 21:00] Le Figaro — Face à la guerre hybride menée par la Russie, les Européens cherchent à contenir les risques d’escalade
   https://www.lefigaro.fr/international/face-a-la-guerre-hybride-menee-par-la-russie-les-europeens-cherchent-a-contenir-les-risques-d-escalade-20261201
   ANALYSE - Le secrétaire général de l’Otan, Mark Rutte, a exhorté Kiev à prendre en compte les enjeux de stabilité et de sécurité lorsque sont menées des opérations hors du théâtre russo-ukrainien.
@@ -59,21 +83,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 18:38] Le Figaro — Des Français travaillant dans les mines arrêtés en République démocratique du Congo
   https://www.lefigaro.fr/international/des-francais-travaillant-dans-les-mines-arretes-en-republique-democratique-du-congo-20261201
   Les accusations contre ces 15 hommes, arrêtés mi-novembre au sud du pays, demeurent floues.
-- [01/12 18:26] Le Monde — EN DIRECT, guerre en Ukraine : « Aucune attaque contre nos villes et nos communautés ne pourra détruire notre unité », affirme Volodymyr Zelensky
-  https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-aucune-attaque-contre-nos-villes-et-nos-communautes-ne-pourra-detruire-notre-unite-affirme-volodymyr-zelensky_6816226_3210.html
-  A Kiev, une attaque russe de grande ampleur a fait au moins cinq morts et des dizaines de blessés mardi matin. Six établissements scolaires ont été endommagés ainsi que la résidence de l’ambassadeur britannique.
-- [01/12 18:22] franceinfo — "Les gens se sont habitués" : pourquoi une arrivée de Vox au pouvoir n'est plus taboue en Espagne, cinquante ans après la fin du franquisme
-  https://www.franceinfo.fr/monde/espagne/les-gens-se-sont-habitues-pourquoi-une-arrivee-de-vox-au-pouvoir-n-est-plus-taboue-en-espagne-cinquante-ans-apres-la-fin-du-franquisme_8309316.html#xtor=RSS-3-%5Bmonde%5D
-  Sans majorité absolue à l'issue des législatives, les conservateurs devraient s'allier avec la formation d'extrême droite pour remplacer le socialiste Pedro Sanchez au pouvoir.
-- [01/12 18:03] franceinfo — La ville de Grenoble veut mettre fin à son jumelage avec la ville israélienne de Rehovot en raison de la guerre à Gaza
-  https://www.franceinfo.fr/monde/proche-orient/israel-palestine/la-ville-de-grenoble-veut-mettre-fin-a-son-jumelage-avec-la-ville-israelienne-de-rehovot-en-raison-de-la-guerre-a-gaza_8309844.html#xtor=RSS-3-%5Bmonde%5D
-  Cette décision, qui sera soumise au vote du conseil municipal le 15 décembre, est motivée par la guerre à Gaza, la poursuite de la colonisation en Cisjordanie et le silence de la municipalité partenaire. Une rupture réc…
-- [01/12 17:58] Le Monde — Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »
-  https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html
-  Face à ces puissantes intempéries, divers grands sites touristiques de Los Angeles ont décidé de garder portes closes. De nombreuses écoles du sud de la Californie sont aussi fermées.
-- [01/12 17:42] franceinfo — Cyberattaques au Canada : comment l'IA facilite le travail des pirates informatiques
-  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-au-canada-comment-l-ia-facilite-le-travail-des-pirates-informatiques_8309721.html#xtor=RSS-3-%5Bmonde%5D
-  De la création de faux profils à la conception de logiciels malveillants, l'intelligence artificielle intervient désormais à toutes les étapes des cyberattaques. Elle permet aux pirates d'agir plus vite et à plus grande…
 - [01/12 17:25] Le Figaro — Affaire Nvidia : le Congrès américain s’apprête à mettre Jensen Huang sur le gril
   https://www.lefigaro.fr/societes/affaire-nvidia-le-congres-americain-s-apprete-a-mettre-jensen-huang-sur-le-gril-20261130
   DÉCRYPTAGE - Trois commissions de la Chambre des représentants et une commission du Sénat interrogent à partir de ce mardi le PDG du géant de l’IA sur ses liens avec une Chinoise soupçonnée d’espionnage, mais aussi sur…
@@ -86,9 +95,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 16:47] Le Figaro — L’Argentine essuie un revers dans son bras de fer avec Londres sur le pétrole des îles Malouines
   https://www.lefigaro.fr/economie/l-argentine-essuie-un-revers-dans-son-bras-de-fer-avec-londres-sur-le-petrole-des-iles-malouines-20261201
   DÉCRYPTAGE - Le Tribunal international du droit de la mer a rejeté la demande de Buenos Aires de bloquer un projet pétrolier anglo-israélien au large de l’archipel.
-- [01/12 16:45] Le Monde — L’Inde adopte une réforme électorale historique qui donne l’avantage au parti de Narendra Modi
-  https://www.lemonde.fr/international/article/2026/12/01/en-inde-la-chambre-basse-adopte-une-reforme-electorale-controversee-voulue-par-narendra-modi_6817238_3210.html
-  La chambre basse du Parlement a voté en faveur d’une réforme constitutionnelle qui ouvre la voie à une modification de la carte électorale. Les opposants à cette législation redoutent que le redécoupage fasse la part be…
 - [01/12 16:45] Le Figaro — Brésil : un mois après l’échec à la présidentielle, le clan Bolsonaro se déchire
   https://www.lefigaro.fr/international/bresil-un-mois-apres-l-echec-a-la-presidentielle-le-clan-bolsonaro-se-dechire-20261201
   RÉCIT - Depuis la Floride où il s’est exilé, Flávio Bolsonaro, battu lors des dernières élections présidentielles brésiliennes, essaye de maintenir son influence sur son camp. Mais d’autres ambitions poignent déjà, dans…
@@ -106,10 +112,16 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - La fermeture des quatre points de passage reliant les deux pays est effective depuis ce lundi soir, selon la volonté du gouvernement estonien.
 
 ## France
-- [01/12 22:15] Le Figaro — L’invasion des jeux vidéo générés par IA fait dérailler le marché et provoque la colère des développeurs indépendants
-  https://www.lefigaro.fr/secteur/high-tech/l-invasion-des-jeux-video-generes-par-ia-fait-derailler-le-marche-et-provoque-la-colere-des-developpeurs-independants-20261201
-  RÉCIT - La plateforme Steam, l’un des plus importants marchés de ventes de jeux vidéo, a annoncé l’annulation d’un événement mettant en avant les titres de petits développeurs indépendants. En cause, un engorgement prov…
-- [01/12 22:10] franceinfo — "Ceux qui refusent la primaire de la droite et du centre sont irresponsables", estime Jad Zahad, le porte-parole de Gabriel Attal
+- [01/12 22:52] Le Monde — Polynésie française : malgré l’opposition du gouvernement, l’Assemblée nationale adopte définitivement l’élargissement de l’indemnisation des victimes des essais nucléaires
+  https://www.lemonde.fr/outre-mer/article/2026/12/01/polynesie-francaise-malgre-l-opposition-du-gouvernement-l-assemblee-nationale-adopte-definitivement-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires_6817290_1840826.html
+  Les députés ont voté à l’unanimité, mardi, en faveur de la proposition de loi visant à reconnaître les personnes exposées aux retombées radioactives et à améliorer leur dédommagement. La ministre des armées, Catherine V…
+- [01/12 22:34] Le Monde — Au Nigeria, plus de 50 morts dans des attaques de gangs armés dans le centre du pays
+  https://www.lemonde.fr/afrique/article/2026/12/01/au-nigeria-plus-de-50-morts-dans-des-attaques-de-gangs-armes-dans-le-centre-du-pays_6817289_3212.html
+  Les attaques, menées lundi et mardi dans l’Etat du Niger, ont visé des localités habitées par des membres de la communauté kambari, selon un rapport de renseignement consulté par l’Agence France-Presse. La police a décl…
+- [01/12 22:26] franceinfo — La Cour des comptes déplore un système carcéral "en surchauffe" face à la surpopulation des prisons
+  https://www.franceinfo.fr/societe/prisons/la-cour-des-comptes-deplore-un-systeme-carceral-en-surchauffe-face-a-la-surpopulation-des-prisons_8310105.html#xtor=RSS-3-[lestitres]
+  Dans un rapport publié mardi soir, la Cour des comptes alerte sur un système carcéral qui a "atteint ses limites d'adaptation". Les Sages recommandent de développer massivement les alternatives à l'incarcération, jugées…
+- [01/12 22:10] franceinfo — "Ceux qui refusent la primaire de la droite et du centre sont irresponsables", estime Jad Zahab, le porte-parole de Gabriel Attal
   https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html#xtor=RSS-3-%5Bpolitique%5D
   "Aujourd'hui, il n'y a aucun candidat de cet espace central, si on peut l'appeler ainsi, qui est en capacité de battre Marine Le Pen", juge le secrétaire national de Renaissance dans le "Duel" d'"Avant le 20 Heures", to…
 - [01/12 21:52] franceinfo — Robert Ménard condamné pour avoir refusé de marier un étranger sous OQTF
@@ -118,9 +130,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 21:48] Ouest-France — « Un danger pour les femmes » : le procès de l’influenceur masculiniste « Paffman » pour apologie de viol et d’assassinat s’ouvre à Lille
   https://www.ouest-france.fr/societe/justice/un-danger-pour-les-femmes-le-proces-de-linfluenceur-masculiniste-paffman-pour-apologie-de-viol-et-dassassinat-souvre-a-lille-3a1b4f94-edbd-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   L’influenceur masculiniste qui s’est fait connaître sous le pseudo « Paffman » était jugé à partir de ce mardi 1er décembre. Il est notamment poursuivi pour apologie de viol, d’assassinat et d’agressions sexuelles, aprè…
-- [01/12 21:43] Le Figaro — Guerre mondiale, superintelligence : pour assurer la survie de l’humanité, Elon Musk propose de stocker «tout le savoir de la Terre» dans l’espace
-  https://www.lefigaro.fr/secteur/high-tech/guerre-mondiale-superintelligence-pour-assurer-la-survie-de-l-humanite-elon-musk-propose-de-stocker-tout-le-savoir-de-la-terre-dans-l-espace-20261201
-  Le patron de SpaceX et de Tesla a suggéré de «préserver d’une manière ou d’une autre» la somme des connaissances humaines «sur la Lune, sur Mars et dans l’espace lointain».
 - [01/12 21:30] Le Monde — A Paris, des universitaires envahissent les locaux du groupe d’enseignement supérieur privé Galileo
   https://www.lemonde.fr/campus/article/2026/12/01/a-paris-des-universitaires-envahissent-les-locaux-du-groupe-d-enseignement-superieur-prive-galileo_6817288_4401467.html
   Une centaine d’enseignants-chercheurs se sont introduits le 1ᵉʳ décembre sur le campus du leader français de l’enseignement supérieur privé lucratif, pour dénoncer les milliards d’euros de subventions publiques que touc…
@@ -129,16 +138,10 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Zhang Yin s’est lancée dans le négoce de carton en 1985, avec l’équivalent de quelques milliers d’euros. Sa société Nine Dragons Paper est aujourd’hui valorisée à plus de 19 milliards de dollars de Hong Kong. Un succès…
 - [01/12 21:29] Ouest-France — Tentative de féminicide en Sarthe : l’intention d’homicide écartée lors du procès, l’accusé est condamné à dix ans de prison
   https://www.ouest-france.fr/societe/justice/tentative-de-feminicide-en-sarthe-lintention-dhomicide-ecartee-lors-du-proces-laccuse-est-condamne-a-dix-ans-de-prison-17670b6a-ed94-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Coup de théâtre aux assises de la Sarthe. Ce mardi 1er décembre 2026, au Mans (Sarthe), Antoine Américain, 28 ans, comparaissait pour avoir poignardé son ancienne compagne en février 2024. Si l’accusation avait requis s…
-- [01/12 21:15] Le Figaro — «Vous avez utilisé votre ministère pour réaliser une étude hostile» : le RN et le ministre du Travail s’étrillent sur la réforme des retraites
-  https://www.lefigaro.fr/conjoncture/vous-avez-utilise-votre-ministere-pour-realiser-une-etude-hostile-le-rn-et-le-ministre-du-travail-s-etrillent-sur-la-reforme-des-retraites-20261201
-  L’entourage de Jean-Pierre Farandou a décortiqué la réforme des retraites du Rassemblement national pour en souligner les failles. De quoi faire bondir le conseiller économique de Marine Le Pen, Jean-Philippe Tanguy.
+  Ce mardi 1er décembre 2026 et depuis la veille, Antoine Américain, 28 ans, comparaissait aux assises de la Sarthe, au Mans (Sarthe). En février 2024, dans cette même ville, il avait poignardé son ancienne compagne au se…
 - [01/12 21:13] Le Monde — Dans la fonction publique, l’unité syndicale tient bon malgré l’échéance des élections professionnelles
   https://www.lemonde.fr/politique/article/2026/12/01/dans-la-fonction-publique-l-unite-syndicale-tient-bon-malgre-l-echeance-des-elections-professionnelles_6817286_823448.html
   Face aux difficultés salariales des agents publics, la logique de rassemblement semble avoir pris le pas sur les rivalités électorales. Le scrutin du 10 décembre n’en demeure pas moins déterminant et lourd d’enjeux.
-- [01/12 21:10] Ouest-France — « On a voulu l’invisibiliser » : Bérénice Bejo se confie sur son rôle d’Alice Guy, cette pionnière du cinéma qui a changé l’Histoire
-  https://www.ouest-france.fr/leditiondusoir/2026-12-01/on-a-voulu-l-invisibiliser-berenice-bejo-se-confie-sur-son-role-d-alice-guy-cette-pionniere-du-cinema-qui-a-change-l-histoire-eff6ebcc-1b8c-45a9-8671-8fe36fea6fef?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Alice Guy a fait naître le cinéma : elle est la première à avoir filmé de la fiction avec sa caméra. Qui était cette cinéaste française dont le talent et l’inventivité ont chamboulé le septième art ? Son histoire, effac…
 - [01/12 21:07] franceinfo — "Cette note est illégale" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen
   https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-[lestitres]
   "Qui a travaillé sur cette note ? Quels services avez-vous mobilisés ? Quels moyens publics ont été utilisés ?", a demandé l'élu du Rassemblement national, qui a promis une saisine au titre de l'article 40 du code de pr…
@@ -148,15 +151,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 20:50] Le Figaro — L’éditorial de Gaëtan de Capèle : «Pourquoi il faut voter le budget 2027»
   https://www.lefigaro.fr/vox/economie/l-editorial-de-gaetan-de-capele-pourquoi-il-faut-voter-le-budget-2027-20261201
   Ce n’est pas faire un cadeau d’adieu à Emmanuel Macron ni consacrer Sébastien Lecornu que d’adopter un budget dans les temps, que le vainqueur de la présidentielle rebâtira à sa guise.
-- [01/12 20:50] Ouest-France — Voici l’histoire méconnue de « Hijo de la Luna », musique frisson et conte gitan du groupe Mecano qui a déferlé sur le monde
-  https://www.ouest-france.fr/leditiondusoir/2026-12-01/voici-l-histoire-meconnue-de-hijo-de-la-luna-musique-frisson-et-conte-gitan-du-groupe-mecano-qui-a-deferle-sur-le-monde-5ad8f942-ea98-46be-ae78-83649f4113ac?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Il y a quarante ans, ce conte écrit par le parolier du groupe espagnol Mecano devenait un succès international adapté en plusieurs langues. L’histoire d’un vœu exaucé et d’une malédiction résonnant de façon universelle.
 - [01/12 20:45] Le Monde — Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française
   https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html
   L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre.
 - [01/12 20:42] franceinfo — Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000
   https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html#xtor=RSS-3-[lestitres]
   Ces chiffres de participation sont en baisse. Lors de la précédente journée de mobilisation sociale, le 21 novembre, 82 500 personnes avaient manifesté en France, dont 21 500 à Paris, selon les autorités.
+- [01/12 20:40] Le Figaro — «En cinq ans, je n’ai rien gagné» : est-ce la fin de l’âge d’or pour les cryptomonnaies ?
+  https://www.lefigaro.fr/placement/en-cinq-ans-je-n-ai-rien-gagne-est-ce-la-fin-de-l-age-d-or-pour-les-cryptomonnaies-20261201
+  DÉCRYPTAGE - En un peu plus d’un an, le bitcoin, la plus célèbre des monnaies virtuelles, a perdu plus de la moitié de sa valeur. Chez les épargnants qui avaient parié sur l’essor continu des cryptoactifs, la désillusio…
 - [01/12 20:37] Le Figaro — Dîner de la droite et du centre au Sénat : Sébastien Chenu (RN) dénonce un mélange des genres et saisit la justice
   https://www.lefigaro.fr/elections/presidentielles/diner-de-la-droite-et-du-centre-au-senat-chenu-rn-denonce-un-melange-des-genres-et-envisage-de-saisir-la-justice-20261201
   Le vice-président de l’Assemblée s’interroge sur une possible utilisation de l’argent public de la Chambre haute au service d’un agenda partisan en pleine campagne présidentielle. Il a signalé les faits à la procureure…
@@ -193,9 +196,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 19:50] Le Figaro — Guillaume Tabard : « À droite et au centre, une perte de temps qui ridiculise les candidats et exaspère les électeurs »
   https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-a-droite-et-au-centre-une-perte-de-temps-qui-ridiculise-les-candidats-et-exaspere-les-electeurs-20261201
   CONTRE-POINT - Face à un socle électoral qui n’en peut plus de n’entendre parler que de querelles de procédure et jamais de fond, il n’y a pour le quatuor de candidats que deux manières d’aborder la présidentielle : soi…
-- [01/12 19:45] Le Figaro — Malgré un rattrapage, les fonctionnaires travaillent toujours moins que les salariés du privé
-  https://www.lefigaro.fr/conjoncture/malgre-un-rattrapage-les-fonctionnaires-travaillent-toujours-moins-que-les-salaries-du-prive-20261201
-  EXCLUSIF - La durée annuelle du travail dans la fonction publique a augmenté, poussée par la loi de transformation de la fonction publique de 2019, mais elle reste inférieure au privé, selon une analyse de Fipeco.
 - [01/12 19:30] Le Figaro — Sébastien Lecornu au Figaro : « L’absence de budget provoquerait un désordre absolu, une dinguerie »
   https://www.lefigaro.fr/politique/sebastien-lecornu-au-figaro-l-absence-de-budget-provoquerait-un-desordre-absolu-une-dinguerie-20261201
   ENTRETIEN EXCLUSIF - Le premier ministre met en garde les oppositions alors que l’examen du budget 2027 entre dans sa dernière phase. « Si tout le monde joue l’irresponsabilité, il y aura un drame », avertit-il.
@@ -205,6 +205,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 19:00] Le Figaro — Présidentielle 2027 : Marine Le Pen résiste malgré la dynamique de David Lisnard et la polémique Jordan Bardella
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-resiste-malgre-la-dynamique-de-david-lisnard-et-la-polemique-jordan-bardella-20261201
   SONDAGE - Avec 34 % à 39% d’intentions de vote, la candidate RN reste très largement en tête du premier tour selon notre étude Ifop-Fiducial pour LCI, Le Figaro et Sud Radio.
+- [01/12 18:59] Le Figaro — Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro
+  https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201
+  EXCLUSIF - Au second tour, le maire de Cannes recueillerait 47% contre 53% pour la candidate du Rassemblement national, révèle le baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio.
 - [01/12 18:45] Le Monde — Présidentielle 2027 : dans leur accord avec LFI, les Verts décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN
   https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html
   L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la France de l’alliance mil…
@@ -220,6 +223,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 18:20] Le Figaro — Maux de tête, nausées et nuisances olfactives persistantes : la culture du chanvre, pomme de la discorde entre riverains et agriculteurs
   https://www.lefigaro.fr/actualite-france/maux-de-tete-nausees-et-nuisances-olfactives-persistantes-la-culture-du-chanvre-pomme-de-la-discorde-entre-riverains-et-agriculteurs-20261201
   Une sénatrice des Alpes-Maritimes interpelle le gouvernement pour qu’il encadre mieux l’exploitation de cette plante pendant sa floraison.
+- [01/12 18:18] Le Figaro — Michael Caine, icône britannique du cinéma, est mort à l’âge de 93 ans
+  https://www.lefigaro.fr/cinema/michael-caine-icone-du-cinema-britannique-est-mort-a-l-age-de-93-ans-20261201
+  Récompensé par deux Oscars, le comédien laisse derrière lui une riche et longue carrière. Les années 1970 et 1980 auront été les plus fastes, avec beaucoup de rôles de truand. Anobli en 2000, ce discret s'est éteint à 9…
 - [01/12 18:07] franceinfo — Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?
   https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-%5Bpolitique%5D
   Les deux thèmes les plus évoqués par les principaux candidats à la présidentielle, à quatre mois du premier tour, sont l'emploi et les inégalités.
@@ -259,9 +265,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 15:10] franceinfo — Robert Ménard condamné à un an d’inéligibilité pour avoir refusé de célébrer un mariage
   https://www.franceinfo.fr/politique/robert-menard/robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8309619.html#xtor=RSS-3-%5Bpolitique%5D
   Le maire de Béziers, Robert Ménard, a été condamné à 10 000 euros d'amende et un an d'inéligibilité par le tribunal correctionnel de Montpellier, pour avoir refusé de marier un Algérien sous obligation de quitter le ter…
-- [01/12 14:20] Le Monde — Présidentielle 2027 : les destins croisés de Théo Am’Saadi, soutien de Bruno Retailleau, et d’Alexandre Neigel, engagé derrière David Lisnard
-  https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-les-destins-croises-de-theo-am-saadi-soutien-de-bruno-retailleau-et-d-alexandre-neigel-engage-derriere-david-lisnard_6817205_6205049.html
-  Alors que les deux candidats à l’élection présidentielle plaident pour l’organisation d’une primaire de la droite et du centre, « Le Monde » a rencontré les deux responsables de leurs mouvements de jeunesse.
 - [01/12 13:57] Le Figaro — À Reims, Louis de Bourbon dessine les contours d’«une royauté du XXIe siècle» devant «la lassitude des Français»
   https://www.lefigaro.fr/actualite-france/a-reims-louis-de-bourbon-dessine-les-contours-d-une-royaute-du-xxie-siecle-devant-la-lassitude-des-francais-20261130
   REPORTAGE - Après avoir célébré les 800 ans du sacre de Saint Louis, le chef de la maison capétienne et prétendant au trône de France a annoncé la publication d’un «Livre Blanc» pour rassembler les Français sur la quest…
@@ -292,22 +295,19 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 20:20] Le Figaro — Guillaume Tabard : « Nicolas Sarkozy privé de bulletin de vote mais pas de parole »
   https://www.lefigaro.fr/actualite-france/guillaume-tabard-nicolas-sarkozy-prive-de-bulletin-de-vote-mais-pas-de-parole-20261130
   CONTRE-POINT - La perte pour cinq ans de l’éligibilité et du droit de vote est effective dès maintenant pour l’ancien président de la République. Mais il continuera demain à parler politique, en privé comme en public.
-- [30/11 17:08] Le Figaro — Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»
-  https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130
-  Nicolas Sarkozy a été condamné ce lundi en appel à cinq ans d’emprisonnement, comme en première instance, dans l’affaire du financement libyen. Le Figaro fait le point sur les sanctions infligées aux principaux prévenus.
 
 ## Gendarmerie-police-justice
 - [01/12 21:30] franceinfo — Une action judiciaire collective inédite lancée par d'anciens élèves contre la congrégation des écoles lasalliennes
   https://www.franceinfo.fr/faits-divers/justice-proces/une-action-judiciaire-collective-inedite-lancee-par-d-anciens-eleves-contre-la-congregation-des-ecoles-lasalliennes_8310069.html#xtor=RSS-3-[lestitres]
   D'anciens élèves réclament réparation pour des faits d'humiliations et de violences physiques et sexuelles subis depuis les années 1960, alors que la majorité des 125 agresseurs identifiés sont aujourd'hui décédés.
 - [01/12 19:34] franceinfo — Disparition de Marion Wagon : ce que l'on sait de l'agriculteur qui possède la propriété sur laquelle des fouilles sont menées
-  https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html#xtor=RSS-3-%5Bfaits-divers%5D
   Les enquêteurs ont repris mardi des fouilles censées durer "plusieurs jours", à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon en 1996. Elle était âgée de 10 ans.
 - [01/12 19:26] Zone Militaire — Le drone de combat collaboratif FQ-42 Vengeance de General Atomics a tiré son premier missile AMRAAM
   https://www.opex360.com/2026/12/01/le-drone-de-combat-collaboratif-fq-42-vengeance-de-general-atomics-a-tire-son-premier-missile-amraam/
   En juillet, précédé par le Kizilelma turc et le MQ-28 «Ghost Bat» de Boeing Australia, le FQ-44A «Fury», développé par Anduril, a été le premier drone de combat collaboratif [CCA] américain à tirer un missile air-air –…
 - [01/12 18:57] franceinfo — Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF
-  https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html#xtor=RSS-3-%5Bpolitique%5D
   L'élu a assuré qu'il allait faire appel, se disant "sidéré" par la décision prononcée mardi par le tribunal correctionnel. La peine d'inéligibilité n'étant pas assortie d'une exécution provisoire, Robert Ménard peut res…
 - [01/12 18:29] Zone Militaire — Berlin et Rome mettent en garde Kiev contre toute extension de la guerre à la mer Baltique et à la Méditerranée
   https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/
@@ -366,9 +366,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/11 18:39] Zone Militaire — Rheinmetall a dévoilé le concept d’un drone de surface «arsenal»
   https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal/
   Dans les années 1980, dans le cadre de l’initiative «Navires de combat de surface du XXIe siècle», l’US Navy avait élaboré le concept d’Arsenal Ship, lequel visait à construire des bâtiments dotés de 500 cellules de lan…
-- [30/11 17:13] Zone Militaire — Les forces polonaises adoptent le système de commandement et de contrôle Maven de l’américain Palantir
-  https://www.opex360.com/2026/11/30/les-forces-polonaises-adoptent-le-systeme-de-commandement-et-de-controle-maven-de-lamericain-palantir/
-  Quand, en août 2025, le Grand Quartier général des puissances alliées en Europe [SHAPE] fit savoir que des «militaires de l’Otan» étaient en train de s’approprier le système de commandement et de contrôle [C2] MSS NATO…
 
 ## Diagnostic
-- Tri : 14 article(s) écartés (sport, culture…), 0 renvoyé(s) vers International
+- Tri : 15 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
