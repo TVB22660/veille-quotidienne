@@ -1,7 +1,28 @@
-VEILLE — généré le 2026-12-02 04:31 (heure de Paris)
+VEILLE — généré le 2026-12-02 05:56 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [02/12 05:33] Le Monde — Auditionné à huis clos par le Congrès, le PDG de Nvidia, Jensen Huang, dément avoir violé les règles américaines d’exportation, sans convaincre
+  https://www.lemonde.fr/international/article/2026/12/02/auditionne-a-huis-clos-par-le-congres-le-pdg-de-nvidia-jensen-huang-dement-avoir-viole-les-regles-americaines-d-exportation-sans-convaincre_6817483_3210.html
+  Réinstallé à son poste sous la pression de Donald Trump le 23 novembre, le patron fondateur du géant des microprocesseurs, a été longuement entendu, mardi, par deux commissions de la Chambre des représentants.
+- [02/12 05:30] Le Monde — La population des Etats-Unis pourrait connaître un recul historique en 2026, sous l’effet de la politique migratoire de Donald Trump
+  https://www.lemonde.fr/international/article/2026/12/02/la-population-des-etats-unis-pourrait-connaitre-un-recul-historique-en-2026-sous-l-effet-de-la-politique-migratoire-de-donald-trump_6817482_3210.html
+  Selon un rapport de la Brookings Institution, un centre de réflexion américain qui s’est appuyé sur des chiffres officiels et des estimations, le pays pourrait enregistrer un solde migratoire négatif compris entre 340 0…
+- [02/12 05:13] Le Figaro — Après le procès Pelicot, le Royaume-Uni face à une «épidémie» de viols sous soumission chimique
+  https://www.lefigaro.fr/international/apres-le-proces-pelicot-le-royaume-uni-face-a-une-epidemie-de-viols-sous-soumission-chimique-20261202
+  Deux ans après le retentissement mondial du procès Pelicot en France, plusieurs affaires similaires émergent devant les tribunaux britanniques.
+- [02/12 04:58] Ouest-France — Guerre en Ukraine : avion russe intercepté par la Pologne au-dessus de la mer Baltique, au moins cinq morts à Kiev... Le point sur la nuit
+  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-avion-russe-intercepte-par-la-pologne-au-dessus-de-la-mer-baltique-au-moins-cinq-morts-a-kiev-le-point-sur-la-nuit-26f6c258-edcd-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Deux avions de chasse polonais ont intercepté mardi un avion russe au-dessus de la mer Baltique. La Russie a tiré 40 missiles et lancé une centaine de drones mardi sur l’Ukraine, une rare attaque en plein jour qui a fai…
+- [02/12 04:58] Le Monde — Au Liban, les tensions s’accentuent après la décision du gouvernement de porter l’affaire des explosifs du Hezbollah devant une justice d’exception
+  https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html
+  Des partisans du groupe pro-iranien ont manifesté et bloqué des routes pour protester contre la décision de porter devant le Conseil de justice les personnes arrêtées après la saisie d’une demi-tonne d’explosifs apparte…
+- [02/12 04:44] Ouest-France — États-Unis : Jensen Huang jugé « très naïf » et peu transparent par des poids lourds du Congrès américain
+  https://www.ouest-france.fr/monde/etats-unis/etats-unis-jensen-huang-juge-tres-naif-et-peu-transparent-par-des-poids-lourds-du-congres-americain-3ed2d5f0-ee00-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Des élus américains ont accusé mardi Jensen Huang d’avoir fait preuve de « naïveté » envers le Parti communiste chinois à l’issue d’une audition marathon au Congrès. Le patron de Nvidia a tenté de convaincre qu’il n’ava…
+- [02/12 04:29] Le Figaro — La Papouasie-Nouvelle-Guinée dit non à l’indépendance de Bougainville, sept ans après le référendum
+  https://www.lefigaro.fr/international/la-papouasie-nouvelle-guinee-dit-non-a-l-independance-de-bougainville-sept-ans-apres-le-referendum-20261202
+  Une motion visant à ratifier le résultat du référendum de 2019 sur l’indépendance de cette région riche en or et cuivre a été rejetée par 81 voix contre 25.
 - [02/12 04:26] Ouest-France — États-Unis : la Chambre des représentants approuve un texte obligeant la publication de documents liés à Jeffrey Epstein
   https://www.ouest-france.fr/monde/etats-unis/jeffrey-epstein/etats-unis-la-chambre-des-representants-approuve-un-texte-obligeant-la-publication-de-documents-lies-a-jeffrey-epstein-2266ce50-edfe-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   La Chambre ⁠des représentants a ‌approuvé mardi ‌1er décembre un projet de loi obligeant la publication de documents supplémentaires concernant ‌Jeffrey Epstein. Le Congrès américain avait exigé au mois ‌de novembre la…
@@ -17,15 +38,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 03:05] Le Monde — « Unique en son genre », « un mentor » : les hommages se succèdent après la mort de l’investisseur américain Warren Buffet
   https://www.lemonde.fr/disparitions/article/2026/12/02/unique-en-son-genre-un-mentor-les-hommages-se-succedent-apres-la-mort-de-l-investisseur-americain-warren-buffet_6817408_3382.html
   Les patrons des géants de la tech américains et les légendes de la finance ont salué la personnalité attachante et le sens des affaires du multimilliardaire, septième fortune mondiale selon « Forbes », et donateur extrê…
-- [02/12 02:59] Le Figaro — Capture de Maduro : un militaire américain risque 50 ans de prison pour avoir parié sur Polymarket
-  https://www.lefigaro.fr/international/capture-de-maduro-un-militaire-americain-risque-50-ans-de-prison-pour-avoir-parie-sur-polymarket-20261202
-  Gannon Ken Van Dyke, ancien haut gradé des forces spéciales, est accusé d’avoir utilisé des informations classifiées pour placer 30.000 dollars sur le site Polymarket, réalisant un profit de 409.881 dollars.
 - [02/12 02:25] Ouest-France — États-Unis : Warren Buffett, milliardaire américain qui voulait payer plus d’impôts, meurt à 96 ans
   https://www.ouest-france.fr/necrologie/etats-unis-warren-buffett-milliardaire-americain-qui-voulait-payer-plus-dimpots-meurt-a-96-ans-b7981f72-edec-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   L’investisseur américain Warren Buffett, figure emblématique des marchés financiers, est mort mardi 1er décembre à 96 ans. En 2006, il s’était engagé à léguer 99 % de sa fortune à des œuvres caritatives -notamment à la…
 - [02/12 02:21] Le Figaro — «Le plus grand investisseur de tous les temps», «unique en son genre»… Les hommages affluent après la mort de Warren Buffett
   https://www.lefigaro.fr/flash-eco/le-plus-grand-investisseur-de-tous-les-temps-unique-en-son-genre-les-hommages-affluent-apres-la-mort-de-warren-buffett-20261202
   Décédé mardi à l’âge de 96 ans, le milliardaire américain avait fait de Berkshire Hathaway un empire financier valorisé à quelque 1250 milliards de dollars. De Bill Gates à Tim Cook, les grandes figures de la tech et de…
+- [02/12 01:57] Le Figaro — Arrestation de 14 sportifs français : le site archéologique a été altéré, selon le Chili
+  https://www.lefigaro.fr/international/arrestation-de-14-sportifs-francais-le-site-archeologique-a-ete-altere-selon-le-chili-20261202
+  Selon le ministre chilien de la Culture, lors d’une inspection du site, «des traces de personnes ont été retrouvées dans des secteurs où l’accès est interdit».
 - [02/12 01:02] Le Figaro — Warren Buffett, l’art de bâtir une fortune avec une méthode sans faille
   https://www.lefigaro.fr/finances-perso/dans-le-portefeuille-d-actions-des-geants-de-la-bourse-warren-buffett-l-art-de-batir-une-fortune-avec-une-methode-sans-faille-20260706
   DANS LE PORTEFEUILLE D’ACTIONS DES GÉANTS DE LA BOURSE - Décédé mardi à l’âge de 96 ans, le «sage d’Omaha» a bâti l’un des plus puissants empires financiers de la planète. Le Figaro s’était penché cet été sur son portef…
@@ -41,15 +62,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 23:50] Ouest-France — Feux de forêts : l’Amazonie brésilienne connaît son pire mois de novembre depuis vingt ans
   https://www.ouest-france.fr/monde/bresil/feux-de-forets-lamazonie-bresilienne-connait-son-pire-mois-de-novembre-depuis-vingt-ans-dce2cb24-edd8-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   L’Amazonie brésilienne a enregistré son plus grand nombre d’incendies pour un mois de novembre depuis plus de vingt ans. Après avoir survolé mardi des zones touchées dans l’ouest du Para, le ministre de l’Environnement,…
-- [01/12 23:00] Ouest-France — Le Liban durcit sa position sur le Hezbollah, des centaines de sympathisants bloquent des routes
-  https://www.ouest-france.fr/monde/liban/le-liban-durcit-sa-position-sur-le-hezbollah-des-centaines-de-sympathisants-bloquent-des-routes-6fad52b2-edcf-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le Liban a renvoyé mardi l’affaire de la saisie d’une demi-tonne d’explosifs appartenant au Hezbollah devant la plus haute juridiction d’exception du pays. Des centaines de sympathisants du Hezbollah ont manifesté sur l…
 - [01/12 22:53] franceinfo — L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans
   https://www.franceinfo.fr/monde/ameriques/amazonie/l-amazonie-bresilienne-a-enregistre-en-novembre-son-plus-grand-nombre-d-incendies-depuis-vingt-ans_8310123.html#xtor=RSS-3-[lestitres]
   La région connaît une grave sécheresse liée au phénomène climatique El Niño, qui assèche la végétation et favorise la propagation des incendies.
-- [01/12 22:46] Ouest-France — Un « colis suspect » signalé sur une base aérienne au Royaume-Uni, annonce le ministère britannique de la Défense
-  https://www.ouest-france.fr/europe/royaume-uni/un-colis-suspect-signale-sur-une-base-aerienne-au-royaume-uni-annonce-le-ministere-britannique-de-la-defense-1332e0fc-edce-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Des signalements concernant un « colis suspect » ont été faits sur la base aérienne militaire de Molesworth (Angleterre), utilisé par l’US Air Force, a annoncé le ministère britannique de la Défense ce mardi 1er décembr…
 - [01/12 22:44] Le Monde — EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin
   https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html
   « Nous sommes plus puissants que vous, vous ne pouvez rien contre notre unité, et vous ne pouvez pas vaincre nos forces armées », a assuré le secrétaire général de l’Alliance atlantique lors d’une conférence de presse à…
@@ -86,6 +101,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 20:56] Le Monde — Massacre de Thiaroye : le Sénégal appelle la France à « ouvrir l’intégralité des archives »
   https://www.lemonde.fr/international/article/2026/12/01/massacre-de-thiaroye-le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives_6817284_3210.html
   Alors que le Sénégal réclame la transparence sur le massacre de Thiaroye, des chercheurs estiment que le nombre réel de victimes pourrait être bien supérieur aux chiffres officiels avancés jusqu’ici.
+- [01/12 20:45] Le Monde — Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française
+  https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html
+  L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre.
 - [01/12 20:38] franceinfo — Kiev visée par une attaque russe d'ampleur : une quarantaine de missiles tirés, au moins cinq morts et 54 blessés
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-visee-par-une-attaque-russe-d-ampleur-une-quarantaine-de-missiles-tires-au-moins-cinq-morts-et-54-blesses_8310000.html#xtor=RSS-3-%5Bmonde%5D
   L'Ukraine est à nouveau sous le feu des missiles russes, mardi 1er décembre. À Kiev, de puissantes explosions ont retenti en plein jour peu après l'alerte aérienne. Le bilan provisoire est lourd.
@@ -101,15 +119,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 19:30] Le Monde — Kim Jong-un, reçu avec faste en Chine, joue sur la concurrence entre grandes puissances
   https://www.lemonde.fr/international/article/2026/12/01/recu-avec-faste-a-pekin-kim-jong-un-joue-sur-la-concurrence-entre-grandes-puissances_6817276_3210.html
   Le dictateur nord-coréen a été accueilli le 1ᵉʳ décembre par le président chinois Xi Jinping avec les honneurs d’une visite d’Etat, alors que le président américain Donald Trump lui fait des appels du pied. Chacun des d…
-- [01/12 19:30] Le Monde — Mazen Rantisi, médecin palestinien, ancien détenu : il faut que « le monde sache ce qui se passe » dans les prisons israéliennes
-  https://www.lemonde.fr/international/article/2026/12/01/mazen-rantisi-medecin-palestinien-ancien-detenu-il-faut-que-le-monde-sache-ce-qui-se-passe-dans-les-prisons-israeliennes_6817275_3210.html
-  Accusé d’avoir dirigé une ONG spécialisée dans les soins médicaux, ce médecin de 70 ans, emprisonné pendant quatre mois dans la prison d’Ofer, raconte les conditions de son incarcération.
-- [01/12 19:29] Le Monde — Le Liban va livrer à la France l’ancien général syrien Bassam Al-Hassan, accusé d’être impliqué dans des attaques chimiques
-  https://www.lemonde.fr/international/article/2026/12/01/le-liban-va-livrer-a-la-france-l-ancien-general-syrien-bassam-al-hassan-accuse-d-etre-implique-dans-des-attaques-chimiques_6817274_3210.html
-  Poursuivi depuis novembre 2023 comme d’autres mis en cause, notamment Bachar Al-Assad, pour complicité de crimes contre l’humanité et de guerre, il a été arrêté la semaine dernière à Beyrouth.
-- [01/12 19:00] Le Monde — Irene Montero, la cheffe de Podemos, grande perdante des élections en Espagne
-  https://www.lemonde.fr/m-le-mag/article/2026/12/01/irene-montero-la-cheffe-de-podemos-grande-perdante-des-elections-en-espagne_6817272_4500055.html
-  « Elle ou il s’est fait remarquer. » Coup de projecteur sur une femme ou un homme qui a marqué l’actualité. Cette semaine, la députée, secrétaire du parti de la gauche radicale, qui a obtenu moins de 1 % des voix et ann…
 - [01/12 18:38] Le Figaro — Des Français travaillant dans les mines arrêtés en République démocratique du Congo
   https://www.lefigaro.fr/international/des-francais-travaillant-dans-les-mines-arretes-en-republique-democratique-du-congo-20261201
   Les accusations contre ces 15 hommes, arrêtés mi-novembre au sud du pays, demeurent floues.
@@ -142,12 +151,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - La fermeture des quatre points de passage reliant les deux pays est effective depuis ce lundi soir, selon la volonté du gouvernement estonien.
 
 ## France
+- [02/12 05:45] Ouest-France — Le dessin de Chaunu : un accord historique entre La France insoumise et les Écologistes qui a de quoi faire grincer quelques dents
+  https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-un-accord-historique-entre-la-france-insoumise-et-les-ecologistes-qui-a-de-quoi-faire-grincer-quelques-dents-2df07fa2-edc0-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le dessinateur et caricaturiste Chaunu croque au quotidien l’actualité française et internationale pour Ouest-France. Aujourd’hui, l’union annoncée entre LFI et Écologistes en vue de la présidentielle de 2027, tombés d’…
+- [02/12 05:45] Ouest-France — PORTRAIT. Dans la bataille quantique mondiale, la Française Pascale Senellart est en première ligne
+  https://www.ouest-france.fr/sciences/portrait-dans-la-bataille-quantique-mondiale-la-francaise-pascale-senellart-est-en-premiere-ligne-7a70cc18-d166-11f1-95ba-26d2045f6620?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Pascale Senellart est la co-fondatrice et conseillère scientifique de Quandela, une start-up française en pointe dans la très puissante informatique quantique, qui vient de lever 130 millions d’euros. Une position très…
 - [02/12 04:08] Ouest-France — Nucléaire en France : Emmanuel Macron va annoncer « dans quelques jours » huit nouveaux réacteurs
   https://www.ouest-france.fr/environnement/nucleaire/nucleaire-en-france-emmanuel-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs-a8606e70-edfa-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Emmanuel Macron a affirmé mardi qu’il annoncerait « dans quelques jours » huit nouveaux grands réacteurs nucléaires, après les six annoncés en 2022, avec l’espoir de faire de l’électricité nucléaire l’un des « atouts »…
-- [02/12 03:17] Le Figaro — Le Venezuela accorde un nouveau permis d'exploitation de gaz au géant pétrolier britannique BP
-  https://www.lefigaro.fr/societes/le-venezuela-accorde-un-nouveau-permis-d-exploitation-de-gaz-au-geant-petrolier-britannique-bp-20261202
-  Cette licence permet à BP d’explorer la zone occidentale de la plateforme Deltana, d’environ 3000 km², et d’y produire du gaz.
 - [02/12 02:17] Le Monde — Sébastien Lecornu prêt à recourir au 49.3 pour faire passer les budgets de l’Etat et de la Sécurité sociale
   https://www.lemonde.fr/politique/article/2026/12/02/sebastien-lecornu-pret-a-recourir-au-49-3-pour-faire-passer-les-budgets-de-l-etat-et-de-la-securite-sociale_6817375_823448.html
   Le premier ministre répète vouloir un budget « dans les temps, avant Noël », conforme à l’objectif que s’est fixé le gouvernement de ramener le déficit public à 5 % en 2027, malgré un contexte économique dégradé.
@@ -199,9 +211,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 21:05] Le Figaro — Dans un document approuvé par Léon XIV, le Vatican confirme le caractère « schismatique » du mouvement lefebvriste
   https://www.lefigaro.fr/actualite-france/dans-un-document-approuve-par-leon-xiv-le-vatican-confirme-le-caractere-schismatique-du-mouvement-lefebvriste-20261201
   Rome récuse ainsi tout recours juridique contre la sanction d’excommunication et de schisme qui frappe la Fraternité sacerdotale Saint-Pie-X.
-- [01/12 20:45] Le Monde — Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française
-  https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html
-  L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre.
 - [01/12 20:37] Le Figaro — Dîner de la droite et du centre au Sénat : Sébastien Chenu (RN) dénonce un mélange des genres et saisit la justice
   https://www.lefigaro.fr/elections/presidentielles/diner-de-la-droite-et-du-centre-au-senat-chenu-rn-denonce-un-melange-des-genres-et-envisage-de-saisir-la-justice-20261201
   Le vice-président de l’Assemblée s’interroge sur une possible utilisation de l’argent public de la Chambre haute au service d’un agenda partisan en pleine campagne présidentielle. Il a signalé les faits à la procureure…
@@ -238,9 +247,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 18:45] Le Monde — Présidentielle 2027 : dans leur accord avec LFI, Les Ecologistes décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN
   https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html
   L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la France de l’alliance mil…
-- [01/12 18:37] Le Monde — Michael Caine, acteur britannique doublement oscarisé, est mort, à l’âge de 93 ans
-  https://www.lemonde.fr/disparitions/article/2026/12/01/michael-caine-acteur-britannique-doublement-oscarise-est-mort-a-l-age-de-93-ans_6817264_3382.html
-  Plébiscité par les plus jeunes pour son rôle de majordome ironique dans la trilogie « The Dark Knight » (2005-2012) de Christopher Nolan, l’acteur britannique à la longue et prolifique carrière fut un pilier du cinéma h…
 - [01/12 18:35] Le Figaro — Les Écologistes, Génération.s, le NPA…Jean-Luc Mélenchon engrange les ralliements à gauche
   https://www.lefigaro.fr/politique/les-ecologistes-generation-s-le-npa-jean-luc-melenchon-engrange-les-ralliements-a-gauche-20261201
   Constatant l’élan de LFI dans les sondages, plusieurs partis ont accepté de soutenir la candidature du leader insoumis, et scellé des accords électoraux, en vue des législatives.
@@ -365,4 +371,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L’ancien chef de l’Etat a été condamné, lundi, par la cour d’appel de Paris à cinq ans de prison ferme pour une « association de malfaiteurs » qui a mis en place « un pacte corruptif » avec le régime libyen de Mouammar…
 
 ## Diagnostic
-- Tri : 10 article(s) écartés (sport, culture…), 7 renvoyé(s) vers International
+- Tri : 9 article(s) écartés (sport, culture…), 7 renvoyé(s) vers International
