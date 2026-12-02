@@ -1,24 +1,25 @@
-SAINTS — généré le 2026-12-02 05:57 (heure de Paris)
-Date : mercredi 2 décembre 2026 (2026-12-02)
+SAINTS — généré le 2026-12-03 00:30 (heure de Paris)
+Date : jeudi 3 décembre 2026 (2026-12-03)
 
 ## Calendrier romain actuel (AELF, France)
 - Jour liturgique : de la férie
-- Fête / saint : de la férie
-- Ligne 1 : mercredi, 1ère Semaine de l'Avent
-- Ligne 2 : de la férie
-- Couleur liturgique : violet
+- Fête / saint : S. François Xavier, prêtre
+- Ligne 1 : jeudi, 1ère Semaine de l'Avent
+- Ligne 2 : S. François Xavier, prêtre
+- Ligne 3 : Mémoire
+- Couleur liturgique : blanc
 - Temps liturgique : avent
 - Saint du jour (Nominis) : Sainte Bibiane - Vierge et martyre (+ 363)
 - Saint du jour (Nominis) : Saint Silvère - Pape (58 e ) de 536 à 537 et martyr (+ 537)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : S. Bibianæ Virginis et Martyris III. classis
-- Commemoratio: Feria IV infra Hebdomadam I Adventus
-- Martyrologe : À Rome, la passion de sainte Bibiane, Vierge et Martyre. Sous le sacrilège empereur Julien, elle fut, pour le Christ, battue avec des fouets garnis de plomb jusqu’à ce qu’elle eût rendu l’âme.
-- Martyrologe : À Forum Cornelii (aujourd’hui Imola), en Émilie, l’anniversaire de saint Pierre, Évêque de Ravenne, Confesseur et Docteur de l’Église, surnommé Chrysologue, célèbre par son savoir et sa sainteté. Sa fête se célèbre aux nones de…
-- Martyrologe : À Sancian, terre chinoise, l’anniversaire de saint François Xavier, prêtre de la Compagnie de Jésus et Confesseur, apôtre des Indes, célèbre par la conversion de peuples entiers, par ses dons célestes et ses miracles. Riche de…
-- Martyrologe : À Rome, les saints Martyrs Eusèbe, Prêtre, Marcel, Diacre, Hippolyte, Maxime, Adria, Pauline, Néon, Marie, Martane et Aurélie. Tous accomplirent leur martyre durant la persécution de Valérien sous le juge Secondien.
-- Martyrologe : De plus, à Rome, saint Pontien, avec quatre autres Martyrs.
-- Martyrologe : En Afrique, l’anniversaire des saints Martyrs Sévère, Sécurus, Janvier et Victorin, qui y furent couronnés du martyre.
-- Martyrologe : À Aquilée, saint Chromace, Évêque et Confesseur.
-- Martyrologe : À Vérone, saint Loup, Évêque et Confesseur.
+- Jour : S. Francisci Xaverii Confessoris III. classis
+- Commemoratio: Feria V infra Hebdomadam I Adventus
+- Martyrologe : Dans l'île de San-Chan, dans la rivière Canton, en Chine, saint François Xavier de la Compagnie de Jésus, apôtre des Indes, illustre pour la conversion des païens, les dons et les miracles, qui est décédé (en 1552) plein de bon…
+- Martyrologe : En Judée, le saint prophète Sophonie, (au VIIe siècle avant J.-C. Il est le neuvième des douze petits prophètes.)
+- Martyrologe : À Rome, les saints martyrs le tribun Claude, sa femme Hilarie, leurs fils Jason et Marus, et soixante-dix soldats. L'empereur Numérien ordonna qu'une grande pierre soit attachée à Claude et qu'il soit jeté dans la rivière, les…
+- Martyrologe : À Tanger, au Maroc, (en 398,) le saint martyr Cassien. Il avait depuis longtemps occupé la charge de clerc public quand lui vint de Dieu la pensée que c'était une chose maudite de servir pour le massacre des chrétiens, il démis…
+- Martyrologe : De même en Afrique, les saints martyrs Claude, Crispin, Magina, Jean et Étienne.
+- Martyrologe : En Hongrie, le saint martyr Agricola.
+- Martyrologe : À Nicomédie, les saints martyrs Ambicus, Victor et Julius.
+- Martyrologe : À Milan, (vers l'an 318,) le saint Confesseur Miroclès, évêque (de cette ville), dont il est question dans les écrits de saint Ambroise.

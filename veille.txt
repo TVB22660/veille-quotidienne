@@ -1,374 +1,350 @@
-VEILLE — généré le 2026-12-02 05:56 (heure de Paris)
+VEILLE — généré le 2026-12-03 00:29 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [02/12 05:33] Le Monde — Auditionné à huis clos par le Congrès, le PDG de Nvidia, Jensen Huang, dément avoir violé les règles américaines d’exportation, sans convaincre
-  https://www.lemonde.fr/international/article/2026/12/02/auditionne-a-huis-clos-par-le-congres-le-pdg-de-nvidia-jensen-huang-dement-avoir-viole-les-regles-americaines-d-exportation-sans-convaincre_6817483_3210.html
-  Réinstallé à son poste sous la pression de Donald Trump le 23 novembre, le patron fondateur du géant des microprocesseurs, a été longuement entendu, mardi, par deux commissions de la Chambre des représentants.
-- [02/12 05:30] Le Monde — La population des Etats-Unis pourrait connaître un recul historique en 2026, sous l’effet de la politique migratoire de Donald Trump
-  https://www.lemonde.fr/international/article/2026/12/02/la-population-des-etats-unis-pourrait-connaitre-un-recul-historique-en-2026-sous-l-effet-de-la-politique-migratoire-de-donald-trump_6817482_3210.html
-  Selon un rapport de la Brookings Institution, un centre de réflexion américain qui s’est appuyé sur des chiffres officiels et des estimations, le pays pourrait enregistrer un solde migratoire négatif compris entre 340 0…
-- [02/12 05:13] Le Figaro — Après le procès Pelicot, le Royaume-Uni face à une «épidémie» de viols sous soumission chimique
-  https://www.lefigaro.fr/international/apres-le-proces-pelicot-le-royaume-uni-face-a-une-epidemie-de-viols-sous-soumission-chimique-20261202
-  Deux ans après le retentissement mondial du procès Pelicot en France, plusieurs affaires similaires émergent devant les tribunaux britanniques.
-- [02/12 04:58] Ouest-France — Guerre en Ukraine : avion russe intercepté par la Pologne au-dessus de la mer Baltique, au moins cinq morts à Kiev... Le point sur la nuit
-  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-avion-russe-intercepte-par-la-pologne-au-dessus-de-la-mer-baltique-au-moins-cinq-morts-a-kiev-le-point-sur-la-nuit-26f6c258-edcd-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Deux avions de chasse polonais ont intercepté mardi un avion russe au-dessus de la mer Baltique. La Russie a tiré 40 missiles et lancé une centaine de drones mardi sur l’Ukraine, une rare attaque en plein jour qui a fai…
-- [02/12 04:58] Le Monde — Au Liban, les tensions s’accentuent après la décision du gouvernement de porter l’affaire des explosifs du Hezbollah devant une justice d’exception
-  https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html
-  Des partisans du groupe pro-iranien ont manifesté et bloqué des routes pour protester contre la décision de porter devant le Conseil de justice les personnes arrêtées après la saisie d’une demi-tonne d’explosifs apparte…
-- [02/12 04:44] Ouest-France — États-Unis : Jensen Huang jugé « très naïf » et peu transparent par des poids lourds du Congrès américain
-  https://www.ouest-france.fr/monde/etats-unis/etats-unis-jensen-huang-juge-tres-naif-et-peu-transparent-par-des-poids-lourds-du-congres-americain-3ed2d5f0-ee00-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Des élus américains ont accusé mardi Jensen Huang d’avoir fait preuve de « naïveté » envers le Parti communiste chinois à l’issue d’une audition marathon au Congrès. Le patron de Nvidia a tenté de convaincre qu’il n’ava…
-- [02/12 04:29] Le Figaro — La Papouasie-Nouvelle-Guinée dit non à l’indépendance de Bougainville, sept ans après le référendum
-  https://www.lefigaro.fr/international/la-papouasie-nouvelle-guinee-dit-non-a-l-independance-de-bougainville-sept-ans-apres-le-referendum-20261202
-  Une motion visant à ratifier le résultat du référendum de 2019 sur l’indépendance de cette région riche en or et cuivre a été rejetée par 81 voix contre 25.
-- [02/12 04:26] Ouest-France — États-Unis : la Chambre des représentants approuve un texte obligeant la publication de documents liés à Jeffrey Epstein
-  https://www.ouest-france.fr/monde/etats-unis/jeffrey-epstein/etats-unis-la-chambre-des-representants-approuve-un-texte-obligeant-la-publication-de-documents-lies-a-jeffrey-epstein-2266ce50-edfe-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La Chambre ⁠des représentants a ‌approuvé mardi ‌1er décembre un projet de loi obligeant la publication de documents supplémentaires concernant ‌Jeffrey Epstein. Le Congrès américain avait exigé au mois ‌de novembre la…
-- [02/12 04:26] Le Figaro — Affaire Nvidia : Jensen Huang jugé «très naïf» et peu transparent par des poids lourds du Congrès
-  https://www.lefigaro.fr/secteur/high-tech/tres-naif-aveuglement-tres-volontaire-le-patron-de-nvidia-sous-le-feu-des-critiques-au-congres-americain-20261202
-  Pendant son audition à huis clos devant le Congrès américain, le patron de Nvidia a assuré n’avoir transmis aucune information sensible à sa maîtresse, soupçonnée d’espionnage au profit de la Chine.
-- [02/12 04:08] Le Monde — Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement
-  https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html
-  Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien.
-- [02/12 04:00] Le Monde — En Turquie, Nur Artiran, guide spirituelle et écrivaine, défend un islam qui dérange les plus radicaux
-  https://www.lemonde.fr/international/article/2026/12/02/en-turquie-nur-artiran-guide-spirituelle-et-ecrivaine-defend-un-islam-qui-derange-les-plus-radicaux_6817441_3210.html
-  Première femme à la tête d’une confrérie soufie, veine mystique de l’islam, elle œuvre pour la paix et aborde des questions aussi sensibles que le statut de la femme, le port du voile ou la difficile adaptation des musu…
-- [02/12 03:05] Le Monde — « Unique en son genre », « un mentor » : les hommages se succèdent après la mort de l’investisseur américain Warren Buffet
-  https://www.lemonde.fr/disparitions/article/2026/12/02/unique-en-son-genre-un-mentor-les-hommages-se-succedent-apres-la-mort-de-l-investisseur-americain-warren-buffet_6817408_3382.html
-  Les patrons des géants de la tech américains et les légendes de la finance ont salué la personnalité attachante et le sens des affaires du multimilliardaire, septième fortune mondiale selon « Forbes », et donateur extrê…
-- [02/12 02:25] Ouest-France — États-Unis : Warren Buffett, milliardaire américain qui voulait payer plus d’impôts, meurt à 96 ans
-  https://www.ouest-france.fr/necrologie/etats-unis-warren-buffett-milliardaire-americain-qui-voulait-payer-plus-dimpots-meurt-a-96-ans-b7981f72-edec-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’investisseur américain Warren Buffett, figure emblématique des marchés financiers, est mort mardi 1er décembre à 96 ans. En 2006, il s’était engagé à léguer 99 % de sa fortune à des œuvres caritatives -notamment à la…
-- [02/12 02:21] Le Figaro — «Le plus grand investisseur de tous les temps», «unique en son genre»… Les hommages affluent après la mort de Warren Buffett
-  https://www.lefigaro.fr/flash-eco/le-plus-grand-investisseur-de-tous-les-temps-unique-en-son-genre-les-hommages-affluent-apres-la-mort-de-warren-buffett-20261202
-  Décédé mardi à l’âge de 96 ans, le milliardaire américain avait fait de Berkshire Hathaway un empire financier valorisé à quelque 1250 milliards de dollars. De Bill Gates à Tim Cook, les grandes figures de la tech et de…
-- [02/12 01:57] Le Figaro — Arrestation de 14 sportifs français : le site archéologique a été altéré, selon le Chili
-  https://www.lefigaro.fr/international/arrestation-de-14-sportifs-francais-le-site-archeologique-a-ete-altere-selon-le-chili-20261202
-  Selon le ministre chilien de la Culture, lors d’une inspection du site, «des traces de personnes ont été retrouvées dans des secteurs où l’accès est interdit».
-- [02/12 01:02] Le Figaro — Warren Buffett, l’art de bâtir une fortune avec une méthode sans faille
-  https://www.lefigaro.fr/finances-perso/dans-le-portefeuille-d-actions-des-geants-de-la-bourse-warren-buffett-l-art-de-batir-une-fortune-avec-une-methode-sans-faille-20260706
-  DANS LE PORTEFEUILLE D’ACTIONS DES GÉANTS DE LA BOURSE - Décédé mardi à l’âge de 96 ans, le «sage d’Omaha» a bâti l’un des plus puissants empires financiers de la planète. Le Figaro s’était penché cet été sur son portef…
-- [02/12 00:39] Le Figaro — Le milliardaire Warren Buffett, investisseur de légende, est mort à l’âge de 96 ans
-  https://www.lefigaro.fr/flash-eco/l-investisseur-americain-warren-buffett-est-mort-a-l-age-de-96-ans-20261202
-  L’ancien PDG de la holding Berkshire Hathaway, surnommé l’«Oracle d’Omaha », pour ses talents d’investisseur et son exigence morale, s’est éteint ce mardi.
-- [02/12 00:35] Le Monde — Warren Buffett, le grand oracle de la finance, est mort
-  https://www.lemonde.fr/disparitions/article/2026/12/02/warren-buffett-le-grand-oracle-de-la-finance-est-mort_6817310_3382.html
-  L’homme d’affaires, investisseur de génie, grand donateur à des œuvres philanthropiques, dont le parcours reflète l’évolution du capitalisme américain depuis plus d’un demi-siècle, s’est éteint, mardi, à l’âge de 96 ans.
-- [02/12 00:29] Ouest-France — États-Unis : les interdictions de fusils d’assaut dans la ligne de mire de la Cour suprême américaine
-  https://www.ouest-france.fr/monde/etats-unis/etats-unis-les-interdictions-de-fusils-dassaut-dans-la-ligne-de-mire-de-la-cour-supreme-americaine-08b1b842-eddd-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La Cour suprême américaine, majoritairement conservatrice, passe au crible mercredi 2 décembre la validité d’interdiction de fusils d’assaut de type AR-15, l’une des armes les plus populaires aux États-Unis, utilisée à…
-- [01/12 23:50] Ouest-France — Feux de forêts : l’Amazonie brésilienne connaît son pire mois de novembre depuis vingt ans
-  https://www.ouest-france.fr/monde/bresil/feux-de-forets-lamazonie-bresilienne-connait-son-pire-mois-de-novembre-depuis-vingt-ans-dce2cb24-edd8-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’Amazonie brésilienne a enregistré son plus grand nombre d’incendies pour un mois de novembre depuis plus de vingt ans. Après avoir survolé mardi des zones touchées dans l’ouest du Para, le ministre de l’Environnement,…
-- [01/12 22:53] franceinfo — L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans
-  https://www.franceinfo.fr/monde/ameriques/amazonie/l-amazonie-bresilienne-a-enregistre-en-novembre-son-plus-grand-nombre-d-incendies-depuis-vingt-ans_8310123.html#xtor=RSS-3-[lestitres]
-  La région connaît une grave sécheresse liée au phénomène climatique El Niño, qui assèche la végétation et favorise la propagation des incendies.
-- [01/12 22:44] Le Monde — EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin
-  https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html
-  « Nous sommes plus puissants que vous, vous ne pouvez rien contre notre unité, et vous ne pouvez pas vaincre nos forces armées », a assuré le secrétaire général de l’Alliance atlantique lors d’une conférence de presse à…
-- [01/12 22:37] franceinfo — République démocratique du Congo : pourquoi 15 Français ont-ils été arrêtés ?
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/republique-democratique-du-congo-pourquoi-15-francais-ont-ils-ete-arretes_8310114.html#xtor=RSS-3-%5Bmonde%5D
-  14 anciens militaires et un homme d’affaires ont été arrêtés et sont détenus depuis trois semaines à Kinshasa. Les services congolais les soupçonnent de liens avec l’ancien président Joseph Kabila.
-- [01/12 22:22] franceinfo — Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?
-  https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html#xtor=RSS-3-%5Bmonde%5D
-  Avec 24 euros nets de plus par mois pour les salariés au Smic à temps plein, le salaire minimum est passé, ce mardi 1er décembre, à 1 501 euros et 94 centimes nets. Le gouvernement a avancé d’un mois la revalorisation p…
-- [01/12 22:00] franceinfo — La Russie frappe Kiev en plein jour
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-en-plein-jour_8310048.html#xtor=RSS-3-%5Bmonde%5D
-  À Kiev, de puissantes explosions ont retenti en plein jour. Au moins 5 morts et des dizaines de blessés dans la capitale. Selon le président ukrainien, la Russie a lancé 40 missiles et près de 100 drones sur le pays.
-- [01/12 22:00] franceinfo — Des églises attaquées par des colons israéliens en Cisjordanie
-  https://www.franceinfo.fr/monde/palestine/des-eglises-attaquees-par-des-colons-israeliens-en-cisjordanie_8310057.html#xtor=RSS-3-%5Bmonde%5D
-  Des églises incendiées et un monastère vandalisé : des attaques contre plusieurs sites chrétiens palestiniens - imputées à des colons israéliens- ont été perpétrées en Cisjordanie occupée, dans la nuit de lundi 30 novem…
-- [01/12 21:40] franceinfo — Incendies, tags, vandalisme… Des sites chrétiens attaqués par des colons israéliens en Cisjordanie occupée
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-tags-vandalisme-des-sites-chretiens-attaques-par-des-colons-israeliens-en-cisjordanie-occupee_8310003.html#xtor=RSS-3-%5Bmonde%5D
-  Trois lieux de culte chrétiens ont été attaqués en une nuit en Cisjordanie occupée. Les autorités religieuses accusent des colons israéliens. Une église a été incendiée, avec des mots en hébreu inscrits sur ses murs : "…
-- [01/12 21:35] franceinfo — Nvidia : Jensen Huang devant le Congrès américain
-  https://www.franceinfo.fr/internet/nvidia/nvidia-jensen-huang-devant-le-congres-americain_8310081.html#xtor=RSS-3-%5Bmonde%5D
-  Jensen Huang, patron de Nvidia, a dû s’expliquer devant des membres du Congrès américain ce mardi 1 décembre. Il a assuré ne pas avoir transmis d’informations sensibles à sa maîtresse chinoise soupçonnée d’espionnage. E…
-- [01/12 21:35] franceinfo — Le Sénégal appelle la France à "ouvrir l'intégralité des archives" sur le massacre de tirailleurs à Thiaroye en 1944
-  https://www.franceinfo.fr/monde/afrique/senegal/le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives-sur-le-massacre-de-tirailleurs-a-thiaroye-en-1944_8310045.html#xtor=RSS-3-[lestitres]
-  Des zones d'ombre subsistent encore sur les circonstances du massacre, le nombre de tirailleurs tués, leur identité, le lieu de leur inhumation.
-- [01/12 21:23] Le Monde — Royaume-Uni : enquête sur un colis suspect dans une base aérienne utilisée par l’armée américaine
-  https://www.lemonde.fr/international/article/2026/12/01/royaume-uni-enquete-sur-un-colis-suspect-dans-une-base-aerienne-utilisee-par-l-armee-americaine_6817287_3210.html
-  Exploitée par l’US Air Force, la base de Molesworth, au nord de Londres, abrite un centre de renseignement de l’OTAN. « La situation est maîtrisée et ne présente actuellement aucun risque pour le personnel de la base ni…
-- [01/12 21:00] Le Figaro — Face à la guerre hybride menée par la Russie, les Européens cherchent à contenir les risques d’escalade
+- [03/12 00:19] Le Monde — En Espagne, Pedro Sanchez rattrapé par une enquête visant le Parti socialiste
+  https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html
+  Dans un rapport rendu public mercredi, la garde civile espagnole appelle à se pencher sur le rôle du premier ministre sortant dans une présumée officine interférant dans les dossiers judiciaires concernant ses proches.…
+- [02/12 23:56] franceinfo — L'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention
+  https://www.franceinfo.fr/monde/revolte-en-syrie/l-ex-general-syrien-bassam-al-hassan-soupconne-de-complicite-de-crimes-contre-l-humanite-et-de-guerre-est-arrive-en-france-et-a-ete-place-en-retention_8311794.html#xtor=RSS-3-[lestitres]
+  Cet ancien conseiller de l'ex-président syrien Bachar Al-Assad est suspecté d'avoir joué un rôle dans les attaques chimiques contre la population syrienne en 2013.
+- [02/12 23:36] franceinfo — Une crise de dernière minute complique la voie de Gadi Eisenkot vers la formation d'un gouvernement en Israël
+  https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/une-crise-de-derniere-minute-complique-la-voie-de-gadi-eisenkot-vers-la-formation-d-un-gouvernement-en-israel_8311788.html#xtor=RSS-3-[lestitres]
+  L'ex-Premier ministre Naftali Bennett, allié clé de Gadi Eisenkot, a menacé de lui retirer son soutien s'il tentait de former un gouvernement dépendant de l'appui de la Liste unifiée, le principal parti arabe israélien.
+- [02/12 23:12] franceinfo — De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html#xtor=RSS-3-[lestitres]
+  La Russie, qui pilonne l'Ukraine quasi quotidiennement depuis près de cinq ans, a intensifié ses attaques contre le pays voisin à l'approche de l'hiver.
+- [02/12 23:08] franceinfo — Somalie : au cœur d'un pays ravagé par la guerre, le combat quotidien des familles pour se nourrir en pleine famine
+  https://www.franceinfo.fr/monde/afrique/somalie/somalie-au-c-ur-d-un-pays-ravage-par-la-guerre-le-combat-quotidien-des-familles-pour-se-nourrir-en-pleine-famine_8311773.html#xtor=RSS-3-[lestitres]
+  En Somalie, plus de 3 millions de personnes vivent dans des camps de déplacés, confrontées à la faim et à la précarité. Entre conflits armés, sécheresses répétées et manque de ressources, les familles peinent à se nourr…
+- [02/12 22:59] franceinfo — Chili : les 14 sportifs français accusés d'avoir dégradé un site archéologique libérés
+  https://www.franceinfo.fr/faits-divers/justice-proces/chili-les-14-sportifs-francais-accuses-d-avoir-degrade-un-site-archeologique-liberes_8311782.html#xtor=RSS-3-%5Bmonde%5D
+  Une libération sous conditions. Au Chili, les 14 sportifs français arrêtés pour être entrés illégalement sur un site archéologique protégé échappent à la prison. Ils ont dû s’excuser et s’acquitter d’une amende globale…
+- [02/12 22:47] Le Figaro — Trafic aérien paralysé aux États-Unis : le ministre américain des Transports pointe un prestataire
+  https://www.lefigaro.fr/international/trafic-aerien-paralyse-aux-etats-unis-le-ministre-americain-des-transports-pointe-un-prestataire-20261202
+  Sean Duffy a demandé mercredi l’ouverture d’une enquête visant l’entreprise L3Harris, après la panne du 13 novembre qui avait entraîné l’annulation de quelque 18.000 vols aux États-Unis.
+- [02/12 22:44] franceinfo — La Chine teste-t-elle une nouvelle arme capable d'attaquer des satellites dans l'espace ?
+  https://www.franceinfo.fr/monde/chine/la-chine-teste-t-elle-une-nouvelle-arme-capable-d-attaquer-des-satellites-dans-l-espace_8311758.html#xtor=RSS-3-%5Bmonde%5D
+  Qu’a voulu tester la Chine à quelques centaines de kilomètres au-dessus de nos têtes ? Selon le Pentagone, Pékin a expérimenté une arme dans l’espace. L’essai aurait eu lieu fin octobre, avec un engin capable de frapper…
+- [02/12 22:23] franceinfo — Mort de Warren Buffett : le milliardaire qui voulait taxer les riches inspire les "millionnaires patriotes" en France
+  https://www.franceinfo.fr/monde/usa/mort-de-warren-buffett-le-milliardaire-qui-voulait-taxer-les-riches-inspire-les-millionnaires-patriotes-en-france_8311743.html#xtor=RSS-3-%5Bmonde%5D
+  Décédé à 96 ans, Warren Buffett a consacré une grande partie de sa fortune à la philanthropie et défendu une fiscalité plus juste. En France, Maxime Kurkdjian, membre des "millionnaires patriotes", réclame lui aussi une…
+- [02/12 22:14] franceinfo — Le Haut-Savoyard accusé d'avoir tué son ex-petite amie aux États-Unis refuse l'extradition vers le Nebraska, où il risque la peine de mort
+  https://www.franceinfo.fr/societe/feminicides/le-haut-savoyard-accuse-d-avoir-tue-son-ex-petite-amie-aux-etats-unis-refuse-l-extradition-vers-le-nebraska-ou-il-risque-la-peine-de-mort_8311731.html#xtor=RSS-3-%5Bmonde%5D
+  Un Français de 21 ans risque la peine de mort dans l'État du Nebraska, aux États-Unis, accusé d’avoir poignardé à mort Lauren Becker, une Américaine de 22 ans avec qui il avait eu une brève relation. Le jeune Haut-Savoy…
+- [02/12 21:59] Le Monde — Donald Trump autorise l’aide militaire américaine à la Syrie, nouvelle étape dans le rétablissement des relations entre les deux pays
+  https://www.lemonde.fr/international/article/2026/12/02/donald-trump-autorise-l-aide-militaire-americaine-a-la-syrie-nouvelle-etape-dans-le-retablissement-des-relations-entre-les-deux-pays_6817610_3210.html
+  Depuis l’arrivée au pouvoir du président syrien, Ahmed Al-Charaa, un ancien djihadiste devenu chef d’Etat après avoir renversé en quelques semaines Bachar Al-Assad, en décembre 2024, les Etats-Unis ont progressivement l…
+- [02/12 21:50] franceinfo — 14 Français jugés au Chili pour détérioration d'un site archéologique
+  https://www.franceinfo.fr/societe/justice/14-francais-juges-au-chili-pour-deterioration-d-un-site-archeologique_8311728.html#xtor=RSS-3-%5Bmonde%5D
+  Au Chili, 14 coureurs français ont présenté leurs excuses publiques. Ils étaient entrés sans autorisation sur un site archéologique du désert d'Atacama pour y tourner une publicité. Le juge a ordonné leur remise en libe…
+- [02/12 21:40] franceinfo — Que faisait un drone au-dessus des Invalides ? Deux Russes arrêtés et expulsés pour avoir piloté l'engin
+  https://www.franceinfo.fr/internet/drones/que-faisait-un-drone-au-dessus-des-invalides-deux-russes-arretes-et-expulses-pour-avoir-pilote-l-engin_8311710.html#xtor=RSS-3-%5Bmonde%5D
+  Que faisait un drone au-dessus des Invalides, en plein Paris, la semaine dernière ? Outre le tombeau de Napoléon, le monument est un site sensible où travaillent des équipes chargées de protéger l’État contre les cybera…
+- [02/12 21:39] franceinfo — Los Angeles : des habitants piégés par les inondations, les images impressionnantes des sauvetages
+  https://www.franceinfo.fr/monde/usa/los-angeles-des-habitants-pieges-par-les-inondations-les-images-impressionnantes-des-sauvetages_8311713.html#xtor=RSS-3-%5Bmonde%5D
+  Une violente tempête a provoqué des inondations et des coulées de boue dans la région de Los Angeles (Californie). Des habitants ont été piégés par la montée des eaux, tandis que les secours multipliaient les opérations…
+- [02/12 21:32] Ouest-France — Les 15 Français détenus en République démocratique du Congo sont soupçonnés d’activités minières illicites
+  https://www.ouest-france.fr/monde/republique-democratique-du-congo/les-15-francais-detenus-en-republique-democratique-du-congo-sont-soupconnes-dactivites-minieres-illicites-10893604-ee8b-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les 15 Français détenus depuis plus de trois semaines en République démocratique du Congo, 14 ex-militaires et un homme d’affaires, sont soupçonnés par les autorités congolaises d’avoir exercé des activités minières ill…
+- [02/12 21:30] Le Figaro — «Les Iraniens se sont adaptés aux attaques d’Israël et des États-Unis» : Téhéran et le détroit d’Ormuz menacés par une reprise des combats
+  https://www.lefigaro.fr/international/les-iraniens-se-sont-adaptes-aux-attaques-d-israel-et-des-etats-unis-teheran-et-le-detroit-d-ormuz-menaces-par-une-reprise-des-combats-20261202
+  DÉCRYPTAGE - Benyamin Netanyahou voulait convaincre le président américain de se joindre à un troisième « round » de la guerre en Iran.
+- [02/12 21:03] franceinfo — Ukraine : au moins huit morts dans des frappes russes sur Kiev et sa région
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ukraine-au-moins-huit-morts-dans-des-frappes-russes-sur-kiev-et-sa-region_8311692.html#xtor=RSS-3-%5Bmonde%5D
+  Des frappes russes ont touché Kiev ce mercredi 2 décembre, près de l’Opéra nationale de la ville. Huit personnes sont mortes et des “douzaines ont été blessées”, selon le président ukrainien Volodymyr Zelensky.
+- [02/12 21:02] Le Monde — L’ex-général syrien Bassam Al-Hassan, accusé de crimes contre l’humanité, est arrivé en France et placé en rétention
+  https://www.lemonde.fr/international/article/2026/12/02/l-ex-general-syrien-bassam-al-hassan-accuse-de-crimes-contre-l-humanite-est-arrive-en-france-et-place-en-retention_6817607_3210.html
+  Conseiller de Bachar Al-Assad et impliqué dans le développement d’armes chimiques, Bassam Al-Hassan a été arrêté à Beyrouth avant d’être extradé vers la France à la demande du Parquet national antiterroriste.
+- [02/12 21:00] Le Figaro — Comment Donald Trump se prépare à l’affrontement avec le Congrès démocrate
+  https://www.lefigaro.fr/international/comment-donald-trump-se-prepare-a-l-affrontement-avec-le-congres-democrate-20261202
+  RÉCIT - Depuis sa défaite électorale survenue le mois dernier, le président affiche son intransigeance afin de démontrer à ses adversaires démocrates qu’il n’entend renoncer à rien.
+- [02/12 20:37] Le Figaro — Aux États-Unis, les démocrates fourbissent leurs armes à l’approche d’une cohabitation à haut risque
+  https://www.lefigaro.fr/international/les-democrates-fourbissent-leurs-armes-a-l-approche-d-une-cohabitation-a-haut-risque-20261202
+  DÉCRYPTAGE - Malgré leurs divisions internes, les démocrates entendent transformer leur victoire aux élections de mi-mandat en reconquête de la Maison-Blanche en 2028.
+- [02/12 20:30] Le Monde — Le comité Nobel dans la tourmente après l’éviction annoncée de son président
+  https://www.lemonde.fr/international/article/2026/12/02/le-comite-nobel-dans-la-tourmente-apres-l-eviction-annoncee-de-son-president_6817605_3210.html
+  Jorgen Watne Frydnes, le président de l’instance chargée de décerner le prix Nobel de la paix, va devoir quitter ses fonctions fin décembre, à la demande des travaillistes qui l’avaient nommé il y a six ans et qui, jusq…
+- [02/12 20:20] Le Monde — Guerre en Ukraine : le cœur de Kiev ciblé par des drones russes
+  https://www.lemonde.fr/international/video/2026/12/02/guerre-en-ukraine-le-c-ur-de-kiev-cible-par-des-drones-russes_6817604_3210.html
+  Selon notre envoyée spéciale, les vitres de l’ambassade d’Allemagne ont été brisées, et un morceau de drone gît devant un bout du mur de Berlin, rapporté d’Allemagne. Le maire de Kiev ajoute qu’au moins 49 personnes ont…
+- [02/12 20:06] Le Monde — La police belge retrace l’itinéraire d’un criminel sexuel récidiviste, qui s’est suicidé, et dont le profil ADN a été relié à quatre « cold cases »
+  https://www.lemonde.fr/international/article/2026/12/02/la-police-belge-cherche-a-retracer-l-itineraire-d-un-criminel-sexuel-recidiviste-relie-par-comparaisons-d-adn-a-des-cold-cases_6817603_3210.html
+  Jean-Claude Ledegen, mort en juillet, était connu de la justice depuis la fin des années 1980 pour des agressions sexuelles sur mineures qui lui avaient valu d’être interné à deux reprises, selon le parquet d’Anvers.
+- [02/12 19:30] Le Monde — Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force
+  https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html
+  Les Etats-Unis n’ont pas précisé la nature de l’arme spatiale que la Chine aurait récemment testée. Cette annonce survient alors que les Américains ont annoncé eux-mêmes il y a deux mois disposer « d’armes de contrôle s…
+- [02/12 19:10] Le Figaro — La Pologne presse l’Otan de montrer ses muscles face aux « provocations » de la Russie
+  https://www.lefigaro.fr/international/la-pologne-presse-l-otan-de-montrer-ses-muscles-face-aux-provocations-de-la-russie-20261202
+  Après la chute de trois missiles russes sur son territoire, Varsovie se dit prête à faire cavalier seul en cas de menace aérienne ou terrestre contre le flanc oriental de l’Europe, faute de réponse suffisante de ses all…
+- [02/12 19:00] Le Monde — Aziz Akhannouch, l’ancien chef du gouvernement marocain, tire un trait sur la vie politique
+  https://www.lemonde.fr/afrique/article/2026/12/02/au-maroc-l-ancien-chef-du-gouvernement-aziz-akhannouch-tire-un-trait-sur-la-vie-politique_6817595_3212.html
+  Après la défaite de son parti aux élections législatives de septembre, le milliardaire a annoncé, mercredi 2 décembre, qu’il démissionnait de son poste de maire de la ville d’Agadir.
+- [02/12 18:52] Le Monde — EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes, l’ambassade d’Allemagne à Kiev endommagée par un drone
+  https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-l-ambassade-d-allemagne-a-kiev-endommagee-apres-une-attaque-de-drones-russes-au-moins-neuf-personnes-tuees-dans-la-capitale-ukrainienne_6816226_3210.html
+  Le maire de Kiev ajoute qu’au moins 49 personnes ont été blessées dans des attaques qui ont entre autres visé l’Opéra national de Kiev. Mercredi a été « une journée difficile pour Kiev, sa région, Kharkiv, Zaporijia, ai…
+- [02/12 18:00] Le Monde — « Je suis en prison parce que je n’ai jamais su fermer ma gueule à temps » : ce que raconte au « Monde » Evguenia Berkovitch, figure emblématique des prisonniers politiques en Russie
+  https://www.lemonde.fr/international/article/2026/12/02/je-suis-en-prison-parce-que-je-n-ai-jamais-su-fermer-ma-gueule-a-temps-ce-que-raconte-au-monde-evguenia-berkovitch-figure-emblematique-des-prisonniers-politiques-en-russie_6817586_3210.html
+  Détenue depuis mai 2023, condamnée en juillet 2024 pour « apologie du terrorisme », la poétesse et metteuse en scène russe a pu s’entretenir, par écrit, avec « Le Monde ». Celle qui continue d’écrire en détention racont…
+- [02/12 17:30] Le Figaro — Liban : la France s’active pour préparer l’après-Finul et éviter un vide sécuritaire
+  https://www.lefigaro.fr/international/liban-la-france-s-active-pour-preparer-l-apres-finul-et-eviter-un-vide-securitaire-20261202
+  RÉCIT - Le départ des Casques bleus à la fin de l’année laisserait soldats israéliens et combattants du Hezbollah face à face au Sud-Liban.
+- [02/12 16:21] Le Figaro — Course à la direction de l’ONU : pourquoi la clivante candidate des Émirats arabes unis gagne du terrain
+  https://www.lefigaro.fr/international/course-a-la-direction-de-l-onu-pourquoi-la-clivante-candidate-des-emirats-arabes-unis-gagne-du-terrain-20261202
+  DÉCRYPTAGE - Depuis juillet, les grandes puissances sont divisées sur le nom du futur nouveau patron de l’ONU. Toutefois, les chances de Lana Nusseibeh s’accroissent, malgré l’opposition de la Grande-Bretagne.
+- [02/12 14:50] franceinfo — Un Français de 21 ans risque la peine de mort aux États-Unis
+  https://www.franceinfo.fr/monde/usa/un-francais-de-21-ans-risque-la-peine-de-mort-aux-etats-unis_8311143.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Terry Kanmacher, un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort.
+- [02/12 12:44] Zone Militaire — La Chine est soupçonnée d’avoir testé une arme spatiale en orbite basse
+  https://www.opex360.com/2026/12/02/la-chine-est-soupconnee-davoir-teste-une-arme-spatiale-en-orbite-basse/
+  Le 25 novembre 2019, une fusée Soyouz 2-1V Volga décolla du site de lancement de Plessetsk, à 800 km au nord de Moscou, pour placer, entre autres, le satellite Cosmos-2542 [ou Kosmos-2542] sur une orbite basse. À l’époq…
+- [02/12 12:17] Le Figaro — Face à la guerre hybride menée par la Russie, les Européens cherchent à contenir les risques d’escalade
   https://www.lefigaro.fr/international/face-a-la-guerre-hybride-menee-par-la-russie-les-europeens-cherchent-a-contenir-les-risques-d-escalade-20261201
   ANALYSE - Le secrétaire général de l’Otan, Mark Rutte, a exhorté Kiev à prendre en compte les enjeux de stabilité et de sécurité lorsque sont menées des opérations hors du théâtre russo-ukrainien.
-- [01/12 20:56] franceinfo — Réélu chef des démocrates au Sénat américain, Chuck Schumer se dit investi d'une "lourde responsabilité" face à Donald Trump
-  https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/chuck-schumer-reelu-chef-des-democrates-au-senat-americain-se-dit-investi-d-une-lourde-responsabilite-face-a-donald-trump_8309997.html#xtor=RSS-3-[lestitres]
-  L'élu new-yorkais était le grand favori du scrutin à huis clos, qui l'opposait au sénateur du Maryland Chris Van Hollen.
-- [01/12 20:56] Le Monde — Massacre de Thiaroye : le Sénégal appelle la France à « ouvrir l’intégralité des archives »
-  https://www.lemonde.fr/international/article/2026/12/01/massacre-de-thiaroye-le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives_6817284_3210.html
-  Alors que le Sénégal réclame la transparence sur le massacre de Thiaroye, des chercheurs estiment que le nombre réel de victimes pourrait être bien supérieur aux chiffres officiels avancés jusqu’ici.
-- [01/12 20:45] Le Monde — Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française
-  https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html
-  L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre.
-- [01/12 20:38] franceinfo — Kiev visée par une attaque russe d'ampleur : une quarantaine de missiles tirés, au moins cinq morts et 54 blessés
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-visee-par-une-attaque-russe-d-ampleur-une-quarantaine-de-missiles-tires-au-moins-cinq-morts-et-54-blesses_8310000.html#xtor=RSS-3-%5Bmonde%5D
-  L'Ukraine est à nouveau sous le feu des missiles russes, mardi 1er décembre. À Kiev, de puissantes explosions ont retenti en plein jour peu après l'alerte aérienne. Le bilan provisoire est lourd.
+- [02/12 06:07] Le Figaro — «C’est le prix que nous payons pour être avant toute chose palestiniens, puis chrétiens» : en Cisjordanie, des attaques en série contre les églises
+  https://www.lefigaro.fr/international/c-est-le-prix-que-nous-payons-pour-etre-avant-toute-chose-palestiniens-puis-chretiens-en-cisjordanie-des-attaques-en-serie-contre-les-eglises-20261201
+  REPORTAGE - Trois sites chrétiens ont été visés par des colons israéliens dans la nuit de lundi à mardi, à Taybeh. L’incendie de l’église Saint-Georges ravive les craintes d’une communauté fragilisée par les violences e…
 - [01/12 20:30] Le Figaro — À nos lecteurs : à propos d’un article sur la Corée du Nord
   https://www.lefigaro.fr/international/a-nos-lecteurs-a-propos-d-un-article-sur-la-coree-du-nord-20261201
   Au sujet de l’article : «“Pour ne pas mourir, il fallait que je coure” : comment une journaliste s’est improvisée marathonienne pour entrer en Corée du Nord.»
-- [01/12 20:30] Le Figaro — «C’est le prix que nous payons pour être avant toute chose palestiniens, puis chrétiens» : en Cisjordanie, des attaques en série contre les églises
-  https://www.lefigaro.fr/international/c-est-le-prix-que-nous-payons-pour-etre-avant-toute-chose-palestiniens-puis-chretiens-en-cisjordanie-des-attaques-en-serie-contre-les-eglises-20261201
-  REPORTAGE - Trois sites chrétiens ont été visés par des colons israéliens dans la nuit de lundi à mardi, à Taybeh. L’incendie de l’église Saint-Georges ravive les craintes d’une communauté fragilisée par les violences e…
-- [01/12 20:00] Le Monde — Dans l’enfer carcéral israélien : « Les gardiens veulent briser votre âme »
-  https://www.lemonde.fr/international/article/2026/12/01/dans-l-enfer-carceral-israelien-les-gardiens-veulent-briser-votre-ame_6817277_3210.html
-  Le pouvoir israélien assume une politique de déshumanisation des détenus palestiniens depuis le 7-Octobre. Victimes de tortures répétées, certains d’entre eux témoignent des violences physiques, psychologiques ou sexuel…
-- [01/12 19:30] Le Monde — Kim Jong-un, reçu avec faste en Chine, joue sur la concurrence entre grandes puissances
-  https://www.lemonde.fr/international/article/2026/12/01/recu-avec-faste-a-pekin-kim-jong-un-joue-sur-la-concurrence-entre-grandes-puissances_6817276_3210.html
-  Le dictateur nord-coréen a été accueilli le 1ᵉʳ décembre par le président chinois Xi Jinping avec les honneurs d’une visite d’Etat, alors que le président américain Donald Trump lui fait des appels du pied. Chacun des d…
 - [01/12 18:38] Le Figaro — Des Français travaillant dans les mines arrêtés en République démocratique du Congo
   https://www.lefigaro.fr/international/des-francais-travaillant-dans-les-mines-arretes-en-republique-democratique-du-congo-20261201
   Les accusations contre ces 15 hommes, arrêtés mi-novembre au sud du pays, demeurent floues.
-- [01/12 17:25] Le Figaro — Affaire Nvidia : le Congrès américain s’apprête à mettre Jensen Huang sur le gril
-  https://www.lefigaro.fr/societes/affaire-nvidia-le-congres-americain-s-apprete-a-mettre-jensen-huang-sur-le-gril-20261130
-  DÉCRYPTAGE - Trois commissions de la Chambre des représentants et une commission du Sénat interrogent à partir de ce mardi le PDG du géant de l’IA sur ses liens avec une Chinoise soupçonnée d’espionnage, mais aussi sur…
-- [01/12 17:14] Le Figaro — Au sommet du Parti démocrate, le sénateur Chuck Schumer résiste à l’assaut des progressistes
-  https://www.lefigaro.fr/international/au-sommet-du-parti-democrate-le-senateur-chuck-schumer-resiste-a-l-assaut-des-progressistes-20261201
-  RÉCIT - Le sénateur de New York, qui dirige les démocrates au Sénat depuis 10 ans, était confronté à la candidature d’un autre sénateur soutenu par la frange progressiste du Parti.
-- [01/12 17:05] Le Figaro — En Chine, Kim Jong-un serre les rangs avec Xi Jinping, narguant Donald Trump
-  https://www.lefigaro.fr/international/kim-jong-un-arrive-en-chine-narguant-donald-trump-20261201
-  Le leader nord-coréen effectue sa première visite d’État à Pékin, en quête de croissance et d’appui stratégique face au président américain.
-- [01/12 16:47] Le Figaro — L’Argentine essuie un revers dans son bras de fer avec Londres sur le pétrole des îles Malouines
-  https://www.lefigaro.fr/economie/l-argentine-essuie-un-revers-dans-son-bras-de-fer-avec-londres-sur-le-petrole-des-iles-malouines-20261201
-  DÉCRYPTAGE - Le Tribunal international du droit de la mer a rejeté la demande de Buenos Aires de bloquer un projet pétrolier anglo-israélien au large de l’archipel.
-- [01/12 16:45] Le Figaro — Brésil : un mois après l’échec à la présidentielle, le clan Bolsonaro se déchire
-  https://www.lefigaro.fr/international/bresil-un-mois-apres-l-echec-a-la-presidentielle-le-clan-bolsonaro-se-dechire-20261201
-  RÉCIT - Depuis la Floride où il s’est exilé, Flávio Bolsonaro, battu lors des dernières élections présidentielles brésiliennes, essaye de maintenir son influence sur son camp. Mais d’autres ambitions poignent déjà, dans…
-- [01/12 15:43] Le Figaro — Yacht, villa sur la Côte d’Azur et fortune gelée : qui est Georgy Bedzhamov, l’ex-banquier russe jugé à Paris ?
-  https://www.lefigaro.fr/faits-divers/yacht-villa-sur-la-cote-d-azur-et-fortune-gelee-qui-est-georgy-bedzhamov-l-ex-banquier-russe-juge-a-paris-20261201
-  PORTRAIT - Il avait les faveurs du Kremlin et les moyens de ses ambitions immobilières. Depuis la débâcle de sa banque en 2016, le financier russe cumule les procédures judiciaires. La dernière en date le conduit, avec…
-- [01/12 14:04] franceinfo — Un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort
-  https://www.franceinfo.fr/monde/usa/un-francais-de-21-ans-accuse-d-avoir-tue-son-ex-compagne-est-emprisonne-aux-etats-unis-et-risque-la-peine-de-mort_8309541.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Terry, originaire de Haute-Savoie, est soupçonné d'avoir poignardé à mort Lauren, 22 ans, à Omaha dans le Nebraska.
-- [01/12 12:50] Zone Militaire — Belgique : L’Inspection des finances émet des réserves sur l’achat de onze avions de combat F-35A supplémentaires
-  https://www.opex360.com/2026/12/01/belgique-linspection-des-finances-emet-des-reserves-sur-lachat-de-onze-avions-de-combat-f-35a-supplementaires/
-  Fin octobre, le ministère belge de la Défense a défendu le projet de porter sa flotte de chasseurs-bombardiers F-35A à quarante-cinq appareils avec une commande de onze exemplaires supplémentaires en expliquant que cela…
-- [01/12 10:25] Le Figaro — «Cette décision n’a pas été prise sur un coup de tête» : pourquoi l’Estonie ferme sa frontière avec la Russie
-  https://www.lefigaro.fr/international/l-estonie-ferme-sa-frontiere-avec-la-russie-en-reponse-a-une-succession-d-actes-hostiles-20261201
-  DÉCRYPTAGE - La fermeture des quatre points de passage reliant les deux pays est effective depuis ce lundi soir, selon la volonté du gouvernement estonien.
 
 ## France
-- [02/12 05:45] Ouest-France — Le dessin de Chaunu : un accord historique entre La France insoumise et les Écologistes qui a de quoi faire grincer quelques dents
-  https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-un-accord-historique-entre-la-france-insoumise-et-les-ecologistes-qui-a-de-quoi-faire-grincer-quelques-dents-2df07fa2-edc0-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le dessinateur et caricaturiste Chaunu croque au quotidien l’actualité française et internationale pour Ouest-France. Aujourd’hui, l’union annoncée entre LFI et Écologistes en vue de la présidentielle de 2027, tombés d’…
-- [02/12 05:45] Ouest-France — PORTRAIT. Dans la bataille quantique mondiale, la Française Pascale Senellart est en première ligne
-  https://www.ouest-france.fr/sciences/portrait-dans-la-bataille-quantique-mondiale-la-francaise-pascale-senellart-est-en-premiere-ligne-7a70cc18-d166-11f1-95ba-26d2045f6620?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Pascale Senellart est la co-fondatrice et conseillère scientifique de Quandela, une start-up française en pointe dans la très puissante informatique quantique, qui vient de lever 130 millions d’euros. Une position très…
-- [02/12 04:08] Ouest-France — Nucléaire en France : Emmanuel Macron va annoncer « dans quelques jours » huit nouveaux réacteurs
-  https://www.ouest-france.fr/environnement/nucleaire/nucleaire-en-france-emmanuel-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs-a8606e70-edfa-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Emmanuel Macron a affirmé mardi qu’il annoncerait « dans quelques jours » huit nouveaux grands réacteurs nucléaires, après les six annoncés en 2022, avec l’espoir de faire de l’électricité nucléaire l’un des « atouts »…
-- [02/12 02:17] Le Monde — Sébastien Lecornu prêt à recourir au 49.3 pour faire passer les budgets de l’Etat et de la Sécurité sociale
-  https://www.lemonde.fr/politique/article/2026/12/02/sebastien-lecornu-pret-a-recourir-au-49-3-pour-faire-passer-les-budgets-de-l-etat-et-de-la-securite-sociale_6817375_823448.html
-  Le premier ministre répète vouloir un budget « dans les temps, avant Noël », conforme à l’objectif que s’est fixé le gouvernement de ramener le déficit public à 5 % en 2027, malgré un contexte économique dégradé.
-- [02/12 01:57] Le Monde — Emmanuel Macron n’écarte pas l’idée de se représenter à partir de 2032
-  https://www.lemonde.fr/politique/article/2026/12/02/emmanuel-macron-n-ecarte-pas-l-idee-de-se-representer-en-2032_6817342_823448.html
-  Limité à deux mandats d’affilée mais autorisé à concourir en 2032, le président de la République a déclaré au média américain « Politico » qu’il ne savait pas encore s’il sera « la bonne personne au bon moment ».
-- [02/12 01:36] Ouest-France — Présidentielle : Emmanuel Macron ne dit pas non à un troisième mandat dans le futur s’il est « la bonne personne au bon moment »
-  https://www.ouest-france.fr/politique/emmanuel-macron/presidentielle-emmanuel-macron-ne-dit-pas-non-a-un-troisieme-mandat-dans-le-futur-sil-est-la-bonne-personne-au-bon-moment-fe1db7dc-ede6-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Emmanuel Macron, auquel la Constitution interdit de briguer un troisième mandat consécutif, ne ferme pas la porte à une nouvelle candidature à l’Élysée lorsqu’il le pourra, a-t-il confié au média Politico, dans une inte…
-- [02/12 00:05] franceinfo — Présidentielle 2027 : le candidat communiste Fabien Roussel cherche, dans une lettre ouverte, à convaincre les électeurs "déçus" par la gauche
-  https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-[lestitres]
-  Par cette lettre, le chef du parti, qui avait lui-même été battu par le RN dès le premier tour des législatives en 2024, entend bien "faire baisser l'extrême droite" afin qu'elle "ne conquière pas le pouvoir".
-- [02/12 00:05] franceinfo — Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000
-  https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html#xtor=RSS-3-[lestitres]
-  Ces chiffres de participation sont en baisse. Lors de la précédente journée de mobilisation sociale, le 21 novembre, 82 500 personnes avaient manifesté en France, dont 21 500 à Paris, selon les autorités.
-- [01/12 23:46] franceinfo — Sébastien Lecornu souhaite une adoption du budget 2027 "avant Noël" et affirme ne pas exclure le recours au 49.3
-  https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-[lestitres]
-  Le Premier ministre évoquera lors du Conseil des ministres, mercredi, "la perspective d'engager la responsabilité du gouvernement" pour adopter le budget 2027.
-- [01/12 23:37] Le Figaro — «Je ne sais pas encore» : Emmanuel Macron ne ferme pas la porte à une candidature en 2032
-  https://www.lefigaro.fr/politique/je-ne-sais-pas-encore-emmanuel-macron-ne-ferme-pas-la-porte-a-une-candidature-en-2032-20261201
-  Dans un entretien accordé à Politico, le président conditionne son retour au «projet» et à la «personne» que les Français souhaiteront envoyer à l’Élysée dans six ans.
-- [01/12 23:34] Le Figaro — Emmanuel Macron souhaite que les entreprises d’IA soient tenues responsables des dérapages de leurs modèles
-  https://www.lefigaro.fr/secteur/high-tech/emmanuel-macron-souhaite-que-les-entreprises-d-ia-soient-tenues-responsables-des-derapages-de-leurs-modeles-20261201
-  Le chef de l’État a également estimé qu’avec l’Union européenne, «nous n’avançons pas au bon rythme et à la bonne échelle» en matière d’intelligence artificielle, comparant les financements de l’UE à ceux des États-Unis…
-- [01/12 22:52] Le Monde — Polynésie française : malgré l’opposition du gouvernement, l’Assemblée nationale adopte définitivement l’élargissement de l’indemnisation des victimes des essais nucléaires
-  https://www.lemonde.fr/outre-mer/article/2026/12/01/polynesie-francaise-malgre-l-opposition-du-gouvernement-l-assemblee-nationale-adopte-definitivement-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires_6817290_1840826.html
-  Les députés ont voté à l’unanimité, mardi, en faveur de la proposition de loi visant à reconnaître les personnes exposées aux retombées radioactives et à améliorer leur dédommagement. La ministre des armées, Catherine V…
-- [01/12 22:34] Le Monde — Au Nigeria, plus de 50 morts dans des attaques de gangs armés dans le centre du pays
-  https://www.lemonde.fr/afrique/article/2026/12/01/au-nigeria-plus-de-50-morts-dans-des-attaques-de-gangs-armes-dans-le-centre-du-pays_6817289_3212.html
-  Les attaques, menées lundi et mardi dans l’Etat du Niger, ont visé des localités habitées par des membres de la communauté kambari, selon un rapport de renseignement consulté par l’Agence France-Presse. La police a décl…
-- [01/12 22:26] franceinfo — La Cour des comptes déplore un système carcéral "en surchauffe" face à la surpopulation des prisons
-  https://www.franceinfo.fr/societe/prisons/la-cour-des-comptes-deplore-un-systeme-carceral-en-surchauffe-face-a-la-surpopulation-des-prisons_8310105.html#xtor=RSS-3-[lestitres]
-  Dans un rapport publié mardi soir, la Cour des comptes alerte sur un système carcéral qui a "atteint ses limites d'adaptation". Les Sages recommandent de développer massivement les alternatives à l'incarcération, jugées…
-- [01/12 22:10] franceinfo — "Ceux qui refusent la primaire de la droite et du centre sont irresponsables", estime Jad Zahab, le porte-parole de Gabriel Attal
-  https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html#xtor=RSS-3-%5Bpolitique%5D
-  "Aujourd'hui, il n'y a aucun candidat de cet espace central, si on peut l'appeler ainsi, qui est en capacité de battre Marine Le Pen", juge le secrétaire national de Renaissance dans le "Duel" d'"Avant le 20 Heures", to…
-- [01/12 21:52] franceinfo — Robert Ménard condamné pour avoir refusé de marier un étranger sous OQTF
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/robert-menard-condamne-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf_8310084.html#xtor=RSS-3-%5Bpolitique%5D
-  10 000 euros d’amende et un an d’inéligibilité pour Robert Ménard. Le maire de Béziers (Hérault) avait refusé de marier une Française et un Algérien sous le coup d’une obligation de quitter le territoire. La loi ne perm…
-- [01/12 21:30] Le Monde — A Paris, des universitaires envahissent les locaux du groupe d’enseignement supérieur privé Galileo
-  https://www.lemonde.fr/campus/article/2026/12/01/a-paris-des-universitaires-envahissent-les-locaux-du-groupe-d-enseignement-superieur-prive-galileo_6817288_4401467.html
-  Une centaine d’enseignants-chercheurs se sont introduits le 1ᵉʳ décembre sur le campus du leader français de l’enseignement supérieur privé lucratif, pour dénoncer les milliards d’euros de subventions publiques que touc…
-- [01/12 21:13] Le Monde — Dans la fonction publique, l’unité syndicale tient bon malgré l’échéance des élections professionnelles
-  https://www.lemonde.fr/politique/article/2026/12/01/dans-la-fonction-publique-l-unite-syndicale-tient-bon-malgre-l-echeance-des-elections-professionnelles_6817286_823448.html
-  Face aux difficultés salariales des agents publics, la logique de rassemblement semble avoir pris le pas sur les rivalités électorales. Le scrutin du 10 décembre n’en demeure pas moins déterminant et lourd d’enjeux.
-- [01/12 21:07] franceinfo — "Cette note est illégale" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen
-  https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-[lestitres]
-  "Qui a travaillé sur cette note ? Quels services avez-vous mobilisés ? Quels moyens publics ont été utilisés ?", a demandé l'élu du Rassemblement national, qui a promis une saisine au titre de l'article 40 du code de pr…
-- [01/12 21:05] Le Figaro — Dans un document approuvé par Léon XIV, le Vatican confirme le caractère « schismatique » du mouvement lefebvriste
-  https://www.lefigaro.fr/actualite-france/dans-un-document-approuve-par-leon-xiv-le-vatican-confirme-le-caractere-schismatique-du-mouvement-lefebvriste-20261201
-  Rome récuse ainsi tout recours juridique contre la sanction d’excommunication et de schisme qui frappe la Fraternité sacerdotale Saint-Pie-X.
-- [01/12 20:37] Le Figaro — Dîner de la droite et du centre au Sénat : Sébastien Chenu (RN) dénonce un mélange des genres et saisit la justice
-  https://www.lefigaro.fr/elections/presidentielles/diner-de-la-droite-et-du-centre-au-senat-chenu-rn-denonce-un-melange-des-genres-et-envisage-de-saisir-la-justice-20261201
-  Le vice-président de l’Assemblée s’interroge sur une possible utilisation de l’argent public de la Chambre haute au service d’un agenda partisan en pleine campagne présidentielle. Il a signalé les faits à la procureure…
+- [03/12 00:10] franceinfo — Présidentielle 2027 : "J'irai au bout de cette campagne", assure Teddy Riner, qui dément tout retrait de sa candidature
+  https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-[lestitres]
+  Depuis son entrée dans la course à l'Elysée, début novembre, le candidat a enchaîné les faux pas et les départs en série dans son équipe.
+- [03/12 00:10] franceinfo — L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre PMA
+  https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-[lestitres]
+  Ce test, appelé diagnostic préimplantatoire des aneuploïdies (DPI-A), consiste à vérifier qu'un embryon n'a pas un nombre anormal de chromosomes avant de l'implanter dans l'utérus.
+- [03/12 00:05] Ouest-France — PMA : l’Assemblée autorise des tests sur les embryons, pour éviter des fausses couches
+  https://www.ouest-france.fr/societe/famille/pma/pma-lassemblee-autorise-des-tests-sur-les-embryons-pour-eviter-des-fausses-couches-57ad1ca4-eea3-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les députés ont adopté ce mercredi 2 décembre une proposition de loi visant à autoriser, dans certains cas, des tests d’anomalies chromosomiques sur les embryons, avant leur implantation dans le cadre d’une PMA.
+- [03/12 00:00] Le Monde — L’accord entre LFI et les Verts annonce une nouvelle guerre à gauche aux législatives
+  https://www.lemonde.fr/politique/article/2026/12/03/l-accord-entre-lfi-et-les-verts-annonce-une-nouvelle-guerre-a-gauche-aux-legislatives_6817639_823448.html
+  Les anciens « insoumis » qui avaient rejoint le groupe écologiste à l’Assemblée nationale ont été écartés de l’accord. Cela provoque l’incompréhension de nombreux députés et préfigure des batailles fratricides dans des…
+- [02/12 23:13] Ouest-France — Disparition de Marion Wagon : l’agriculteur dont la propriété est fouillée aurait déjà été mis en cause dans un autre cold case
+  https://www.ouest-france.fr/societe/faits-divers/disparition-de-marion-wagon-lagriculteur-dont-la-propriete-est-fouillee-a-deja-ete-mis-en-cause-dans-un-autre-cold-case-2d190400-ee97-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Depuis lundi 30 novembre, des fouilles ont débuté chez un agriculteur du Lot-et-Garonne. Les gendarmes cherchent à déterminer s’il est impliqué dans la disparition de Marion Wagon, en 1996. Selon des informations du « P…
+- [02/12 22:54] franceinfo — Les organisations patronales demandent "une trêve des manifestations" jusqu'à la fin des fêtes de fin d'année pour "laisser travailler" les artisans, commerçants et restaurateurs
+  https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html#xtor=RSS-3-[lestitres]
+  Cet appel intervient au lendemain d'une nouvelle journée de mobilisation et tandis que des appels à manifester circulent pour le 19 décembre.
+- [02/12 22:50] Le Figaro — Au dernier jour du procès de l’explosion de la rue de Trévise, les avocats de la Ville de Paris pointent les zones d’ombre de l’instruction
+  https://www.lefigaro.fr/actualite-france/au-dernier-jour-du-proces-de-l-explosion-de-la-rue-de-trevise-les-avocats-de-la-ville-de-paris-pointent-les-zones-d-ombre-de-l-instruction-20261202
+  COMPTE RENDU D’AUDIENCE - Le jugement a été mis en délibéré au 14 juin prochain. Le parquet requiert 200.000 euros d’amende contre la municipalité, qui demande la relaxe, et 75.000 euros à l’encontre du syndic CIPA.
+- [02/12 22:36] Ouest-France — Arrêts de travail : les négociations patronat-syndicats patinent
+  https://www.ouest-france.fr/economie/emploi/droit-du-travail/arrets-de-travail-les-negociations-patronat-syndicats-patinent-8c10d598-ee95-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les partenaires sociaux devaient, ce mercredi 2 septembre, entrer dans le « point dur » des négociations sur les indemnités d’arrêt de travail et trouver le milliard d’euros d’économies demandé par le gouvernement. Mais…
+- [02/12 22:26] franceinfo — Droit de vote à 16 ans : qu'en pensent les jeunes ?
+  https://www.franceinfo.fr/politique/droit-de-vote-a-16-ans-qu-en-pensent-les-jeunes_8311749.html#xtor=RSS-3-%5Bpolitique%5D
+  À quel âge devrait-on pouvoir glisser son premier bulletin dans l’urne ? Plusieurs candidats proposent de voter dès 16 ans. Ce thème de débat a même donné lieu à une passe d'armes à l’Assemblée entre la présidente du gr…
+- [02/12 22:17] Le Monde — Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot
+  https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html
+  Face aux perspectives ténues d’une primaire de la droite et du centre et aux sondages défavorables qui posent la question de son éventuel retrait, le candidat Renaissance maintient la pression sur Edouard Philippe.
+- [02/12 22:06] franceinfo — Huit géants industriels européens s'engagent sur des projets "pour gagner la course à l'IA", annonce Emmanuel Macron
+  https://www.franceinfo.fr/internet/intelligence-artificielle/huit-geants-industriels-europeens-s-engagent-sur-des-projets-pour-gagner-la-course-a-l-ia-annonce-emmanuel-macron_8311716.html#xtor=RSS-3-[lestitres]
+  Les projets présentés par Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP et Siemens pourraient "générer, à l'horizon 2030-2035, jusqu'à 150 milliards d'euros de PIB européen supplémentaire par an", selon l'Elysée.
+- [02/12 21:59] franceinfo — Emmanuel Macron, déjà candidat pour 2032 ?
+  https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-deja-candidat-pour-2032_8311719.html#xtor=RSS-3-%5Bpolitique%5D
+  Dans une interview au magazine "Time", Emmanuel Macron a affirmé qu'il pourrait battre Marine Le Pen s'il pouvait se représenter en 2027. Une déclaration qui suscite des réactions jusque dans son propre camp.
+- [02/12 21:43] Le Monde — Un prêtre de Saône-et-Loire mis en examen pour viol et agression sexuelle sur mineur
+  https://www.lemonde.fr/societe/article/2026/12/02/un-pretre-de-saone-et-loire-mis-en-examen-pour-viol-et-agression-sexuelle-sur-mineur_6817609_3224.html
+  Depuis la fin d’octobre avec l’ouverture d’une information judiciaire, le prêtre avait déjà été privé de tout contact avec les fidèles par le diocèse.
+- [02/12 21:37] franceinfo — Les députés rejettent à nouveau le projet de budget de la Sécurité sociale en commission
+  https://www.franceinfo.fr/economie/budget/les-deputes-rejettent-a-nouveau-le-projet-de-budget-de-la-securite-sociale-en-commission_8311707.html#xtor=RSS-3-[lestitres]
+  Le texte doit être examiné en nouvelle lecture à partir de mardi en séance à l'Assemblée nationale. Son adoption pourrait passer par l'utilisation de l'article 49.3, pour la première fois de cette séquence budgétaire.
+- [02/12 21:25] Ouest-France — Robes, lunettes, maquillage : ils utilisent la mode pour… disparaître et tromper la reconnaissance faciale
+  https://www.ouest-france.fr/leditiondusoir/2026-12-02/robes-lunettes-maquillage-ils-utilisent-la-mode-pour-disparaitre-et-tromper-la-reconnaissance-faciale-e68e2109-bfe4-4c95-bad6-5875d7cb78fb?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Face à la montée en puissance de la reconnaissance faciale, les designers créent des vêtements, des maquillages, des coiffures qui déjouent les IA des caméras. Mais que vaut cette résistance par le style ? Cet article e…
+- [02/12 21:22] franceinfo — "François Hollande, en laissant planer le doute, empêche l'avion de décoller aussi bien qu'il le devrait", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann
+  https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D
+  Invitée du "Duel" du mercredi 2 décembre face à Antoine Valentin, député UDR de Haute-Savoie, la sénatrice socialiste du Val-de-Marne estime que la stratégie de François Hollande, qui laisse entendre qu'il pourrait se p…
+- [02/12 21:11] Ouest-France — Attribution du Mondial 2022 au Qatar. Des bureaux de l’ancien Président Nicolas Sarkozy perquisitionnés en février
+  https://www.ouest-france.fr/politique/nicolas-sarkozy/attribution-du-mondial-2022-au-qatar-des-bureaux-de-lancien-president-nicolas-sarkozy-perquisitionnes-en-fevrier-096187a6-ee85-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Selon une information de Mediapart et du Monde, confirmée par l’AFP, des bureaux parisiens de l’ancien président français Nicolas Sarkozy ont été perquisitionnés en février dernier. Les enquêteurs s’intéressent notammen…
+- [02/12 21:10] Le Figaro — Le budget de la Sécurité sociale à nouveau rejeté par les députés en commission
+  https://www.lefigaro.fr/conjoncture/le-budget-de-la-securite-sociale-rejete-a-nouveau-par-les-deputes-en-commission-20261202
+  Les députés de la commission des Affaires sociales ont écarté le volet dépenses du texte, quelques jours après s’être déjà opposés à celui concernant les recettes.
+- [02/12 21:10] Ouest-France — Depuis combien de temps l’homme consomme-t-il du cannabis ? Un site funéraire sibérien a permis une découverte surprenante
+  https://www.ouest-france.fr/leditiondusoir/2026-12-02/depuis-combien-de-temps-l-homme-consomme-t-il-du-cannabis-un-site-funeraire-siberien-a-permis-une-decouverte-surprenante-02aac947-0a25-4e5d-81d0-16cf3971367b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’homme connaît le cannabis depuis la préhistoire. Une nouvelle découverte suggère que la plante était déjà consommée il y a 2 800 ans, possiblement pour ses effets enivrants.
+- [02/12 20:43] franceinfo — Sébastien Lecornu a l'intention de procéder à un remaniement du gouvernement en janvier
+  https://www.franceinfo.fr/politique/remaniement/sebastien-lecornu-a-l-intention-de-proceder-a-un-remaniement-du-gouvernement-en-janvier_8311674.html#xtor=RSS-3-%5Bpolitique%5D
+  La mesure pourrait redessiner les contours de l'exécutif dès le début de l'année. Le Premier ministre Sébastien Lecornu envisage un remaniement gouvernemental pour le mois de janvier, une information du journal "Le Pari…
+- [02/12 20:40] Le Monde — Budget de la « Sécu » : le texte à nouveau rejeté en commission par les députés
+  https://www.lemonde.fr/politique/article/2026/12/02/budget-de-la-secu-le-texte-a-nouveau-rejete-en-commission-par-les-deputes_6817606_823448.html
+  Le gouvernement n’a pas encore dévoilé ses intentions sur ce texte. Mais s’il choisissait de recourir à l’article 49 alinéa 3 de la Constitution, il pourrait le faire dès mardi, lorsque débutera l’examen en séance publi…
+- [02/12 20:36] Le Figaro — Présidentielle 2027 : Sébastien Lecornu envisage de remanier le gouvernement début janvier
+  https://www.lefigaro.fr/politique/presidentielle-2027-sebastien-lecornu-envisage-de-remanier-le-gouvernement-debut-janvier-20261202
+  Le directeur de cabinet du premier ministre, Philippe Gustin, a fait part de ce projet aux directeurs de cabinet des ministres lors d’une réunion à Matignon mercredi, selon plusieurs sources.
+- [02/12 20:24] franceinfo — Présidentielle 2027 : les sondages de décembre valent-ils quelque chose ?
+  https://www.franceinfo.fr/vrai-ou-fake/presidentielle-2027-les-sondages-de-decembre-valent-ils-quelque-chose_8311623.html#xtor=RSS-3-%5Bpolitique%5D
+  Pour la première fois, le candidat Nouvelle Énergie David Lisnard est donné en position de se qualifier pour le second tour, dans un sondage publié mardi 1er décembre. Mais beaucoup de personnalités politiques affirment…
+- [02/12 20:18] Le Figaro — L’éditorial de Laurence de Charette : « Mariages sous OQTF, quand l’État sombre toujours plus dans l’impuissance »
+  https://www.lefigaro.fr/vox/societe/l-editorial-de-laurence-de-charette-mariages-sous-oqtf-quand-l-etat-sombre-toujours-plus-dans-l-impuissance-20261202
+  Dans une affaire qui ne constitue pas un cas isolé, la condamnation de Robert Ménard trahit la tension démocratique croissante entre les pouvoirs politique et judiciaire.
+- [02/12 20:12] Le Figaro — Guillaume Tabard : « Quand les Insoumis poussent les jeunes à menacer leurs aînés »
+  https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-quand-les-insoumis-poussent-les-jeunes-a-menacer-leurs-aines-20261202
+  CONTRE-POINT - Couper les liens familiaux avec parents et grands-parents si ces derniers ne votent pas comme ils le souhaitent. Ce type de pression, encouragée par Mathilde Panot, fait frémir. Elle illustre à la fois la…
+- [02/12 20:05] franceinfo — Emmanuel Macron estime qu'il battrait "probablement" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif
+  https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D
+  Dans une interview au "Time", publiée mercredi, le président français a déclaré que s'il était "en mesure de briguer un nouveau mandat", il aurait "probablement" sauté le pas, afin d'"en faire plus".
+- [02/12 20:05] Le Figaro — Mariage, travail, santé… Ces droits et libertés accordés (ou non) aux étrangers sous OQTF
+  https://www.lefigaro.fr/actualite-france/mariage-travail-sante-ces-droits-et-libertes-accordes-ou-non-aux-etrangers-sous-oqtf-20261202
+  DÉCRYPTAGE - Le maire de Béziers Robert Ménard a fait appel de sa condamnation. En France, même en situation irrégulière, un étranger n’est pas exempt de certains droits.
+- [02/12 20:03] Le Monde — L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine
+  https://www.lemonde.fr/economie/article/2026/12/02/l-elysee-promeut-une-equipe-d-europe-de-l-ia-industrielle-face-a-la-domination-sino-americaine_6817602_3234.html
+  Emmanuel Macron a célébré, mercredi 2 décembre à Paris, des annonces d’investissements dans l’intelligence artificielle, au sommet Tech Creators réunissant entreprises et dirigeants européens. Les huit plus gros projets…
+- [02/12 20:00] Le Monde — Procès de l’explosion de la rue de Trévise : la Ville de Paris demande le bénéfice du doute
+  https://www.lemonde.fr/societe/article/2026/12/02/proces-de-l-explosion-de-la-rue-de-trevise-la-ville-de-paris-demande-le-benefice-du-doute_6817601_3224.html
+  Dans leur plaidoirie, les avocats de la Ville de Paris ont mis en lumière les failles de l’instruction et des expertises pour tenter de démontrer que la collectivité ne pouvait être jugée responsable de manière certaine…
+- [02/12 20:00] Le Figaro — Marc Fesneau (MoDem) cible David Lisnard : «Le pays n’a pas besoin d’une purge à la Milei»
+  https://www.lefigaro.fr/elections/presidentielles/marc-fesneau-modem-cible-david-lisnard-le-pays-n-a-pas-besoin-d-une-purge-a-la-milei-20261202
+  ENTRETIEN - Le vice-président du MoDem assure que son parti ne pourrait pas soutenir David Lisnard en raison de sa ligne politique.
+- [02/12 19:55] Le Figaro — « Est-ce qu’on est complètement adaptés à cette campagne ? » : Édouard Philippe, l’heure des doutes
+  https://www.lefigaro.fr/elections/presidentielles/est-ce-qu-on-est-completement-adaptes-a-cette-campagne-edouard-philippe-l-heure-des-doutes-20261202
+  RÉCIT - Le candidat d’Horizons à l’élection présidentielle, qui se rêvait en représentant « naturel » de la droite et du centre à la fin de l’année, doit affronter le surgissement de son rival David Lisnard dans les son…
+- [02/12 19:54] Le Monde — Haute fonction publique : le bilan encore mitigé de la réforme de l’ENA voulue par Emmanuel Macron
+  https://www.lemonde.fr/politique/article/2026/12/02/haute-fonction-publique-le-bilan-encore-mitige-de-la-reforme-de-l-ena-voulue-par-emmanuel-macron_6817600_823448.html
+  L’objectif de « diversification sociale, géographique et académique » de l’Institut national du service public, sur lequel insistait le premier ministre Sébastien Lecornu en mai, « n’est que marginalement réalisé », exp…
+- [02/12 19:48] Le Figaro — Quand la DGSI alerte sur les activités d’un diplomate chinois lié à la police secrète
+  https://www.lefigaro.fr/actualite-france/quand-la-dgsi-alerte-sur-les-activites-d-un-diplomate-chinois-lie-a-la-police-secrete-20261202
+  INFO LE FIGARO - Accusé d’être en contact avec le ministère de la Sécurité de l’État, ce ministre conseiller à l’ambassade de la RPC à Paris est visé par une note de la DGSI adressée à l’ensemble de ses anciens condisci…
+- [02/12 19:47] Le Figaro — Les mariages des OQTF, une législation « ubuesque » impossible à changer ?
+  https://www.lefigaro.fr/actualite-france/les-mariages-des-oqtf-une-legislation-ubuesque-impossible-a-changer-20261202
+  DÉCRYPTAGE - La jurisprudence du Conseil constitutionnel fait prévaloir le droit fondamental de la vie privée et du mariage, au-dessus de la situation, régulière ou non, des mariés.
+- [02/12 19:46] Le Figaro — Mariages sous OQTF : colère et inquiétude chez les maires après la condamnation de Robert Ménard
+  https://www.lefigaro.fr/actualite-france/mariages-sous-oqtf-colere-et-inquietude-chez-les-maires-apres-la-condamnation-de-robert-menard-20261202
+  Alors que l’édile de Béziers a été condamné à 10.000 euros d’amende et un an d’inéligibilité, Éric Ciotti annonce qu’il redéposera, en février, lors de la niche UDR, « la même proposition de loi pour protéger les maires…
+- [02/12 19:30] Le Monde — Comment le racisme prolifère en France : « Quelque chose a basculé »
+  https://www.lemonde.fr/societe/article/2026/12/02/quelque-chose-a-bascule-comment-le-racisme-prolifere-en-france_6817597_3224.html
+  « Haine raciale, le retour du refoulé » (1/2). Depuis la dissolution de l’Assemblée nationale, en juin 2024, et l’éventualité d’une victoire du RN aux élections législatives qui ont suivi, la parole raciste se libère. L…
+- [02/12 19:05] franceinfo — Dans une interview à "Valeurs actuelles", Marine Le Pen assure qu'"il n'y a aucune chance" qu'elle ne soit pas candidate à la présidentielle, malgré sa situation judiciaire encore floue
+  https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D
+  Dans un long entretien à l'hebdomadaire, la candidate du Rassemblement national soutient qu'elle sera bien sur la ligne de départ en 2027, alors que la Cour de cassation doit se prononcer prochainement sur sa condamnati…
+- [02/12 18:52] Le Monde — Salah Abdeslam mis en examen pour recel d’une clé USB de propagande djihadiste en prison
+  https://www.lemonde.fr/societe/article/2026/12/02/salah-abdeslam-mis-en-examen-pour-recel-d-une-cle-usb-de-propagande-djihadiste-en-prison-selon-l-afp_6817592_3224.html
+  Cette clé USB avait été remise par son ex-compagne Maëva B.. Au moment de sa mise en examen, le Parquet national antiterroriste avait précisé que cette femme avait « reconnu avoir acquis une clé USB, l’avoir chargée de…
+- [02/12 18:47] Le Monde — Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »
+  https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-du-chef-du-service-politique-de-france-inter-la-radio-denonce-une-reaction-demesuree_6817557_6205050.html
+  Dans le podcast « On/Off », Maxence Lambrecq cite un élu, qu’il ne nomme pas, et qui estime qu’il « y a forcément une puissance économique ou étrangère […] derrière cet énorme bond sur les réseaux » de David Lisnard.
+- [02/12 18:44] franceinfo — “Ça plie le match à droite” : David Lisnard au second tour dans un sondage, un virage dans la campagne présidentielle
+  https://www.franceinfo.fr/elections/ca-plie-le-match-a-droite-david-lisnard-au-second-tour-dans-un-sondage-un-virage-dans-la-campagne-presidentielle_8311014.html#xtor=RSS-3-%5Bpolitique%5D
+  Même si tous les acteurs de la campagne restent prudents par rapport à un sondage publié à cinq mois de l'élection, la possibilité de la présence de David Lisnard au second tour pourrait bouleverser les stratégies prévu…
+- [02/12 18:35] Le Monde — Arrêts maladie : la durée moyenne en France a augmenté de 23,5 %, soit plus fortement qu’ailleurs en Europe, selon l’OCDE
+  https://www.lemonde.fr/societe/article/2026/12/02/en-france-la-duree-des-arrets-maladie-a-augmente-plus-fortement-qu-ailleurs-selon-l-ocde_6817591_3224.html
+  La France, qui était le septième pays de l’OCDE pour la durée des arrêts de travail en 2015, remonte à la cinquième place, mais reste derrière la Norvège (5,7 semaines), la Slovénie (5,1), l’Espagne (5) et la Finlande (…
+- [02/12 17:46] Le Figaro — Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition
+  https://www.lefigaro.fr/politique/marine-tondelier-et-jean-luc-melenchon-balaient-les-premiers-soupcons-sur-le-non-respect-de-l-accord-de-coalition-20261202
+  La secrétaire nationale des Écologistes se félicite d’une publication de Jean-Luc Mélenchon, dans laquelle il dit être «personnellement engagé par l’accord, au mot près».
+- [02/12 17:21] Le Monde — Présidentielle 2027 : Edouard Philippe veut « changer d’approche » avec l’Algérie et souhaite mettre fin aux dispositions du traité de 1968
+  https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-edouard-philippe-veut-changer-d-approche-avec-l-algerie-et-souhaite-mettre-fin-aux-dispositions-du-traite-de-1968_6817579_6205049.html
+  Les relations Paris-Alger ont traversé une grave crise diplomatique ces dernières années, à la limite de la rupture à l’été 2024 lorsque Emmanuel Macron a apporté son soutien à un plan d’autonomie sous « souveraineté ma…
+- [02/12 17:21] franceinfo — Marine Tondelier se rallie à Jean-Luc Mélenchon
+  https://www.franceinfo.fr/elections/marine-tondelier-se-rallie-a-jean-luc-melenchon_8311029.html#xtor=RSS-3-%5Bpolitique%5D
+  Marine Tondelier est venue ce matin expliquer les raisons du ralliement des Écologistes à la candidature de Jean-Luc Mélenchon. Une position qui a évolué avec le temps.
+- [02/12 17:05] franceinfo — "La jeunesse est totalement à même de s'exprimer dans les urnes", Joseph Raimbault Devif
+  https://www.franceinfo.fr/politique/la-jeunesse-est-totalement-a-meme-de-s-exprimer-dans-les-urnes-joseph-raimbault-devif_8311395.html#xtor=RSS-3-%5Bpolitique%5D
+  Doit-on abaisser le droit de vote à 16 ans, comme en Autriche, en Allemagne et en Belgique, pour certains scrutins ? pour Joseph Raimbault Devif, membre de l'Union syndicale lycéenne, la jeunesse est « totalement à même…
+- [02/12 16:31] franceinfo — Le député RN Jorys Bovet exclu de son groupe parlementaire à l'Assemblée nationale après une mise en cause pour violences intrafamiliales
+  https://www.franceinfo.fr/politique/front-national/le-depute-rn-jorys-bovet-exclu-de-son-groupe-parlementaire-a-l-assemblee-nationale-apres-une-mise-en-cause-pour-violences-intrafamiliales_8311299.html#xtor=RSS-3-%5Bpolitique%5D
+  Écarté du groupe Rassemblement national à l'Assemblée nationale par Sébastien Chenu, le député de l'Allier sera jugé le 12 octobre 2027 pour des violences intrafamiliales sur son ex-compagne et sa belle-fille.
+- [02/12 16:12] Le Figaro — Comment le contre-espionnage français traque les commissariats clandestins chinois en France
+  https://www.lefigaro.fr/actualite-france/comment-le-contre-espionnage-francais-traque-les-commissariats-clandestins-chinois-en-france-20261202
+  ENQUÊTE - Quatre membres de la diaspora chinoise ont été visés par des arrêtés d’expulsion depuis 2023. Ils sont accusés d’avoir géré, sur ordre de Pékin, ces structures violant la souveraineté française.
+- [02/12 15:42] Le Figaro — Situé au-dessus d’un restaurant de ramen, un commissariat chinois illégal surveillait des membres de la diaspora new-yorkaise
+  https://www.lefigaro.fr/actualite-france/situe-au-dessus-d-un-restaurant-de-ramen-un-commissariat-chinois-illegal-surveillait-des-membres-de-la-diaspora-new-yorkaise-20261202
+  DÉCRYPTAGE - Comme la France, les États-Unis ont décidé de rendre public leur bras de fer avec Pékin en poursuivant pénalement deux responsables de centres clandestins impliqués dans de la surveillance à New York.
+- [02/12 15:08] Le Monde — Marine Le Pen veut un référendum sur le « principe de précaution », dans l’objectif de le retirer de la Constitution
+  https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html
+  Mais « il faudra que le Conseil constitutionnel accepte aussi que c’est la volonté du peuple qui doit être respectée, et pas son avis personnel [concernant] les modifications constitutionnelles que nous entendons soumet…
+- [02/12 14:52] Le Monde — Le cas de pilleurs, interpellés puis relâchés sur ordre de la police nationale lors des émeutes du 17 octobre à Marseille, suscite des questions
+  https://www.lemonde.fr/societe/article/2026/12/02/violences-du-17-octobre-a-marseille-le-cas-de-pilleurs-relaches-sur-ordre-de-la-police-nationale-suscite-des-questions_6817555_3224.html
+  Le maire, Benoît Payan, soutient que la police municipale a été contrainte de relâcher des auteurs de dégradations. Un élément de plus, dont l’ampleur reste à évaluer, qui alimente les critiques contre le dispositif séc…
+- [02/12 14:41] Le Monde — Présidentielle 2027 : Gabriel Attal veut mener sa campagne « jusqu’à son terme », malgré des sondages défavorables, et continue de plaider pour une primaire
+  https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-entend-mener-sa-campagne-jusqu-a-son-terme-et-continue-de-plaider-pour-une-primaire_6817554_823448.html
+  « Dans le courant du mois de janvier, je crois que je proposerai aux candidats qui ne veulent ni de LFI ni du RN de nous réunir », a déclaré le candidat de Renaissance.
+- [02/12 14:30] Le Figaro — Axelle Davezac, une femme engagée face aux fractures de la société
+  https://www.lefigaro.fr/actualite-france/axelle-davezac-une-femme-engagee-face-aux-fractures-de-la-societe-20261202
+  PORTRAIT - La directrice générale de la Fondation de France revient sur les transformations opérées depuis qu’elle a pris les rênes de l’organisation, il y a dix ans, et alerte sur la nécessité de retisser du lien socia…
+- [02/12 10:30] Le Figaro — Palmarès des meilleurs cabinets d’avocats : professionnels du droit, votre avis compte
+  https://www.lefigaro.fr/actualite-france/palmares-des-meilleurs-cabinets-d-avocats-professionnels-du-droit-votre-avis-compte-20261201
+  Le Figaro et son partenaire, l’Institut de la Qualité (IAQ), lancent la deuxième édition du palmarès des cabinets d’avocats en France. Comme en 2025, il repose d’abord sur la recommandation des professionnels du droit.…
+- [02/12 10:12] Le Figaro — «Elle a mangé son chapeau» : Marine Tondelier enterre ses ambitions et offre une victoire symbolique à Jean-Luc Mélenchon
+  https://www.lefigaro.fr/politique/elle-a-mange-son-chapeau-tondelier-enterre-ses-ambitions-et-offre-une-victoire-symbolique-a-melenchon-20261202
+  En attendant le feu vert de ses militants, la patronne des Verts se targue d’avoir obtenu des gages du mouvement Insoumis, qui ne changera pas pour autant son programme présidentiel.
+- [02/12 09:52] Le Figaro — Sébastien Lecornu au Figaro : « L’absence de budget provoquerait un désordre absolu, une dinguerie »
+  https://www.lefigaro.fr/politique/sebastien-lecornu-au-figaro-l-absence-de-budget-provoquerait-un-desordre-absolu-une-dinguerie-20261201
+  ENTRETIEN EXCLUSIF - Le premier ministre met en garde les oppositions alors que l’examen du budget 2027 entre dans sa dernière phase. « Si tout le monde joue l’irresponsabilité, il y aura un drame », avertit-il.
+- [02/12 06:00] Le Figaro — Ces comportements sur la route qui agacent le plus les conducteurs européens
+  https://www.lefigaro.fr/actualite-france/ces-comportements-sur-la-route-qui-agacent-le-plus-les-conducteurs-europeens-20261202
+  ANALYSE - La France est le pays le moins tolérant aux vélos qui passent au rouge. Aux Pays-Bas, on s’emporte surtout contre les automobilistes qui téléphonent.
 - [01/12 20:35] Le Figaro — Affaire du «financement libyen» : le mur de la Constitution, la brèche des dommages et intérêts
   https://www.lefigaro.fr/actualite-france/affaire-du-financement-libyen-le-mur-de-la-constitution-la-breche-des-dommages-et-interets-20261201
   RÉCIT - La cour d’appel de Paris a infligé à Nicolas Sarkozy, Claude Guéant et Brice Hortefeux de lourdes pénalités sur le plan civil, sans condamner pénalement pour «corruption» l’ex-président. Ce dernier a formé un po…
-- [01/12 20:32] Le Monde — Manifestations du 1ᵉʳ décembre : entre épuisement et espoir de rebond, des cortèges gagnés par l’essoufflement
-  https://www.lemonde.fr/politique/article/2026/12/01/mobilisations-sociales-entre-epuisement-et-espoir-de-rebond-des-corteges-gagnes-par-l-essoufflement_6817282_823448.html
-  Mardi 1ᵉʳ décembre, la mobilisation à l’appel de l’intersyndicale de la fonction publique, rejointe par les salariés du privé, a rassemblé 48 000 personnes, selon le ministère de l’intérieur, plus de 100 000, selon la C…
-- [01/12 20:21] Le Monde — Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia
-  https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html
-  Alors que le géant américain fait face à un scandale impliquant son patron, le président français a assuré qu’il n’y avait « aucun risque de sécurité [avec Nvidia] en ce qui concernait la France ».
-- [01/12 20:15] Le Monde — L’Europe tente de préserver son industrie automobile face à l’offensive des constructeurs chinois de véhicules électriques
-  https://www.lemonde.fr/economie/article/2026/12/01/sebastien-martin-ministre-delegue-a-l-industrie-sans-l-accord-franco-allemand-sur-l-automobile-byd-n-aurait-pas-choisi-la-france_6817280_3234.html
-  Le ministre délégué à l’industrie, Sébastien Martin, défend le projet d’accord européen qui prévoit un minimum de composants « made in Europe » dans les voitures. Il milite pour accueillir les constructeurs chinois et p…
-- [01/12 20:12] Le Figaro — Présidentielle 2027 : retraités, macronistes, ruraux… Comment Édouard Philippe a perdu en deux ans plus de la moitié de ses intentions de vote
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-retraites-macronistes-ruraux-comment-edouard-philippe-a-perdu-en-deux-ans-plus-de-la-moitie-de-ses-intentions-de-vote-20261201
-  DÉCRYPTAGE - En vingt-quatre mois, le candidat Horizons à l’Élysée a troqué son statut de favori contre celui d’outsider, plombé par des erreurs stratégiques mais aussi par l’arrivée d’une concurrence sur sa droite, sur…
-- [01/12 20:00] Le Monde — Grève du 1ᵉʳ décembre : le mouvement s’essouffle
-  https://www.lemonde.fr/politique/video/2026/12/01/greve-du-1-decembre-le-mouvement-s-essouffle_6817278_823448.html
-  Fonctionnaires et salariés devraient de nouveau faire front commun à travers toute la France pour défendre leur pouvoir d’achat et tenter de maintenir la pression sur le gouvernement et le patronat, au moment où des nég…
-- [01/12 20:00] Le Figaro — Le rapport de la Cour des comptes qui acte la faillite du système pénitentiaire
-  https://www.lefigaro.fr/actualite-france/le-rapport-de-la-cour-des-comptes-qui-acte-la-faillite-du-systeme-penitentiaire-20261201
-  DÉCRYPTAGE - Le document tombe au moment où sont publiés les derniers chiffres d’incarcération qui atteignent un nouveau record de surpopulation carcérale.
-- [01/12 19:58] franceinfo — Emmanuel Macron appelle à réduire la dépendance de l'Europe envers Nvidia et à diversifier ses approvisionnements en semi-conducteurs
-  https://www.franceinfo.fr/internet/emmanuel-macron-appelle-a-reduire-la-dependance-de-l-europe-envers-nvidia-et-a-diversifier-ses-approvisionnements-en-semi-conducteurs_8309961.html#xtor=RSS-3-%5Bpolitique%5D
-  Le chef de l'Etat s'est refusé à tout commentaire sur le scandale autour du patron de Nvidia, Jensen Huang, empêtré dans un scandale mêlant adultère, contrebande et espionnage.
-- [01/12 19:50] Le Figaro — Guillaume Tabard : « À droite et au centre, une perte de temps qui ridiculise les candidats et exaspère les électeurs »
-  https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-a-droite-et-au-centre-une-perte-de-temps-qui-ridiculise-les-candidats-et-exaspere-les-electeurs-20261201
-  CONTRE-POINT - Face à un socle électoral qui n’en peut plus de n’entendre parler que de querelles de procédure et jamais de fond, il n’y a pour le quatuor de candidats que deux manières d’aborder la présidentielle : soi…
-- [01/12 19:30] Le Figaro — Sébastien Lecornu au Figaro : « L’absence de budget provoquerait un désordre absolu, une dinguerie »
-  https://www.lefigaro.fr/politique/sebastien-lecornu-au-figaro-l-absence-de-budget-provoquerait-un-desordre-absolu-une-dinguerie-20261201
-  ENTRETIEN EXCLUSIF - Le premier ministre met en garde les oppositions alors que l’examen du budget 2027 entre dans sa dernière phase. « Si tout le monde joue l’irresponsabilité, il y aura un drame », avertit-il.
-- [01/12 18:45] Le Monde — Présidentielle 2027 : dans leur accord avec LFI, Les Ecologistes décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN
-  https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html
-  L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la France de l’alliance mil…
 - [01/12 18:35] Le Figaro — Les Écologistes, Génération.s, le NPA…Jean-Luc Mélenchon engrange les ralliements à gauche
   https://www.lefigaro.fr/politique/les-ecologistes-generation-s-le-npa-jean-luc-melenchon-engrange-les-ralliements-a-gauche-20261201
   Constatant l’élan de LFI dans les sondages, plusieurs partis ont accepté de soutenir la candidature du leader insoumis, et scellé des accords électoraux, en vue des législatives.
-- [01/12 18:20] Le Figaro — Maux de tête, nausées et nuisances olfactives persistantes : la culture du chanvre, pomme de la discorde entre riverains et agriculteurs
-  https://www.lefigaro.fr/actualite-france/maux-de-tete-nausees-et-nuisances-olfactives-persistantes-la-culture-du-chanvre-pomme-de-la-discorde-entre-riverains-et-agriculteurs-20261201
-  Une sénatrice des Alpes-Maritimes interpelle le gouvernement pour qu’il encadre mieux l’exploitation de cette plante pendant sa floraison.
-- [01/12 18:07] franceinfo — Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?
-  https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-%5Bpolitique%5D
-  Les deux thèmes les plus évoqués par les principaux candidats à la présidentielle, à quatre mois du premier tour, sont l'emploi et les inégalités.
-- [01/12 17:56] franceinfo — L'Assemblée adopte en première lecture une majoration des pensions alimentaires en cas de non-respect du droit de visite
-  https://www.franceinfo.fr/societe/l-assemblee-adopte-en-premiere-lecture-une-majoration-des-pensions-alimentaires-en-cas-de-non-respect-du-droit-de-visite_8309763.html#xtor=RSS-3-%5Bpolitique%5D
-  La logique du texte est de compenser les dépenses supplémentaires assumées par un des parents lorsque l'autre n'exerce pas son droit de visite et d'hébergement d'un enfant dans le cas de couples séparés.
-- [01/12 17:43] Le Figaro — « C’est clairement un échec » : après le dîner des candidats de la droite et du centre autour de Gérard Larcher, l’impasse demeure
-  https://www.lefigaro.fr/elections/presidentielles/c-est-clairement-un-echec-apres-le-diner-des-candidats-de-la-droite-et-du-centre-autour-de-gerard-larcher-l-impasse-demeure-20261130
-  Le président du Sénat a réuni Bruno Retailleau, David Lisnard, Gabriel Attal et Édouard Philippe lundi soir. Ils ne sont pas parvenus à trouver un mode de départage pour aboutir à une candidature unique à l’élection pré…
-- [01/12 17:41] Le Monde — Manifestations du 1ᵉʳ décembre : revivez la journée de mobilisation
-  https://www.lemonde.fr/societe/live/2026/12/01/en-direct-manifestations-du-1-decembre-ca-sent-la-fin-du-mouvement-c-est-presque-morose_6816914_3224.html
-  De Paris à Toulouse ou Lille, les manifestants ont été moins nombreux mardi à répondre au quatrième appel à la mobilisation depuis la rentrée, porté en particulier par les syndicats de la fonction publique : entre 48 00…
-- [01/12 17:08] franceinfo — Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles
-  https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-%5Bpolitique%5D
-  La cour d'appel de Paris a considéré que le régime libyen qui a succédé à Mouammar Kadhafi "était légitime à demander des comptes". Elle a aussi condamné l'ex-chef de l'Etat et ses anciens collaborateurs à verser 7 000…
-- [01/12 16:43] Le Figaro — «Si c’était à refaire, je le referais demain» : condamné pour avoir refusé de marier un Algérien sous OQTF, Robert Ménard annonce faire appel
-  https://www.lefigaro.fr/actualite-france/si-c-etait-a-refaire-je-le-referais-demain-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf-robert-menard-annonce-faire-appel-20261201
-  Le tribunal de Montpellier a condamné le maire de Béziers à 10.000 euros d’amende et un an d’inéligibilité. L’élu biterrois dénonce auprès du Figaro une décision «inique».
-- [01/12 16:31] franceinfo — Le Premier ministre, Sébastien Lecornu, assure que le droit de vote à 16 ans est un "débat noble"
-  https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-sebastien-lecornu-estime-que-le-droit-de-vote-a-16-ans-est-un-debat-noble_8309658.html#xtor=RSS-3-%5Bpolitique%5D
-  Ce dernier estime néanmoins que ce changement entraînerait "l'alignement de la majorité civile et pénale" au même âge. Et trouve "déraisonnable" de modifier le corps électoral juste avant la présidentielle.
-- [01/12 16:17] Le Figaro — Présidentielle 2027 : «Tonton flingueur» «pseudo-leader», «roi du cimetière»… Quand Marine Tondelier en avait «marre» de Jean-Luc Mélenchon
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tonton-flingueur-pseudo-leader-roi-du-cimetiere-quand-marine-tondelier-en-avait-marre-de-jean-luc-melenchon-20261201
-  Avec un accord électoral sur le point d’aboutir, Marine Tondelier apporte son soutien à la candidature de Jean-Luc Mélenchon pour l’élection présidentielle. Une décision qui tranche avec des années de critiques et d’att…
-- [01/12 16:11] Le Figaro — Nicolas Sarkozy : une condamnation moins sévère sur le plan pénal mais plus dure sur le plan moral
-  https://www.lefigaro.fr/actualite-france/nicolas-sarkozy-une-condamnation-moins-severe-sur-le-plan-penal-mais-intraitable-sur-le-plan-moral-20261130
-  DÉCRYPTAGE - L’ancien président de la République a à nouveau été condamné, lundi, à 5 ans de prison ferme pour « association de malfaiteurs » dans l’affaire du financement libyen.
-- [01/12 15:10] franceinfo — Robert Ménard condamné à un an d’inéligibilité pour avoir refusé de célébrer un mariage
-  https://www.franceinfo.fr/politique/robert-menard/robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8309619.html#xtor=RSS-3-%5Bpolitique%5D
-  Le maire de Béziers, Robert Ménard, a été condamné à 10 000 euros d'amende et un an d'inéligibilité par le tribunal correctionnel de Montpellier, pour avoir refusé de marier un Algérien sous obligation de quitter le ter…
-- [01/12 13:57] Le Figaro — À Reims, Louis de Bourbon dessine les contours d’«une royauté du XXIe siècle» devant «la lassitude des Français»
-  https://www.lefigaro.fr/actualite-france/a-reims-louis-de-bourbon-dessine-les-contours-d-une-royaute-du-xxie-siecle-devant-la-lassitude-des-francais-20261130
-  REPORTAGE - Après avoir célébré les 800 ans du sacre de Saint Louis, le chef de la maison capétienne et prétendant au trône de France a annoncé la publication d’un «Livre Blanc» pour rassembler les Français sur la quest…
-- [01/12 12:59] Le Figaro — Opération «Sauver Sarko» : en 2027, l’autre périlleux procès qui attend l’ancien président de la République dans l’affaire libyenne
-  https://www.lefigaro.fr/actualite-france/operation-sauver-sarko-en-2027-l-autre-perilleux-proces-qui-attend-l-ancien-president-de-la-republique-dans-l-affaire-libyenne-20261130
-  RÉCIT - Onze prévenus, dont l’ancien chef de l’État Nicolas Sarkozy et son épouse Carla Bruni, doivent comparaître dans un an pour une autre dérivation de l’affaire des financements provenant de la Libye.
-- [01/12 10:40] Le Figaro — Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »
-  https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130
-  La majorité absolue remportée en Espagne par la coalition entre la droite conservatrice et l’extrême droite aux législatives devient un exemple atteignable pour le RN et Reconquête.
-- [01/12 10:32] Le Figaro — Palmarès des meilleurs cabinets d’avocats : professionnels du droit, votre avis compte
-  https://www.lefigaro.fr/actualite-france/palmares-des-meilleurs-cabinets-d-avocats-professionnels-du-droit-votre-avis-compte-20261201
-  Le Figaro et son partenaire, l’Institut de la Qualité (IAQ), lancent la deuxième édition du palmarès des cabinets d’avocats en France. Comme en 2025, il repose d’abord sur la recommandation des professionnels du droit.…
-- [01/12 10:14] Le Figaro — Aide pour les couples en PMA, crainte d’eugénisme et bataille d’experts : le DPI-A, ce test sur les embryons qui soulève les passions
-  https://www.lefigaro.fr/actualite-france/aide-pour-les-couples-en-pma-crainte-d-eugenisme-et-bataille-d-experts-le-dpi-a-ce-test-sur-les-embryons-qui-souleve-les-passions-20261130
-  ANALYSE - Examinée à l’Assemblée nationale, une proposition de loi vise à autoriser dans certains cas cet examen pour détecter des anomalies chromosomiques.
-- [01/12 09:48] Le Figaro — «Ils ne se rendent pas compte de leur travail» : en Bretagne, le licenciement de trois aumôniers par un groupe hospitalier au nom de la «laïcité» suscite l’indignation
-  https://www.lefigaro.fr/actualite-france/ils-ne-se-rendent-pas-compte-de-leur-travail-en-bretagne-le-licenciement-de-trois-aumoniers-par-un-groupe-hospitalier-au-nom-de-la-laicite-suscite-l-indignation-20261130
-  La décision du Groupe hospitalier Bretagne Sud de mettre fin à l’activité salariée de trois aumôniers laïcs a provoqué une vive controverse en Bretagne, les prêtres appelant à «la mobilisation» pour défendre «le droit d…
-- [01/12 07:43] Le Figaro — «Auparavant, c’étaient des postes pour lesquels on se battait» : les petites juridictions à la recherche de chefs pour rendre la justice
-  https://www.lefigaro.fr/actualite-france/auparavant-c-etaient-des-postes-pour-lesquels-on-se-battait-les-petites-juridictions-a-la-recherche-de-chefs-pour-rendre-la-justice-20261130
-  DÉCRYPTAGE - Les parquets en charge de l’action publique et de la politique pénale contre la délinquance souffrent d’un inquiétant manque de candidats.
-- [01/12 06:28] Le Figaro — Quelles issues possibles pour Nicolas Sarkozy dans l’affaire du «financement libyen» ?
-  https://www.lefigaro.fr/politique/relaxe-aggravation-de-la-peine-retour-en-prison-quelles-issues-possibles-pour-nicolas-sarkozy-apres-deux-proces-sur-l-affaire-libyenne-20261130
-  L’ancien président de la République, condamné en première instance à cinq ans de prison ferme, connaîtra ce lundi le jugement de la Cour d’appel.
 
 ## Gendarmerie-police-justice
-- [01/12 21:30] franceinfo — Une action judiciaire collective inédite lancée par d'anciens élèves contre la congrégation des écoles lasalliennes
-  https://www.franceinfo.fr/faits-divers/justice-proces/une-action-judiciaire-collective-inedite-lancee-par-d-anciens-eleves-contre-la-congregation-des-ecoles-lasalliennes_8310069.html#xtor=RSS-3-[lestitres]
-  D'anciens élèves réclament réparation pour des faits d'humiliations et de violences physiques et sexuelles subis depuis les années 1960, alors que la majorité des 125 agresseurs identifiés sont aujourd'hui décédés.
-- [01/12 19:34] franceinfo — Disparition de Marion Wagon : ce que l'on sait de l'agriculteur qui possède la propriété sur laquelle des fouilles sont menées
-  https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Les enquêteurs ont repris mardi des fouilles censées durer "plusieurs jours", à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon en 1996. Elle était âgée de 10 ans.
+- [02/12 23:04] franceinfo — Incendie de Crans-Montana : les versions contradictoires des Moretti sur la mousse du Constellation
+  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-de-crans-montana-les-versions-contradictoires-des-moretti-sur-la-mousse-du-constellation_8311680.html#xtor=RSS-3-[lestitres]
+  Incendie de Crans-Montana : les versions contradictoires des Moretti sur la mousse du Constellation
+- [02/12 21:22] franceinfo — Un homme condamné à 30 ans de réclusion criminelle pour le féminicide de Sonia à Dunkerque en 2023
+  https://www.franceinfo.fr/faits-divers/justice-proces/un-homme-condamne-a-30-ans-de-reclusion-criminelle-pour-le-feminicide-de-sonia-a-dunkerque-en-2023_8311698.html#xtor=RSS-3-[lestitres]
+  L'homme de 44 ans est reconnu coupable d'avoir tué son ancienne compagne de 29 ans par étranglement en juin 2023. Il avait ensuite pris la fuite pour l'Italie avec sa fille aînée, déclenchant une alerte enlèvement.
+- [02/12 21:07] franceinfo — Affaire Marion Wagon : une paire de sandalettes saisie dans la propriété fouillée à Sérignac-sur-Garonne
+  https://www.franceinfo.fr/faits-divers/affaire-marion-wagon-une-paire-de-sandalettes-saisie-dans-la-propriete-fouillee-a-serignac-sur-garonne_8311686.html#xtor=RSS-3-[lestitres]
+  Une paire de sandalettes a été saisie à Sérignac-sur-Garonne (Lot-et-Garonne), dans la maison de l'arboriculteur, où les gendarmes recherchent une trace de Marion Wagon. Pour l'avocat de ses parents, ces chaussures n'on…
+- [02/12 20:49] franceinfo — TEMOIGNAGES. "Je ne sais pas quand je pourrai me regarder dans un miroir" : près d'un an après l'incendie de Crans-Montana, le long combat des rescapés pour se reconstruire
+  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/temoignages-je-ne-sais-pas-quand-je-pourrai-me-regarder-dans-un-miroir-pres-d-un-an-apres-l-incendie-de-crans-montana-le-long-combat-des-rescapes-pour-se-reconstruire_8311287.html#xtor=RSS-3-%5Bfaits-divers%5D
+  A l'approche du premier anniversaire de l'incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés dans la station de ski suisse, Pauline, 26 ans, et Hugo, 20 ans, racontent leur quotidien, marqué par les sé…
+- [02/12 19:36] Zone Militaire — La ministre des Armées va visiter la chaîne d’assemblage du Falcon 10X, pourtant écarté du programme PATMAR futur
+  https://www.opex360.com/2026/12/02/la-ministre-des-armees-va-visiter-la-chaine-dassemblage-du-falcon-10x-pourtant-ecarte-du-programme-patmar-futur/
+  En février 2025, Airbus fit savoir que la Direction générale de l’armement [DGA] avait retenu son A321XLR pour développer un nouvel avion de patrouille maritime, appelé à succéder à l’Atlantique 2 de la Marine nationale…
+- [02/12 19:26] franceinfo — Salah Abdeslam mis en examen pour recel, soupçonné d'avoir reçu une clé USB illégale en prison
+  https://www.franceinfo.fr/faits-divers/terrorisme/attaques-du-13-novembre-a-paris/arrestation-de-salah-abdeslam/salah-abdeslam-mis-en-examen-pour-recel-soupconne-d-avoir-recu-une-cle-usb-illegale-en-prison_8311518.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Le jihadiste est incarcéré à la prison de haute sécurité de Vendin-le-Vieil (Pas-de-Calais), où il purge une peine de réclusion à perpétuité pour son rôle dans les attentats du 13 novembre 2015.
+- [02/12 18:51] Zone Militaire — La Marine nationale a créé sa première flottille de drones navals
+  https://www.opex360.com/2026/12/02/la-marine-nationale-a-cree-sa-premiere-flottille-de-drones-navals/
+  Depuis 2024, la Flottille 36F, basée à Hyères [Var] est chargée de mettre en œuvre tous les six drones aériens S-100 Camcopter [ou SERVAL] de la Marine nationale. Pour autant, cela n’en fait pas une «unité de drones» da…
+- [02/12 17:59] franceinfo — Incendie de Crans-Montana : Jessica Moretti à nouveau entendue par la justice, les familles des victimes réclament des réponses
+  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-de-crans-montana-jessica-moretti-de-nouveau-entendue-par-la-justice-les-familles-des-victimes-reclament-des-reponses_8311203.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Près d'un an après l'incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés à Crans-Montana, Jessica Moretti a été entendue ce mercredi 2 décembre par la justice suisse. Les familles des victimes espèrent…
+- [02/12 17:54] franceinfo — Accusé de harcèlement moral et sexuel, le maire de Cenon en Gironde est suspendu de ses fonctions au département et à la métropole de Bordeaux
+  https://www.franceinfo.fr/faits-divers/accuse-de-harcelement-moral-et-sexuel-le-maire-de-cenon-en-gironde-est-suspendu-de-ses-fonctions-au-departement-et-a-la-metropole-de-bordeaux_8311497.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Le maire socialiste, Jean-François Egron, fait l'objet d'un signalement pour harcèlement moral, sexiste et sexuel après les témoignages de onze personnes. Elles dénoncent des faits répétés d'humiliation, de surveillance…
+- [02/12 17:44] franceinfo — Un prêtre mis en examen pour viol et agression sexuelle en Saône-et-Loire, la deuxième affaire en quelques jours dans le diocèse d’Autun
+  https://www.franceinfo.fr/faits-divers/un-pretre-mis-en-examen-pour-viol-et-agression-sexuelle-en-saone-et-loire-la-deuxieme-affaire-en-quelques-jours-dans-le-diocese-d-autun_8311470.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Ce prêtre de 68 ans fait l'objet d'un placement sous contrôle judiciaire dans l'Aube depuis la fin octobre. Il a l'interdiction d’assurer les confessions, d’être accompagnant spirituel, de célébrer une messe et d’exerce…
+- [02/12 17:37] Zone Militaire — Le nouveau système israélien de défense aérienne Arrow 4 a réussi ses premiers essais
+  https://www.opex360.com/2026/12/02/le-nouveau-systeme-israelien-de-defense-aerienne-arrow-4-a-reussi-ses-premiers-essais/
+  Développée avec l’appui des États-Unis, la défense aérienne israélienne, rudement mise à l’épreuve dans le cadre du conflit avec l’Iran, repose sur plusieurs systèmes complémentaires pour intercepter tout un éventail de…
+- [02/12 16:53] Le Figaro — Noisy-le-Grand : sur un groupe Discord pornographique, quatre lycéennes découvrent des photos d’elles publiées à leur insu
+  https://www.lefigaro.fr/faits-divers/noisy-le-grand-sur-un-groupe-discord-pornographique-quatre-lyceennes-decouvrent-des-photos-d-elles-publiees-a-leur-insu-20261202
+  Les images, prises à partir de leurs réseaux sociaux ou en cachette dans l’établissement de Seine-Saint-Denis, sont publiées sur une communauté en ligne rassemblant près de 200.000 membres. Les jeunes filles ont porté p…
+- [02/12 14:40] Le Monde — En Haute-Marne, une enquête pénale ouverte sur des saluts nazis et des propos racistes au sein de la brigade des douanes
+  https://www.lemonde.fr/societe/article/2026/12/02/douaniers-en-haute-marne-enquete-penale-ouverte-sur-des-saluts-nazis-et-des-propos-racistes_6817553_3224.html
+  Mediapart a révélé la semaine dernière le climat délétère ayant régné au sein de cette brigade pendant des années : harcèlement de plusieurs agents, saluts nazis, propos racistes et homophobes.
+- [02/12 14:16] Le Monde — Mobilisations lycéennes : parents d’élèves et professeurs dénoncent des violences policières devant les lycées Hélène-Boucher et Honoré-de-Balzac, à Paris
+  https://www.lemonde.fr/campus/article/2026/12/02/mobilisations-lyceennes-des-parents-d-eleves-et-professeurs-denoncent-des-violences-policieres-devant-les-lycees-helene-boucher-et-honore-de-balzac-a-paris_6817550_4401467.html
+  Les syndicats demandent au préfet de police et au rectorat de Paris « la cessation immédiate » de la présence policière devant les établissements, l’interdiction des armes et du gaz lacrymogène, et l’ouverture d’une « e…
+- [02/12 14:09] Le Monde — Ecrits antisémites de Jordan Bardella : une enquête pour « faux et usage de faux » a été ouverte à la suite d’une plainte du président du RN
+  https://www.lemonde.fr/politique/article/2026/12/02/ecrits-antisemites-de-jordan-bardella-une-enquete-pour-faux-et-usage-de-faux-a-ete-ouverte-a-la-suite-d-une-plainte-du-president-du-rn_6817547_823448.html
+  Publiée le 28 septembre, l’enquête de « Mediapart » exhumant des messages d’une conversation Facebook datant de 2013 a plongé Jordan Bardella et le parti d’extrême droite dans la tourmente, à quelques mois de l’élection…
+- [02/12 13:49] Le Monde — Accusé de violences sur son ex-compagne, le streameur Fugu a été placé en garde à vue puis déféré en vue d’une « composition pénale »
+  https://www.lemonde.fr/pixels/article/2026/12/02/accuse-de-violences-sur-son-ex-compagne-le-streameur-fugu-a-ete-place-en-garde-a-vue_6817543_4408996.html
+  Suivi par 1,3 million d’internautes sur Twitch, Maxime M. est accusé par une autre créatrice de contenu sur Twitch, Helydia, de violences physiques et psychologiques.
+- [02/12 13:14] franceinfo — 560 membres présumés du Gang 18 jugés collectivement
+  https://www.franceinfo.fr/societe/drogue/560-membres-presumes-du-gang-18-juges-collectivement_8311026.html#xtor=RSS-3-%5Bfaits-divers%5D
+  560 membres présumés du Gang 18 jugés collectivement au Salvador. Le procès se déroule dans la prison même. Une illustration de la politique anti-criminalité du président Bukele dont les méthodes sont dénoncées par les…
+- [02/12 08:46] Le Monde — Au deuxième jour du procès des viols de l’école Saint-Genès, le récit de l’alerte ignorée d’une mère d’élève en 2011
+  https://www.lemonde.fr/societe/article/2026/12/02/au-deuxieme-jour-du-proces-des-viols-de-l-ecole-saint-genes-le-recit-de-l-alerte-ignoree-d-une-mere-d-eleve-en-2011_6817502_3224.html
+  Gilles Delignac, ancien instituteur dans une école privée de Bordeaux, est jugé devant la cour criminelle de Gironde jusqu’au 10 décembre pour dix-huit viols et six agressions sexuelles. L’établissement avait été destin…
 - [01/12 19:26] Zone Militaire — Le drone de combat collaboratif FQ-42 Vengeance de General Atomics a tiré son premier missile AMRAAM
   https://www.opex360.com/2026/12/01/le-drone-de-combat-collaboratif-fq-42-vengeance-de-general-atomics-a-tire-son-premier-missile-amraam/
   En juillet, précédé par le Kizilelma turc et le MQ-28 «Ghost Bat» de Boeing Australia, le FQ-44A «Fury», développé par Anduril, a été le premier drone de combat collaboratif [CCA] américain à tirer un missile air-air –…
-- [01/12 18:57] franceinfo — Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF
-  https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html#xtor=RSS-3-%5Bpolitique%5D
-  L'élu a assuré qu'il allait faire appel, se disant "sidéré" par la décision prononcée mardi par le tribunal correctionnel. La peine d'inéligibilité n'étant pas assortie d'une exécution provisoire, Robert Ménard peut res…
-- [01/12 18:29] Zone Militaire — Berlin et Rome mettent en garde Kiev contre toute extension de la guerre à la mer Baltique et à la Méditerranée
-  https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/
-  Qu’est-il arrivé au cargo russe Baltic Leader, dont la dernière position connue a été enregistrée en Méditerranée par le site spécialisé MarineTraffic, le 11 novembre ? Selon les éléments recueillis par deux analystes d…
-- [01/12 17:15] franceinfo — Les condamnations des trois policiers dans l'affaire Michel Zecler sont désormais définitives
-  https://www.franceinfo.fr/faits-divers/producteur-passe-a-tabac-par-des-policiers/affaire-michel-zecler-notre-suivi-du-proces/les-condamnations-des-trois-policiers-dans-l-affaire-michel-zecler-sont-desormais-definitives_8309742.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Le délai prévu pour faire appel a expiré sans qu'aucun recours ne soit déposé dans l'affaire de l'agression du producteur de musique Michel Zecler. Les peines prononcées le 20 novembre contre les trois policiers impliqu…
-- [01/12 16:47] Zone Militaire — La Syrie serait intéressée par les anciens Mirage 2000-5 du Qatar
-  https://www.opex360.com/2026/12/01/la-syrie-serait-interessee-par-les-anciens-mirage-2000-5-du-qatar/
-  Depuis 2019, le Qatar cherche vainement un repreneur pour les douze Mirage 2000-5 EDA/DDA qu’il avait commandés auprès de la France dans les années 1990. Et cela alors que ces avions – mis sous cocon – ont encore suffis…
-- [01/12 16:36] Le Monde — Disparition de Marion Wagon : des fouilles se poursuivent sur une propriété isolée en bord de Garonne
-  https://www.lemonde.fr/societe/article/2026/12/01/disparition-de-marion-wagon-des-fouilles-se-poursuivent-sur-une-propriete-isolee-en-bord-de-garonne_6817237_3224.html
-  Une trentaine de gendarmes ratissent depuis lundi la propriété d’un agriculteur de 76 ans condamné dans le passé pour agressions sexuelles, selon une source proche du dossier.
-- [01/12 16:15] Le Monde — Robert Ménard, le maire de Béziers, condamné à 10 000 euros d’amende et un an d’inéligibilité pour avoir refusé de célébrer le mariage d’un homme sous OQTF
-  https://www.lemonde.fr/societe/article/2026/12/01/robert-menard-le-maire-de-beziers-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-homme-sous-oqtf_6817234_3224.html
-  Le délibéré prononcé mardi au tribunal correctionnel de Montpellier a été plus sévère que les réquisitions du procureur. L’édile de 73 ans a déclaré faire appel, ce qui suspend l’inéligibilité prononcée à son encontre.
-- [01/12 14:57] franceinfo — VIDEO. "Complément d'enquête" révèle des failles dans la sécurité des bases de données d'Interpol
-  https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-complement-d-enquete-revele-des-failles-dans-la-securite-des-bases-de-donnees-d-interpol_8300031.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Elles sont ce qu'Interpol a de plus précieux, et pourtant, ses bases de données ne seraient parfois pas suffisamment protégées. Un ex-manager de la cybersécurité qui témoigne dans cet extrait de "Complément d'enquête" a…
-- [01/12 14:12] Le Monde — « Qatargate » : les bureaux parisiens de Nicolas Sarkozy perquisitionnés en février
-  https://www.lemonde.fr/societe/article/2026/12/01/qatargate-les-bureaux-parisiens-de-nicolas-sarkozy-perquisitionnes-en-fevrier_6817208_3224.html
-  Selon les informations du « Monde », les bureaux, situés rue de Miromesnil, de l’ex-président de la République ont fait l’objet d’une perquisition, en février, dans le cadre de l’information judiciaire menée sur l’attri…
-- [01/12 13:11] franceinfo — Le nombre de femmes impliquées dans des violences criminelles en hausse de plus de 20% en France depuis 2020
-  https://www.franceinfo.fr/societe/justice/le-nombre-de-femmes-impliquees-dans-des-violences-criminelles-en-hausse-de-plus-de-20-en-france-depuis-2020_8308296.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Selon le renseignement criminel, les femmes sont non seulement plus nombreuses à s'impliquer dans la criminalité organisée mais leur rôle devient aussi de plus en plus important.
-- [01/12 13:05] Le Monde — Au procès des viols de l’école Saint-Genès, l’ancien instituteur dit ses excuses et son incapacité à réprimer ses pulsions
-  https://www.lemonde.fr/societe/article/2026/12/01/au-proces-des-viols-de-l-ecole-saint-genes-j-ai-longtemps-du-lutter-contre-mes-penchants-envers-les-enfants_6817194_3224.html
-  Au premier jour de son procès devant la cour criminelle de la Gironde, à Bordeaux, lundi 30 novembre, Gilles Delignac, ancien instituteur accusé notamment de 18 viols et 6 agressions sexuelles sur d’anciens élèves, a pr…
-- [01/12 12:55] franceinfo — REPORTAGE. "Il y a eu de la panique" : après des incidents violents, certains lycées peinent à retrouver un fonctionnement normal
-  https://www.franceinfo.fr/societe/education/blocage-des-lycees/il-y-a-eu-de-la-panique-apres-des-incidents-violents-certains-lycees-peinent-a-retrouver-un-fonctionnement-normal_8308218.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Le lycée Honoré-de-Balzac de Mitry-Mory, en Seine-et-Marne, a notamment subi des tirs de mortier au sein de l'établissement à plusieurs reprises, en octobre et novembre.
-- [01/12 12:50] Le Monde — « Dubaï Papers » : le Parquet national financier requiert six ans de prison ferme avec mandat de dépôt différé contre Henri de Croÿ
-  https://www.lemonde.fr/les-decodeurs/article/2026/12/01/dubai-papers-le-parquet-national-financier-requiert-six-ans-de-prison-ferme-avec-mandat-de-depot-differe-contre-henri-de-croy_6817191_4355770.html
-  Le PNF a estimé que le prince belge était le responsable d’une entreprise de fraude fiscale dont les agissements ont débuté dans les années 1990, jusqu’à son effondrement en 2018. Il a demandé des peines de prison contr…
-- [01/12 12:00] Le Monde — Entre la jeunesse, l’école et la police, la défiance est une affaire de vécu, selon une étude du CNRS
-  https://www.lemonde.fr/societe/article/2026/12/01/entre-la-jeunesse-l-ecole-et-la-police-la-defiance-est-une-affaire-de-vecu-selon-une-etude-du-cnrs_6817186_3224.html
-  Le travail, réalisé en France au printemps, avant le mouvement lycéen et étudiant, mesure les mécanismes de défiance entre les jeunes et les forces de l’ordre, ainsi qu’avec l’institution scolaire.
-- [01/12 11:34] Le Monde — Surpopulation dans les prisons : au 1ᵉʳ novembre, le nombre de détenus en France atteint 91 511, un chiffre sans précédent
-  https://www.lemonde.fr/societe/article/2026/12/01/prisons-au-1-novembre-le-nombre-de-detenus-en-france-atteint-91-511-un-chiffre-sans-precedent_6817180_3224.html
-  Le nombre de détenus a augmenté de 7,2 % en un an. Selon les chiffres de 2025 du Conseil de l’Europe, la France est le pays présentant le pire bilan en Europe en matière de densité carcérale.
-- [01/12 08:57] Le Monde — Un homme de 80 ans qui avait tué sa femme gravement malade, à sa demande, est acquitté une nouvelle fois
-  https://www.lemonde.fr/societe/article/2026/12/01/un-octogenaire-qui-a-tue-sa-femme-gravement-malade-est-acquitte-une-nouvelle-fois_6817154_3224.html
-  En 2021, Bernard Pallot avait mortellement étranglé son épouse, qui souffrait de plusieurs pathologies, notamment d’une pathologie pulmonaire chronique et d’ostéoporose.
-- [01/12 08:16] franceinfo — Emilie König condamnée à 16 ans de prison
-  https://www.franceinfo.fr/faits-divers/emilie-konig-condamnee-a-16-ans-de-prison_8308167.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Emilie König, ex-figure française du jihadisme, a été condamnée par la cour d'assises spéciale de Paris à seize ans de réclusion pour "association de malfaiteurs terroriste", lundi 30 novembre. "J'ai été une terroriste"…
-- [01/12 05:32] Le Monde — Procès en appel du financement libyen de la campagne de Nicolas Sarkozy : « Une extrême gravité des faits, uniques dans l’histoire de la Vᵉ République »
-  https://www.lemonde.fr/societe/article/2026/12/01/proces-en-appel-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-une-extreme-gravite-des-faits-uniques-dans-l-histoire-de-la-v-republique_6816984_3224.html
-  L’ancien chef de l’Etat a été condamné, lundi, par la cour d’appel de Paris à cinq ans de prison ferme pour une « association de malfaiteurs » qui a mis en place « un pacte corruptif » avec le régime libyen de Mouammar…
 
 ## Diagnostic
-- Tri : 9 article(s) écartés (sport, culture…), 7 renvoyé(s) vers International
+- Tri : 9 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International

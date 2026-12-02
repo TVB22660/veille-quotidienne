@@ -1,5 +1,5 @@
-JORF — généré le 2026-12-02 05:56 (heure de Paris)
-Archives lues : 7 ; textes retenus : 233 ; JO trouvés : 2026-12-02, 2026-12-01, 2026-11-29
+JORF — généré le 2026-12-03 00:29 (heure de Paris)
+Archives lues : 6 ; textes retenus : 190 ; JO trouvés : 2026-12-02, 2026-12-01
 
 # JO du 2026-12-02 (n° 0281) — 110 textes au total
 ## Présidence de la République
@@ -105,36 +105,4 @@ Mesures nominatives :
 Mesures nominatives :
 - Décret du 30 novembre 2026 portant nomination et promotion dans l'armée active
   https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168644
-
-# JO du 2026-11-29 (n° 0279) — 43 textes au total
-## Présidence de la République
-- rien
-
-## Premier ministre
-- rien
-
-## Intérieur
-Textes :
-- Arrêté du 26 novembre 2026 approuvant des modifications apportées aux statuts de l'association reconnue d'utilité publique dite « Conseil national des compagnies d'experts de justice »
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160040
-Mesures nominatives :
-- Arrêté du 27 novembre 2026 portant prise en charge des frais de déplacement et des indemnités de stage des agents engagés dans le cadre d'une action de formation professionnelle statutaire préalable à la titularisation relevant d'un cycle de perfectionnement
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160048
-
-## Justice
-Textes :
-- Arrêté du 26 novembre 2026 complétant la liste des magistrats administratifs honoraires
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160302
-Mesures nominatives :
-- Arrêté du 23 novembre 2026 portant délégation de signature pour les opérations de validation électronique et de certification du service fait dans l'application informatique financière de l'Etat (Conseil d'Etat)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160087
-- Arrêté du 26 novembre 2026 portant nomination dans les fonctions de président de formation de jugement à la Cour nationale du droit d'asile (Conseil d'Etat)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160305
-- Arrêté du 26 novembre 2026 portant nomination dans les fonctions d'assesseur à la Cour nationale du droit d'asile
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160307
-
-## Armées
-Mesures nominatives :
-- Avis relatif à l'ouverture des concours au titre de l'année 2027 pour l'admission à l'école du personnel paramédical des armées et à l'accès à la formation au diplôme d'Etat d'infirmier
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160399
 
