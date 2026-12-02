@@ -1,23 +1,24 @@
-SAINTS — généré le 2026-12-01 23:30 (heure de Paris)
-Date : mardi 1 décembre 2026 (2026-12-01)
+SAINTS — généré le 2026-12-02 01:19 (heure de Paris)
+Date : mercredi 2 décembre 2026 (2026-12-02)
 
 ## Calendrier romain actuel (AELF, France)
 - Jour liturgique : de la férie
 - Fête / saint : de la férie
-- Ligne 1 : mardi, 1ère Semaine de l'Avent
+- Ligne 1 : mercredi, 1ère Semaine de l'Avent
 - Ligne 2 : de la férie
 - Couleur liturgique : violet
 - Temps liturgique : avent
-- Saint du jour (Nominis) : Saint Eloi - évêque de Noyon (+ 660)
-- Saint du jour (Nominis) : Sainte Florence - Convertie par saint Hilaire, recluse à Comblé (+ 367)
+- Saint du jour (Nominis) : Sainte Bibiane - Vierge et martyre (+ 363)
+- Saint du jour (Nominis) : Saint Silvère - Pape (58 e ) de 536 à 537 et martyr (+ 537)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Feria III infra Hebdomadam I Adventus III. classis
-- Martyrologe : Saint Nahum, Prophète, qui repose à Begabar.
-- Martyrologe : À Rome, les saints Martyrs Diodore, Prêtre, Marien, Diacre, et plusieurs autres. Sous l’empereur Numérien, alors qu’ils célébraient l’anniversaire des Martyrs dans une sablonnière, leurs persécuteurs en obstruèrent l’entrée par…
-- Martyrologe : À Rome encore, la passion des saints Lucius, Rogat, Cassien et Candide.
-- Martyrologe : À Narni, saint Procule, Évêque et Martyr, qui après un grand nombre d’œuvres éclatantes fut décapité par ordre du roi des Goths Totila.
-- Martyrologe : Dans la cité de Casale, saint Évase, Évêque et Martyr.
-- Martyrologe : Le même jour, saint Ansan, Martyr. Sous l’empereur Dioclétien, pour avoir confessé le Christ, il fut emprisonné à Rome, conduit de là à Sienne, en Toscane, où il eut la tête tranchée et acheva le cours de son martyre.
-- Martyrologe : À Amélia, en Ombrie, saint Olympiade, personnage consulaire. Converti à la foi par la bienheureuse Firmine, il fut ensuite torturé sur le chevalet et consomma son martyre sous Dioclétien.
-- Martyrologe : À Arbelle, en Perse, saint Ananie, Martyr.
+- Jour : S. Bibianæ Virginis et Martyris III. classis
+- Commemoratio: Feria IV infra Hebdomadam I Adventus
+- Martyrologe : À Rome, la passion de sainte Bibiane, Vierge et Martyre. Sous le sacrilège empereur Julien, elle fut, pour le Christ, battue avec des fouets garnis de plomb jusqu’à ce qu’elle eût rendu l’âme.
+- Martyrologe : À Forum Cornelii (aujourd’hui Imola), en Émilie, l’anniversaire de saint Pierre, Évêque de Ravenne, Confesseur et Docteur de l’Église, surnommé Chrysologue, célèbre par son savoir et sa sainteté. Sa fête se célèbre aux nones de…
+- Martyrologe : À Sancian, terre chinoise, l’anniversaire de saint François Xavier, prêtre de la Compagnie de Jésus et Confesseur, apôtre des Indes, célèbre par la conversion de peuples entiers, par ses dons célestes et ses miracles. Riche de…
+- Martyrologe : À Rome, les saints Martyrs Eusèbe, Prêtre, Marcel, Diacre, Hippolyte, Maxime, Adria, Pauline, Néon, Marie, Martane et Aurélie. Tous accomplirent leur martyre durant la persécution de Valérien sous le juge Secondien.
+- Martyrologe : De plus, à Rome, saint Pontien, avec quatre autres Martyrs.
+- Martyrologe : En Afrique, l’anniversaire des saints Martyrs Sévère, Sécurus, Janvier et Victorin, qui y furent couronnés du martyre.
+- Martyrologe : À Aquilée, saint Chromace, Évêque et Confesseur.
+- Martyrologe : À Vérone, saint Loup, Évêque et Confesseur.

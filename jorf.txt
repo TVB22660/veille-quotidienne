@@ -1,5 +1,81 @@
-JORF — généré le 2026-12-01 23:29 (heure de Paris)
-Archives lues : 8 ; textes retenus : 223 ; JO trouvés : 2026-12-01, 2026-11-29, 2026-11-28
+JORF — généré le 2026-12-02 01:18 (heure de Paris)
+Archives lues : 7 ; textes retenus : 233 ; JO trouvés : 2026-12-02, 2026-12-01, 2026-11-29
+
+# JO du 2026-12-02 (n° 0281) — 110 textes au total
+## Présidence de la République
+- rien
+
+## Premier ministre
+Textes :
+- Arrêté du 30 novembre 2026 relatif à l'approbation du cahier des charges de l'appel à projets « Développement de technologies cyber innovantes critiques - Volet 5 »
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175069
+
+## Intérieur
+Textes :
+- Arrêté du 15 novembre 2026 approuvant les modifications apportées au siège, au titre et aux statuts de l'association reconnue d'utilité publique dite « Société Française d'Alcoologie »
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175077
+- Arrêté du 30 novembre 2026 modifiant l'arrêté du 20 mars 2026 portant habilitation de la Fédération des secouristes français Croix Blanche pour les formations aux premiers secours
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175082
+Mesures nominatives :
+- Décret du 30 novembre 2026 modificatif de décrets portant naturalisation, réintégration, mention d'enfants mineurs bénéficiant de l'effet collectif attaché à l'acquisition de la nationalité française par leurs parents et francisation de noms et prénoms (Accès protégé)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175529
+- Arrêté du 24 novembre 2026 portant admission à la retraite (police nationale)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175532
+- Arrêté du 24 novembre 2026 portant admission à la retraite
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175534
+- Arrêté du 24 novembre 2026 portant admission à la retraite (police nationale)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175536
+- Arrêté du 26 novembre 2026 portant admission à la retraite
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175538
+- Arrêté du 30 novembre 2026 portant nomination (régisseur d'avances et de recettes)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175540
+- Arrêté du 1er décembre 2026 portant cessation de fonctions (directions départementales interministérielles)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175545
+
+## Justice
+Textes :
+- Décret du 30 novembre 2026 portant changements de noms (Accès protégé)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175560
+- Arrêté du 25 novembre 2026 portant annonce du projet d'une société titulaire d'un office de greffier de tribunal de commerce d'exercer son droit de présentation (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175586
+- Arrêté du 27 novembre 2026 relatif à une société à responsabilité limitée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175597
+- Arrêté du 27 novembre 2026 relatif à deux sociétés d'exercice libéral à responsabilité limitée et une société à responsabilité limitée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175605
+Mesures nominatives :
+- Décret du 30 novembre 2026 portant cessation de fonctions (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175556
+- Décret du 1er décembre 2026 portant cessation de fonctions (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175563
+- Décret du 1er décembre 2026 portant détachement (magistrature) - M. BOUJON (Dorian)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175569
+- Arrêté du 25 novembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175582
+- Arrêté du 25 novembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175593
+- Arrêté du 27 novembre 2026 portant nomination au conseil d'administration de l'Agence publique pour l'immobilier de la justice (APIJ)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175622
+- Arrêté du 27 novembre 2026 portant nomination au Conseil national de l'aide juridique
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175624
+- Arrêté du 27 novembre 2026 portant réintégration et affectation (tribunaux administratifs et cours administratives d'appel)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175626
+
+## Armées
+Textes :
+- Arrêté du 27 novembre 2026 fixant le nombre maximal de brevets de l'enseignement militaire supérieur pouvant être attribués chaque année aux officiers relevant du ministre de la défense
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175095
+- Arrêté du 27 novembre 2026 modifiant l'arrêté du 11 décembre 2020 portant attribution de la prime de lien au service au profit des militaires de la brigade de sapeurs-pompiers de Paris
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175102
+- Arrêté du 30 novembre 2026 fixant la liste des comités sociaux d'administration et des formations spécialisées en matière de santé, de sécurité et de conditions de travail du ministère des armées et des anciens combattants bénéficiant d'une majoration du contingent annuel d'autorisations d'absence
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175112
+- Avis d'ouverture du concours sur titres pour le recrutement dans le corps militaire des ingénieurs de l'armement au titre de l'année 2027 en application du 1° de l'article 18 du décret n° 2025-822 du 12 août 2025
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175920
+- Avis d'ouverture du concours externe pour le recrutement d'ingénieurs de l'armement en application de l'article 18-2° du décret n° 2025-822 du 12 août 2025 voie « docteurs » au titre de l'année 2027
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175934
+- Avis d'ouverture du concours spécial sur titres pour le recrutement d'ingénieurs de l'armement en application de l'article 18-1° du décret n° 2025-822 du 12 août 2025 « Parcours Talents » au titre de l'année 2027
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175947
+- Avis d'ouverture du concours sur titres pour le recrutement au grade d'ingénieur dans le corps militaire des ingénieurs des études et techniques de l'armement au titre de l'année 2027
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175961
 
 # JO du 2026-12-01 (n° 0280) — 80 textes au total
 ## Présidence de la République
@@ -61,87 +137,4 @@ Mesures nominatives :
 Mesures nominatives :
 - Avis relatif à l'ouverture des concours au titre de l'année 2027 pour l'admission à l'école du personnel paramédical des armées et à l'accès à la formation au diplôme d'Etat d'infirmier
   https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160399
-
-# JO du 2026-11-28 (n° 0278) — 100 textes au total
-## Présidence de la République
-- rien
-
-## Premier ministre
-Textes :
-- Décret n° 2026-1098 du 27 novembre 2026 portant interdiction de vente et d'utilisation d'engins pyrotechniques et d'artifices de divertissement
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158821
-- Avis de vacance d'un emploi d'expert de haut niveau
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159763
-- Avis de vacance d'un emploi d'expert de haut niveau
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159779
-
-## Intérieur
-Textes :
-- Arrêté du 24 novembre 2026 modifiant l'arrêté du 24 mars 2026 portant habilitation de la Fédération française d'études et de sports sous-marins pour les formations aux premiers secours
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158834
-- Arrêté du 24 novembre 2026 modifiant l'arrêté du 5 janvier 2026 modifié portant habilitation de la Fédération française de sauvetage et de secourisme pour les formations aux premiers secours
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158846
-- Arrêté du 24 novembre 2026 modifiant l'arrêté du 23 janvier 2025 portant habilitation de la Croix-Rouge française pour les formations aux premiers secours
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158860
-- Arrêté du 27 novembre 2026 portant reconnaissance de l'état de catastrophe naturelle
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158874
-- Arrêté du 24 novembre 2026 portant désignation des candidats admis à suivre les cycles supérieurs et sessions nationales (2026-2027) de l'Institut des hautes études du ministère de l'intérieur
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159389
-- Avis de vacance d'un emploi de directeur du secrétariat général commun départemental (secrétariat général commun départemental de l'Ariège)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159796
-Mesures nominatives :
-- Arrêté du 25 novembre 2026 modifiant l'arrêté du 23 décembre 2021 portant renouvellement des membres de la Conférence nationale des services d'incendie et de secours
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159391
-- Arrêté du 19 novembre 2026 portant nomination (directions départementales interministérielles) (rectificatif)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159405
-
-## Justice
-Textes :
-- Décret du 25 novembre 2026 modifiant le décret du 11 septembre 2026 portant changements de noms (Accès protégé)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159413
-- Avis de vacance d'un emploi à l'inspection générale de la justice (groupe I - inspectrice ou inspecteur général de la justice)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159833
-- Avis de vacance d'un emploi à l'inspection générale de la justice (groupe II - inspectrice ou inspecteur de la justice)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159841
-- Avis de vacance d'un emploi à l'inspection générale de la justice (groupe II - inspectrice ou inspecteur de la justice)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159850
-Mesures nominatives :
-- Décret du 26 novembre 2026 portant nomination (magistrature)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159416
-- Décret du 26 novembre 2026 portant nomination (magistrature) - M. SERRE (Christian)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159420
-- Décret du 26 novembre 2026 portant maintien en détachement (magistrature) - M. CHARRIER (Frédéric)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159428
-- Décret du 26 novembre 2026 portant détachement (magistrature) - M. BILLEBEAUD (Antoine)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159441
-- Décret du 26 novembre 2026 portant détachement (magistrature) - M. SIMON (Paul)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159454
-- Arrêté du 24 novembre 2026 relatif à la dissolution d'une société d'exercice libéral par actions simplifiée et à la nomination d'une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159470
-- Arrêté du 24 novembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159480
-- Arrêté du 24 novembre 2026 portant nomination d'une commissaire de justice salariée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159484
-- Arrêté du 24 novembre 2026 portant nomination d'une commissaire de justice salariée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159489
-- Arrêté du 24 novembre 2026 portant nomination d'un commissaire de justice salarié (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159494
-- Arrêté du 24 novembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159499
-- Arrêté du 24 novembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159503
-
-## Armées
-Textes :
-- Décision du 26 novembre 2026 relative au versement forfaitaire à effectuer à l'Agence centrale des organismes de sécurité sociale
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158936
-Mesures nominatives :
-- Arrêté du 17 novembre 2026 portant création d'un traitement automatisé de données à caractère personnel relatif au vote électronique par internet pour l'élection des représentants du personnel civil pour les élections professionnelles, dénommé E-vote
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158898
-- Décision du 26 novembre 2026 portant délégation de signature (contrôle général des armées)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158945
-- Décret du 26 novembre 2026 portant affectation d'un officier général
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159408
-- Avis relatif aux concours externes d'admission à l'Ecole de l'air et de l'espace (CE-EAE) en 2027 prévus au 1° de l'article 4 du décret n° 2008-943 du 12 septembre 2008
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159824
 
