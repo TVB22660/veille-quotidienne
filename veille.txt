@@ -1,7 +1,16 @@
-VEILLE — généré le 2026-12-03 02:19 (heure de Paris)
+VEILLE — généré le 2026-12-03 03:29 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [03/12 03:14] Le Figaro — Affaire Nvidia : Alice Huang avait demandé à Jensen Huang de l’embaucher
+  https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-alice-huang-avait-demande-a-jensen-huang-de-l-embaucher-20261203
+  Selon le chef de file des démocrates à la commission des Affaires étrangères, le directeur juridique de Nvidia a confié avoir été contacté par Jensen Huang à ce sujet et lui avoir conseillé de «ne pas le faire».
+- [03/12 02:44] Ouest-France — Affaire Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher
+  https://www.ouest-france.fr/monde/chine/affaire-nvidia-alice-huang-a-demande-a-jensen-huang-de-lembaucher-f0e425de-eeb7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La femme d’affaires chinoise, Alice Huang, a demandé au patron de Nvidia Jensen Huang de l’embaucher, a révélé mercredi 2 décembre le député démocrate Gregory Meeks, sur la base de l’audition du directeur juridique de l…
+- [03/12 02:11] Le Figaro — Donald Trump gracie à titre posthume le boxeur Joe Louis
+  https://www.lefigaro.fr/international/donald-trump-accorde-une-grace-posthume-au-boxeur-joe-louis-pour-des-delits-fiscaux-20261203
+  Surnommé le «Brown Bomber», Joe Louis est considéré comme l’un des plus grands boxeurs de tous les temps.
 - [03/12 01:46] Le Monde — Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009
   https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html
   Une cour d’appel a estimé que le juge de première instance ayant prononcé, lundi, la suspension de l’exécution avait commis une « erreur juridique ». La fusillade, commise sur une base militaire texane, s’était soldée p…
@@ -32,9 +41,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 22:59] franceinfo — Chili : les 14 sportifs français accusés d'avoir dégradé un site archéologique libérés
   https://www.franceinfo.fr/faits-divers/justice-proces/chili-les-14-sportifs-francais-accuses-d-avoir-degrade-un-site-archeologique-liberes_8311782.html#xtor=RSS-3-%5Bmonde%5D
   Une libération sous conditions. Au Chili, les 14 sportifs français arrêtés pour être entrés illégalement sur un site archéologique protégé échappent à la prison. Ils ont dû s’excuser et s’acquitter d’une amende globale…
-- [02/12 22:47] Le Figaro — Trafic aérien paralysé aux États-Unis : le ministre américain des Transports pointe un prestataire
-  https://www.lefigaro.fr/international/trafic-aerien-paralyse-aux-etats-unis-le-ministre-americain-des-transports-pointe-un-prestataire-20261202
-  Sean Duffy a demandé mercredi l’ouverture d’une enquête visant l’entreprise L3Harris, après la panne du 13 novembre qui avait entraîné l’annulation de quelque 18.000 vols aux États-Unis.
 - [02/12 22:44] franceinfo — La Chine teste-t-elle une nouvelle arme capable d'attaquer des satellites dans l'espace ?
   https://www.franceinfo.fr/monde/chine/la-chine-teste-t-elle-une-nouvelle-arme-capable-d-attaquer-des-satellites-dans-l-espace_8311758.html#xtor=RSS-3-%5Bmonde%5D
   Qu’a voulu tester la Chine à quelques centaines de kilomètres au-dessus de nos têtes ? Selon le Pentagone, Pékin a expérimenté une arme dans l’espace. L’essai aurait eu lieu fin octobre, avec un engin capable de frapper…
@@ -107,9 +113,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 06:07] Le Figaro — «C’est le prix que nous payons pour être avant toute chose palestiniens, puis chrétiens» : en Cisjordanie, des attaques en série contre les églises
   https://www.lefigaro.fr/international/c-est-le-prix-que-nous-payons-pour-etre-avant-toute-chose-palestiniens-puis-chretiens-en-cisjordanie-des-attaques-en-serie-contre-les-eglises-20261201
   REPORTAGE - Trois sites chrétiens ont été visés par des colons israéliens dans la nuit de lundi à mardi, à Taybeh. L’incendie de l’église Saint-Georges ravive les craintes d’une communauté fragilisée par les violences e…
-- [01/12 20:30] Le Figaro — À nos lecteurs : à propos d’un article sur la Corée du Nord
-  https://www.lefigaro.fr/international/a-nos-lecteurs-a-propos-d-un-article-sur-la-coree-du-nord-20261201
-  Au sujet de l’article : «“Pour ne pas mourir, il fallait que je coure” : comment une journaliste s’est improvisée marathonienne pour entrer en Corée du Nord.»
 
 ## France
 - [03/12 00:52] franceinfo — L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA
@@ -157,9 +160,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 21:37] franceinfo — Les députés rejettent à nouveau le projet de budget de la Sécurité sociale en commission
   https://www.franceinfo.fr/economie/budget/les-deputes-rejettent-a-nouveau-le-projet-de-budget-de-la-securite-sociale-en-commission_8311707.html#xtor=RSS-3-[lestitres]
   Le texte doit être examiné en nouvelle lecture à partir de mardi en séance à l'Assemblée nationale. Son adoption pourrait passer par l'utilisation de l'article 49.3, pour la première fois de cette séquence budgétaire.
-- [02/12 21:25] Ouest-France — Robes, lunettes, maquillage : ils utilisent la mode pour… disparaître et tromper la reconnaissance faciale
-  https://www.ouest-france.fr/leditiondusoir/2026-12-02/robes-lunettes-maquillage-ils-utilisent-la-mode-pour-disparaitre-et-tromper-la-reconnaissance-faciale-e68e2109-bfe4-4c95-bad6-5875d7cb78fb?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Face à la montée en puissance de la reconnaissance faciale, les designers créent des vêtements, des maquillages, des coiffures qui déjouent les IA des caméras. Mais que vaut cette résistance par le style ? Cet article e…
 - [02/12 21:22] franceinfo — "François Hollande, en laissant planer le doute, empêche l'avion de décoller aussi bien qu'il le devrait", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann
   https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D
   Invitée du "Duel" du mercredi 2 décembre face à Antoine Valentin, député UDR de Haute-Savoie, la sénatrice socialiste du Val-de-Marne estime que la stratégie de François Hollande, qui laisse entendre qu'il pourrait se p…
@@ -178,9 +178,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 20:24] franceinfo — Présidentielle 2027 : les sondages de décembre valent-ils quelque chose ?
   https://www.franceinfo.fr/vrai-ou-fake/presidentielle-2027-les-sondages-de-decembre-valent-ils-quelque-chose_8311623.html#xtor=RSS-3-%5Bpolitique%5D
   Pour la première fois, le candidat Nouvelle Énergie David Lisnard est donné en position de se qualifier pour le second tour, dans un sondage publié mardi 1er décembre. Mais beaucoup de personnalités politiques affirment…
-- [02/12 20:18] Le Figaro — L’éditorial de Laurence de Charette : « Mariages sous OQTF, quand l’État sombre toujours plus dans l’impuissance »
-  https://www.lefigaro.fr/vox/societe/l-editorial-de-laurence-de-charette-mariages-sous-oqtf-quand-l-etat-sombre-toujours-plus-dans-l-impuissance-20261202
-  Dans une affaire qui ne constitue pas un cas isolé, la condamnation de Robert Ménard trahit la tension démocratique croissante entre les pouvoirs politique et judiciaire.
 - [02/12 20:12] Le Figaro — Guillaume Tabard : « Quand les Insoumis poussent les jeunes à menacer leurs aînés »
   https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-quand-les-insoumis-poussent-les-jeunes-a-menacer-leurs-aines-20261202
   CONTRE-POINT - Couper les liens familiaux avec parents et grands-parents si ces derniers ne votent pas comme ils le souhaitent. Ce type de pression, encouragée par Mathilde Panot, fait frémir. Elle illustre à la fois la…
@@ -274,9 +271,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 06:00] Le Figaro — Ces comportements sur la route qui agacent le plus les conducteurs européens
   https://www.lefigaro.fr/actualite-france/ces-comportements-sur-la-route-qui-agacent-le-plus-les-conducteurs-europeens-20261202
   ANALYSE - La France est le pays le moins tolérant aux vélos qui passent au rouge. Aux Pays-Bas, on s’emporte surtout contre les automobilistes qui téléphonent.
-- [01/12 20:35] Le Figaro — Affaire du «financement libyen» : le mur de la Constitution, la brèche des dommages et intérêts
-  https://www.lefigaro.fr/actualite-france/affaire-du-financement-libyen-le-mur-de-la-constitution-la-breche-des-dommages-et-interets-20261201
-  RÉCIT - La cour d’appel de Paris a infligé à Nicolas Sarkozy, Claude Guéant et Brice Hortefeux de lourdes pénalités sur le plan civil, sans condamner pénalement pour «corruption» l’ex-président. Ce dernier a formé un po…
 
 ## Gendarmerie-police-justice
 - [02/12 23:04] franceinfo — Incendie de Crans-Montana : les versions contradictoires des Moretti sur la mousse du Constellation
@@ -335,4 +329,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Gilles Delignac, ancien instituteur dans une école privée de Bordeaux, est jugé devant la cour criminelle de Gironde jusqu’au 10 décembre pour dix-huit viols et six agressions sexuelles. L’établissement avait été destin…
 
 ## Diagnostic
-- Tri : 8 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 8 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
