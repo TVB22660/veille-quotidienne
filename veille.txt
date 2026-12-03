@@ -1,10 +1,22 @@
-VEILLE — généré le 2026-12-03 00:29 (heure de Paris)
+VEILLE — généré le 2026-12-03 02:19 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [03/12 01:46] Le Monde — Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009
+  https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html
+  Une cour d’appel a estimé que le juge de première instance ayant prononcé, lundi, la suspension de l’exécution avait commis une « erreur juridique ». La fusillade, commise sur une base militaire texane, s’était soldée p…
+- [03/12 01:36] Le Monde — Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès
+  https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html
+  Howard Lutnick a accepté de témoigner sous serment, le 17 décembre, devant le comité des affaires bancaires du Sénat, a fait savoir mercredi son ministère. Il devrait être interrogé sur son rôle dans l’acquisition de pu…
+- [03/12 01:15] Ouest-France — États-Unis : la justice confirme l’exécution de l’auteur d’une tuerie sur une base militaire, revenant sur une décision de première instance
+  https://www.ouest-france.fr/monde/etats-unis/etats-unis-la-justice-confirme-lexecution-de-lauteur-dune-tuerie-sur-une-base-militaire-revenant-sur-une-decision-de-premiere-instance-d13a6ffa-eeac-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une cour d’appel américaine a décidé mercredi 2 décembre que l’exécution de Nidal Hasan, condamné à mort pour avoir tué des soldats américains sur une base en 2009, pouvait avoir lieu, revenant sur une décision de premi…
+- [03/12 00:33] Le Monde — EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes ; la France dénonce le « choix de l’escalade » de Moscou
+  https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html
+  « La France condamne avec la plus grande fermeté les frappes russes cyniques et inacceptables qui se sont encore abattues sur Kiev cette semaine », a déclaré le Quai d’Orsay, mercredi soir, en réaction à l’offensive men…
 - [03/12 00:19] Le Monde — En Espagne, Pedro Sanchez rattrapé par une enquête visant le Parti socialiste
   https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html
-  Dans un rapport rendu public mercredi, la garde civile espagnole appelle à se pencher sur le rôle du premier ministre sortant dans une présumée officine interférant dans les dossiers judiciaires concernant ses proches.…
+  Dans un rapport rendu public mercredi, la garde civile espagnole pointe le rôle du premier ministre sortant dans une présumée officine interférant dans les dossiers judiciaires concernant ses proches. Le chef du gouvern…
 - [02/12 23:56] franceinfo — L'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention
   https://www.franceinfo.fr/monde/revolte-en-syrie/l-ex-general-syrien-bassam-al-hassan-soupconne-de-complicite-de-crimes-contre-l-humanite-et-de-guerre-est-arrive-en-france-et-a-ete-place-en-retention_8311794.html#xtor=RSS-3-[lestitres]
   Cet ancien conseiller de l'ex-président syrien Bachar Al-Assad est suspecté d'avoir joué un rôle dans les attaques chimiques contre la population syrienne en 2013.
@@ -62,7 +74,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 20:37] Le Figaro — Aux États-Unis, les démocrates fourbissent leurs armes à l’approche d’une cohabitation à haut risque
   https://www.lefigaro.fr/international/les-democrates-fourbissent-leurs-armes-a-l-approche-d-une-cohabitation-a-haut-risque-20261202
   DÉCRYPTAGE - Malgré leurs divisions internes, les démocrates entendent transformer leur victoire aux élections de mi-mandat en reconquête de la Maison-Blanche en 2028.
-- [02/12 20:30] Le Monde — Le comité Nobel dans la tourmente après l’éviction annoncée de son président
+- [02/12 20:30] Le Monde — En Norvège, le comité Nobel dans la tourmente après l’éviction annoncée de son président
   https://www.lemonde.fr/international/article/2026/12/02/le-comite-nobel-dans-la-tourmente-apres-l-eviction-annoncee-de-son-president_6817605_3210.html
   Jorgen Watne Frydnes, le président de l’instance chargée de décerner le prix Nobel de la paix, va devoir quitter ses fonctions fin décembre, à la demande des travaillistes qui l’avaient nommé il y a six ans et qui, jusq…
 - [02/12 20:20] Le Monde — Guerre en Ukraine : le cœur de Kiev ciblé par des drones russes
@@ -77,15 +89,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 19:10] Le Figaro — La Pologne presse l’Otan de montrer ses muscles face aux « provocations » de la Russie
   https://www.lefigaro.fr/international/la-pologne-presse-l-otan-de-montrer-ses-muscles-face-aux-provocations-de-la-russie-20261202
   Après la chute de trois missiles russes sur son territoire, Varsovie se dit prête à faire cavalier seul en cas de menace aérienne ou terrestre contre le flanc oriental de l’Europe, faute de réponse suffisante de ses all…
-- [02/12 19:00] Le Monde — Aziz Akhannouch, l’ancien chef du gouvernement marocain, tire un trait sur la vie politique
-  https://www.lemonde.fr/afrique/article/2026/12/02/au-maroc-l-ancien-chef-du-gouvernement-aziz-akhannouch-tire-un-trait-sur-la-vie-politique_6817595_3212.html
-  Après la défaite de son parti aux élections législatives de septembre, le milliardaire a annoncé, mercredi 2 décembre, qu’il démissionnait de son poste de maire de la ville d’Agadir.
-- [02/12 18:52] Le Monde — EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes, l’ambassade d’Allemagne à Kiev endommagée par un drone
-  https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-l-ambassade-d-allemagne-a-kiev-endommagee-apres-une-attaque-de-drones-russes-au-moins-neuf-personnes-tuees-dans-la-capitale-ukrainienne_6816226_3210.html
-  Le maire de Kiev ajoute qu’au moins 49 personnes ont été blessées dans des attaques qui ont entre autres visé l’Opéra national de Kiev. Mercredi a été « une journée difficile pour Kiev, sa région, Kharkiv, Zaporijia, ai…
-- [02/12 18:00] Le Monde — « Je suis en prison parce que je n’ai jamais su fermer ma gueule à temps » : ce que raconte au « Monde » Evguenia Berkovitch, figure emblématique des prisonniers politiques en Russie
-  https://www.lemonde.fr/international/article/2026/12/02/je-suis-en-prison-parce-que-je-n-ai-jamais-su-fermer-ma-gueule-a-temps-ce-que-raconte-au-monde-evguenia-berkovitch-figure-emblematique-des-prisonniers-politiques-en-russie_6817586_3210.html
-  Détenue depuis mai 2023, condamnée en juillet 2024 pour « apologie du terrorisme », la poétesse et metteuse en scène russe a pu s’entretenir, par écrit, avec « Le Monde ». Celle qui continue d’écrire en détention racont…
 - [02/12 17:30] Le Figaro — Liban : la France s’active pour préparer l’après-Finul et éviter un vide sécuritaire
   https://www.lefigaro.fr/international/liban-la-france-s-active-pour-preparer-l-apres-finul-et-eviter-un-vide-securitaire-20261202
   RÉCIT - Le départ des Casques bleus à la fin de l’année laisserait soldats israéliens et combattants du Hezbollah face à face au Sud-Liban.
@@ -107,21 +110,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 20:30] Le Figaro — À nos lecteurs : à propos d’un article sur la Corée du Nord
   https://www.lefigaro.fr/international/a-nos-lecteurs-a-propos-d-un-article-sur-la-coree-du-nord-20261201
   Au sujet de l’article : «“Pour ne pas mourir, il fallait que je coure” : comment une journaliste s’est improvisée marathonienne pour entrer en Corée du Nord.»
-- [01/12 18:38] Le Figaro — Des Français travaillant dans les mines arrêtés en République démocratique du Congo
-  https://www.lefigaro.fr/international/des-francais-travaillant-dans-les-mines-arretes-en-republique-democratique-du-congo-20261201
-  Les accusations contre ces 15 hommes, arrêtés mi-novembre au sud du pays, demeurent floues.
 
 ## France
+- [03/12 00:52] franceinfo — L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA
+  https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-[lestitres]
+  Ce test, appelé diagnostic préimplantatoire des aneuploïdies (DPI-A), consiste à vérifier qu'un embryon n'a pas un nombre anormal de chromosomes avant de l'implanter dans l'utérus.
+- [03/12 00:33] Ouest-France — Présidentielle 2027 : le second quinquennat Macron « sera le plus raté de la Ve République », estime Édouard Philippe
+  https://www.ouest-france.fr/politique/edouard-philippe/presidentielle-2027-le-second-quinquennat-macron-sera-le-plus-rate-de-la-ve-republique-estime-edouard-philippe-e4bc73d4-eea7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le second quinquennat d’Emmanuel Macron « sera le plus raté de la Ve République », a jugé mercredi 2 décembre son ancien Premier ministre, Édouard Philippe. Ce dernier regrette qu’on ait laissé « les vannes ouvertes » a…
 - [03/12 00:10] franceinfo — Présidentielle 2027 : "J'irai au bout de cette campagne", assure Teddy Riner, qui dément tout retrait de sa candidature
   https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-[lestitres]
   Depuis son entrée dans la course à l'Elysée, début novembre, le candidat a enchaîné les faux pas et les départs en série dans son équipe.
-- [03/12 00:10] franceinfo — L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre PMA
-  https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-[lestitres]
-  Ce test, appelé diagnostic préimplantatoire des aneuploïdies (DPI-A), consiste à vérifier qu'un embryon n'a pas un nombre anormal de chromosomes avant de l'implanter dans l'utérus.
 - [03/12 00:05] Ouest-France — PMA : l’Assemblée autorise des tests sur les embryons, pour éviter des fausses couches
   https://www.ouest-france.fr/societe/famille/pma/pma-lassemblee-autorise-des-tests-sur-les-embryons-pour-eviter-des-fausses-couches-57ad1ca4-eea3-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Les députés ont adopté ce mercredi 2 décembre une proposition de loi visant à autoriser, dans certains cas, des tests d’anomalies chromosomiques sur les embryons, avant leur implantation dans le cadre d’une PMA.
-- [03/12 00:00] Le Monde — L’accord entre LFI et les Verts annonce une nouvelle guerre à gauche aux législatives
+- [03/12 00:00] Le Monde — L’accord entre LFI et Les Ecologistes annonce une nouvelle guerre à gauche aux législatives
   https://www.lemonde.fr/politique/article/2026/12/03/l-accord-entre-lfi-et-les-verts-annonce-une-nouvelle-guerre-a-gauche-aux-legislatives_6817639_823448.html
   Les anciens « insoumis » qui avaient rejoint le groupe écologiste à l’Assemblée nationale ont été écartés de l’accord. Cela provoque l’incompréhension de nombreux députés et préfigure des batailles fratricides dans des…
 - [02/12 23:13] Ouest-France — Disparition de Marion Wagon : l’agriculteur dont la propriété est fouillée aurait déjà été mis en cause dans un autre cold case
@@ -160,15 +163,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 21:22] franceinfo — "François Hollande, en laissant planer le doute, empêche l'avion de décoller aussi bien qu'il le devrait", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann
   https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D
   Invitée du "Duel" du mercredi 2 décembre face à Antoine Valentin, député UDR de Haute-Savoie, la sénatrice socialiste du Val-de-Marne estime que la stratégie de François Hollande, qui laisse entendre qu'il pourrait se p…
-- [02/12 21:11] Ouest-France — Attribution du Mondial 2022 au Qatar. Des bureaux de l’ancien Président Nicolas Sarkozy perquisitionnés en février
-  https://www.ouest-france.fr/politique/nicolas-sarkozy/attribution-du-mondial-2022-au-qatar-des-bureaux-de-lancien-president-nicolas-sarkozy-perquisitionnes-en-fevrier-096187a6-ee85-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Selon une information de Mediapart et du Monde, confirmée par l’AFP, des bureaux parisiens de l’ancien président français Nicolas Sarkozy ont été perquisitionnés en février dernier. Les enquêteurs s’intéressent notammen…
 - [02/12 21:10] Le Figaro — Le budget de la Sécurité sociale à nouveau rejeté par les députés en commission
   https://www.lefigaro.fr/conjoncture/le-budget-de-la-securite-sociale-rejete-a-nouveau-par-les-deputes-en-commission-20261202
   Les députés de la commission des Affaires sociales ont écarté le volet dépenses du texte, quelques jours après s’être déjà opposés à celui concernant les recettes.
-- [02/12 21:10] Ouest-France — Depuis combien de temps l’homme consomme-t-il du cannabis ? Un site funéraire sibérien a permis une découverte surprenante
-  https://www.ouest-france.fr/leditiondusoir/2026-12-02/depuis-combien-de-temps-l-homme-consomme-t-il-du-cannabis-un-site-funeraire-siberien-a-permis-une-decouverte-surprenante-02aac947-0a25-4e5d-81d0-16cf3971367b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’homme connaît le cannabis depuis la préhistoire. Une nouvelle découverte suggère que la plante était déjà consommée il y a 2 800 ans, possiblement pour ses effets enivrants.
 - [02/12 20:43] franceinfo — Sébastien Lecornu a l'intention de procéder à un remaniement du gouvernement en janvier
   https://www.franceinfo.fr/politique/remaniement/sebastien-lecornu-a-l-intention-de-proceder-a-un-remaniement-du-gouvernement-en-janvier_8311674.html#xtor=RSS-3-%5Bpolitique%5D
   La mesure pourrait redessiner les contours de l'exécutif dès le début de l'année. Le Premier ministre Sébastien Lecornu envisage un remaniement gouvernemental pour le mois de janvier, une information du journal "Le Pari…
@@ -232,9 +229,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 18:44] franceinfo — “Ça plie le match à droite” : David Lisnard au second tour dans un sondage, un virage dans la campagne présidentielle
   https://www.franceinfo.fr/elections/ca-plie-le-match-a-droite-david-lisnard-au-second-tour-dans-un-sondage-un-virage-dans-la-campagne-presidentielle_8311014.html#xtor=RSS-3-%5Bpolitique%5D
   Même si tous les acteurs de la campagne restent prudents par rapport à un sondage publié à cinq mois de l'élection, la possibilité de la présence de David Lisnard au second tour pourrait bouleverser les stratégies prévu…
-- [02/12 18:35] Le Monde — Arrêts maladie : la durée moyenne en France a augmenté de 23,5 %, soit plus fortement qu’ailleurs en Europe, selon l’OCDE
-  https://www.lemonde.fr/societe/article/2026/12/02/en-france-la-duree-des-arrets-maladie-a-augmente-plus-fortement-qu-ailleurs-selon-l-ocde_6817591_3224.html
-  La France, qui était le septième pays de l’OCDE pour la durée des arrêts de travail en 2015, remonte à la cinquième place, mais reste derrière la Norvège (5,7 semaines), la Slovénie (5,1), l’Espagne (5) et la Finlande (…
 - [02/12 17:46] Le Figaro — Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition
   https://www.lefigaro.fr/politique/marine-tondelier-et-jean-luc-melenchon-balaient-les-premiers-soupcons-sur-le-non-respect-de-l-accord-de-coalition-20261202
   La secrétaire nationale des Écologistes se félicite d’une publication de Jean-Luc Mélenchon, dans laquelle il dit être «personnellement engagé par l’accord, au mot près».
@@ -283,9 +277,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/12 20:35] Le Figaro — Affaire du «financement libyen» : le mur de la Constitution, la brèche des dommages et intérêts
   https://www.lefigaro.fr/actualite-france/affaire-du-financement-libyen-le-mur-de-la-constitution-la-breche-des-dommages-et-interets-20261201
   RÉCIT - La cour d’appel de Paris a infligé à Nicolas Sarkozy, Claude Guéant et Brice Hortefeux de lourdes pénalités sur le plan civil, sans condamner pénalement pour «corruption» l’ex-président. Ce dernier a formé un po…
-- [01/12 18:35] Le Figaro — Les Écologistes, Génération.s, le NPA…Jean-Luc Mélenchon engrange les ralliements à gauche
-  https://www.lefigaro.fr/politique/les-ecologistes-generation-s-le-npa-jean-luc-melenchon-engrange-les-ralliements-a-gauche-20261201
-  Constatant l’élan de LFI dans les sondages, plusieurs partis ont accepté de soutenir la candidature du leader insoumis, et scellé des accords électoraux, en vue des législatives.
 
 ## Gendarmerie-police-justice
 - [02/12 23:04] franceinfo — Incendie de Crans-Montana : les versions contradictoires des Moretti sur la mousse du Constellation
@@ -342,9 +333,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 08:46] Le Monde — Au deuxième jour du procès des viols de l’école Saint-Genès, le récit de l’alerte ignorée d’une mère d’élève en 2011
   https://www.lemonde.fr/societe/article/2026/12/02/au-deuxieme-jour-du-proces-des-viols-de-l-ecole-saint-genes-le-recit-de-l-alerte-ignoree-d-une-mere-d-eleve-en-2011_6817502_3224.html
   Gilles Delignac, ancien instituteur dans une école privée de Bordeaux, est jugé devant la cour criminelle de Gironde jusqu’au 10 décembre pour dix-huit viols et six agressions sexuelles. L’établissement avait été destin…
-- [01/12 19:26] Zone Militaire — Le drone de combat collaboratif FQ-42 Vengeance de General Atomics a tiré son premier missile AMRAAM
-  https://www.opex360.com/2026/12/01/le-drone-de-combat-collaboratif-fq-42-vengeance-de-general-atomics-a-tire-son-premier-missile-amraam/
-  En juillet, précédé par le Kizilelma turc et le MQ-28 «Ghost Bat» de Boeing Australia, le FQ-44A «Fury», développé par Anduril, a été le premier drone de combat collaboratif [CCA] américain à tirer un missile air-air –…
 
 ## Diagnostic
-- Tri : 9 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 8 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
