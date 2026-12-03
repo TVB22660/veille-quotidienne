@@ -1,13 +1,19 @@
-VEILLE — généré le 2026-12-03 03:29 (heure de Paris)
+VEILLE — généré le 2026-12-03 04:42 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [03/12 03:59] Le Monde — Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher révèle un député démocrate
+  https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html
+  Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de l’entreprise, d’être entendu, mercredi, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’…
+- [03/12 03:51] Ouest-France — Affaire Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher
+  https://www.ouest-france.fr/monde/chine/affaire-nvidia-alice-huang-a-demande-a-jensen-huang-de-lembaucher-f0e425de-eeb7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Nouveau rebondissement dans l’affaire Nvidia : la femme d’affaires chinoise, Alice Huang, a demandé à Jensen Huang de l’embaucher, a révélé mercredi 2 décembre le député démocrate Gregory Meeks, sur la base de l’auditio…
+- [03/12 03:30] Le Monde — A bord du Mizukaze, seize écrivains français et japonais réunis pour créer un roman en commun
+  https://www.lemonde.fr/international/article/2026/12/03/a-bord-du-mizukaze-seize-ecrivains-francais-et-japonais-reunis-pour-creer-un-roman-en-commun_6817738_3210.html
+  Le livre, auquel a notamment participé Hervé Le Tellier, Prix Goncourt 2020, a été élaboré lors d’un long voyage ferroviaire et devrait sortir en avril 2027.
 - [03/12 03:14] Le Figaro — Affaire Nvidia : Alice Huang avait demandé à Jensen Huang de l’embaucher
   https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-alice-huang-avait-demande-a-jensen-huang-de-l-embaucher-20261203
   Selon le chef de file des démocrates à la commission des Affaires étrangères, le directeur juridique de Nvidia a confié avoir été contacté par Jensen Huang à ce sujet et lui avoir conseillé de «ne pas le faire».
-- [03/12 02:44] Ouest-France — Affaire Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher
-  https://www.ouest-france.fr/monde/chine/affaire-nvidia-alice-huang-a-demande-a-jensen-huang-de-lembaucher-f0e425de-eeb7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La femme d’affaires chinoise, Alice Huang, a demandé au patron de Nvidia Jensen Huang de l’embaucher, a révélé mercredi 2 décembre le député démocrate Gregory Meeks, sur la base de l’audition du directeur juridique de l…
 - [03/12 02:11] Le Figaro — Donald Trump gracie à titre posthume le boxeur Joe Louis
   https://www.lefigaro.fr/international/donald-trump-accorde-une-grace-posthume-au-boxeur-joe-louis-pour-des-delits-fiscaux-20261203
   Surnommé le «Brown Bomber», Joe Louis est considéré comme l’un des plus grands boxeurs de tous les temps.
@@ -89,9 +95,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 20:06] Le Monde — La police belge retrace l’itinéraire d’un criminel sexuel récidiviste, qui s’est suicidé, et dont le profil ADN a été relié à quatre « cold cases »
   https://www.lemonde.fr/international/article/2026/12/02/la-police-belge-cherche-a-retracer-l-itineraire-d-un-criminel-sexuel-recidiviste-relie-par-comparaisons-d-adn-a-des-cold-cases_6817603_3210.html
   Jean-Claude Ledegen, mort en juillet, était connu de la justice depuis la fin des années 1980 pour des agressions sexuelles sur mineures qui lui avaient valu d’être interné à deux reprises, selon le parquet d’Anvers.
-- [02/12 19:30] Le Monde — Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force
-  https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html
-  Les Etats-Unis n’ont pas précisé la nature de l’arme spatiale que la Chine aurait récemment testée. Cette annonce survient alors que les Américains ont annoncé eux-mêmes il y a deux mois disposer « d’armes de contrôle s…
 - [02/12 19:10] Le Figaro — La Pologne presse l’Otan de montrer ses muscles face aux « provocations » de la Russie
   https://www.lefigaro.fr/international/la-pologne-presse-l-otan-de-montrer-ses-muscles-face-aux-provocations-de-la-russie-20261202
   Après la chute de trois missiles russes sur son territoire, Varsovie se dit prête à faire cavalier seul en cas de menace aérienne ou terrestre contre le flanc oriental de l’Europe, faute de réponse suffisante de ses all…
@@ -217,9 +220,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 19:05] franceinfo — Dans une interview à "Valeurs actuelles", Marine Le Pen assure qu'"il n'y a aucune chance" qu'elle ne soit pas candidate à la présidentielle, malgré sa situation judiciaire encore floue
   https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D
   Dans un long entretien à l'hebdomadaire, la candidate du Rassemblement national soutient qu'elle sera bien sur la ligne de départ en 2027, alors que la Cour de cassation doit se prononcer prochainement sur sa condamnati…
-- [02/12 18:52] Le Monde — Salah Abdeslam mis en examen pour recel d’une clé USB de propagande djihadiste en prison
-  https://www.lemonde.fr/societe/article/2026/12/02/salah-abdeslam-mis-en-examen-pour-recel-d-une-cle-usb-de-propagande-djihadiste-en-prison-selon-l-afp_6817592_3224.html
-  Cette clé USB avait été remise par son ex-compagne Maëva B.. Au moment de sa mise en examen, le Parquet national antiterroriste avait précisé que cette femme avait « reconnu avoir acquis une clé USB, l’avoir chargée de…
 - [02/12 18:47] Le Monde — Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-du-chef-du-service-politique-de-france-inter-la-radio-denonce-une-reaction-demesuree_6817557_6205050.html
   Dans le podcast « On/Off », Maxence Lambrecq cite un élu, qu’il ne nomme pas, et qui estime qu’il « y a forcément une puissance économique ou étrangère […] derrière cet énorme bond sur les réseaux » de David Lisnard.
@@ -291,6 +291,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/12 19:26] franceinfo — Salah Abdeslam mis en examen pour recel, soupçonné d'avoir reçu une clé USB illégale en prison
   https://www.franceinfo.fr/faits-divers/terrorisme/attaques-du-13-novembre-a-paris/arrestation-de-salah-abdeslam/salah-abdeslam-mis-en-examen-pour-recel-soupconne-d-avoir-recu-une-cle-usb-illegale-en-prison_8311518.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le jihadiste est incarcéré à la prison de haute sécurité de Vendin-le-Vieil (Pas-de-Calais), où il purge une peine de réclusion à perpétuité pour son rôle dans les attentats du 13 novembre 2015.
+- [02/12 18:52] Le Monde — Salah Abdeslam mis en examen pour recel d’une clé USB de propagande djihadiste en prison
+  https://www.lemonde.fr/societe/article/2026/12/02/salah-abdeslam-mis-en-examen-pour-recel-d-une-cle-usb-de-propagande-djihadiste-en-prison-selon-l-afp_6817592_3224.html
+  Cette clé USB avait été remise par son ex-compagne Maëva B.. Au moment de sa mise en examen, le Parquet national antiterroriste avait précisé que cette femme avait « reconnu avoir acquis une clé USB, l’avoir chargée de…
 - [02/12 18:51] Zone Militaire — La Marine nationale a créé sa première flottille de drones navals
   https://www.opex360.com/2026/12/02/la-marine-nationale-a-cree-sa-premiere-flottille-de-drones-navals/
   Depuis 2024, la Flottille 36F, basée à Hyères [Var] est chargée de mettre en œuvre tous les six drones aériens S-100 Camcopter [ou SERVAL] de la Marine nationale. Pour autant, cela n’en fait pas une «unité de drones» da…
