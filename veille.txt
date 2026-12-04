@@ -1,46 +1,55 @@
-VEILLE — généré le 2026-12-04 16:19 (heure de Paris)
+VEILLE — généré le 2026-12-04 17:22 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [04/12 16:19] Le Figaro — États-Unis : les démocrates atteignent le seuil symbolique de 260 députés après les midterms
-  https://www.lefigaro.fr/international/etats-unis-les-democrates-atteignent-le-seuil-symbolique-de-260-deputes-apres-les-midterms-20261204
-  Un recomptage des voix pour la 1ère circonscription du Minnesota (nord) a consacré jeudi le démocrate Jake Johnson face au député républicain sortant Brad Finstad, selon les projections de plusieurs médias américains.
-- [04/12 16:04] franceinfo — Les Européens vont renforcer les sanctions contre la "flotte fantôme" russe
+- [04/12 17:06] Le Figaro — Cuba : un petit avion lance au-dessus de La Havane des tracts appelant à «l’indépendance», le président dénonce une «escalade agressive»
+  https://www.lefigaro.fr/international/cuba-un-petit-avion-lance-au-dessus-de-la-havane-des-tracts-appelant-a-l-independance-le-president-denonce-une-escalade-agressive-20261204
+  L’appareil a été aperçu près du Capitole et du théâtre national vendredi 4 décembre, selon des témoins interrogés par l’AFP. Les feuillets seraient majoritairement tombés sur les toits, avant que l’avion ne s’éloigne ve…
+- [04/12 17:06] Le Figaro — Andreas Malm, ce «Lénine vert» suédois qui prône les sabotages et glorifie le 7 octobre
+  https://www.lefigaro.fr/actualite-france/andreas-malm-ce-lenine-vert-suedois-qui-prone-les-sabotages-et-glorifie-le-7-octobre-20261204
+  PORTRAIT - Le très controversé théoricien du sabotage écologique, qui glorifie le 7 octobre et l’action du Hamas, était invité ce vendredi par la Sorbonne. Il a été arrêté et expulsé vers la Suède.
+- [04/12 17:05] Le Figaro — Le militant suédois pro-palestinien Andreas Malm expulsé vers Stockholm après son interpellation à Paris
+  https://www.lefigaro.fr/faits-divers/melenchon-denonce-l-arrestation-a-paris-de-l-universitaire-suedois-propalestinien-andreas-malm-avant-une-conference-a-la-sorbonne-20261204
+  Selon le candidat LFI à la présidentielle Jean-Luc Mélenchon, le militant de gauche radicale a été interpellé par des policiers qui n’ont pas donné «de motif» à leur intervention.
+- [04/12 17:00] Le Figaro — Affaire Nvidia : Jensen Huang auditionné sans ménagement au Sénat
+  https://www.lefigaro.fr/international/quel-a-ete-le-premier-indice-sherlock-jensen-huang-auditionne-sans-menagement-au-senat-20261204
+  Le patron de Nvidia a dû répondre pendant trois heures aux questions des sénateurs sur son rôle dans un scandale devenu une affaire d’État.
+- [04/12 16:50] franceinfo — On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html#xtor=RSS-3-[lestitres]
+  La diffusion d'une fausse conversation téléphonique entre Emmanuel Macron et le Premier ministre britannique Andy Burnham provoque de vives tensions diplomatiques entre Paris, Londres et Moscou. Selon les informations d…
+- [04/12 16:45] Le Figaro — «Un incident involontaire pourrait déclencher un conflit ouvert» : le Soudan accuse l’Éthiopie de servir de base arrière aux rebelles des FSR
+  https://www.lefigaro.fr/international/un-incident-involontaire-pourrait-declencher-un-conflit-ouvert-le-soudan-accuse-l-ethiopie-de-servir-de-base-arriere-aux-rebelles-des-fsr-20261204
+  RÉCIT - Les autorités soudanaises reprochent à leur voisin de fournir un appui aux Forces de soutien rapide dans la région du Nil Bleu, estimant que les drones ayant touché le pays ont été lancés depuis le territoire ét…
+- [04/12 16:40] Le Figaro — En Russie, le très secret site nucléaire de Sarov touché par un incendie
+  https://www.lefigaro.fr/international/en-russie-le-tres-secret-site-nucleaire-de-sarov-touche-par-un-incendie-20261204
+  RÉCIT - Les autorités ont affirmé que l’explosion survenue jeudi soir sur le site de Sarov, le plus grand centre de recherche nucléaire de Russie, était due à l’«explosion d’une charge à poudre» et non à une attaque de…
+- [04/12 16:37] franceinfo — Les Européens vont renforcer les sanctions contre la "flotte fantôme" russe
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-europeens-vont-renforcer-les-sanctions-contre-la-flotte-fantome-russe_8314713.html#xtor=RSS-3-[lestitres]
   Grâce à des navires étrangers, Moscou réussit à contourner les embargos occidentaux sur l'achat de son pétrole. Et finance ainsi l'effort de guerre en Ukraine.
-- [04/12 16:02] Ouest-France — « Les hostilités ont commencé » : le télégramme annonçant l’attaque surprise sur Pearl Harbor retrouvé 85 ans plus tard
-  https://www.ouest-france.fr/monde/etats-unis/les-hostilites-ont-commence-le-telegramme-annoncant-lattaque-surprise-sur-pearl-harbor-retrouve-85-ans-plus-tard-cb47d0be-efed-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un télégramme avait été envoyé en urgence à Washington (États-Unis) en décembre 1941 pour prévenir de l’attaque surprise des Japonais contre Pearl Harbor. Le document vient d’être retrouvé 85 ans plus tard et récupéré p…
+- [04/12 16:00] Le Monde — Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense
+  https://www.lemonde.fr/economie/article/2026/12/04/les-entreprises-de-l-arriere-profitent-de-la-montee-en-cadence-de-l-industrie-de-la-defense_6818258_3234.html
+  Logistique, distribution, outillage… de nombreux secteurs voient leur activité augmenter sous l’effet de la hausse des commandes d’armements. Certains produits, d’apparence anodine, deviennent même stratégiques pour la…
 - [04/12 15:52] franceinfo — Ce que l'on sait de l'incendie qui a fait cinq morts sur un site nucléaire en Russie
   https://www.franceinfo.fr/monde/russie/ce-que-l-on-sait-de-l-incendie-qui-a-fait-cinq-morts-sur-un-site-nucleaire-en-russie_8313993.html#xtor=RSS-3-[lestitres]
   Volodymyr Zelensky affirme que l'armée ukrainienne a visé "d'importantes installations dans la région de Nijni Novgorod" au cours de la nuit, sans nommer le site touché par une explosion.
 - [04/12 15:48] Le Monde — Au Liban, de nouvelles manifestations du Hezbollah marquées par des échauffourées
   https://www.lemonde.fr/international/article/2026/12/04/au-liban-de-nouvelles-manifestations-du-hezbollah-marquees-par-des-echauffourees_6818255_3210.html
   Le mouvement pro-iranien dénonce la décision du gouvernement de confier à la plus haute juridiction du pays une affaire de saisie d’une demi-tonne d’explosif lui appartenant.
-- [04/12 15:34] Le Figaro — Russie : l’incendie d’un site militaire nucléaire causé par une explosion dans un atelier de fabrication de munitions
-  https://www.lefigaro.fr/international/russie-incident-sur-un-site-militaire-nucleaire-au-moins-cinq-personnes-sont-mortes-20261204
-  Un incident a eu lieu dans la nuit de jeudi à vendredi dans un centre de recherche nucléaire du groupe Rosatom en Russie. Une explosion dans un atelier de fabrication de munitions a causé l’incendie.
-- [04/12 15:28] Le Figaro — Kiev annonce la mise au jour d’un «réseau de sabotage» russe opérant en Ukraine et dans l’UE
-  https://www.lefigaro.fr/international/kiev-annonce-la-mise-au-jour-d-un-reseau-de-sabotage-russe-operant-en-ukraine-et-dans-l-ue-20261204
-  Selon le renseignement ukrainien, 42 personnes auraient été recrutées en Ukraine pour préparer des attaques contre des militaires et mener des opérations à l’aide d’explosifs, de produits inflammables ou de substances t…
-- [04/12 15:22] Le Figaro — Guerre en Ukraine : 38.601 enfants ukrainiens transférés en Russie depuis le début du conflit, selon un rapport
-  https://www.lefigaro.fr/international/guerre-en-ukraine-38-601-enfants-ukrainiens-transferes-en-russie-depuis-le-debut-du-conflit-selon-un-rapport-20261204
-  Un rapport du laboratoire de recherche humanitaire de l’université de Yale, publié ce lundi, fait état de dizaines de milliers d’enfants ukrainiens conduits vers la Russie et en Crimée occupée depuis février 2022.
 - [04/12 14:45] Le Monde — En Corée du Sud, la mémoire du coup d’Etat raté divise toujours le pays, deux ans après
   https://www.lemonde.fr/international/article/2026/12/04/en-coree-du-sud-la-memoire-du-coup-d-etat-rate-divise-toujours-le-pays-deux-ans-apres_6818247_3210.html
   Deux ans après la déclaration avortée de la loi martiale, le pays a commémoré cet événement, tandis que l’ex-président Yoon Suk Yeol, condamné dans de multiples affaires, a vu une de ses peines allégée vendredi 4 décemb…
-- [04/12 14:19] Le Monde — EN DIRECT, guerre en Ukraine : les réactions diplomatiques après la diffusion d’un échange entre Emmanuel Macron et Andy Burnham, qualifié de « faux grossier » par Paris et Londres
+- [04/12 14:19] Le Monde — EN DIRECT, guerre en Ukraine : les réactions diplomatiques à la diffusion d’un échange entre Emmanuel Macron et Andy Burnham, qualifié de « faux grossier » par Paris et Londres
   https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-globalement-l-effet-drapeau-continue-a-operer-et-les-ukrainiens-restent-soudes-notre-reporter-de-retour-d-ukraine-repond-a-vos-questions_6816226_3210.html
   Le Kremlin a dit ne pas croire aux démentis de Paris et de Londres, et « ne voit pas comment négocier » avec les Européens après sa diffusion. Malgré ses affirmations assurant que le document est « authentique », le fai…
 - [04/12 14:03] franceinfo — DIRECT. L'incendie sur un site nucléaire russe qui a fait cinq morts a été causé par une explosion dans un atelier de fabrication de munitions, selon Rosatom
   https://www.franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html#xtor=RSS-3-%5Bmonde%5D
   L'entreprise publique russe du secteur de l'énergie assure qu'il n'y a "aucun risque que l'incident puisse se répéter".
 - [04/12 14:01] franceinfo — Guerre en Ukraine : la Russie estime qu'une participation européenne aux pourparlers serait "problématique"
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-estime-qu-une-participation-europeenne-aux-pourparlers-serait-problematique-compte-tenu-du-pretendu-appel-entre-macron-et-burnham_8314365.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-estime-qu-une-participation-europeenne-aux-pourparlers-serait-problematique-compte-tenu-du-pretendu-appel-entre-macron-et-burnham_8314365.html#xtor=RSS-3-%5Bmonde%5D
   Le Kremlin s'est ému jeudi de la diffusion d'une prétendue transcription d'un échange entre le président français Emmanuel Macron et le chef du gouvernement britannique Andy Burnham. L'Elysée a qualifié le document de "…
 - [04/12 14:00] Le Monde — La Suède confrontée à une nouvelle envolée des prix de l’électricité
   https://www.lemonde.fr/economie/article/2026/12/04/la-suede-confrontee-a-une-nouvelle-envolee-des-prix-de-l-electricite_6818240_3234.html
-  Dans le sud du royaume, les factures atteignent de nouveaux records alors que le pays peine à résoudre les goulots d’étranglement entre ses régions et doit faire face à une baisse de la production électrique.
+  Dans le sud du royaume, les factures atteignent de nouveaux records, alors que le pays peine à résoudre une faille qui crée des goulots d’étranglement dans la distribution entre ses régions et qu’il doit faire face à un…
 - [04/12 14:00] Le Figaro — Liban : pourquoi le départ de la Finul provoque de vives inquiétudes
   https://www.lefigaro.fr/international/liban-pourquoi-le-depart-de-la-finul-provoque-de-vives-inquietudes-20261204
   DÉCRYPTAGE - Présente depuis 1978 dans le sud du pays, la Finul vit ses dernières semaines. Voulu par les États-Unis et Israël, son retrait est lourd d’incertitudes.
@@ -65,24 +74,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [04/12 12:06] franceinfo — Le militant écologiste et propalestinien suédois Andreas Malm arrêté à Paris avant une conférence, La France insoumise dénonce un "scandale politique"
   https://www.franceinfo.fr/environnement/militants-pour-l-environnement/le-militant-ecologiste-et-propalestinien-andreas-malm-arrete-a-paris-avant-une-conference-la-france-insoumise-denonce-un-scandale-politique_8313840.html#xtor=RSS-3-%5Bmonde%5D
   La députée LFI Sophia Chikirou dit avoir exercé jeudi soir son droit de visite auprès de cet activiste controversé "pour constater (ses) conditions de détention". Son collègue Thomas Portes déplore, lui, une arrestation…
-- [04/12 11:50] Le Monde — Est de la RDC : un an après l’accord de Washington, la paix piétine alors que les combats se rapprochent de la ville d’Uvira
-  https://www.lemonde.fr/afrique/article/2026/12/04/est-de-la-rdc-un-an-apres-l-accord-de-washington-la-paix-pietine-alors-que-les-combats-se-rapprochent-de-la-ville-d-uvira_6818220_3212.html
-  Signé en décembre 2025, l’accord de paix entre la RDC et le Rwanda n’a arrêté ni les affrontements ni l’avancée des rebelles du FRN (ex-AFC/M23), qui menacent de nouveau la capitale provisoire du Sud-Kivu.
-- [04/12 11:35] franceinfo — Le Premier ministre fera "des annonces importantes concernant les lycéens et les étudiants" lors d'une conférence de presse lundi 7 décembre
-  https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html#xtor=RSS-3-%5Bpolitique%5D
-  La veille, les sénateurs socialistes ont invité Sébastien Lecornu à soutenir certaines propositions budgétaires pour la jeunesse, mobilisée depuis plus de deux mois.
 - [04/12 09:52] franceinfo — Les modèles d'IA avancés pourraient craquer le cryptage de nos données bien plus tôt que prévu, alertent des agences américaines
   https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-modeles-d-ia-avances-pourraient-craquer-le-cryptage-de-nos-donnees-bien-plus-tot-que-prevu-alertent-des-agences-americaines_8313852.html#xtor=RSS-3-%5Bmonde%5D
   Des agences de sécurité nationale américaines, dont la NSA, ont lancé une alerte très inhabituelle sur les progrès de l’intelligence artificielle, qui pourrait mettre en danger nos données les plus sensibles. L'avertiss…
 - [04/12 07:50] franceinfo — À suivre Loïc de la Mornais : les frappes russes s'intensifient en Ukraine, l'Europe hausse le ton
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-suivre-loic-de-la-mornais-les-frappes-russes-s-intensifient-en-ukraine-l-europe-hausse-le-ton_8313804.html#xtor=RSS-3-%5Bmonde%5D
   Dans cette deuxième partie, Loïc de la Mornais et ses invités ont évoqué les attaques russes qui s'intensifient en Ukraine. Face à cette escalade, l'Allemagne promet de renforcer son aide militaire à Kiev. Une séquence…
-- [04/12 07:39] franceinfo — En Norvège, le comité Nobel dans la tourmente après l'éviction inédite de son président
-  https://www.franceinfo.fr/monde/prix-nobel/en-norvege-le-comite-nobel-dans-la-tourmente-apres-l-eviction-inedite-de-son-president_8313801.html#xtor=RSS-3-%5Bmonde%5D
-  À une semaine de la remise du prix Nobel de la Paix, le comité chargé de décerner la prestigieuse récompense est plongé dans une crise institutionnelle. En Norvège, le Parti travailliste a décidé d'écarter son président…
-- [04/12 06:18] Le Figaro — Affaire Nvidia : Jensen Huang auditionné sans ménagement au Sénat
-  https://www.lefigaro.fr/international/quel-a-ete-le-premier-indice-sherlock-jensen-huang-auditionne-sans-menagement-au-senat-20261204
-  Le patron de Nvidia a dû répondre pendant trois heures aux questions des sénateurs sur son rôle dans un scandale devenu une affaire d’État.
 - [04/12 01:51] Le Monde — Le militant écologiste et propalestinien suédois Andreas Malm interpellé à Paris
   https://www.lemonde.fr/societe/article/2026/12/04/le-militant-ecologiste-et-propalestinien-suedois-andreas-malm-interpelle-a-paris_6818035_3224.html
   Les motifs de l’arrestation de cet activiste controversé, qui a été placé en centre de rétention administrative selon « Le Parisien », sont inconnus pour l’heure. Il était censé donner une conférence à la Sorbonne, vend…
@@ -110,50 +107,68 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [03/12 17:47] Le Figaro — «On fera un business incroyable» : Donald Trump veut installer une boutique dans la salle de bal de la Maison-Blanche
   https://www.lefigaro.fr/conjoncture/on-fera-un-business-incroyable-donald-trump-veut-installer-une-boutique-dans-la-salle-de-bal-de-la-maison-blanche-20261203
   «On a un très bel espace, au milieu de l’ensemble. Et la boutique ira très bien avec», a déclaré le président américain lors d’une visite du chantier organisée pour les médias. Une idée qui a suscité de vives critiques.
-- [03/12 17:03] Le Figaro — « Elle a porté le mal à un niveau inédit» : Khadija Dare, la «diabolique» djihadiste britannique de Daech arrêtée en Syrie
-  https://www.lefigaro.fr/international/elle-a-porte-le-mal-a-un-niveau-inedit-khadija-dare-la-diabolique-djihadiste-britannique-de-daech-arretee-en-syrie-20261203
-  RÉCIT - En mettant notamment en scène son fils de quatre ans dans des atrocités, la jeune femme était devenue une figure de la propagande de l’organisation terroriste islamiste.
-- [03/12 16:22] Le Figaro — Ce scénario d’une invasion russe de l’Estonie qui met à l’épreuve la « théorie de la victoire » de l’Otan
-  https://www.lefigaro.fr/international/ce-scenario-d-une-invasion-russe-de-l-estonie-qui-met-a-l-epreuve-la-theorie-de-la-victoire-de-l-otan-20261203
-  DÉCRYPTAGE - Le think-tank britannique IISS a présenté les résultats d’un wargame simulant une offensive russe dans la région de Narva, à la frontière russo-estonienne.
 
 ## France
-- [04/12 16:19] Ouest-France — Pouvoir d’achat : Decathlon, Ikea, Action… Voici les dix enseignes les plus attractives pour les Français
-  https://www.ouest-france.fr/economie/entreprises/decathlon/pouvoir-dachat-decathlon-ikea-action-voici-les-dix-enseignes-les-plus-attractives-pour-les-francais-a838179a-eff3-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Pour la troisième année consécutive, Decathlon est l’enseigne la plus attractive aux yeux des Français, selon le baromètre annuel réalisé par Bonial publié ce jeudi 3 décembre. Globalement, l’indice d’attractivité de to…
-- [04/12 16:15] Ouest-France — Mobilisation contre la vie chère. Des manifestations interdites au Mans pour éviter « les débordements »
-  https://www.ouest-france.fr/societe/manifestation/mobilisation-contre-la-vie-chere-des-manifestations-interdites-au-mans-pour-eviter-les-debordements-13680d00-efee-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’acte VIII de la mobilisation contre la vie chère est prévu ce samedi 5 décembre 2026 dans plusieurs villes de France. La préfecture de la Sarthe a décidé d’interdire les manifestations non déclarées dans certains lieu…
-- [04/12 16:14] Ouest-France — JO 2030. Une piste de compétition déplacée pour raisons environnementales à Serre Chevalier
-  https://www.ouest-france.fr/jeux-olympiques/jo-2030-une-piste-de-competition-deplacee-pour-raisons-environnementales-a-serre-chevalier-0bb52aca-efdf-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le Comité d’organisation des Jeux olympiques ⁠et paralympiques (Cojop) Alpes 2030 ‌a annoncé, ce vendredi 4 décembre, ‌la relocalisation d’une piste prévue pour les épreuves de ski de bosses, de ‌saut acrobatique et de…
-- [04/12 16:12] Le Figaro — EN DIRECT - Présidentielle 2027 : Raphaël Glucksmann veut taxer les revenus de l’IA pour financer le «modèle social»
+- [04/12 17:18] Ouest-France — « Ça s’appelle un coup de cœur » : il tombe sur une annonce immobilière en pleine nuit et achète un château maudit dont personne ne voulait
+  https://www.ouest-france.fr/economie/immobilier/ca-sappelle-un-coup-de-cur-il-tombe-sur-une-annonce-immobiliere-en-pleine-nuit-et-achete-un-chateau-maudit-dont-personne-ne-voulait-273e4d18-eff7-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Jean-Sébastien Moglia a acquis le château des Autels-Villevillon (Eure-et-Loir), inoccupé depuis vingt-six ans. Le responsable commercial dans l’industrie, passionné d’histoire et d’aviation, va prochainement déménager…
+- [04/12 17:13] Ouest-France — Négociations sur les prix alimentaires : la coopérative laitière Sodiaal demande 6 % d’augmentation aux distributeurs
+  https://www.ouest-france.fr/economie/agriculture/negociations-sur-les-prix-alimentaires-la-cooperative-laitiere-sodiaal-demande-6-pourcent-daugmentation-aux-distributeurs-7de33774-efec-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La coopérative Sodiaal, numéro deux du lait en France, monte au créneau pour défendre les intérêts de ses producteurs. Elle réclame une hausse de 6 % aux distributeurs. Les négociations commerciales ont commencé le 1er…
+- [04/12 17:12] Le Figaro — «Un moyen de sauver le système de sa sclérose» : «le chèque éducation», au programme de David Lisnard, est-il un succès en Suède ?
+  https://www.lefigaro.fr/actualite-france/un-moyen-de-sauver-le-systeme-de-sa-sclerose-le-cheque-education-au-programme-de-david-lisnard-est-il-un-succes-en-suede-20261204
+  DÉCRYPTAGE - En Suède, le chèque éducation a été généralisé en 1992. Il a permis la création d’un grand nombre d’écoles indépendantes mais financées par les communes au même titre que les écoles publiques. Il s’est acco…
+- [04/12 17:12] Le Figaro — Affaire du «financement libyen» : Nicolas Sarkozy n’acceptera «jamais» qu’on l’accuse «d’avoir trahi» les Français
+  https://www.lefigaro.fr/actualite-france/affaire-du-financement-libyen-nicolas-sarkozy-n-acceptera-jamais-qu-on-l-accuse-d-avoir-trahi-les-francais-20261204
+  «Personne ne pourra jamais me retirer l’honneur et la fierté d’avoir consacré ma vie à notre pays et à nos convictions», écrit l’ancien chef de l’État dans ce message.
+- [04/12 17:11] Le Figaro — Savoie : un gérant de bar condamné à un an de prison ferme après la mort d’un client qu’il avait mis au défi de boire 30 shots d’alcool
+  https://www.lefigaro.fr/actualite-france/savoie-un-gerant-de-bar-condamne-a-un-an-de-prison-ferme-apres-la-mort-d-un-client-qu-il-avait-mis-au-defi-de-boire-30-shots-d-alcool-20261204
+  Le jeune homme de 24 ans avait relevé un défi lancé par le gérant d’un établissement d’Aime-la-Plagne en août 2025. Retrouvé mort le lendemain à son domicile, il présentait un taux d’alcoolémie de près de 6 grammes par…
+- [04/12 17:10] Le Figaro — EN DIRECT - Présidentielle 2027 : Raphaël Glucksmann veut taxer les revenus de l’IA pour financer le «modèle social»
   https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jordan-bardella-n-est-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-20261204
   Le maire socialiste de Saint-Ouen Karim Bouamrane a annoncé jeudi son retrait attendu de la présidentielle et son ralliement au candidat investi par son parti, Raphaël Glucksmann.
-- [04/12 16:10] Ouest-France — Football. N2 : ancien du FC Lorient, six clubs en six ans… Rencontre avec Abdoul Bila, le serial buteur du Vannes OC
-  https://www.ouest-france.fr/bretagne/vannes-56000/football-n2-ancien-du-fc-lorient-six-clubs-en-six-ans-rencontre-avec-abdoul-bila-le-serial-buteur-du-vannes-oc-91a80902-ef05-11f1-a537-0ce2713191ee?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le Vannes OC reçoit l’ASPTT Caen, ce samedi 5 décembre à 17 h, au Pérenno, pour la 9e journée de N2. Le VOC pourra compter sur son attaquant Abdoul Bila, auteur d’un triplé à Vire il y a deux semaines.
-- [04/12 16:10] Ouest-France — Interpellé à son domicile par le GIGN pour des violences intrafamiliales, il échappe à la prison pour une raison tragique
-  https://www.ouest-france.fr/societe/faits-divers/violences-conjugales/interpelle-a-son-domicile-par-le-gign-pour-des-violences-intrafamiliales-il-echappe-a-la-prison-pour-une-raison-tragique-23b2301e-efee-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un homme de 30 ans a été interpellé le 2 décembre à son domicile près d’Angers (Maine-et-Loire) en présence de ses enfants en bas âge. Avant d’être jugé le 22 janvier 2027, le père de famille a été placé sous contrôle j…
+- [04/12 17:07] Ouest-France — Un poids lourd de l’alimentation animale investit dans l’Ouest : dans cette ferme-laboratoire, les volailles testeront différents menus
+  https://www.ouest-france.fr/economie/agriculture/un-poids-lourd-de-lalimentation-animale-investit-dans-louest-dans-cette-ferme-laboratoire-les-volailles-testeront-differents-menus-cd7ab294-eff1-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Euronutrition investit environ six millions d’euros. Spécialisé dans la recherche sur la nutrition animale, il conforte ainsi son ancrage dans la Sarthe, où il est installé depuis presque vingt-cinq ans.
+- [04/12 17:05] Le Figaro — L’éditorial de Vincent Trémolet de Villers : «LFI, de la passion du conflit à l’ivresse de la violence»
+  https://www.lefigaro.fr/vox/politique/l-editorial-de-vincent-tremolet-de-villers-lfi-de-la-passion-du-conflit-a-l-ivresse-de-la-violence-20261204
+  Casser la famille et ses affections, l’école et ce qu’elle enseigne, menacer physiquement ses opposants... La folle et dangereuse logique d’un mouvement qui proclame sa suprématie morale en piétinant chaque jour un peu…
+- [04/12 17:05] franceinfo — Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de faits sexuels
+  https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html#xtor=RSS-3-[lestitres]
+  Le précédent bilan, à la fin août, faisait état de 195 suspensions, dont 74 pour violences sexuelles, a rappelé, lors d'une conférence de presse, le maire de la capitale.
+- [04/12 17:03] Ouest-France — « La chapelle est parfaite dans ses proportions » : le tournage d’une comédie avec Alice Dufour et Thierry Lhermitte investit l’Anjou
+  https://www.ouest-france.fr/cinema/la-chapelle-est-parfaite-dans-ses-proportions-le-tournage-dune-comedie-avec-alice-dufour-et-thierry-lhermitte-investit-lanjou-80358058-efbb-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Antonin Fourlon, coréalisateur des comédies à succès « Chasse gardée » 1 et 2, est en tournage depuis plusieurs jours dans le nord-ouest du Maine-et-Loire. Il était dans la chapelle de l’ancien collège de Combrée cette…
+- [04/12 17:02] franceinfo — Après sa condamnation dans l'affaire libyenne, Nicolas Sarkozy assure de nouveau être "innocent"
+  https://www.franceinfo.fr/politique/nicolas-sarkozy/apres-sa-condamnation-dans-l-affaire-libyenne-nicolas-sarkozy-assure-de-nouveau-etre-innocent_8315031.html#xtor=RSS-3-[lestitres]
+  "Jamais on ne pourra m'obliger à reconnaître ce que je n'ai pas fait", ajoute l'ex-chef d'Etat, dans sa première réaction depuis sa condamnation en appel, à cinq ans de prison.
+- [04/12 17:00] franceinfo — Jordan Bardella chahuté en Guadeloupe
+  https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-chahute-en-guadeloupe_8314953.html#xtor=RSS-3-%5Bpolitique%5D
+  Jordan Bardella pris à partie et hué par des manifestants et des collectifs locaux hostiles à sa venue à son arrivée en Guadeloupe. Le président du Rassemblement national annonce vouloir engager des poursuites judiciair…
+- [04/12 16:58] Le Figaro — Le petit Elio, atteint d’une leucémie, a fait une «rechute» six mois après sa greffe, annonce son père
+  https://www.lefigaro.fr/actualite-france/le-petit-elio-atteint-d-une-leucemie-a-fait-une-rechute-six-mois-apres-sa-greffe-annonce-son-pere-20261204
+  Les parents du petit garçon âgé de 4 ans avaient réussi à se faire entendre sur les réseaux sociaux, avec un appel au don de moelle osseuse qui avait suscité un élan de générosité.
+- [04/12 16:56] franceinfo — En grève jusqu'en février, les pompiers professionnels manifestent devant les préfectures
+  https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html#xtor=RSS-3-[lestitres]
+  Ils réclament des améliorations de leurs conditions de travail et davantage de moyens, notamment un financement pérenne des services départementaux d'incendie et de secours (Sdis).
+- [04/12 16:50] Le Figaro — Attentat de Trappes : après les divisions, un hommage national aux Invalides pour «regarder en face le racisme qui tue»
+  https://www.lefigaro.fr/actualite-france/attentat-de-trappes-apres-les-divisions-un-hommage-national-aux-invalides-pour-regarder-en-face-le-racisme-qui-tue-20261204
+  REPORTAGE - Sur fond de tensions politiques autour de la présence du RN, Sébastien Lecornu a décoré les victimes de l’attaque raciste des Yvelines. La famille de Pengo Bossio Wangi, tué le 23 octobre dernier, a ensuite…
+- [04/12 16:49] franceinfo — "Franc-Jeu". Avec Édouard Philippe
+  https://www.franceinfo.fr/replay-magazine/france-2/franc-jeu/franc-jeu-avec-edouard-philippe_8287325.html#xtor=RSS-3-%5Bpolitique%5D
+  Dans la perspective de l'élection présidentielle de 2027, à travers des interviews et des débats, Benjamin Duhamel interroge celles et ceux qui participent aux choix proposés aux Français pour l’avenir du pays. Le 6 déc…
+- [04/12 16:46] Le Monde — Violences dans le périscolaire à Paris : 281 agents suspendus en 2026, dont 108 pour « violences sexuelles supposées » sur des enfants
+  https://www.lemonde.fr/societe/article/2026/12/04/violences-dans-le-periscolaire-parisien-281-agents-suspendus-en-2026-dont-108-pour-violences-sexuelles-supposees-sur-des-enfants_6818265_3224.html
+  Le précédent bilan, à la fin août, faisait état de 195 suspensions dont 74 pour violences sexuelles, a rappelé l’édile socialiste.
+- [04/12 16:37] Le Monde — En « colère », les pompiers professionnels manifestent devant les préfectures
+  https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html
+  Estimant que le gouvernement n’a pas répondu à leurs revendications, les pompiers professionnels ont participé à une nouvelle journée de mobilisation. Ils réclament des améliorations de leurs conditions de travail et pl…
+- [04/12 16:28] Le Figaro — « Il aura ma voix ! » : sur ses terres du Limousin, François Hollande cultive sa candidature
+  https://www.lefigaro.fr/politique/il-aura-ma-voix-sur-ses-terres-du-limousin-francois-hollande-cultive-sa-candidature-20261204
+  REPORTAGE - En dédicace, jeudi, à Limoges, l’ex-président a retrouvé un public acquis et curieux de ses intentions pour 2027. Ses proches le voient déjà dans la course, au risque d’embarrasser les socialistes locaux eng…
 - [04/12 16:08] Le Monde — Au GIEC, le blocage reste total sur le calendrier de publication des rapports phares sur le réchauffement climatique
   https://www.lemonde.fr/planete/article/2026/12/04/au-giec-le-blocage-reste-total-sur-le-calendrier-de-publication-des-rapports-phares-sur-le-rechauffement-climatique_6818259_3244.html
   Réunis lors d’une session extraordinaire, les pays membres de cet organe onusien sont parvenus à adopter, vendredi 4 décembre, un budget permettant la poursuite des activités du groupe d’experts au cours des prochains m…
-- [04/12 16:06] Le Figaro — L’éditorial de Vincent Trémolet de Villers : «LFI, de la passion du conflit à l’ivresse de la violence»
-  https://www.lefigaro.fr/vox/politique/l-editorial-de-vincent-tremolet-de-villers-lfi-de-la-passion-du-conflit-a-l-ivresse-de-la-violence-20261204
-  Casser la famille et ses affections, l’école et ce qu’elle enseigne, menacer physiquement ses opposants... La folle et dangereuse logique d’un mouvement qui proclame sa suprématie morale en piétinant chaque jour un peu…
-- [04/12 16:03] Ouest-France — Un multirécidiviste surnommé « l’escroc sentimental » soutire plus de 71 000 € à une femme handicapée rencontrée en ligne : il est condamné
-  https://www.ouest-france.fr/europe/espagne/un-multirecidiviste-surnomme-lescroc-sentimental-soutire-plus-de-71-000-euros-a-une-femme-handicapee-rencontree-en-ligne-il-est-condamne-b44318ba-eff2-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La justice espagnole a récemment condamné un homme surnommé « l’escroc sentimental » pour avoir dérobé plus de 71 000 € à une femme en situation de handicap qu’il avait rencontrée en ligne. Déjà connu pour des faits sim…
-- [04/12 16:01] Le Figaro — Vietnam : les images du sauvetage impressionnant d’un motard juste avant l’arrivée d’un train
-  https://www.lefigaro.fr/flash-actu/vietnam-les-images-du-sauvetage-impressionnant-d-un-motard-juste-avant-l-arrivee-d-un-train-20261204
-  Une vidéo de surveillance a immortalisé le sauvetage in extremis d’un motard, projeté sur une voie ferrée après avoir percuté la barrière d’un passage à niveau.
-- [04/12 16:00] Le Monde — Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense
-  https://www.lemonde.fr/economie/article/2026/12/04/les-entreprises-de-l-arriere-profitent-de-la-montee-en-cadence-de-l-industrie-de-la-defense_6818258_3234.html
-  Logistique, distribution, outillage… de nombreux secteurs voient leur activité augmenter sous l’effet de la hausse des commandes d’armements. Certains produits, d’apparence anodine, deviennent même stratégiques pour la…
-- [04/12 15:58] Le Figaro — «On s’est tiré une balle dans le pied» : l’aéroport de Vatry, victime collatérale de la taxe sur les petits colis
-  https://www.lefigaro.fr/conjoncture/on-s-est-tire-une-balle-dans-le-pied-comment-la-taxe-sur-les-petits-colis-a-tue-vatry-l-un-des-plus-grands-aeroports-de-france-20261204
-  Le conseil départemental de la Marne s’est accordé ce vendredi matin sur la cessation de l’activité commerciale de cet aéroport.
 - [04/12 15:58] franceinfo — Le député insoumis Raphaël Arnault porte plainte contre le préfet des Hauts-de-Seine après l'interdiction de sa conférence à Nanterre
   https://www.franceinfo.fr/politique/la-france-insoumise/le-depute-insoumis-raphael-arnault-porte-plainte-contre-le-prefet-des-hauts-de-seine-apres-l-interdiction-de-sa-conference-a-nanterre_8314470.html#xtor=RSS-3-[lestitres]
   Dans son arrêté, Alexandre Brugère a justifié cette décision en invoquant un "risque de troubles graves à l'ordre public", entre l'ultragauche et l'ultradroite catholique. L'événement aurait dû se tenir mercredi.
@@ -184,9 +199,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [04/12 14:36] Le Monde — Budget 2027 : David Amiel affirme qu’une loi spéciale serait « une catastrophe économique, sociale et financière »
   https://www.lemonde.fr/politique/article/2026/12/04/budget-2027-david-amiel-affirme-qu-une-loi-speciale-serait-une-catastrophe-economique-sociale-et-financiere_6818246_823448.html
   Le ministre chargé des comptes publics, David Amiel, soutien de Gabriel Attal, a également appelé à une coalition allant du centre gauche à la droite pour éviter un duel RN-LFI à l’élection présidentielle.
-- [04/12 14:35] franceinfo — Qu'est-ce que le virus respiratoire syncytial, cette maladie très contagieuse qui fait revenir le masque dans les hôpitaux parisiens et normands ?
-  https://www.franceinfo.fr/sante/qu-est-ce-que-le-virus-respiratoire-syncytial-cette-maladie-tres-contagieuse-qui-fait-revenir-le-masque-dans-les-hopitaux-parisiens-et-normands_8313942.html#xtor=RSS-3-[lestitres]
-  Le VRS, qui provoque le plus souvent des symptômes légers chez l'adulte, est à l'origine de la bronchiolite chez les nourrissons et peut entraîner des complications respiratoires graves chez les plus âgés.
 - [04/12 14:30] Le Monde — Denis Jacob, ex-syndicaliste policier : « Certains policiers ont le sentiment qu’ils sont au-dessus de la loi et qu’ils peuvent tout se permettre »
   https://www.lemonde.fr/societe/article/2026/12/04/denis-jacob-ex-syndicaliste-policier-certains-policiers-ont-le-sentiment-qu-ils-sont-au-dessus-de-la-loi-et-qu-ils-peuvent-tout-se-permettre_6818245_3224.html
   Cet ancien policier et responsable syndical estime, dans un entretien au « Monde », que la radicalité des discours de l’extrême droite et de certains syndicats comme Alliance, qu’il a cofondé avant d’en partir, « desser…
@@ -196,21 +208,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [04/12 14:04] Le Figaro — Nanterre : la préfecture interdit une conférence de Raphaël Arnault, LFI met en cause Laurent Nuñez et le préfet
   https://www.lefigaro.fr/actualite-france/nanterre-la-prefecture-interdit-une-conference-de-raphael-arnault-lfi-met-en-cause-laurent-nunez-et-le-prefet-20261203
   Moins d’un an après la mort de Quentin Deranque à Lyon, le député fiché S du Vaucluse organise plusieurs conférences pour présenter son livre Antifasciste. À Nanterre, une contre-manifestation de militants nationalistes…
-- [04/12 14:00] Le Monde — Enseignement supérieur : « La frontière entre le public et le privé a été brouillée, conduisant à une industrie de la confusion »
-  https://www.lemonde.fr/campus/article/2026/12/04/enseignement-superieur-la-frontiere-entre-le-public-et-le-prive-a-ete-brouillee-conduisant-a-une-industrie-de-la-confusion_6818238_4401467.html
-  Dans un entretien au « Monde », le chercheur en sciences politiques Mathis d’Aquino évoque, dans son livre enquête, la privatisation croissante de ce marché, dont la légitimation repose sur la « disqualification répétée…
-- [04/12 13:57] franceinfo — "Partout en France, la sécurité civile est à bout de souffle", déplore la Fédération autonome des sapeurs-pompiers professionnels
-  https://www.franceinfo.fr/societe/mobilisation-des-pompiers/partout-en-france-la-securite-civile-au-niveau-national-est-a-bout-de-souffle-deplore-la-federation-autonome-des-sapeurs-pompiers-professionnels_8314395.html#xtor=RSS-3-[lestitres]
-  "Nous souhaitions mener une action symbolique en France devant les préfectures qui sont en lien avec l'État", explique Grégory Vercoutre, secrétaire général adjoint de la Fédération autonome des sapeurs-pompiers profess…
 - [04/12 13:45] Le Monde — L’hommage du gouvernement aux victimes de l’attentat raciste de Trappes, aux Invalides : « Aimer la France oblige à regarder en face le racisme qui tue »
   https://www.lemonde.fr/societe/article/2026/12/04/aux-invalides-l-hommage-du-gouvernement-aux-victimes-de-l-attentat-raciste-de-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue_6818236_3224.html
   Sébastien Lecornu a présidé la cérémonie d’hommage à Pengo Bossio Wangi, jeune homme de 26 ans tué le 23 octobre par un homme qui a revendiqué une attaque raciste, ainsi qu’aux sept personnes blessées. La présence du RN…
-- [04/12 13:42] Le Monde — Le BHV Marais, fermé depuis le 9 novembre, rouvrira samedi
-  https://www.lemonde.fr/economie/article/2026/12/04/le-bhv-marais-ferme-depuis-le-9-novembre-rouvrira-samedi_6818234_3234.html
-  Le grand magasin, en redressement judiciaire, avait été fermé pour des questions d’assurance et de travaux de mise en conformité.
-- [04/12 13:21] Le Figaro — Comment le contre-espionnage français traque les commissariats clandestins chinois en France
-  https://www.lefigaro.fr/actualite-france/comment-le-contre-espionnage-francais-traque-les-commissariats-clandestins-chinois-en-france-20261202
-  ENQUÊTE - Quatre membres de la diaspora chinoise ont été visés par des arrêtés d’expulsion depuis 2023. Ils sont accusés d’avoir géré, sur ordre de Pékin, ces structures violant la souveraineté française.
 - [04/12 13:14] franceinfo — ÉDITO. Le vote Jean-Luc Mélenchon va-t-il pourrir le réveillon de Noël ?
   https://www.franceinfo.fr/politique/melenchon/edito-le-vote-melenchon-va-t-il-pourrir-le-reveillon-de-noel_8314350.html#xtor=RSS-3-%5Bpolitique%5D
   La présidente du groupe LFI à l'Assemblée Mathilde Panot a appelé les jeunes à convaincre leurs parents et grands-parents de voter Jean-Luc Mélenchon, quitte à s'inspirer de pressions familiales utilisées lors du débat…
@@ -229,33 +229,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [04/12 12:00] Le Monde — Dans les sondages, le risque des « données synthétiques » générées par IA, ces réponses conçues pour imiter le monde réel
   https://www.lemonde.fr/politique/article/2026/12/04/dans-les-sondages-le-risque-des-donnees-synthetiques-generees-par-ia_6818222_823448.html
   Pour extrapoler à partir de sondages existants ou créer de toutes pièces des répondants fictifs, l’IA s’installe dans le champ des études de marché. Elle a été utilisée en 2024 par l’IFOP concernant le vote des enseigna…
-- [04/12 11:59] franceinfo — "J'ai adhéré tout de suite à ses idées" : comment David Lisnard séduit des électeurs de droite qui ne se sentaient "pas vraiment représentés"
-  https://www.franceinfo.fr/elections/j-ai-adhere-tout-de-suite-a-ses-idees-comment-david-lisnard-seduit-des-electeurs-de-droite-qui-ne-se-sentaient-pas-vraiment-representes_8313945.html#xtor=RSS-3-%5Bpolitique%5D
-  Le candidat Nouvelle Énergie à la présidentielle continue sa progression à droite. Pour son vrai premier déplacement de campagne, il s'est rendu jeudi à Salon-de-Provence, dans les Bouches-du-Rhône, où il a rencontré de…
 - [04/12 11:48] Le Monde — Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite
   https://www.lemonde.fr/politique/article/2026/12/04/statuettes-recues-en-cadeau-l-enquete-visant-dominique-de-villepin-classee-sans-suite_6818219_823448.html
   Une enquête avait été ouverte en mai par le Parquet national financier des chefs de recel de détournement de fonds publics au préjudice d’un Etat étranger et de détournement de biens publics au préjudice de l’Etat franç…
-- [04/12 11:15] franceinfo — "Il n'est pas le bienvenu" : Jordan Bardella chahuté lors de son déplacement en Guadeloupe
-  https://www.franceinfo.fr/politique/jordan-bardella/il-n-est-pas-le-bienvenu-jordan-bardella-chahute-lors-de-son-deplacement-en-guadeloupe_8314020.html#xtor=RSS-3-%5Bpolitique%5D
-  En déplacement en Guadeloupe, Jordan Bardella a été accueilli par une cinquantaine de manifestants hostiles à sa venue, jeudi 3 décembre. Le président du Rassemblement national a annoncé qu'il porterait plainte pour vio…
 - [04/12 11:00] Le Monde — Bug informatique à la DGFiP : de nouvelles retenues sur salaires à venir pour les fonctionnaires grévistes
   https://www.lemonde.fr/politique/article/2026/12/04/bug-informatique-a-la-dgfip-de-nouvelles-retenues-sur-salaires-a-venir-pour-les-fonctionnaires-grevistes_6818213_823448.html
   Une anomalie touchant le logiciel de paye de la fonction publique d’Etat affecte le prélèvement des journées de grève sur les salaires des agents mobilisés. Les syndicats craignent d’importants rattrapages.
 - [04/12 11:00] Le Monde — Présidentielle 2027 : la candidature de David Lisnard sème le trouble dans la campagne d’Edouard Philippe
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/04/presidentielle-2027-la-candidature-de-david-lisnard-seme-le-trouble-dans-la-campagne-d-edouard-philippe_6818211_6205049.html
   Après les doutes exprimés par la présidente des Pays de la Loire, Christelle Morançais, les équipes de l’ancien premier ministre s’interrogent sur la meilleure stratégie face à la popularité croissante à droite du maire…
-- [04/12 10:22] Le Monde — Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants
-  https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html
-  Afin de tenter d’apaiser la mobilisation, le gouvernement avait déjà annoncé fin octobre la création de 20 000 places dans l’enseignement supérieur, le remplacement de Parcoursup et des créations de postes dans le secon…
-- [04/12 10:16] Le Monde — Violences du 17 octobre : la commission d’enquête parlementaire fragilisée par les tensions politiques
-  https://www.lemonde.fr/politique/article/2026/12/04/violences-du-17-octobre-la-commission-d-enquete-parlementaire-fragilisee-par-les-tensions-politiques_6818205_823448.html
-  La présence des députés socialistes, écologistes, mais aussi du bloc central décroît au fil des semaines alors que les députés de LFI ont fait de cette commission un autre terrain d’affrontement politique. Le rapport fi…
 - [04/12 09:43] Le Figaro — Xavier de Lauzanne, réalisateur et scénariste : « Le voyage du pape a suscité une ferveur populaire extraordinaire qui a laissé des traces »
   https://www.lefigaro.fr/cinema/xavier-de-lauzanne-realisateur-et-scenariste-le-voyage-du-pape-a-suscite-une-ferveur-populaire-extraordinaire-qui-a-laisse-des-traces-20261203
   ENTRETIEN - Avec Le Pape en France : au cœur d’un voyage historique, Xavier de Lauzanne, avec les productions Eveya, propose de se replonger dans la « parenthèse enchantée » du voyage du pape Léon XIV en France. Un docu…
-- [04/12 09:40] franceinfo — "Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse", estime Dominique de Villepin, favorable au vote dès 16 ans
-  https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html#xtor=RSS-3-%5Bpolitique%5D
-  "Je pense que le premier vote crée une habitude, un engagement et il doit être un véritable apprentissage civique", plaide le candidat à la présidentielle, vendredi sur ICI Isère.
 - [04/12 06:15] Le Figaro — « Il faut parler à tout le monde, même aux méchants » : à l’international, Marine Le Pen veut renverser la table
   https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204
   DÉCRYPTAGE - Reçue par les journalistes de la presse diplomatique, la candidate du RN veut revenir sur la reconnaissance d’un État palestinien et quitter le commandement intégré de l’Otan.
@@ -280,22 +265,22 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [03/12 15:01] Le Figaro — Mariage, travail, santé… Ces droits et libertés accordés (ou non) aux étrangers sous OQTF
   https://www.lefigaro.fr/actualite-france/mariage-travail-sante-ces-droits-et-libertes-accordes-ou-non-aux-etrangers-sous-oqtf-20261202
   DÉCRYPTAGE - Le maire de Béziers Robert Ménard a fait appel de sa condamnation. En France, même en situation irrégulière, un étranger n’est pas exempt de certains droits.
-- [03/12 15:00] Le Figaro — Les mariages des OQTF, une législation « ubuesque » impossible à changer ?
-  https://www.lefigaro.fr/actualite-france/les-mariages-des-oqtf-une-legislation-ubuesque-impossible-a-changer-20261202
-  DÉCRYPTAGE - La jurisprudence du Conseil constitutionnel fait prévaloir le droit fondamental de la vie privée et du mariage, au-dessus de la situation, régulière ou non, des mariés.
 - [03/12 12:53] Le Figaro — Michel Bonnus, sénateur du Var et ancien candidat aux municipales à Toulon, est mort à 61 ans
   https://www.lefigaro.fr/marseille/le-senateur-du-var-et-ancien-candidat-aux-municipales-a-toulon-michel-bonnus-est-mort-a-61-ans-20261203
   Le sénateur LR qui s’était présenté aux dernières élections municipales à Toulon se battait depuis de longues années contre un cancer. Il est décédé à l’âge de 61 ans.
-- [03/12 11:12] Le Figaro — Qui est François de Canson, propulsé à la tête de la région Paca après la démission de Renaud Muselier ?
-  https://www.lefigaro.fr/marseille/qui-est-francois-de-canson-propulse-a-la-tete-de-la-region-paca-apres-la-demission-de-renaud-muselier-20261203
-  PORTRAIT - L’élu local, peu connu sur la scène nationale, revendique son parcours d’homme politique de terrain. Il a pris la succession de Renaud Muselier dans un contexte particulièrement tendu.
 
 ## Gendarmerie-police-justice
+- [04/12 17:16] Ouest-France — Un ouvrier tombe de sa nacelle et se blesse sur un chantier de grande ampleur en Sarthe
+  https://www.ouest-france.fr/faits-divers/accidents/un-ouvrier-tombe-de-sa-nacelle-et-se-blesse-sur-un-chantier-de-grande-ampleur-en-sarthe-e0337866-eff7-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Ce mercredi 2 décembre 2026, en début de journée, un accident du travail s’est produit sur le chantier du centre d’hébergement de supercalculateurs, à Bessé-sur-Braye. Un ouvrier de 45 ans a chuté de sa nacelle en haute…
+- [04/12 16:36] Zone Militaire — La Norvège commande des hélicoptères AW101 Merlin auprès du Royaume-Uni pour équiper ses futures frégates
+  https://www.opex360.com/2026/12/04/la-norvege-commande-des-helicopteres-aw101-merlin-aupres-du-royaume-uni-pour-equiper-ses-futures-fregates/
+  En juin 2022, jugeant leur disponibilité insuffisante au regard des sommes dépensées pour assurer leur maintien en condition opérationnelle [MCO], le ministère norvégien de la Défense décida de retirer prématurément du…
 - [04/12 15:17] franceinfo — Attentat raciste de Trappes et La Verrière : une marche citoyenne en mémoire de Pengo Bossio Wangi et des autres victimes a lieu à Paris
   https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]
   Cette marche citoyenne, au départ de la place de la République et à destination de celle de la Bastille, est initiée par la mère et les deux sœurs du jeune homme de 26 ans, tué dans l'attaque.
 - [04/12 14:43] franceinfo — L'émotion de la mère de Pengo Bossio Wangi, le discours de Sébastien Lecornu... Quatre moments marquants de l'hommage aux victimes de Trappes et La Verrière
-  https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html#xtor=RSS-3-%5Bfaits-divers%5D
   En ouverture de la cérémonie organisée vendredi aux Invalides, à Paris, la mère de l'homme tué dans l'attentat a rappelé que son fils "a été assassiné parce qu'il était noir", alors qu'il "allait simplement travailler."
 - [04/12 14:24] franceinfo — "Lutter contre le racisme, ça se fait au long cours, avec détermination, avec des lois", martèle le président de SOS Racisme, après l'hommage national aux victimes de l'attentat des Yvelines
   https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/lutter-contre-le-racisme-ca-se-fait-au-long-cours-avec-determination-avec-des-lois-martele-le-president-de-sos-racisme-apres-l-hommage-national-aux-victimes-de-l-attentat-des-yvelines_8314482.html#xtor=RSS-3-%5Bfaits-divers%5D
@@ -322,14 +307,14 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lemonde.fr/societe/article/2026/12/04/banquet-du-canon-francais-a-vannes-le-prefet-du-morbihan-prevoit-un-dispositif-de-securite-extremement-important_6818214_3224.html
   La manifestation des opposants à cet événement sera autorisée uniquement sous forme de rassemblement « statique », à bonne distance du lieu du banquet ; initialement, les organisateurs avaient demandé à pouvoir défiler.
 - [04/12 10:51] franceinfo — Présence du RN à l'hommage aux victimes de l'attentat raciste de Trappes : "La décence aurait été de ne pas les inviter", estime Grégory Abelli, directeur général de SOS Racisme
-  https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/presence-du-rn-a-l-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-la-decence-aurait-ete-de-ne-pas-les-inviter-estime-gregory-abelli-directeur-general-de-sos-racisme_8313972.html#xtor=RSS-3-%5Bpolitique%5D
+  https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/presence-du-rn-a-l-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-la-decence-aurait-ete-de-ne-pas-les-inviter-estime-gregory-abelli-directeur-general-de-sos-racisme_8313972.html#xtor=RSS-3-%5Bfaits-divers%5D
   Invité de franceinfo vendredi 4 décembre, Grégory Abelli, directeur général de SOS Racisme, s'est exprimé sur la présence de représentants du Rassemblement national à l'hommage aux victimes de l'attentat raciste de Trap…
 - [04/12 10:44] franceinfo — "Affaires sensibles". "Ma Dalton" : le mystère de la plus vieille détenue de France
   https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/affaires-sensibles-ma-dalton-le-mystere-de-la-plus-vieille-detenue-de-france_8287358.html#xtor=RSS-3-%5Bfaits-divers%5D
   En juin 1995, une malle est repêchée dans la Seine, qui contient le corps décapité et démembré de Corinne Di Dio. Près de trente ans plus tard, Marie-Thérèse Garcia est jugée pour ce meurtre qu'elle nie. Cruelle crimine…
-- [04/12 10:43] franceinfo — Un dispositif de sécurité "extrêmement important" déployé à Vannes pour garantir la tenue d'un banquet du Canon français et la liberté de manifester, annonce le préfet
-  https://www.franceinfo.fr/faits-divers/un-dispositif-de-securite-extremement-important-deploye-a-vannes-pour-garantir-la-tenue-d-un-banquet-du-canon-francais-et-la-liberte-de-manifester-annonce-le-prefet_8313981.html#xtor=RSS-3-%5Bfaits-divers%5D
-  La manifestation sera autorisée uniquement sous forme de rassemblement "statique", à bonne distance du lieu du banquet, mais pas de défilé comme initialement demandé par les organisateurs.
+- [04/12 10:16] Le Monde — Violences du 17 octobre : la commission d’enquête parlementaire fragilisée par les tensions politiques
+  https://www.lemonde.fr/politique/article/2026/12/04/violences-du-17-octobre-la-commission-d-enquete-parlementaire-fragilisee-par-les-tensions-politiques_6818205_823448.html
+  La présence des députés socialistes, écologistes, mais aussi du bloc central décroît au fil des semaines alors que les députés de LFI ont fait de cette commission un autre terrain d’affrontement politique. Le rapport fi…
 - [04/12 09:00] Le Monde — Dans la police, des élections professionnelles sous haute tension
   https://www.lemonde.fr/societe/article/2026/12/04/dans-la-police-des-elections-professionnelles-sous-haute-tension_6818198_3224.html
   Les policiers votent entre les 3 et 10 décembre dans le cadre des élections dans la fonction publique. Le scrutin se tient sur fond de concurrence syndicale rude, alors que le mouvement lycéen et social qui surmobilise…
@@ -368,4 +353,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   À l’Île-Longue, devant le sous-marin nucléaire lanceur d’engins [SNLE] le «Téméraire», en mars dernier, le président Macron développa le concept de «dissuasion avancée», après avoir rappelé la dimension européenne des i…
 
 ## Diagnostic
-- Tri : 13 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
+- Tri : 16 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
