@@ -1,7 +1,10 @@
-VEILLE — généré le 2026-12-04 03:38 (heure de Paris)
+VEILLE — généré le 2026-12-04 04:43 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [04/12 03:45] Le Figaro — «Quel a été le premier indice, Sherlock ?» : Jensen Huang auditionné sans ménagement au Sénat
+  https://www.lefigaro.fr/international/quel-a-ete-le-premier-indice-sherlock-jensen-huang-auditionne-sans-menagement-au-senat-20261204
+  Le patron de Nvidia a dû répondre pendant trois heures aux questions des sénateurs sur son rôle dans un scandale devenu une affaire d’État.
 - [04/12 03:31] Le Monde — L’ancien comédien britannique Russell Brand lance des démarches pour faire appel après sa condamnation pour viol
   https://www.lemonde.fr/international/article/2026/12/04/l-ancien-comedien-britannique-russell-brand-lance-des-demarches-pour-faire-appel-apres-sa-condamnation-pour-viol_6818101_3210.html
   En droit britannique, un juge doit désormais dire s’il autorise ou non l’ex-présentateur de télévision, condamné à dix ans et six mois de prison, à faire appel.
@@ -14,9 +17,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [04/12 00:03] franceinfo — Guerre en Ukraine : l'Allemagne va fournir davantage de missiles de défense aérienne à Kiev
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-berlin-convoque-l-ambassadeur-de-russie-en-allemagne-apres-une-attaque-de-drones-sur-son-ambassade-a-kiev_8312427.html#xtor=RSS-3-[lestitres]
   Le ministre de la Défense allemand, qui n'a pas précisé le nombre de missiles, a appelé, jeudi, les autres alliés de l'Ukraine à "suivre l'exemple" de Berlin.
-- [03/12 23:31] Le Figaro — Donald Trump affirme avoir reçu un appel du patron de la Fed, une semaine avant une décision monétaire
-  https://www.lefigaro.fr/conjoncture/donald-trump-affirme-avoir-recu-un-appel-du-patron-de-la-fed-une-semaine-avant-une-decision-monetaire-20261203
-  Le président américain affirme que le patron de la Fed l’a appelé pour le saluer et vanter les résultats économiques de son administration. Une initiative inhabituelle.
 - [03/12 23:19] Ouest-France — En Argentine, un clip généré à l’IA montrant Milei frapper des journalistes crée la polémique
   https://www.ouest-france.fr/monde/argentine/javier-milei/en-argentine-un-clip-genere-a-lia-montrant-milei-frapper-des-journalistes-cree-la-polemique-74d7c412-ef63-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Une vidéo générée par l’intelligence artificielle montrant le président ultralibéral en super-héros mettant KO des journalistes a suscité jeudi 3 décembre 2026 l’indignation de la profession qui l’accuse d’amplifier « u…
@@ -116,9 +116,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [03/12 15:56] Le Figaro — Grenade capitale européenne de la culture 2031 : «La flamme de Federico García Lorca s’est réveillée et nous sommes déjà en pleine action»
   https://www.lefigaro.fr/international/grenade-capitale-europeenne-de-la-culture-2031-la-flamme-de-federico-garcia-lorca-s-est-reveillee-et-nous-sommes-deja-en-pleine-action-20261203
   ENTRETIEN - C’est «la belle andalouse» qui vient de remporter les suffrages de la Commission européenne pour le titre qui consacre et promeut son dynamisme culturel. Le Figaro Hors-Série avait rencontré Marifrán Carazo,…
-- [03/12 15:47] Le Figaro — Faim, guerre, corruption… Le Suisse Fabian Urech déconstruit les clichés sur l’Afrique
-  https://www.lefigaro.fr/international/faim-guerre-corruption-le-suisse-fabian-urech-deconstruit-les-cliches-sur-l-afrique-20261203
-  ENTRETIEN - Fabian Urech est correspondant de la SRF au Ghana et l’auteur d’un livre consacré au potentiel de l’« Afropolis », une région en plein essor.
 
 ## France
 - [04/12 02:54] Ouest-France — Le Paraguay lance une deuxième phase de versements aux lésés du scandale bancaire Ueno, à l’origine de la démission du président
@@ -163,9 +160,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [03/12 22:30] franceinfo — Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants
   https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants_8313339.html#xtor=RSS-3-[lestitres]
   Le chef de l'Etat a parallèlement confirmé qu'il annoncerait mardi huit nouveaux grands réacteurs nucléaires EPR, après les six lancés en 2022.
-- [03/12 22:09] Le Figaro — «Viandards» de droite, végétariens de gauche, halal et LFI : ce sondage sur l’alimentation qui révèle les fractures politiques des Français
-  https://www.lefigaro.fr/elections/presidentielles/viandards-de-droite-vegetariens-de-gauche-halal-et-lfi-ce-sondage-sur-l-alimentation-qui-revele-les-fractures-politiques-des-francais-20261203
-  Un sondage Ifop pour Darwin Nutrition publié mercredi montre à quel point le régime alimentaire des Français est corrélé au vote, à quelques mois de l’élection présidentielle.
 - [03/12 22:04] Le Monde — Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est
   https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html
   A Salon-de-Provence, dans les Bouches-du-Rhône, David Lisnard, maire de Cannes et candidat à l’élection présidentielle de 2027, a reçu le soutien d’une quarantaine de maires et a tenu une conférence en forme de meeting…
@@ -217,6 +211,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [03/12 19:52] Le Figaro — «Quinquennat le plus raté de la Ve République» : Édouard Philippe braque Emmanuel Macron et se fâche avec les ministres
   https://www.lefigaro.fr/elections/presidentielles/quinquennat-le-plus-rate-de-la-ve-republique-edouard-philippe-braque-emmanuel-macron-et-se-fache-avec-les-ministres-20261203
   RÉCIT - Le candidat Horizons met dans l’embarras les membres du gouvernement qui le soutiennent et pousse les autres à prendre la défense du chef de l’État.
+- [03/12 19:49] Le Figaro — Présidentielle 2027 : l’attentisme déconcertant des députés du bloc central
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-l-attentisme-deconcertant-des-deputes-du-bloc-central-20261203
+  ANALYSE - Tétanisés par la perspective de perdre leur siège après l’élection présidentielle, les parlementaires du camp Macron font preuve depuis plusieurs mois d’une apathie inédite.
 - [03/12 19:45] Le Figaro — « Des pères se vantant de n’avoir jamais changé une couche, cela paraît impensable aujourd’hui » : l’Insee chiffre le phénomène des « nouveaux pères »
   https://www.lefigaro.fr/actualite-france/des-peres-se-vantant-de-n-avoir-jamais-change-une-couche-cela-parait-impensable-aujourd-hui-l-insee-chiffre-le-phenomene-des-nouveaux-peres-20261203
   DÉCRYPTAGE - Le recours au congé de paternité a progressé mais l’implication des pères auprès des enfants reste limitée, selon le dernier « Portrait social de la France ».
@@ -341,4 +338,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le policier publie un livre dans lequel il dévoile les coulisses des neuf ans d’enquête judiciaire qui ont valu à l’ancien président de la République d’être condamné en appel, le 30 novembre, pour association de malfait…
 
 ## Diagnostic
-- Tri : 11 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 11 article(s) écartés (sport, culture…), 0 renvoyé(s) vers International
