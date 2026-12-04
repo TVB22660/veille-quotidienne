@@ -1,24 +1,25 @@
-SAINTS — généré le 2026-12-03 10:24 (heure de Paris)
-Date : jeudi 3 décembre 2026 (2026-12-03)
+SAINTS — généré le 2026-12-04 03:39 (heure de Paris)
+Date : vendredi 4 décembre 2026 (2026-12-04)
 
 ## Calendrier romain actuel (AELF, France)
 - Jour liturgique : de la férie
-- Fête / saint : S. François Xavier, prêtre
-- Ligne 1 : jeudi, 1ère Semaine de l'Avent
-- Ligne 2 : S. François Xavier, prêtre
-- Ligne 3 : Mémoire
-- Couleur liturgique : blanc
+- Fête / saint : S. Jean de Damas, prêtre et docteur de l'Eglise
+- Ligne 1 : vendredi, 1ère Semaine de l'Avent
+- Ligne 2 : S. Jean de Damas, prêtre et docteur de l'Eglise
+- Ligne 3 : Mémoire facultative
+- Couleur liturgique : violet
 - Temps liturgique : avent
-- Saint du jour (Nominis) : Saint François-Xavier - Jésuite missionnaire (+ 1552)
+- Saint du jour (Nominis) : Sainte Barbe - Vierge et martyre (+ 235)
+- Saint du jour (Nominis) : Saint Jean Damascène - Jean de Damas, Docteur de l'Église (+ 749)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : S. Francisci Xaverii Confessoris III. classis
-- Commemoratio: Feria V infra Hebdomadam I Adventus
-- Martyrologe : Dans l'île de San-Chan, dans la rivière Canton, en Chine, saint François Xavier de la Compagnie de Jésus, apôtre des Indes, illustre pour la conversion des païens, les dons et les miracles, qui est décédé (en 1552) plein de bon…
-- Martyrologe : En Judée, le saint prophète Sophonie, (au VIIe siècle avant J.-C. Il est le neuvième des douze petits prophètes.)
-- Martyrologe : À Rome, les saints martyrs le tribun Claude, sa femme Hilarie, leurs fils Jason et Marus, et soixante-dix soldats. L'empereur Numérien ordonna qu'une grande pierre soit attachée à Claude et qu'il soit jeté dans la rivière, les…
-- Martyrologe : À Tanger, au Maroc, (en 398,) le saint martyr Cassien. Il avait depuis longtemps occupé la charge de clerc public quand lui vint de Dieu la pensée que c'était une chose maudite de servir pour le massacre des chrétiens, il démis…
-- Martyrologe : De même en Afrique, les saints martyrs Claude, Crispin, Magina, Jean et Étienne.
-- Martyrologe : En Hongrie, le saint martyr Agricola.
-- Martyrologe : À Nicomédie, les saints martyrs Ambicus, Victor et Julius.
-- Martyrologe : À Milan, (vers l'an 318,) le saint Confesseur Miroclès, évêque (de cette ville), dont il est question dans les écrits de saint Ambroise.
+- Jour : S. Petri Chrysologi Episcopi Confessoris et Ecclesiæ Doctoris III. classis
+- Commemoratio: Feria VI infra Hebdomadam I Adventus
+- Martyrologe : Saint Pierre Chrysologue, Évêque de Ravenne, Confesseur et Docteur de l’Église, dont il est fait mention le 4 des nones de ce mois (2 décembre).
+- Martyrologe : À Nicomédie, la passion de sainte Barbe, Vierge et Martyre. Durant la persécution de Maximin, elle subit d’abord les rigueurs de la prison, puis fut brûlée avec des torches et eut les seins coupés. Enfin, après d’autres tourmen…
+- Martyrologe : À Constantinople, saint Théophane et ses compagnons.
+- Martyrologe : Dans la province du Pont, le bienheureux Mélèce, Évêque et Confesseur. Déjà très remarquable par son érudition, il le fut davantage encore par les qualités de son âme et la pureté de sa vie.
+- Martyrologe : À Bologne, saint Félix, Évêque, qui sous saint Ambroise avait été Diacre de l’Église de Milan.
+- Martyrologe : En Angleterre, saint Osmond, Évêque et Confesseur.
+- Martyrologe : À Cologne, saint Annon, Évêque.
+- Martyrologe : En Mésopotamie, saint Maruthas, Évêque. Il rebâtit les églises de Dieu détruites en Perse durant la persécution du roi Isdegerde et opéra tant de miracles qu’il mérita d’être honoré même chez ses ennemis.
