@@ -1,25 +1,23 @@
-SAINTS — généré le 2026-12-04 17:23 (heure de Paris)
-Date : vendredi 4 décembre 2026 (2026-12-04)
+SAINTS — généré le 2026-12-05 06:05 (heure de Paris)
+Date : samedi 5 décembre 2026 (2026-12-05)
 
 ## Calendrier romain actuel (AELF, France)
 - Jour liturgique : de la férie
-- Fête / saint : S. Jean de Damas, prêtre et docteur de l'Eglise
-- Ligne 1 : vendredi, 1ère Semaine de l'Avent
-- Ligne 2 : S. Jean de Damas, prêtre et docteur de l'Eglise
-- Ligne 3 : Mémoire facultative
+- Fête / saint : de la férie
+- Ligne 1 : samedi, 1ère Semaine de l'Avent
+- Ligne 2 : de la férie
 - Couleur liturgique : violet
 - Temps liturgique : avent
-- Saint du jour (Nominis) : Sainte Barbe - Vierge et martyre (+ 235)
-- Saint du jour (Nominis) : Saint Jean Damascène - Jean de Damas, Docteur de l'Église (+ 749)
+- Saint du jour (Nominis) : Saint Gérald - Archevêque de Braga (+ v. 1108)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : S. Petri Chrysologi Episcopi Confessoris et Ecclesiæ Doctoris III. classis
-- Commemoratio: Feria VI infra Hebdomadam I Adventus
-- Martyrologe : Saint Pierre Chrysologue, Évêque de Ravenne, Confesseur et Docteur de l’Église, dont il est fait mention le 4 des nones de ce mois (2 décembre).
-- Martyrologe : À Nicomédie, la passion de sainte Barbe, Vierge et Martyre. Durant la persécution de Maximin, elle subit d’abord les rigueurs de la prison, puis fut brûlée avec des torches et eut les seins coupés. Enfin, après d’autres tourmen…
-- Martyrologe : À Constantinople, saint Théophane et ses compagnons.
-- Martyrologe : Dans la province du Pont, le bienheureux Mélèce, Évêque et Confesseur. Déjà très remarquable par son érudition, il le fut davantage encore par les qualités de son âme et la pureté de sa vie.
-- Martyrologe : À Bologne, saint Félix, Évêque, qui sous saint Ambroise avait été Diacre de l’Église de Milan.
-- Martyrologe : En Angleterre, saint Osmond, Évêque et Confesseur.
-- Martyrologe : À Cologne, saint Annon, Évêque.
-- Martyrologe : En Mésopotamie, saint Maruthas, Évêque. Il rebâtit les églises de Dieu détruites en Perse durant la persécution du roi Isdegerde et opéra tant de miracles qu’il mérita d’être honoré même chez ses ennemis.
+- Jour : Sabbato infra Hebdomadam I Adventus III. classis
+- Commemoratio : S. Sabbæ Abbatis
+- Martyrologe : En Judée, saint Sabbas, Abbé, né à Mutala, ville de Cappadoce (aujourd’hui Talas en Turquie). Il donna un exemple admirable de sainteté, combattit avec courage pour la foi catholique contre ceux qui attaquaient le saint concile…
+- Martyrologe : À Nice, près du Var, saint Basse, Évêque. Durant la persécution de Dèce et de Valérien, il fut pour la foi du Christ et sur l’ordre du préfet Pérennius tourmenté sur le chevalet, brûlé avec des lames rougies au feu, meurtri à c…
+- Martyrologe : À Pavie, saint Dalmace, Évêque et Martyr, qui souffrit durant la persécution de Maximien.
+- Martyrologe : À Corfinium (aujourd’hui San Pelino), dans les Abruzzes, saint Pelin, Évêque de Brindisi. Comme il avait, sous Julien l’Apostat, renversé par sa prière le temple de Mars, les pontifes de ce temple le maltraitèrent avec une extr…
+- Martyrologe : Le même jour, saint Anastase, qui, poussé par un désir ardent du martyre, alla de lui-même se présenter aux persécuteurs.
+- Martyrologe : À Thagura, en Afrique (aujourd’hui Taoura en Algérie), les saints Jules, Potamie, Crispin, Félix, Grat et sept autres Martyrs.
+- Martyrologe : À Tebessa, en Numidie (aujourd’hui Tébessa, en Algérie), sainte Crispine, femme de haute naissance. Au temps des empereurs Dioclétien et Maximien, elle refusa de sacrifier aux idoles et eut la tête tranchée par ordre du procons…
+- Martyrologe : À Trèves, saint Nicet, Évêque, homme d’une admirable sainteté.
