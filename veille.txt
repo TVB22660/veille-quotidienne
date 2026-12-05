@@ -1,7 +1,22 @@
-VEILLE — généré le 2026-12-05 10:55 (heure de Paris)
+VEILLE — généré le 2026-12-05 12:20 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [05/12 12:13] Le Figaro — «On ne sait pas encore de quoi il est accusé» : un citoyen français de 65 ans détenu en Biélorussie
+  https://www.lefigaro.fr/international/on-ne-sait-pas-encore-de-quoi-il-est-accuse-un-citoyen-francais-de-65-ans-detenu-en-bielorussie-20261205
+  Selon le journal Le Monde qui a échangé avec sa famille, le Français vivant à Mulhouse était parti en vacances avec son épouse bélarusse en avril.
+- [05/12 11:44] Ouest-France — Un citoyen français de 65 ans est détenu en Biélorussie depuis avril dernier, sans accusation officielle
+  https://www.ouest-france.fr/europe/bielorussie/un-citoyen-francais-de-65-ans-est-detenu-en-bielorussie-depuis-avril-dernier-sans-accusation-officielle-5dd80cc0-f096-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le Français de 65 ans, Boris Chomenko, est détenu en Biélorussie a annoncé ce samedi 5 décembre une source diplomatique à l’AFP. Il serait détenu depuis avril dernier, sans accusation officielle.
+- [05/12 11:35] Le Figaro — Ukraine : au moins quatre morts dans une «attaque de grande envergure» russe
+  https://www.lefigaro.fr/international/ukraine-au-moins-quatre-morts-dans-une-attaque-de-grande-envergure-russe-20261205
+  Selon Volodymyr Zelensky, plusieurs régions ont été visées par des drones et des missiles.
+- [05/12 11:10] Le Monde — EN DIRECT, guerre en Ukraine : une « attaque de grande envergure » fait quatre morts à Kiev et à Kaniv, selon Volodymyr Zelensky
+  https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-une-attaque-de-grande-envergure-fait-quatre-morts-a-kiev-et-kaniv-selon-volodymyr-zelensky_6816226_3210.html
+  Le président ukrainien a appelé, une nouvelle fois, ses alliés occidentaux à lui fournir plus de moyens, et notamment des intercepteurs américains Patriot, seuls capables de contrer les armes russes les plus sophistiqué…
+- [05/12 11:00] Le Monde — En Finlande, les propos d’Alexander Stubb en défense des data centers font polémique
+  https://www.lemonde.fr/international/article/2026/12/05/en-finlande-les-propos-d-alexander-stubb-en-defense-des-data-centers-font-polemique_6818544_3210.html
+  En plein scandale impliquant la filiale finlandaise de Google, les militants d’une organisation environnementale ont appelé à manifester dimanche 6 décembre, devant le palais présidentiel, où auront lieu les célébration…
 - [05/12 10:00] Le Monde — Le Royaume-Uni précise les conditions pour les échanges entre jeunes Européens et Britanniques
   https://www.lemonde.fr/international/article/2026/12/05/le-royaume-uni-precise-les-conditions-pour-les-echanges-entre-jeunes-europeens-et-britanniques_6818534_3210.html
   Le programme d’échange, Youth Experience Scheme, doit permettre aux jeunes Européens et Britanniques âgés de 18 à 31 ans de renouer avec une forme de mobilité rendue difficile depuis la mise en place du Brexit, en janvi…
@@ -14,9 +29,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 09:00] Le Monde — L’armée iranienne affirme que le crash du F-16 américain, dont le pilote a été secouru, a été causé par le tir d’un « autre avion de chasse américain »
   https://www.lemonde.fr/international/article/2026/12/05/l-armee-iranienne-affirme-que-le-crash-du-f-16-americain-dont-le-pilote-a-ete-secouru-a-ete-cause-par-un-tir-d-un-autre-avion-de-chasse-americain_6818365_3211.html
   « Personne ne sait exactement ce qui est arrivé à l’avion », affirmait quelques heures plus tôt le président américain, Donald Trump, évoquant la possibilité d’un « problème lié à l’appareil » ou l’éventualité d’un tir.
-- [05/12 08:46] Le Figaro — «Une éjection d’urgence» : un pilote américain de F-16 secouru après un crash près de l'Iran
-  https://www.lefigaro.fr/international/une-ejection-d-urgence-un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-l-iran-20261205
-  Le Pentagone considère que l’incident, impliquant un F-16, aurait probablement été provoqué par un missile sol-air tiré par les forces iraniennes.
 - [05/12 08:23] franceinfo — Donald Trump annonce qu’un pilote américain de F-16 a été secouru aux abords du détroit d’Ormuz, près de l’Iran
   https://www.franceinfo.fr/monde/iran/donald-trump-annonce-qu-un-pilote-americain-de-f-16-a-ete-secouru-pres-de-l-iran_8315841.html#xtor=RSS-3-[lestitres]
   "Il est en excellente forme (...) Ils sont allés le chercher. Personne ne sait exactement ce qui est arrivé à l'avion, un F-16", a précisé le président américain.
@@ -27,21 +39,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/usa/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_8315850.html#xtor=RSS-3-[lestitres]
   Ancien conseiller à la sécurité nationale du président, il avait été écarté de ce poste après seulement quatre mois en mai 2025.
 - [05/12 06:59] franceinfo — Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie
-  https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html#xtor=RSS-3-%5Bmonde%5D
   Malgré les menaces de guerre hybride menée par Moscou, la Lettonie, la Lituanie et la Pologne autorisent encore les passages à six postes-frontières. Mais avec d'importantes restrictions.
 - [05/12 06:49] Le Monde — Un réseau irako-kurde de passeurs de migrants par la Manche démantelé
   https://www.lemonde.fr/international/article/2026/12/05/un-reseau-irako-kurde-de-passeurs-de-migrants-par-la-manche-demantele_6818519_3210.html
   Onze personnes ont été interpellées en France, au Royaume-Uni et aux Pays-Bas, après une enquête qui a révélé un trafic piloté en partie depuis une cellule de prison française.
-- [05/12 06:35] Le Monde — EN DIRECT, guerre en Ukraine : deux morts dans une attaque russe à Kiev, vendredi soir
-  https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-deux-morts-apres-de-nouvelles-attaques-sur-kiev-vendredi-soir_6816226_3210.html
-  Douze personnes ont été blessées alors que la capitale ukrainienne avait déjà été visée en journée. De nombreux pays, dont la France et le Royaume, ainsi que l’Union européenne et l’OTAN ont appelé la Russie à engager d…
 - [05/12 06:30] Le Monde — Au Texas, l’armée américaine s’apprête à fusiller Nidal Hasan, une première depuis le précédent désastreux de 1945
   https://www.lemonde.fr/international/article/2026/12/05/au-texas-l-armee-americaine-s-apprete-a-fusiller-nidal-hasan-une-premiere-depuis-le-precedent-desastreux-de-1945_6818516_3210.html
   L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, doit être exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la f…
 - [05/12 06:00] Le Monde — Guerre en Ukraine : Moscou manie la propagande pour éjecter les Européens des pourparlers de paix
   https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html
   Après la publication d’un échange vraisemblablement faux entre le président français et le premier ministre britannique, des responsables russes ont copieusement accusé les Européens de haine anti-russe. Un message usur…
-- [05/12 06:00] Le Monde — L’Ukraine pourchasse les Russes jusqu’en Afrique, cinq ans après son invasion
+- [05/12 06:00] Le Monde — Comment l’Ukraine pourchasse les Russes jusqu’en Afrique
   https://www.lemonde.fr/afrique/article/2026/12/05/cinq-ans-apres-son-invasion-l-ukraine-pourchasse-les-russes-jusqu-en-afrique_6818508_3212.html
   L’attaque de Benghazi, en Libye, a confirmé l’extension en Afrique du conflit entre la Russie et l’Ukraine. Depuis 2023, d’abord au Soudan, ensuite au Mali ou encore au Nigeria, Kiev est à la manœuvre pour combattre les…
 - [05/12 06:00] franceinfo — Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne
@@ -50,12 +59,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 05:48] Le Monde — Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche
   https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html
   L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de porte-parole le 1ᵉʳ janvier, a annoncé le président américain, vendredi soir. Il avait quitté son poste de conseiller à la sécurité n…
-- [05/12 05:30] Le Monde — Techniques ancestrales et créateurs contemporains : près de Marrakech, la petite fabrique des tapis Beni Rugs
-  https://www.lemonde.fr/m-styles/article/2026/12/05/techniques-ancestrales-et-createurs-contemporains-pres-de-marrakech-la-petite-fabrique-des-tapis-beni-rugs_6818503_4497319.html
-  Fascinés par le tissage traditionnel berbère, les New-Yorkais Robert Wright et Tiberio Lobo-Navia ont fondé en 2018 la marque de tapis Beni Rugs. C’est dans une manufacture près de Marrakech qu’ils font fabriquer, selon…
-- [05/12 05:00] Le Monde — Dans le détroit d’Ormuz, de plus en plus de navires attaqués, mais des mines introuvables
-  https://www.lemonde.fr/international/article/2026/12/05/dans-le-detroit-d-ormuz-de-plus-en-plus-de-navires-attaques-mais-des-mines-introuvables_6818500_3210.html
-  Malgré d’importants moyens déployés, l’armée américaine peine à sécuriser complètement le passage de navires commerciaux dans le détroit d’Ormuz. Contrairement à ce qu’affirme Téhéran, ils ne sont pas victimes de mines,…
 - [05/12 03:33] Le Monde — Au Texas, un agent de la police de l’immigration ICE blesse grièvement par balle un homme
   https://www.lemonde.fr/international/article/2026/12/05/l-ice-la-police-de-l-immigration-americaine-blesse-grievement-par-balle-un-homme-au-texas_6818431_3210.html
   L’homme aurait été « transporté à l’hôpital dans un état critique » afin d’y être opéré, selon le chef de la police de San Antonio, où se sont produits les faits.
@@ -80,12 +83,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [04/12 21:00] Le Figaro — «Partout où je regardais, je voyais mes enfants morts» : dans la région soudanaise du Nil Bleu, les civils fuient les drones tueurs des rebelles
   https://www.lefigaro.fr/international/partout-ou-je-regardais-je-voyais-mes-enfants-morts-dans-la-region-soudanaise-du-nil-bleu-les-civils-fuient-les-drones-tueurs-des-rebelles-20261204
   REPORTAGE - Relativement épargnée par la guerre qui ravage le pays depuis le 15 avril 2023, cette province a basculé dans la violence depuis que les Forces de soutien rapide se sont emparées de la ville de Kurmuk, à la…
-- [04/12 20:57] franceinfo — John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison
-  https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html#xtor=RSS-3-%5Bmonde%5D
-  L'ancien conseiller de Donald Trump avait, en juin, plaidé coupable d'un chef d'accusation de rétention de documents relevant de la défense nationale, dans le cadre d'un accord avec l'accusation prévoyant une peine maxi…
-- [04/12 20:47] franceinfo — Russie : une explosion suivie d'un incendie fait cinq morts sur un site nucléaire
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-une-explosion-suivie-d-un-incendie-fait-cinq-morts-sur-un-site-nucleaire_8315328.html#xtor=RSS-3-%5Bmonde%5D
-  Une explosion a fait cinq morts et provoqué un incendie, dans la nuit du jeudi 3 au vendredi 4 décembre, à 400 km de Moscou, dans un centre de munitions du site nucléaire de Sarov.
 - [04/12 18:49] Le Figaro — Les manœuvres de Poutine pour discréditer les Européens
   https://www.lefigaro.fr/international/les-manoeuvres-de-poutine-pour-discrediter-les-europeens-20261204
   La « fuite » d’une prétendue conversation entre le président français et le premier ministre britannique, Andy Burnham, dans laquelle ils auraient notamment souhaité que la Russie « perde la Crimée et Kaliningrad », est…
@@ -112,18 +109,60 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Implanté depuis 1946 à Sarov, ville située dans la région de Nijni Novgorod, à environ 450 km de Moscou, l’Institut panrusse de recherche scientifique en physique expérimentale [VNIIEF] est à la Russie ce que la Directi…
 
 ## France
-- [05/12 10:49] Ouest-France — Jean-Jacques Goldman fait une apparition surprise lors du Téléthon et offre un objet unique pour la bonne cause
-  https://www.ouest-france.fr/sante/telethon/jean-jacques-goldman-fait-une-apparition-surprise-lors-du-telethon-et-offre-un-objet-unique-pour-la-bonne-cause-86ed7756-f089-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Sa présence médiatique est extrêmement rare. Vendredi 4 décembre, l’une des stars préférées des Français, Jean-Jacques Goldman, est apparue à l’antenne pour soutenir la cause du Téléthon… et offrir l’une de ses récompen…
-- [05/12 10:48] Le Figaro — EN DIRECT - Banquet du Canon français à Vannes : un important dispositif de sécurité déployé, déjà plusieurs interpellations
+- [05/12 12:14] Ouest-France — 24 Heures du Mans, Céline Dion, Tour de France… célébrités et grandes marques font remporter une centaine de lots pendant le Téléthon
+  https://www.ouest-france.fr/sante/telethon/24-heures-du-mans-celine-dion-tour-de-france-celebrites-et-grandes-marques-font-remporter-une-centaine-de-lots-pendant-le-telethon-1612c38c-ee37-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le Téléthon s’apprête à vivre sa 40e édition ce week-end des 4 et 5 décembre 2026. À cette occasion, l’association organise sa traditionnelle tombola Stars solidaires. Deux places VIP pour les 24 Heures du Mans (Sarthe)…
+- [05/12 12:04] Le Figaro — EN DIRECT - Banquet du Canon français à Vannes : le préfet du Morbihan signale la présence de «profils radicalisés» ayant «l’intention d’en découdre»
   https://www.lefigaro.fr/actualite-france/en-direct-banquet-du-canon-francais-a-vannes-ce-samedi-un-important-dispositif-de-securite-deploye-deja-plusieurs-interpellations-20261205
-  Une semaine après les violences qui avaient marqué l’événement à Biarritz, quelque 3000 convives sont attendus vers midi au parc des expositions de Vannes. Les autorités estiment que le rassemblement d’opposants, prévu…
-- [05/12 10:45] Le Figaro — Sécheresse au Botswana: 41 éléphants morts découverts dans la réserve du Kalahari central
-  https://www.lefigaro.fr/animaux/secheresse-au-botswana-41-elephants-morts-decouverts-dans-la-reserve-du-kalahari-central-20261205
-  Ces pachydermes auraient souffert d’une privation prolongée d’eau, liée à des dommages sur des infrastructures essentielles. Des recherches aériennes et des autopsies sont en cours.
-- [05/12 10:38] Le Figaro — EN DIRECT - Présidentielle 2027 : «Si nous ne sommes pas capables de désigner un seul champion, nous serons éliminés du deuxième tour», estime Bruno Retailleau
+  Une semaine après les violences qui avaient marqué l’événement à Biarritz, quelque 3000 convives sont attendus vers midi au parc des expositions de Vannes. Près de 400 personnes sont rassemblées du côté de la manifestat…
+- [05/12 12:02] Le Monde — EN DIRECT, présidentielle 2027 : suivez les meetings de Jean-Luc Mélenchon, Raphaël Glucksmann, Fabien Roussel et les derniers événements de la campagne
+  https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html
+  Jean-Luc Mélenchon (LFI) tient un meeting au Havre, terre d’Edouard Philippe (Horizons), samedi à partir de 15 heures. Dimanche, c’est à Raphaël Glucksmann (Place publique - Parti socialiste) de rassembler ses soutiens…
+- [05/12 12:02] Le Monde — Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola
+  https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html
+  La personnalité préférée des Français a fait une apparition surprise, vendredi soir en visioconférence sur France 3, pour saluer Patrick Fiori, parrain de cette 40ᵉ édition, et offrir à la tombola le Grammy Award qu’il…
+- [05/12 12:00] Le Figaro — La lutte contre la «domination adulte», ce nouveau grand combat pour les droits des enfants, repris dans le programme de LFI
+  https://www.lefigaro.fr/actualite-france/la-lutte-contre-la-domination-adulte-ce-nouveau-grand-combat-pour-les-droits-des-enfants-repris-dans-le-programme-de-lfi-20261205
+  D’Instagram au programme de la France insoumise. Ces trois dernières années, ce concept est sorti de la marge. Selon cette hypothèse, les enfants sont méprisés par la majorité des adultes, même les mieux intentionnés vi…
+- [05/12 11:59] franceinfo — Présidentielle 2027 : Jean-Luc Mélenchon "placerait le pays dans une situation extrêmement dangereuse", assure Edouard Philippe avant le meeting de LFI au Havre
+  https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]
+  Le leader de LFI tient samedi un nouveau meeting au Havre, ville dirigée par un candidat, Edouard Philippe, en chute dans les sondages.
+- [05/12 11:57] Le Figaro — En bord de mer, plus d’un propriétaire sur deux a 65 ans ou plus
+  https://www.lefigaro.fr/actualite-france/en-bord-de-mer-plus-d-un-proprietaire-sur-deux-a-65-ans-ou-plus-20261205
+  EXCLUSIF - Le littoral français attire les jeunes retraités, souvent franciliens et diplômés, pendant que les jeunes actifs, recalés par les prix, migrent vers l’intérieur des terres. Analyse.
+- [05/12 11:46] Ouest-France — Un accident de la route se produit au pied du château d’Angers : deux hommes blessés, l’un est hospitalisé au CHU dans un état critique
+  https://www.ouest-france.fr/societe/faits-divers/deux-blesses-dont-un-hospitalise-dans-un-etat-critique-dans-un-accident-de-la-route-au-pied-du-chateau-dangers-857b4bc2-f080-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Tôt ce samedi matin 5 décembre, deux hommes de 40 ans ont été blessés dans un accident de la route à Angers, au pied du château, impliquant un seul véhicule utilitaire. L’un des deux a été hospitalisé dans un état criti…
+- [05/12 11:45] Ouest-France — À la recherche d’un compagnon de balade affectueux et câlin ? Le chien Manouche est peut-être le candidat idéal
+  https://www.ouest-france.fr/societe/animaux/a-la-recherche-dun-compagnon-de-balade-affectueux-et-calin-le-chien-manouche-est-peut-etre-le-candidat-ideal-8d701efa-efe2-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Âgé de six ans, ce croisé berger est agréable en laisse en plus d’être câlin et indifférent aux chats. Autant de qualités qui en feront sans aucun doute un compagnon parfait pour des sorties randonnées.
+- [05/12 11:41] Ouest-France — Un jeune homme tué et quatre personnes blessées dans une violente explosion en plein centre-ville de Marseille
+  https://www.ouest-france.fr/societe/faits-divers/un-jeune-homme-tue-et-quatre-personnes-blessees-dans-une-violente-explosion-en-plein-centre-ville-de-marseille-1bc7834e-f094-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un jeune homme est décédé ce vendredi 4 décembre dans la soirée à Marseille. Quatre autres sont blessés. En cause : une explosion provoquée par un « feu de joie ».
+- [05/12 11:30] Ouest-France — VIDÉO. Dans leur brasserie installée dans une ancienne écurie en Bretagne, ces passionnés créent des bières vivantes et enthousiasmantes
+  https://www.ouest-france.fr/economie/artisanat/video-dans-leur-brasserie-installee-dans-une-ancienne-ecurie-en-bretagne-ces-passionnes-creent-des-bieres-vivantes-et-enthousiasmantes-de1df342-efea-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Après être tombés amoureux de l’art de la bière outre-Manche, Line Moullier et Fabien Raynard ont créé la brasserie Kauri dans le Finistère. Des bières artisanales délicates et ancrées dans leur territoire grâce aux fru…
+- [05/12 11:27] Le Figaro — Prétendus saluts nazis, cabale anti-Stérin : le Canon français depuis des mois dans le viseur de LFI et de la gauche radicale
+  https://www.lefigaro.fr/actualite-france/pretendus-saluts-nazis-cabale-anti-sterin-aux-banquets-du-canon-francais-la-gauche-joue-les-trouble-fete-20260514
+  GRAND RÉCIT - Les banquets franchouillards organisés par l’entreprise sont dans le viseur de La France insoumise et d’une partie de la presse.
+- [05/12 11:23] franceinfo — "Affaires sensibles". "Ma Dalton" ou "Mamie Trésor" ? Autour de Marie-Thérèse Garcia, la plus vieille détenue de France, deux clans déchirés par une guerre familiale
+  https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-affaires-sensibles-ma-dalton-ou-mamie-tresor-autour-de-marie-therese-garcia-la-plus-vieille-detenue-de-france-deux-clans-dechires-par-une-guerre-familiale_8314926.html#xtor=RSS-3-[lestitres]
+  Meurtrière capable de démembrer sa victime ou mamie gâteau ? Qui est vraiment Marie-Thérèse Garcia, 80 ans ? Ce mystère irrésolu depuis trente ans déchire sa propre famille. Pour cette enquête à voir le 5 décembre 2026…
+- [05/12 11:16] Ouest-France — Un homme retrouvé mort en Bretagne, une flèche dans le thorax : gendarmes, pompiers et Samu sur les lieux du drame
+  https://www.ouest-france.fr/societe/faits-divers/un-homme-retrouve-mort-en-bretagne-une-fleche-dans-le-thorax-gendarmes-pompiers-et-samu-sur-les-lieux-du-drame-909f9758-f092-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Vendredi 4 décembre 2026, au Relecq-Kerhuon, près de Brest (Finistère), un homme a été retrouvé mort, non loin de la voie publique, avec une flèche dans le thorax. Un fait divers qui interpelle.
+- [05/12 11:15] Le Monde — Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches
+  https://www.lemonde.fr/economie/article/2026/12/05/le-tour-du-monde-en-avion-prive-un-tourisme-tres-polluant-pour-voyageurs-tres-riches_6818546_3234.html
+  Ces périples proposés par plusieurs compagnies se portent bien en dépit de leur impact sur le réchauffement climatique. Durant vingt et un jours, ils emmènent leurs clients de l’Ile de Pâques aux temples d’Angkor.
+- [05/12 11:00] Le Monde — Le soignant qui a changé ma vie : « Ayant grandi avec un eczéma sévère, je m’étais en quelque sorte résignée. Jusqu’à ce que je rencontre Aurélie »
+  https://www.lemonde.fr/intimites/article/2026/12/05/le-soignant-qui-a-change-ma-vie-ayant-grandi-avec-un-eczema-severe-je-m-etais-en-quelque-sorte-resignee-jusqu-a-ce-que-je-rencontre-aurelie_6818545_6190330.html
+  Chaque mois, « Le Monde » part à la rencontre d’un soignant et d’un soigné qui, ensemble et au-delà du soin, ont su nouer un lien. Clara explique en quoi la dermatologue montpelliéraine Aurélie Du-Thanh a été, pour elle…
+- [05/12 10:56] Le Figaro — EN DIRECT - Présidentielle 2027 : «Si nous ne sommes pas capables de désigner un seul champion, nous serons éliminés du deuxième tour», estime Bruno Retailleau
   https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-meeting-havre-bruno-retailleau-raphael-glucksmann-fabien-roussel-20261205
   Le candidat LR à l’Élysée a par ailleurs saisi le Conseil constitutionnel pour contester les dates du 18 avril et du 2 mai retenues par le gouvernement pour la présidentielle. Il demande de les avancer d’une semaine pou…
+- [05/12 10:55] franceinfo — Deux personnes interpellées en amont d'un nouveau banquet du Canon français à Vannes, annonce le préfet du Morbihan
+  https://www.franceinfo.fr/societe/le-canon-francais/deux-personnes-interpellees-en-amont-d-un-nouveau-banquet-du-canon-francais-a-vannes-annonce-le-prefet-du-morbihan_8315973.html#xtor=RSS-3-[lestitres]
+  Un important dispositif de sécurité a été déployé dans la ville pour la tenue de ce nouveau banquet, auquel des manifestants entendent s'opposer, avec un risque élevé de tensions une semaine après les incidents à Biarri…
 - [05/12 10:32] franceinfo — "Il ne faut surtout pas interdire" les banquets du Canon français, selon Bruno Retailleau
   https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-ne-faut-surtout-pas-interdire-les-banquets-du-canon-francais-selon-bruno-retailleau_8285819.html#xtor=RSS-3-%5Bpolitique%5D
   Invité politique de "La Matinale" du 5 décembre sur franceinfo, Bruno Retailleau, candidat LR à la présidentielle 2027, est revenu sur les polémiques liées aux banquets du Canon français. Selon lui, il faut davantage co…
@@ -136,39 +175,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 10:22] Le Figaro — Le banquet du Canon français aura bien lieu ce samedi à Vannes malgré « des risques importants » de troubles
   https://www.lefigaro.fr/nantes/le-banquet-francais-a-vannes-maintenu-samedi-malgre-des-risques-importants-de-troubles-20261204
   Plus de 2000 manifestants sont attendus ce 5 décembre a annoncé le préfet du Morbihan. Un important dispositif de sécurité sera mis en place.
-- [05/12 10:21] Ouest-France — « J’étais sceptique mais c’est bluffant » : ce coach sportif reprend un studio de renforcement musculaire par électrostimulation à Angers
-  https://www.ouest-france.fr/pays-de-la-loire/angers-49000/paul-choplin-jongle-running-et-renforcement-41159b36-ee6e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Coach sportif diplômé de l’IRSS (Institut régional sport et santé) du Mans, Paul Choplin a repris le studio de renforcement musculaire par électrostimulation situé rue des Ponts-de-Cé, à Angers.
-- [05/12 10:20] Le Figaro — Malgré le flop au box-office, Christopher Nolan, Jane Fonda et Anna Hattaway défendent Digger
-  https://www.lefigaro.fr/cinema/malgre-le-flop-au-box-office-christopher-nolan-jane-fonda-et-anna-hattaway-defendent-digger-20261205
-  La satire politique d’Alejandro González Iñárritu, avec ses 51 millions de dollars de recettes, échoue à faire du retour de Tom Cruise dans le cinéma d’auteur un succès populaire, mais bénéficie d’un large soutien des c…
 - [05/12 10:19] Le Monde — Présidentielle 2027 : Bruno Retailleau saisit le Conseil Constitutionnel pour contester les dates de l’élection, par crainte d’« expressions politiques » lors du 1er-Mai
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-contester-les-dates-de-l-election-par-crainte-d-expressions-politiques-lors-du-1er-mai_6818538_6205049.html
-  Invoquant le respect de la « période de silence électoral », le candidat LR à l’Elysée, partisan d’une primaire avec ses adversaires de droite et du centre, souhaite avancer d’une semaine les scrutins des premier et sec…
-- [05/12 10:14] Ouest-France — Présidentielle 2027 : Bruno Retailleau saisit le Conseil constitutionnel sur les dates des premier et second tours qu’il conteste
-  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-des-premier-et-second-tours-quil-conteste-83685326-f084-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le candidat Les Républicains à l’Élysée conteste depuis plusieurs mois déjà les dates du 18 avril et du 2 mai retenues par le gouvernement pour la présidentielle. Bruno Retailleau a saisi le Conseil constitutionnel vend…
+  Invoquant le respect de la « période de silence électoral », le candidat LR à l’Elysée souhaite avancer d’une semaine les scrutins des premier et second tours, aux dates des dimanches 11 et 25 avril.
 - [05/12 10:05] Le Monde — Le maire de Paris, Emmanuel Grégoire, change de directeur de cabinet et consolide sa garde rapprochée
   https://www.lemonde.fr/politique/article/2026/12/05/le-maire-de-paris-emmanuel-gregoire-change-de-directeur-de-cabinet-et-consolide-sa-garde-rapprochee_6818535_823448.html
   Paul Tirot, un des plus fidèles collaborateurs du maire, devrait être nommé à la tête du cabinet en remplacement de Delphine Rouilleault.
-- [05/12 10:03] Ouest-France — Percuté par une voiture, un jeune piéton de 20 ans meurt en pleine nuit dans un accident à Cholet : l’automobiliste prend la fuite
-  https://www.ouest-france.fr/societe/faits-divers/percute-par-une-voiture-un-jeune-pieton-de-20-ans-meurt-en-pleine-nuit-dans-un-accident-de-la-route-a-cholet-b1799960-f07e-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un jeune homme de 20 ans est mort percuté par une voiture dans la nuit de vendredi 4 à samedi 5 décembre à proximité de la zone d’activités du Cormier à Cholet, dans le sud du Maine-et-Loire. L’automobiliste a pris la f…
 - [05/12 10:02] franceinfo — "Je pense que ce sera moi " : Bruno Retailleau se voit comme l'unique candidat de la droite à la présidentielle
   https://www.franceinfo.fr/elections/je-pense-que-ce-sera-moi-bruno-retailleau-se-voit-comme-l-unique-candidat-de-la-droite-a-la-presidentielle_8315943.html#xtor=RSS-3-%5Bpolitique%5D
   "Je pense que ce sera moi'. Invité de franceinfo ce 5 décembre, Bruno Retailleau, candidat LR à l'élection présidentielle, s'est dit favorable à ce qu'il y ait un candidat unique à droite.
-- [05/12 10:00] Ouest-France — Pourquoi faire de la musculation est un sérieux allié pour lutter contre la dépression
-  https://www.ouest-france.fr/leditiondusoir/2026-12-04/pourquoi-faire-de-la-musculation-est-un-serieux-allie-pour-lutter-contre-la-depression-d851f034-4793-4f6e-9162-853c2cbf3354?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les vertus de l’activité physique sont scientifiquement prouvées sur le corps mais pas seulement. Une récente étude vient notamment confirmer que les sports de résistance musculaire, comme la musculation ou l’haltérophi…
-- [05/12 10:00] Ouest-France — Les retraités agricoles seront-ils encore prêts à travailler dans les fermes après le 1er janvier 2027 ?
-  https://www.ouest-france.fr/economie/agriculture/les-retraites-agricoles-seront-ils-encore-prets-a-travailler-dans-les-fermes-apres-le-1er-janvier-2027-762bd33e-ecda-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les agriculteurs qui prendront leur retraite avant 67 ans, se verront appliquer un écrêtement de leur pension de retraite s’ils continuent de travailler… Cette réforme du cumul emploi retraite concerne tous les pensionn…
 - [05/12 10:00] Le Monde — Budget 2027 : le RN prêt à laisser passer le projet de Sébastien Lecornu
   https://www.lemonde.fr/politique/article/2026/12/05/budget-2027-le-rn-pret-a-laisser-passer-le-projet-de-sebastien-lecornu_6818533_823448.html
   Après avoir examiné la voie des ordonnances, le premier ministre privilégie l’article 49.3 de la Constitution pour faire adopter le projet de loi de finances. Le Rassemblement national se dit prêt à ne pas le censurer.…
-- [05/12 09:55] Ouest-France — Collégiens, personnes âgées, étudiants, tricoteuses… : le médiateur culturel ouvre grand les portes du théâtre
-  https://www.ouest-france.fr/education/orientation/collegiens-personnes-agees-etudiants-tricoteuses-le-mediateur-culturel-ouvre-grand-les-portes-du-theatre-7cc87f28-ec7e-11f1-9369-66ef1b7e4135?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Chaque samedi, Ouest-France présente un métier. Ce 5 décembre 2026, Kaelann Nivet, médiateur culturel au théâtre des Quinconces, au Mans, nous explique son rôle : « Ce n’est pas de remplir les salles, mais de trouver qu…
+- [05/12 10:00] Le Monde — « En fait, vous êtes le PDG de Nvidia et la cadre avec qui vous avez eu une liaison ne fait plus partie de l’entreprise. Vous trouvez ça juste ? »
+  https://www.lemonde.fr/m-le-mag/article/2026/12/05/en-fait-vous-etes-le-pdg-de-nvidia-et-la-cadre-avec-qui-vous-avez-eu-une-liaison-ne-fait-plus-partie-de-l-entreprise-vous-trouvez-ca-juste_6818532_4500055.html
+  Dans sa chronique, Guillemette Faure met en lumière les transformations invisibles de notre époque. Cette semaine, le retour de Jensen Huang, le patron de la tech accusé de liaisons avec des subordonnées au mépris des r…
 - [05/12 09:53] Le Figaro — Macron s’inquiète de voir les Français réaliser «le rêve de Poutine» en 2027... Les indiscrets du Figaro
   https://www.lefigaro.fr/politique/macron-s-inquiete-de-voir-les-francais-realiser-le-reve-de-poutine-en-2027-les-indiscrets-du-figaro-20261204
   CONFIDENTIELS - Chaque semaine, la rédaction emmène ses lecteurs dans les coulisses de la vie politique.
@@ -181,14 +202,11 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 09:43] Le Monde — Présidentielle 2027 : Jordan Bardella aux Antilles, entre opération de communication et contestation populaire
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-jordan-bardella-aux-antilles-entre-operation-de-communication-et-contestation-populaire_6818530_6205049.html
   Le président du Rassemblement national, en campagne pour Marine Le Pen en Guadeloupe et Martinique, a essuyé, malgré un programme tenu longtemps tenu secret, plusieurs mouvements contestataires, sans jamais rencontrer s…
-- [05/12 09:37] Le Figaro — «Notre apport était beaucoup trop juste» : comment ils sont devenus propriétaires sans passer par les banques
-  https://immobilier.lefigaro.fr/article/notre-apport-etait-beaucoup-trop-juste-comment-ils-sont-devenus-proprietaires-sans-passer-par-les-banques-20261205
-  TÉMOIGNAGES - Avec un budget serré et sans aide familiale, obtenir un prêt bancaire relève de l’exploit. Trois primo-accédants dévoilent au Figaro la solution qui leur a permis d’acheter leur résidence principale.
 - [05/12 09:36] franceinfo — François Hollande "sème un peu de confusion à gauche" dans la campagne présidentielle, déplore Yannick Jadot, soutien de Raphaël Glucksmann
-  https://www.franceinfo.fr/politique/raphael-glucksmann/francois-hollande-seme-un-peu-de-confusion-a-gauche-dans-la-campagne-presidentielle-deplore-yannick-jadot-soutien-de-raphael-glucksmann_8315913.html#xtor=RSS-3-%5Bpolitique%5D
+  https://www.franceinfo.fr/politique/raphael-glucksmann/francois-hollande-seme-un-peu-de-confusion-a-gauche-dans-la-campagne-presidentielle-deplore-yannick-jadot-soutien-de-raphael-glucksmann_8315913.html#xtor=RSS-3-[lestitres]
   Le candidat PS-Place publique sera en meeting dimanche à Paris. Un de ses soutiens, le sénateur de Paris Yannick Jadot, regrette la confusion entretenue par François Hollande, à cinq mois du second tour de l'élection pr…
 - [05/12 09:12] franceinfo — Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle
-  https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-%5Bpolitique%5D
   Le candidat des Républicains conteste les dates retenues par le gouvernement avec un second tour fixé au lendemain des manifestations du 1er mai.
 - [05/12 09:00] Le Figaro — « C’est ça, l’armée ! » : Le Figaro Magazine a suivi pas à pas les nouveaux jeunes appelés du service national
   https://www.lefigaro.fr/actualite-france/c-est-ca-l-armee-le-figaro-magazine-a-suivi-pas-a-pas-les-nouveaux-jeunes-appeles-du-service-national-20261205
@@ -202,9 +220,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 07:45] Le Figaro — Blocages dans les lycées et facs : ces élèves qui usent de la violence pour faire plier enseignants et chefs d’établissement
   https://www.lefigaro.fr/actualite-france/blocages-dans-les-lycees-et-facs-ces-eleves-qui-usent-de-la-violence-pour-faire-plier-enseignants-et-chefs-d-etablissement-20261205
   RÉCIT - Depuis deux mois, le mouvement lycéen et étudiant s’accompagne de pressions, violences et intimidations. Menacés, des professeurs songent à quitter le métier, tandis que des proviseurs et présidents d’université…
-- [05/12 07:35] franceinfo — Présidentielle : suivez la journée du samedi 5 décembre marquée par le meeting de Jean-Luc Mélenchon au Havre
-  https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]
-  Le leader de LFI tient samedi un nouveau meeting au Havre, ville dirigée par un candidat, Édouard Philippe, en chute dans les sondages.
 - [05/12 07:04] franceinfo — "Comment ça va se passer plus tard pour entrer dans une école ?" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants
   https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html#xtor=RSS-3-[lestitres]
   Pour répondre aux revendications des lycéens, le gouvernement a promis de faire évoluer Parcoursup à partir de l'année scolaire 2027-2028.
@@ -215,11 +230,8 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://france3-regions.franceinfo.fr/pays-de-la-loire/maine-et-loire/angers/portrait-yolaine-de-kepper-fondatrice-de-l-afm-le-combat-d-une-mere-a-l-origine-des-enormes-progres-contre-la-myopathie-3461150.html#xtor=RSS-3-[lestitres]
   À l'occasion de cette 40ᵉ édition du Téléthon, retour sur le lien historique entre la région angevine et l'Association française contre les myopathies (AFM). En février 1958, face à la myopathie de Duchenne qui touche q…
 - [05/12 07:00] franceinfo — "Je reste déterminé" : malgré la percée de David Lisnard et les mauvais sondages, Bruno Retailleau veut continuer de cravacher dans la campagne présidentielle
-  https://www.franceinfo.fr/elections/je-reste-determine-malgre-la-percee-de-david-lisnard-et-les-mauvais-sondages-bruno-retailleau-veut-continuer-de-cravacher-dans-la-campagne-presidentielle_8309649.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/elections/je-reste-determine-malgre-la-percee-de-david-lisnard-et-les-mauvais-sondages-bruno-retailleau-veut-continuer-de-cravacher-dans-la-campagne-presidentielle_8309649.html#xtor=RSS-3-%5Bpolitique%5D
   Le candidat LR continue de sillonner la France pour parler de son programme, alors que beaucoup d'élus de son parti espèrent un rapprochement avec le maire de Cannes.
-- [05/12 06:58] franceinfo — "Le prix du bois est plus stable que celui du gaz" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage
-  https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html#xtor=RSS-3-[lestitres]
-  Notre série "En toute sobriété" met en avant des solutions locales pour réduire notre consommation et agir face à l'urgence climatique. Dans cet épisode, une agglomération a construit une nouvelle chaudière biomasse pou…
 - [05/12 06:08] Le Monde — Droit de vote à 16 ans : la réforme est-elle possible avant l’élection présidentielle ?
   https://www.lemonde.fr/les-decodeurs/article/2026/12/05/droit-de-vote-a-16-ans-la-reforme-est-elle-possible-avant-l-election-presidentielle_6818515_4355770.html
   Revendication phare du mouvement lycéen, l’abaissement de l’âge du droit de vote de 18 à 16 ans divise les représentants politiques. Sur le plan juridique, sa mise en œuvre s’annonce complexe, d’autant plus avant le scr…
@@ -229,13 +241,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 06:00] Le Monde — La faune aquatique meurtrie par un été de sécheresse et de canicule : « Il y a eu énormément de casse »
   https://www.lemonde.fr/planete/article/2026/12/05/la-faune-aquatique-meurtrie-par-un-ete-de-secheresse-et-de-canicule-il-y-a-eu-enormement-de-casse_6818513_3244.html
   Les chaleurs et les assecs record de l’été ont engendré des épisodes de mortalité inquiétante de poissons dans toute la France. Scientifiques et pêcheurs appellent à mieux protéger les rivières face au changement climat…
-- [05/12 05:30] Le Monde — Etudes longues ou métiers manuels : pourquoi l’école oppose encore les deux
-  https://www.lemonde.fr/m-perso/article/2026/12/05/etudes-longues-ou-metiers-manuels-pourquoi-l-ecole-oppose-encore-les-deux_6818502_4497916.html
-  Plomberie, menuiserie, ébénisterie… Longtemps considérées comme des voies de relégation, elles attirent de plus en plus de diplômés du supérieur qui se reconvertissent dans l’artisanat. Des trajectoires qui interrogent…
-- [05/12 05:00] Le Monde — Suspension de la grenade assourdissante EF-SON : le ministère de l’intérieur s’enferre dans le silence
-  https://www.lemonde.fr/societe/article/2026/12/05/la-mysterieuse-suspension-d-un-modele-de-grenade-assourdissante-par-le-ministere-de-l-interieur_6818498_3224.html
-  L’EF-SON, une grenade utilisée pour le maintien de l’ordre, ne peut plus être employée par la police depuis la fin novembre. Or les blessures que ce modèle est suspecté avoir causées sont similaires à celles constatées…
-- [05/12 04:26] Le Monde — Julie Martinez, élue d’opposition socialiste à Clichy-la-Garenne, hospitalisée après une agression devant son domicile
+- [05/12 04:26] Le Monde — Julie Martinez, élue d’opposition socialiste à Clichy-la-Garenne, hospitalisée à la suite d’une agression devant son domicile
   https://www.lemonde.fr/societe/article/2026/12/05/julie-martinez-elue-d-opposition-socialiste-a-clichy-la-garenne-hospitalisee-apres-une-agression-devant-son-domicile_6818464_3224.html
   L’agression de cette candidate aux municipales de 2026 survient alors qu’une procédure judiciaire est en cours pour des soupçons de fraude électorale impliquant un adjoint au maire. Enceinte de six mois, elle a été mena…
 - [04/12 22:47] Le Figaro — 36 Quai, ultime plongée en images au cœur du mythique QG de la PJ parisienne
@@ -247,21 +253,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [04/12 22:00] franceinfo — Glucksmann en meeting, Hollande en embuscade
   https://www.franceinfo.fr/elections/glucksmann-en-meeting-hollande-en-embuscade_8315301.html#xtor=RSS-3-%5Bpolitique%5D
   Le candidat du Parti socialiste à la présidentielle tiendra son premier meeting dimanche 6 décembre, à Paris. Une prestation qui sera observée de près par François Hollande... On en parle dans le 12e épisode du podcast…
-- [04/12 21:32] franceinfo — REPORTAGE. "C'est un sujet qui a un impact tellement fort" : un collectif réclame une convention citoyenne sur l'IA
-  https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-c-est-un-sujet-qui-a-un-impact-tellement-fort-un-collectif-reclame-une-convention-citoyenne-sur-l-ia_8315292.html#xtor=RSS-3-%5Bpolitique%5D
-  Alors que cinq candidats à la présidentielle ont débattu de l'IA à Paris ce vendredi, le collectif "IA : réveillons-nous", soutenu par le mathématicien Cédric Villani, notamment, demande que les citoyens définissent eux…
 - [04/12 21:30] Le Monde — Les élus girondins tentent de peser sur l’issue du projet de loi logement
   https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html
   Le ministre du logement a réuni en visioconférence, vendredi 4 décembre, les maires et parlementaires des régions sinistrées par les incendies. Selon les élus, le texte pourrait être à nouveau inscrit dès la semaine pro…
 - [04/12 20:10] Le Monde — Présidentielle 2027 : Edouard Philippe doit « sortir ses tripes » dans sa campagne, exhorte Gérald Darmanin
   https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-edouard-philippe-doit-sortir-ses-tripes-dans-sa-campagne-exhorte-gerald-darmanin_6818299_823448.html
   Edouard Philippe « doit trouver une communion avec le peuple français », a affirmé le ministre de la justice, Gérald Darmanin, auprès du quotidien « Le Figaro ». Il attend de son « ami » qu’il s’empare davantage des « t…
-- [04/12 20:00] Le Monde — Le Canon français se heurte aux régionalismes assumés en organisant ses banquets au Pays basque et en Bretagne
-  https://www.lemonde.fr/politique/article/2026/12/04/au-pays-basque-et-en-bretagne-le-canon-francais-se-heurte-aux-regionalismes-assumes_6818298_823448.html
-  Perturbé à Biarritz, contesté à Vannes, le banquet du Canon français est décrit comme un cheval de Troie de l’extrême droite. Appartenant à la galaxie du milliardaire réactionnaire Pierre-Edouard Stérin, cette entrepris…
-- [04/12 19:30] Le Monde — Dans les Hautes-Alpes, une élection annulée à cause d’un deepfake
-  https://www.lemonde.fr/pixels/article/2026/12/04/dans-les-hautes-alpes-une-election-annulee-a-cause-d-un-deepfake_6818295_4408996.html
-  Le Conseil d’Etat a jugé qu’une vidéo générée par l’intelligence artificielle avait fait basculer l’élection municipale dans la commune de Vars : moins en raison de sa nature que de la manière dont elle a été diffusée,…
 - [04/12 17:46] Le Figaro — Xavier de Lauzanne, réalisateur et scénariste : « Le voyage du pape a suscité une ferveur populaire extraordinaire qui a laissé des traces »
   https://www.lefigaro.fr/cinema/xavier-de-lauzanne-realisateur-et-scenariste-le-voyage-du-pape-a-suscite-une-ferveur-populaire-extraordinaire-qui-a-laisse-des-traces-20261203
   ENTRETIEN - Avec Le Pape en France : au cœur d’un voyage historique, Xavier de Lauzanne, avec les productions Eveya, propose de se replonger dans la « parenthèse enchantée » du voyage du pape Léon XIV en France. Un docu…
@@ -283,14 +280,11 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [04/12 14:04] Le Figaro — Nanterre : la préfecture interdit une conférence de Raphaël Arnault, LFI met en cause Laurent Nuñez et le préfet
   https://www.lefigaro.fr/actualite-france/nanterre-la-prefecture-interdit-une-conference-de-raphael-arnault-lfi-met-en-cause-laurent-nunez-et-le-prefet-20261203
   Moins d’un an après la mort de Quentin Deranque à Lyon, le député fiché S du Vaucluse organise plusieurs conférences pour présenter son livre Antifasciste. À Nanterre, une contre-manifestation de militants nationalistes…
-- [04/12 06:15] Le Figaro — « Il faut parler à tout le monde, même aux méchants » : à l’international, Marine Le Pen veut renverser la table
-  https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204
-  DÉCRYPTAGE - Reçue par les journalistes de la presse diplomatique, la candidate du RN veut revenir sur la reconnaissance d’un État palestinien et quitter le commandement intégré de l’Otan.
 
 ## Gendarmerie-police-justice
-- [05/12 10:26] Ouest-France — Un motard perd le contrôle de son engin alors qu’il se rendait à son travail, il est transporté à l’hôpital de Niort
-  https://www.ouest-france.fr/faits-divers/accidents/un-motard-perd-le-controle-de-son-engin-alors-quil-se-rendait-a-son-travail-il-est-transporte-a-lhopital-de-niort-eb8dff38-effc-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Dans le choc survenu ce vendredi 4 décembre 2026, le casque du motard s’est cassé. Heureusement, la tête du pilote n’a pas touché l’asphalte. L’homme âgé de 20 ans a été transporté à l’hôpital de Niort.
+- [05/12 12:15] Zone Militaire — La Chine a tenté d’intercepter un missile balistique depuis un satellite placé sur une orbite basse
+  https://www.opex360.com/2026/12/05/la-chine-a-tente-dintercepter-un-missile-balistique-depuis-un-satellite-place-sur-une-orbite-basse/
+  Reprenant les grandes lignes de l’Initiative de défense stratégique [IDS, surnommée «Guerre des étoiles»] abandonnée après la fin de la Guerre Froide, le programme Golden Dome [«Dôme d’or»], dévoilé par le président Tru…
 - [05/12 08:32] franceinfo — Le banquet du Canon français continue de susciter la polémique
   https://www.franceinfo.fr/societe/le-canon-francais/le-banquet-du-canon-francais-continue-de-susciter-la-polemique_8315877.html#xtor=RSS-3-%5Bfaits-divers%5D
   Une semaine après des incidents à Biarritz (Pyrénées-Atlantiques), le banquet du Canon français se déplace à Vannes (Morbihan), samedi 5 décembre, dans une ambiance toujours tendue. Un dispositif policier très important…
@@ -300,6 +294,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 06:00] franceinfo — Plus d'un an après l'attaque à l'explosif d'un site Loomis dans l'Aveyron, six hommes ont été interpellés
   https://www.franceinfo.fr/faits-divers/plus-d-un-an-apres-l-attaque-a-l-explosif-d-un-site-loomis-dans-l-aveyron-six-hommes-ont-ete-interpelles_8315412.html#xtor=RSS-3-%5Bfaits-divers%5D
   Parmi les personnes interpellées, trois sont âgés de plus de 70 ans. Lors des perquisitions, les enquêteurs ont saisi un important arsenal comprenant des explosifs, des détonateurs et des kalachnikovs.
+- [05/12 05:00] Le Monde — Suspension de la grenade assourdissante EF-SON : le ministère de l’intérieur s’enferre dans le silence
+  https://www.lemonde.fr/societe/article/2026/12/05/la-mysterieuse-suspension-d-un-modele-de-grenade-assourdissante-par-le-ministere-de-l-interieur_6818498_3224.html
+  L’EF-SON, une grenade utilisée pour le maintien de l’ordre, ne peut plus être employée par la police depuis la fin novembre. Or les blessures que ce modèle est suspecté avoir causées sont similaires à celles constatées…
 - [04/12 23:32] franceinfo — Un tramway et une voiture entrent en collision près de Lyon, dix blessés dont un grave
   https://www.franceinfo.fr/faits-divers/accident/un-tramway-et-une-voiture-entrent-en-collision-pres-de-lyon-dix-blesses-dont-un-grave_8315457.html#xtor=RSS-3-%5Bfaits-divers%5D
   Sept passagers du tramway ont été conduits à l'hôpital en urgence relative, selon la préfecture. Ils sont considérés comme des blessés "légers", ont précisé les pompiers qui ont mobilisé 36 sapeurs sur place.
@@ -339,24 +336,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [04/12 17:36] franceinfo — Après sa condamnation dans l'affaire libyenne, Nicolas Sarkozy assure de nouveau être "innocent"
   https://www.franceinfo.fr/politique/nicolas-sarkozy/apres-sa-condamnation-dans-l-affaire-libyenne-nicolas-sarkozy-assure-de-nouveau-etre-innocent_8315031.html#xtor=RSS-3-%5Bfaits-divers%5D
   "Jamais on ne pourra m'obliger à reconnaître ce que je n'ai pas fait", ajoute l'ex-chef d'Etat, dans sa première réaction depuis sa condamnation en appel à cinq ans de prison.
-- [04/12 17:34] franceinfo — L'émotion de la mère de Pengo Bossio Wangi, le discours de Sébastien Lecornu... Quatre moments marquants de l'hommage aux victimes de l'attentat raciste de Trappes et La Verrière
-  https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html#xtor=RSS-3-%5Bfaits-divers%5D
-  En ouverture de la cérémonie organisée vendredi aux Invalides, à Paris, la mère de l'homme tué dans l'attentat a rappelé que son fils "a été assassiné parce qu'il était noir", alors qu'il "allait simplement travailler."
 - [04/12 16:36] Zone Militaire — La Norvège commande des hélicoptères AW101 Merlin auprès du Royaume-Uni pour équiper ses futures frégates
   https://www.opex360.com/2026/12/04/la-norvege-commande-des-helicopteres-aw101-merlin-aupres-du-royaume-uni-pour-equiper-ses-futures-fregates/
   En juin 2022, jugeant leur disponibilité insuffisante au regard des sommes dépensées pour assurer leur maintien en condition opérationnelle [MCO], le ministère norvégien de la Défense décida de retirer prématurément du…
 - [04/12 14:30] Le Monde — Denis Jacob, ex-syndicaliste policier : « Certains policiers ont le sentiment qu’ils sont au-dessus de la loi et qu’ils peuvent tout se permettre »
   https://www.lemonde.fr/societe/article/2026/12/04/denis-jacob-ex-syndicaliste-policier-certains-policiers-ont-le-sentiment-qu-ils-sont-au-dessus-de-la-loi-et-qu-ils-peuvent-tout-se-permettre_6818245_3224.html
   Cet ancien policier et responsable syndical estime, dans un entretien au « Monde », que la radicalité des discours de l’extrême droite et de certains syndicats comme Alliance, qu’il a cofondé avant d’en partir, « desser…
-- [04/12 14:24] franceinfo — "Lutter contre le racisme, ça se fait au long cours, avec détermination, avec des lois", martèle le président de SOS Racisme, après l'hommage national aux victimes de l'attentat des Yvelines
-  https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/lutter-contre-le-racisme-ca-se-fait-au-long-cours-avec-determination-avec-des-lois-martele-le-president-de-sos-racisme-apres-l-hommage-national-aux-victimes-de-l-attentat-des-yvelines_8314482.html#xtor=RSS-3-%5Bfaits-divers%5D
-  "Il n'y a pas d'unité nationale possible avec l'extrême droite dans la lutte contre le racisme puisqu'ils en sont un des grands instruments", avance Dominique Sopo, vendredi sur franceinfo.
 - [04/12 11:48] Le Monde — Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite
   https://www.lemonde.fr/politique/article/2026/12/04/statuettes-recues-en-cadeau-l-enquete-visant-dominique-de-villepin-classee-sans-suite_6818219_823448.html
   Une enquête avait été ouverte en mai par le Parquet national financier des chefs de recel de détournement de fonds publics au préjudice d’un Etat étranger et de détournement de biens publics au préjudice de l’Etat franç…
-- [04/12 07:30] Le Figaro — «C’est sympa l’Assemblée mais, bordel, c’est quand même plus concret la rue» : nos révélations sur les messages de Raphaël Arnault après le lynchage de Quentin Deranque
-  https://www.lefigaro.fr/faits-divers/c-est-sympa-l-assemblee-mais-bordel-c-est-quand-meme-plus-concret-la-rue-nos-revelations-sur-les-messages-de-raphael-arnault-apres-le-lynchage-de-quentin-deranque-20261204
-  EXCLUSIF - Trois heures seulement après l’agression mortelle de Quentin Deranque, Raphaël Arnault saluait les militants antifas dans une conversation privée. Le Figaro a consulté les échanges du député LFI dans deux bou…
 
 ## Diagnostic
-- Tri : 9 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 15 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
