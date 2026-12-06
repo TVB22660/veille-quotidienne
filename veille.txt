@@ -1,13 +1,16 @@
-VEILLE — généré le 2026-12-06 15:40 (heure de Paris)
+VEILLE — généré le 2026-12-06 16:56 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [06/12 15:32] Le Figaro — Royaume-Uni : 823 migrants arrivés samedi en traversant clandestinement la Manche sur de petits bateaux
-  https://www.lefigaro.fr/international/royaume-uni-823-migrants-arrives-samedi-en-traversant-clandestinement-la-manche-sur-de-petits-bateaux-20261206
-  Selon des chiffres du gouvernement britannique publiés ce dimanche, il s’agit du nombre le plus élevé enregistré en une seule journée depuis le début de l’année.
-- [06/12 15:29] Ouest-France — Guerre en Ukraine : que contient la déclaration commune de la France avec les États baltes, qui cible la Russie mais aussi la Biélorussie ?
-  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-que-contient-la-declaration-commune-de-la-france-avec-les-etats-baltes-qui-cible-la-russie-mais-aussi-la-bielorussie-907ad25c-f177-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les ministères des affaires étrangères de la France et des trois États baltes ont publié une déclaration commune ce dimanche 6 décembre. Ils réaffirment leur soutien à l’Ukraine et menacent la Russie de nouvelles sancti…
+- [06/12 16:47] franceinfo — Volodymyr Zelensky annonce être au Royaume-Uni pour "renforcer la coopération" avec Londres
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-etre-au-royaume-uni-pour-renforcer-la-cooperation-avec-londres_8317251.html#xtor=RSS-3-%5Bmonde%5D
+  Sa visite intervient alors que l'Ukraine fait face à un manque criant de moyens de défense antiaérienne pour faire face aux frappes russes quotidiennes.
+- [06/12 16:16] Le Figaro — Mike Waltz, nouveau porte-parole de la Maison-Blanche
+  https://www.lefigaro.fr/international/ancien-officier-des-berets-verts-a-l-origine-du-signalgate-qui-est-mike-waltz-le-nouveau-porte-parole-de-la-maison-blanche-20261205
+  L’Ambassadeur des États-Unis à l’ONU, qui avait perdu son poste de Conseiller à la Sécurité nationale après le scandale du Signalgate en mai 2025, prendra ses nouvelles fonctions le 1er janvier.
+- [06/12 16:06] Le Monde — Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine
+  https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-chine_6818827_3210.html
+  CIA d’un côté, sécurité d’Etat de l’autre… Les deux premières puissances mondiales s’observent de près. Avec des priorités divergentes : l’une entend percer les mystères du Parti communiste, l’autre rattraper son retard…
 - [06/12 15:25] Le Monde — EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Etats-Unis à accentuer la pression sur Vladimir Poutine
   https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-les-etats-unis-a-accentuer-la-pression-sur-vladimir-poutine_6818765_3210.html
   « Nous avons besoin d’un soutien fort et d’une forte pression sur Poutine. Cela brisera son moral et détruira sa tactique », a déclaré le président ukrainien dans un entretien au média américain Newsmax.
@@ -24,7 +27,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html
   Le 14 décembre 2025, Naveed Akram et son père Sajid avaient ouvert le feu pendant une dizaine de minutes sur une foule rassemblée sur la plage de Sydney pour célébrer la fête juive de Hanoukka. Dimanche, des milliers de…
 - [06/12 13:32] franceinfo — "Une vie ôtée n'est pas quelque chose que l'on fête" : un homme tué par un peloton d'exécution au Texas, une première depuis 1945
-  https://www.franceinfo.fr/monde/usa/une-vie-otee-n-est-pas-quelque-chose-que-l-on-fete-un-homme-tue-par-un-peloton-d-execution-au-texas-une-premiere-depuis-1945_8317107.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/usa/une-vie-otee-n-est-pas-quelque-chose-que-l-on-fete-un-homme-tue-par-un-peloton-d-execution-au-texas-une-premiere-depuis-1945_8317107.html#xtor=RSS-3-%5Bmonde%5D
   Pour la première fois depuis la fin de la Seconde guerre mondiale, l’armée américaine a fusillé un condamné à mort, Nidal Hasan, auteur de l’attentat djihadiste qui avait fait 13 morts dans une base militaire du Texas e…
 - [06/12 12:52] Le Figaro — «En position, visez, feu !» : le récit des journalistes américains qui ont assisté à la mort par peloton d’exécution de Nidal Hasan au Texas
   https://www.lefigaro.fr/international/en-position-visez-feu-le-recit-des-journalistes-americains-qui-ont-assiste-a-la-mort-par-peloton-d-execution-de-nidal-hasan-au-texas-20261206
@@ -53,57 +56,75 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [06/12 09:06] franceinfo — La détention d'un étudiant palestinien provoque l'émoi en Israël
   https://www.franceinfo.fr/monde/israel/la-detention-d-un-etudiant-palestinien-provoque-l-emoi-en-israel_8316864.html#xtor=RSS-3-%5Bmonde%5D
   Mehdi Tounsi, étudiant de 26 ans à l'Université de Jérusalem et militant palestinien pour la paix, a été arrêté en novembre dernier par la police israélienne. Si celle-ci met en avant de potentiels liens avec un acte te…
-- [06/12 08:32] Le Monde — Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas
-  https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html
-  Dans un communiqué du cabinet du premier ministre sortant, Benyamin Nétanyahou, Israël affirme qu’il s’agit du cinquième dirigeant de la branche militaire du Hamas tué depuis l’attaque du 7-Octobre.
 - [06/12 08:28] franceinfo — Jean-Noël Barrot durcit le ton face à Moscou
   https://www.franceinfo.fr/monde/russie/jean-noel-barrot-durcit-le-ton-face-a-moscou_8316849.html#xtor=RSS-3-%5Bmonde%5D
   En visite dans les États baltes, Jean-Noël Barrot, ministre des Affaires étrangères, a annoncé plusieurs mesures fortes pour répondre aux agressions répétées de la Russie au cœur de l'Union européenne.
-- [06/12 07:33] franceinfo — Israël annonce avoir tué le chef militaire du Hamas dans la bande de Gaza
-  https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html#xtor=RSS-3-%5Bmonde%5D
-  Le communiqué israélien affirme que Nafaz Sabih est "le cinquième" dirigeant de la branche militaire du Hamas tué par l'armée depuis l'attaque du 7-Octobre menée par le mouvement islamiste palestinien en Israël.
-- [06/12 07:00] Le Monde — « Le Yémen est une affaire de famille pour la dynastie saoudienne »
-  https://www.lemonde.fr/un-si-proche-orient/article/2026/12/06/le-yemen-est-une-affaire-de-famille-pour-la-dynastie-saoudienne_6818783_6116995.html
-  Depuis la fondation de l’Arabie saoudite, en 1932, ses dirigeants n’ont pu affirmer leur pouvoir qu’en relevant le défi yéménite, observe l’historien Jean-Pierre Filiu dans sa chronique au « Monde ».
-- [06/12 06:30] Le Monde — « La Norvège a ouvert trop grand les portes » : en Arctique, les provocations russes dans l’archipel du Svalbard mettent à mal la politique à bas bruit d’Oslo
-  https://www.lemonde.fr/international/article/2026/12/06/la-norvege-a-ouvert-trop-grand-les-portes-en-arctique-les-provocations-russes-dans-l-archipel-du-svalbard-mettent-a-mal-la-politique-a-bas-bruit-d-oslo_6818782_3210.html
-  Un hélicoptère russe au ras des toits, une croix orthodoxe dressée, une radio clandestine : face à la présence croissante des Russes dans cette zone de l’extrême Nord, Oslo n’entend plus se laisser faire et réaffirme sa…
 - [05/12 21:00] Le Figaro — « Ce sera toujours mieux qu’ici » : à Cuba, le prix exorbitant de la résistance aux sanctions de Donald Trump
   https://www.lefigaro.fr/international/ce-sera-toujours-mieux-qu-ici-a-cuba-le-prix-exorbitant-de-la-resistance-aux-sanctions-de-donald-trump-20261205
   RÉCIT - Le régime castriste ne cède pas face aux pressions économiques américaines, mais le pays se délite petit à petit, entre misère et exode. Même si la crainte d’une invasion se dissipe, plus de 2,5 millions de Cuba…
-- [05/12 17:26] Le Figaro — Ancien officier des Bérets verts, à l’origine du «Signalgate»… Qui est Mike Waltz, le nouveau porte-parole de la Maison-Blanche ?
-  https://www.lefigaro.fr/international/ancien-officier-des-berets-verts-a-l-origine-du-signalgate-qui-est-mike-waltz-le-nouveau-porte-parole-de-la-maison-blanche-20261205
-  L’Ambassadeur des États-Unis à l’ONU, qui avait perdu son poste de Conseiller à la Sécurité nationale après le scandale du Signalgate en mai 2025, prendra ses fonctions le 1er janvier.
 
 ## France
+- [06/12 16:50] Le Monde — JO d’hiver 2030 : des associations de défense de l’environnement demandent l’annulation de la carte des sites retenus pour les épreuves
+  https://www.lemonde.fr/planete/article/2026/12/06/jo-d-hiver-2030-des-associations-de-defense-de-l-environnement-demandent-l-annulation-de-la-carte-des-sites-retenus-pour-les-epreuves_6818832_3244.html
+  Le collectif citoyen JOP 2030, Mountain Wilderness, France Nature Environnement Auvergne-Rhône-Alpes et France Nature Environnement Provence-Alpes-Côte d’Azur ont déposé, samedi, un recours devant la cour administrative…
+- [06/12 16:50] franceinfo — Présidentielle : "Si la France tombe en 2027" du côté de l'extrême droite, "toute l'Europe tombera", lance Raphaël Glucksmann lors de son premier meeting de campagne à Paris
+  https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]
+  Plus de 12 000 personnes sont rassemblées à La Villette, dans le 19e arrondissement, revendique l'équipe du candidat Place publique-Parti socialiste.
+- [06/12 16:48] Le Figaro — «Une baisse de 20 à 30 % de chiffre d’affaires» : entre déconsommation et manifestations, l’automne noir des cavistes
+  https://avis-vin.lefigaro.fr/economie-du-vin/une-baisse-de-20-a-30-de-chiffre-d-affaires-entre-deconsommation-et-manifestations-l-automne-noir-des-cavistes-20261206
+  Les manifestations qui ont secoué plusieurs villes françaises ces dernières semaines ont aussi des répercussions sur les commerces de proximité. À Paris et à Lyon, cavistes et bars à vin témoignent, en espérant un rebon…
+- [06/12 16:48] Le Figaro — EN DIRECT - Présidentielle :«Sitôt élu président j’instaurerai la proportionnelle», lance Raphaël Glucksmann au cours de son premier meeting
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206
+  Au lendemain du grand raout de Jean-Luc Mélenchon, le social-démocrate a donné rendez-vous à ses soutiens au «Paris Event Center» ce dimanche après-midi. Fabien Roussel tente pendant ce temps de relancer sa candidature…
+- [06/12 16:47] Ouest-France — Présidentielle 2027. Marine Le Pen et Giorgia Meloni sont d’accord sur une chose : le fantasme de l’islamisation et de la gauche wokiste
+  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-et-giorgia-meloni-sont-daccord-sur-une-chose-le-fantasme-de-lislamisation-et-de-la-gauche-wokiste-94f7fef6-f161-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La candidate d’extrême droite à la présidentielle française Marine Le Pen ⁠a été invitée par la cheffe du gouvernement italien Giorgia Meloni dimanche à Rome après plusieurs ‌années de relations tendues. Mais si elles s…
+- [06/12 16:40] franceinfo — "Il nous faut une gauche qui sache rassembler" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne
+  https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-[lestitres]
+  Le candidat du PCF à la présidentielle a tenu son premier grand meeting de campagne, dimanche, à Avion (Pas-de-Calais).
+- [06/12 16:38] Ouest-France — Le bagad de Vannes réussit sa percée, Teddy Bear confirme son ascension… Les temps forts de la 48e édition des Trans Musicales de Rennes
+  https://www.ouest-france.fr/festivals/trans-musicales/le-bagad-de-vannes-reussit-sa-percee-teddy-bear-confirme-son-ascension-les-temps-forts-de-la-48e-edition-des-trans-musicales-de-rennes-0b80cf00-f165-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Samedi 5 décembre 2026, un bagad breton – celui de Vannes – s’est produit, pour la première fois, sur la scène des Trans Musicales de Rennes, festival dédié aux musiques actuelles. Le rappeur et chanteur belge Teddy Bea…
+- [06/12 16:30] Ouest-France — « Tout le monde savait mais personne n’avait jamais osé » : en Corse, des dizaines de plaintes pour agressions sexuelles visent un médecin
+  https://www.ouest-france.fr/societe/faits-divers/tout-le-monde-savait-mais-personne-navait-jamais-ose-en-corse-des-dizaines-de-plaintes-pour-agressions-sexuelles-visent-un-medecin-eba6bad2-f164-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un endocrinologue de Porto-Vecchio (Corse-du-Sud) est visé par plusieurs dizaines de plaintes pour des agressions sexuelles après que l’association Donne e zitelli di Corsica (Femmes et enfants de Corse) a lancé un appe…
+- [06/12 16:28] Le Figaro — La mémoire des séniors s’améliore de génération en génération
+  https://sante.lefigaro.fr/medecine/la-memoire-des-seniors-s-ameliore-de-generation-en-generation-20261206
+  DÉCRYPTAGE - Contrairement à ce qu’on pourrait penser, les personnes âgées ont aujourd’hui de meilleures capacités cognitives que celles qui avaient le même âge il y a 20 ans.
+- [06/12 16:23] Le Figaro — Édouard Philippe admet traverser «des sondages qui ne sont pas très bons»
+  https://www.lefigaro.fr/elections/presidentielles/edouard-philippe-admet-traverser-des-sondages-qui-ne-sont-pas-tres-bons-20261206
+  Le maire du Havre, largement devancé par David Lisnard dans les sondages, se dit favorable à un débat avec les quatre candidats de son camp.
+- [06/12 16:15] Ouest-France — Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour un débat devant des parlementaires
+  https://www.ouest-france.fr/elections/presidentielle/presidentielles-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-daccord-pour-un-debat-devant-des-parlementaires-c1c0412a-f182-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Après une tribune signée par près de 200 parlementaires et publiée dimanche 6 décembre, trois candidats du centre et de la droite à l’élection présidentielle ont donné leur accord pour un débat qui pourrait être organis…
+- [06/12 16:09] Le Monde — En Algérie, la célèbre journaliste Hadda Hazem condamnée à de la prison ferme pour avoir regretté que des enfants soient incités à se rendre à l’aube dans les mosquées
+  https://www.lemonde.fr/afrique/article/2026/12/06/en-algerie-une-celebre-journaliste-condamnee-a-de-la-prison-ferme-pour-avoir-regrette-que-des-enfants-soient-incites-a-se-rendre-a-l-aube-dans-les-mosquees_6818828_3212.html
+  Hadda Hazem, directrice du quotidien arabophone « El Fadjr », a été condamnée à une peine d’un an de prison ferme pour s’être opposée aux « Hommes de l’aube ». Cette campagne, lancée sur les réseaux sociaux dans plusieu…
+- [06/12 16:02] franceinfo — "On a ouvert le frigo de la Terre" : Jean-Louis Etienne raconte ses quarante ans d'exploration et son inquiétude face au réchauffement climatique
+  https://www.franceinfo.fr/environnement/grand-entretien-on-a-ouvert-le-frigo-de-la-terre-jean-louis-etienne-raconte-ses-quarante-ans-d-exploration-et-son-inquietude-face-au-rechauffement-climatique_8056433.html#xtor=RSS-3-[lestitres]
+  Il s'est fait connaître en 1986 en devenant le premier homme à atteindre le pôle Nord à pied et en solitaire. Depuis, Jean-Louis Etienne tente infatigablement d'alerter sur les risques que fait peser le changement clima…
+- [06/12 16:00] Le Monde — Dans les ports français, la grève des remorqueurs contre l’ouverture à la concurrence bloque le trafic de « pétroliers, chimiquiers et grands porte-conteneurs »
+  https://www.lemonde.fr/economie/article/2026/12/06/dans-les-ports-francais-la-greve-des-remorqueurs-contre-l-ouverture-a-la-concurrence-bloque-le-trafic-de-petroliers-chimiquiers-et-grands-porte-conteneurs_6818825_3234.html
+  La Commission européenne demande à la France, à l’Italie et à l’Espagne de se mettre en conformité avec la législation européenne, en mettant fin à l’obligation de battre pavillon national pour les navires de remorquage.
+- [06/12 16:00] Le Figaro — L’Odyssée, Wild Horse Nine, La Bola Negra… Les nominations aux Golden Globes seront connues lundi
+  https://www.lefigaro.fr/cinema/l-odyssee-wild-horse-nine-la-bola-negra-les-nominations-aux-golden-globes-seront-connues-lundi-20261206
+  La liste des films en lice sera dévoilée un mois avant la cérémonie du 10 janvier, qui récompensera les meilleures productions cinématographiques et télévisuelles de2026.
 - [06/12 15:28] franceinfo — "C'est beau, c'est féerique" : la magie de la Fête des Lumières opère à Lyon
   https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html#xtor=RSS-3-[lestitres]
   La très attendue Fête des Lumières a débuté samedi 5 décembre à Lyon. Jusqu'à mardi, la ville se transforme avec des projections monumentales, des trompe-l’œil ou encore des hologrammes. La tradition née en 1852 est dev…
-- [06/12 15:27] franceinfo — Présidentielle 2027 : "Il nous faut une gauche qui sache rassembler" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne
-  https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]
-  "Nous voulons une France qui se bat pour ses enfants, pour le travail, la fiche de paye, les retraites, le climat, la paix, la dignité humaine", a lancé le candidat à la présidentielle, au début de son discours, depuis…
-- [06/12 15:19] Le Monde — EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne
+- [06/12 15:19] Le Monde — EN DIRECT, présidentielle 2027 | Raphaël Glucksmann à Paris : la France « n’est pas et ne sera pas ce second tour suicidaire : fureur contre fureur, meute contre meute, Poutine contre Poutine »
   https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html
-  Dimanche matin, deux députés macronistes ont apporté leur soutien à David Lisnard, alors que François Bayrou a appelé les forces du centre à se rassembler pour 2027. Marine Le Pen est attendue en Italie aux côtés de Gio…
-- [06/12 15:15] Le Figaro — «Désordre» et «destruction» : François Bayrou attaque violemment le programme de David Lisnard
-  https://www.lefigaro.fr/elections/presidentielles/desordre-et-destruction-francois-bayrou-attaque-violemment-le-programme-de-david-lisnard-20261206
-  L’ex-premier ministre a toutefois salué sur BFMTV «un phénomène qui a été bien orchestré, bien organisé, avec une démarche très professionnelle».
+  Olivier Faure, Karim Bouamrane, Yannick Jadot et Emmanuel Grégoire sont venus soutenir l’essayiste à l’occasion de son premier grand meeting. Marine Le Pen a pris la parole à Rome au cours du festival organisé par le pa…
 - [06/12 15:10] franceinfo — Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police
   https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]
   La municipalité va rebaptiser l'avenue Lamoricière, qui porte le nom d'une figure de la colonisation française de l'Algérie. Elle l'annonce alors qu'elle commémore, dimanche, la mémoire de cet étudiant français d'origin…
-- [06/12 15:09] Ouest-France — « Une valeur inestimable » : ce collectionneur attend toujours son colis en provenance du Donbass, coincé entre Paris et Saint-Nazaire
-  https://www.ouest-france.fr/europe/ukraine/une-valeur-inestimable-ce-collectionneur-attend-toujours-son-colis-en-provenance-du-donbass-coince-entre-paris-et-saint-nazaire-bbe41020-f16d-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un Nazairien est toujours en attente d’un colis « à la valeur inestimable ». Ce buste en porcelaine, acheté par internet à des Ukrainiens du Donbass, a passé la douane. Mais il reste bloqué à Paris.
-- [06/12 15:04] Ouest-France — Mort de Quentin Deranque. « C’est une honte » : pour le porte-parole du gouvernement, le député LFI Raphaël Arnault doit démissionner
-  https://www.ouest-france.fr/politique/la-france-insoumise/mort-de-quentin-deranque-cest-une-honte-pour-le-porte-parole-du-gouvernement-le-depute-lfi-raphael-arnault-doit-demissionner-424db79e-f176-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le porte-parole du gouvernement, Mathieu Lefèvre, a encouragé ce dimanche 6 décembre Raphaël Arnault à démissionner, après la révélation d’échanges entre le député LFI et des militants antifascistes mis en cause dans la…
 - [06/12 15:03] franceinfo — "Débattons, on a du commun", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre
   https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html#xtor=RSS-3-[lestitres]
   Dimanche, 187 parlementaires ont réclamé l'organisation d'un débat entre les quatre candidats de la droite et du centre d'ici la mi-janvier.
 - [06/12 15:00] Le Figaro — Un monde sans lecture, le nouvel âge des ténèbres ?
   https://www.lefigaro.fr/livres/un-monde-sans-lecture-le-nouvel-age-des-tenebres-20261206
   CRITIQUE - Tandis que Franz-Olivier Giesbert livre des souvenirs et des conseils de lecture, le grand chroniqueur britannique du Times James Marriott tire la sonnette d’alarme : un livre n’est pas un simple loisir, mais…
-- [06/12 14:58] Le Monde — Robert Nouzaret, figure de Montpellier, ancien joueur et entraîneur, est mort
+- [06/12 14:58] Le Monde — Figure du club de Montpellier, Robert Nouzaret, ancien joueur et entraîneur, est mort
   https://www.lemonde.fr/disparitions/article/2026/12/06/football-figure-de-montpellier-l-ancien-joueur-et-entraineur-robert-nouzaret-est-mort_6818823_3382.html
   Ami d’enfance du président montpelliérain Louis Nicollin, le Marseillais, qui avait dirigé plusieurs clubs français et sélections africaines au cours de sa carrière, est mort, dimanche, à l’âge de 83 ans.
 - [06/12 14:51] Le Monde — La Monte Young, compositeur américain pionnier du minimalisme, est mort
@@ -118,15 +139,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [06/12 14:13] Le Figaro — Totalement isolée en mer du Nord, ville flottante de 35.000 tonnes… Plongée dans les entrailles de Tyra II, la reine d’acier du gaz danois
   https://www.lefigaro.fr/conjoncture/totalement-isolee-en-mer-du-nord-ville-flottante-de-35-000-tonnes-plongee-dans-les-entrailles-de-tyra-ii-la-reine-d-acier-du-gaz-danois-20261206
   EXCLUSIF - L’immense plate-forme gazière Tyra II, opérée par TotalEnergies, produit chaque jour 5,7 millions de mètres cubes de gaz. Grâce à elle, le Danemark couvre deux fois sa consommation annuelle et contribue à env…
-- [06/12 13:58] Le Figaro — EN DIRECT - Présidentielle 2027 : en meeting à Paris, Raphaël Glucksmann veut s’offrir sa première démonstration de force militante
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206
-  Au lendemain du grand raout de Jean-Luc Mélenchon, le social-démocrate a donné rendez-vous à ses soutiens au «Paris Event Center» ce dimanche après-midi. Fabien Roussel tentera pendant ce temps de relancer sa candidatur…
 - [06/12 13:40] Le Figaro — «Une honte que personne à LFI n’ait daigné le désavouer» : le député Raphaël Arnault doit démissionner, selon le porte-parole du gouvernement
   https://www.lefigaro.fr/politique/une-honte-que-personne-a-lfi-n-ait-daigne-le-desavouer-le-depute-raphael-arnault-doit-demissionner-selon-le-porte-parole-du-gouvernement-20261206
   Comme l’a révélé Le Figaro, le député a félicité des militants de la Jeune Garde sur une boucle Signal, après les affrontements ayant conduit à la mort de Quentin Deranque à Lyon, en février 2026.
-- [06/12 13:24] franceinfo — Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?
-  https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-[lestitres]
-  Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille à Lille, dans le Nord. L’agence régionale de santé (ARS) a mis en place des mesures pour identifier les cas contact, vendredi 4 décembre.
 - [06/12 13:20] Le Figaro — «Laissez les grands-pères, laissez les grands-mères tranquilles !» : le porte-parole du gouvernement dénonce la «police de la pensée insupportable» exercée par LFI
   https://www.lefigaro.fr/elections/presidentielles/laissez-les-grands-peres-laissez-les-grands-meres-tranquilles-le-porte-parole-du-gouvernement-denonce-la-police-de-la-pensee-insupportable-exercee-par-lfi-20261206
   Mathieu Lefèvre s’est insurgé, ce dimanche matin, des propos de Mathilde Panot, qui suggère à ses militants de faire pression sur leur famille lors des réunions de Noël.
@@ -178,19 +193,16 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [06/12 08:23] franceinfo — Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi
   https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html#xtor=RSS-3-%5Bpolitique%5D
   Le ministre du Logement, Vincent Jeanbrun, souhaite que son texte, dans une impasse, soit adopté "avant fin janvier", et dit avoir proposé cette suppression dans un "esprit de compromis".
-- [06/12 08:09] franceinfo — TEMOIGNAGES. "Un grand moment de mobilisation" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon
-  https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html#xtor=RSS-3-%5Bpolitique%5D
-  Lors de son meeting au Havre samedi, le candidat de La France insoumise a demandé à ses soutiens de se mettre "en état d'alerte électorale" avant Noël.
 - [06/12 06:30] Le Monde — Présidentielle 2027 : Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html
   Pour parer l’opposition des membres de l’institution à l’organisation d’un référendum constitutionnel sur l’immigration au titre de l’article 11, la candidate d’extrême droite a commandé des notes sur la possibilité de…
-- [06/12 05:31] Le Monde — Banquet du Canon français à Vannes : sous surveillance policière, le dialogue de sourd de deux France
+- [06/12 05:31] Le Monde — Banquet du Canon français et manifestation statique à Vannes : le dialogue stérile de deux France sous haute surveillance policière
   https://www.lemonde.fr/politique/article/2026/12/06/canon-francais-a-vannes-une-journee-sous-tension-mais-sans-incident-grave-pour-3-000-convives-un-millier-de-manifestants-et-650-policiers_6818770_823448.html
-  Après les affrontements observés à Biarritz une semaine plus tôt, un important dispositif a été déployé dans la préfecture du Morbihan, samedi, où s’est tenu un banquet accusé d’être un « cheval de Troie » de l’extrême…
-- [05/12 23:41] Le Monde — Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen
+  Après les affrontements observés à Biarritz fin novembre, un important dispositif a été déployé dans la préfecture du Morbihan, samedi, où s’est tenu un banquet accusé d’être un « cheval de Troie » de l’extrême droite p…
+- [05/12 23:41] Le Monde — Présidentielle 2027 : au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen
   https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html
   Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé, pou…
-- [05/12 21:38] Le Monde — La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik Oussekine
+- [05/12 21:38] Le Monde — La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik-Oussekine
   https://www.lemonde.fr/politique/article/2026/12/05/la-ville-de-paris-veut-debaptiser-l-avenue-lamoriciere-pour-la-renommer-malik-oussekine_6818591_823448.html
   Le maire, Emmanuel Grégoire, souhaite poursuivre un « travail de mémoire et de réappropriation de l’espace public » en rendant ainsi hommage au jeune homme tué par deux policiers dans la nuit du 5 au 6 décembre 1986.
 - [05/12 19:11] Le Figaro — Terrorisme : 15 ans après Mohammed Merah, le djihadisme demeure la menace principale
@@ -205,9 +217,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 11:57] Le Figaro — En bord de mer, plus d’un propriétaire sur deux a 65 ans ou plus
   https://www.lefigaro.fr/actualite-france/en-bord-de-mer-plus-d-un-proprietaire-sur-deux-a-65-ans-ou-plus-20261205
   EXCLUSIF - Le littoral français attire les jeunes retraités, souvent franciliens et diplômés, pendant que les jeunes actifs, recalés par les prix, migrent vers l’intérieur des terres. Analyse.
-- [05/12 09:53] Le Figaro — Macron s’inquiète de voir les Français réaliser «le rêve de Poutine» en 2027... Les indiscrets du Figaro
-  https://www.lefigaro.fr/politique/macron-s-inquiete-de-voir-les-francais-realiser-le-reve-de-poutine-en-2027-les-indiscrets-du-figaro-20261204
-  CONFIDENTIELS - Chaque semaine, la rédaction emmène ses lecteurs dans les coulisses de la vie politique.
 
 ## Gendarmerie-police-justice
 - [06/12 13:40] franceinfo — Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement
@@ -260,4 +269,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Reprenant les grandes lignes de l’Initiative de défense stratégique [IDS, surnommée «Guerre des étoiles»] abandonnée après la fin de la Guerre Froide, le programme Golden Dome [«Dôme d’or»], dévoilé par le président Tru…
 
 ## Diagnostic
-- Tri : 26 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
+- Tri : 24 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
