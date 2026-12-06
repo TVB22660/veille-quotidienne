@@ -1,9 +1,15 @@
-VEILLE — généré le 2026-12-06 16:56 (heure de Paris)
+VEILLE — généré le 2026-12-06 17:34 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [06/12 16:47] franceinfo — Volodymyr Zelensky annonce être au Royaume-Uni pour "renforcer la coopération" avec Londres
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-etre-au-royaume-uni-pour-renforcer-la-cooperation-avec-londres_8317251.html#xtor=RSS-3-%5Bmonde%5D
+- [06/12 17:27] franceinfo — Marine Le Pen veut réaliser "une grande réforme politique" de l'Union européenne et appelle, depuis Rome, à une "alliance" entre la France, l'Italie et Espagne
+  https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-[lestitres]
+  Pour la candidate du RN à la présidentielle, l'Union européenne est une "organisation technocratique (...) égarée politiquement entre le principe de précaution et la logique de la décroissance".
+- [06/12 17:00] Le Monde — Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne
+  https://www.lemonde.fr/economie/article/2026/12/06/le-foie-gras-beneficiaire-inattendu-du-degel-post-brexit-entre-le-royaume-uni-et-l-union-europeenne_6818837_3234.html
+  Les contrôles de douane introduits par le Brexit et la promesse du gouvernement d’interdire les ventes de foie gras au Royaume-Uni en avaient fait une denrée rare. Mais le nouvel accord sanitaire conclu entre Londres et…
+- [06/12 16:56] franceinfo — Volodymyr Zelensky annonce être au Royaume-Uni pour "renforcer la coopération" avec Londres
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-etre-au-royaume-uni-pour-renforcer-la-cooperation-avec-londres_8317251.html#xtor=RSS-3-[lestitres]
   Sa visite intervient alors que l'Ukraine fait face à un manque criant de moyens de défense antiaérienne pour faire face aux frappes russes quotidiennes.
 - [06/12 16:16] Le Figaro — Mike Waltz, nouveau porte-parole de la Maison-Blanche
   https://www.lefigaro.fr/international/ancien-officier-des-berets-verts-a-l-origine-du-signalgate-qui-est-mike-waltz-le-nouveau-porte-parole-de-la-maison-blanche-20261205
@@ -29,9 +35,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [06/12 13:32] franceinfo — "Une vie ôtée n'est pas quelque chose que l'on fête" : un homme tué par un peloton d'exécution au Texas, une première depuis 1945
   https://www.franceinfo.fr/monde/usa/une-vie-otee-n-est-pas-quelque-chose-que-l-on-fete-un-homme-tue-par-un-peloton-d-execution-au-texas-une-premiere-depuis-1945_8317107.html#xtor=RSS-3-%5Bmonde%5D
   Pour la première fois depuis la fin de la Seconde guerre mondiale, l’armée américaine a fusillé un condamné à mort, Nidal Hasan, auteur de l’attentat djihadiste qui avait fait 13 morts dans une base militaire du Texas e…
-- [06/12 12:52] Le Figaro — «En position, visez, feu !» : le récit des journalistes américains qui ont assisté à la mort par peloton d’exécution de Nidal Hasan au Texas
-  https://www.lefigaro.fr/international/en-position-visez-feu-le-recit-des-journalistes-americains-qui-ont-assiste-a-la-mort-par-peloton-d-execution-de-nidal-hasan-au-texas-20261206
-  Treize tireurs se sont alignés en face du condamné à mort, attaché à une chaise. Il avait reconnu être l’auteur d’une tuerie commise en 2009, dans un centre médical de l’armée.
 - [06/12 12:39] Le Monde — En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées
   https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html
   La recrudescence des affrontements dans l’Est « perturbe grandement la réponse à Ebola en Ituri, au Haut-Uele et au Nord-Kivu », l’épicentre de l’épidémie où plus de 95 % des nouveaux cas sont signalés, a déclaré, diman…
@@ -47,56 +50,59 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [06/12 11:42] franceinfo — L'escalade de la violence en RDC rend "presque impossible" la lutte contre Ebola, selon l'OMS
   https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-%5Bmonde%5D
   "Si la violence ne cesse pas immédiatement, il deviendra presque impossible de contenir le virus Ebola Bundibugyo", a averti le patron de l'OMS.
-- [06/12 10:41] Le Monde — En Slovénie, un référendum décisif sur une réforme fiscale et une libéralisation du secteur de la santé
-  https://www.lemonde.fr/international/article/2026/12/06/en-slovenie-un-referendum-decisif-sur-une-reforme-fiscale-et-une-liberalisation-du-secteur-de-la-sante_6818796_3210.html
-  Les électeurs slovènes sont appelés à voter dimanche sur une loi controversée qui prévoit des allégements fiscaux pour les hauts revenus et une libéralisation partielle de la santé. Une réforme présentée par le premier…
 - [06/12 09:07] franceinfo — "Notre pays mérite mieux que ça" : un homme grièvement blessé par un agent de l'ICE aux États-Unis
   https://www.franceinfo.fr/monde/usa/notre-pays-merite-mieux-que-ca-un-homme-grievement-blesse-par-un-agent-de-l-ice-aux-etats-unis_8316861.html#xtor=RSS-3-%5Bmonde%5D
   Le Texas est de nouveau touché par un incident impliquant l'ICE, la police de l'immigration américaine. Alors qu'un homme a été grièvement blessé par balles par un agent, la maire de San Antonio dénonce ces méthodes vio…
 - [06/12 09:06] franceinfo — La détention d'un étudiant palestinien provoque l'émoi en Israël
   https://www.franceinfo.fr/monde/israel/la-detention-d-un-etudiant-palestinien-provoque-l-emoi-en-israel_8316864.html#xtor=RSS-3-%5Bmonde%5D
   Mehdi Tounsi, étudiant de 26 ans à l'Université de Jérusalem et militant palestinien pour la paix, a été arrêté en novembre dernier par la police israélienne. Si celle-ci met en avant de potentiels liens avec un acte te…
-- [06/12 08:28] franceinfo — Jean-Noël Barrot durcit le ton face à Moscou
-  https://www.franceinfo.fr/monde/russie/jean-noel-barrot-durcit-le-ton-face-a-moscou_8316849.html#xtor=RSS-3-%5Bmonde%5D
-  En visite dans les États baltes, Jean-Noël Barrot, ministre des Affaires étrangères, a annoncé plusieurs mesures fortes pour répondre aux agressions répétées de la Russie au cœur de l'Union européenne.
 - [05/12 21:00] Le Figaro — « Ce sera toujours mieux qu’ici » : à Cuba, le prix exorbitant de la résistance aux sanctions de Donald Trump
   https://www.lefigaro.fr/international/ce-sera-toujours-mieux-qu-ici-a-cuba-le-prix-exorbitant-de-la-resistance-aux-sanctions-de-donald-trump-20261205
   RÉCIT - Le régime castriste ne cède pas face aux pressions économiques américaines, mais le pays se délite petit à petit, entre misère et exode. Même si la crainte d’une invasion se dissipe, plus de 2,5 millions de Cuba…
 
 ## France
+- [06/12 17:30] Ouest-France — BrixHub : trois hommes mis en examen à Paris, soupçonnés d’être derrière ce site qui divulgue vos informations confidentielles
+  https://www.ouest-france.fr/societe/justice/brixhub-trois-hommes-mis-en-examen-a-paris-soupconnes-detre-derriere-ce-site-qui-divulgue-vos-informations-confidentielles-297bf03a-f18c-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Trois hommes ont été mis en examen fin novembre, a indiqué dimanche 6 décembre le parquet de Paris. Ils sont soupçonnés d’être derrière le site internet BrixHub, un moteur de recherche donnant accès à des données person…
+- [06/12 17:30] Ouest-France — « Plus belle la vie, encore plus belle » : pourquoi TF1 va suspendre la diffusion de la série pendant les fêtes de Noël
+  https://programmetv.ouest-france.fr/feuilleton/realiste/plus-belle-la-vie-encore-plus-belle-m294219938/plus-belle-la-vie-encore-plus-belle-pourquoi-tf1-va-suspendre-la-diffusion-de-la-serie-pendant-les-fetes-de-noel-3b8a2c54-efea-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  À l’approche de Noël, TF1 a prévu de revoir sa programmation de l’après-midi et de laisser temporairement de côté son feuilleton quotidien. Une interruption qui tombe à un moment particulier, alors que le retour d’un vi…
+- [06/12 17:27] Le Figaro — EN DIRECT - Présidentielle : Glucksmann assure que s’il est élu il proclamera «l’état d’urgence industrielle» et assumera «le bras de fer avec Pékin»
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206
+  Au lendemain du grand raout de Jean-Luc Mélenchon, le social-démocrate a donné rendez-vous à ses soutiens au «Paris Event Center» ce dimanche après-midi. Pendant ce temps, Fabien Roussel a tenté de relancer sa candidatu…
+- [06/12 17:20] Le Figaro — Retraités, entreprises, familles : ce que pourrait contenir le budget de l’État en cas de recours au 49.3
+  https://www.lefigaro.fr/conjoncture/retraites-entreprises-familles-ce-que-pourrait-contenir-le-budget-de-l-etat-en-cas-de-recours-au-49-3-20261206
+  DÉCRYPTAGE - Aide aux agriculteurs, colères lycéennes… beaucoup d’annonces ont été faites depuis la présentation du budget début octobre. Le gouvernement a déjà évoqué plusieurs évolutions qu’il souhaiterait apporter au…
+- [06/12 17:20] Ouest-France — Présidentielle 2027 : « Ne vous disputez pas » à Noël, lance Fabien Roussel, en réaction aux propos polémiques de Mathilde Panot
+  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ne-vous-disputez-pas-a-noel-lance-fabien-roussel-en-reaction-aux-propos-polemiques-de-mathilde-panot-73e199aa-f186-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Fabien Roussel a rebondi, dimanche 6 décembre lors d’un meeting à Avion (Pas-de-Calais), sur les propos polémiques tenus par Mathilde Panot cette semaine. « Ne vous disputez pas » à Noël, a déclaré le candidat communist…
+- [06/12 17:13] Le Monde — Guyane : la restitution des ancêtres kali’nas et arawaks « n’est pas la fin d’un long processus », mais le début d’un combat pour la reconnaissance des peuples autochtones
+  https://www.lemonde.fr/politique/article/2026/12/06/guyane-la-restitution-des-ancetres-kali-nas-et-arawaks-n-est-pas-la-fin-d-un-long-processus-mais-le-debut-d-un-combat-pour-la-reconnaissance-des-peuples-autochtones_6818838_823448.html
+  Huit dépouilles d’Amérindiens ont été déclassées des collections du Musée de l’homme et rapatriées vendredi en Guyane pour y être inhumées traditionnellement. Pour les leaders autochtones, il s’agit d’une étape vers une…
+- [06/12 17:01] franceinfo — Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée
+  https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]
+  Le candidat Place publique-Parti socialiste tient à la Villette, dans le 19e arrondissement parisien, son premier grand meeting de campagne.
+- [06/12 17:01] Ouest-France — « Tout dépendra du texte final » : Jean-Philippe Tanguy souffle le chaud et le froid autour de la censure du gouvernement sur le budget
+  https://www.ouest-france.fr/politique/tout-dependra-du-texte-final-jean-philippe-tanguy-souffle-le-chaud-et-le-froid-autour-de-la-censure-du-gouvernement-sur-le-budget-16c5f0ee-f17d-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Jean-Philippe Tanguy affirme au micro du Grand Jury RTL Public Sénat Ouest-France que le Premier ministre a promis au Rassemblement national qu’il n’y aurait ni désindexation des retraites, ni hausse de l’impôt sur le r…
+- [06/12 17:01] Ouest-France — « J’ai vécu huit ans de supplice » : après un accident au badminton et une souffrance extrême, Tony a choisi l’amputation
+  https://www.ouest-france.fr/sante/handicaps/jai-vecu-huit-ans-de-supplice-apres-un-accident-au-badminton-et-une-souffrance-extreme-tony-a-choisi-lamputation-4a4f0392-e3f9-11f1-a3b1-0c6de532ce7d?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Ce qui n’était au départ qu’une simple blessure au badminton s’est transformé en cauchemar. Après huit ans de souffrance, Tony Berthelot, qui vit à Cornillé-les-Caves, dans le Maine-et-Loire, a choisi de se faire ampute…
 - [06/12 16:50] Le Monde — JO d’hiver 2030 : des associations de défense de l’environnement demandent l’annulation de la carte des sites retenus pour les épreuves
   https://www.lemonde.fr/planete/article/2026/12/06/jo-d-hiver-2030-des-associations-de-defense-de-l-environnement-demandent-l-annulation-de-la-carte-des-sites-retenus-pour-les-epreuves_6818832_3244.html
   Le collectif citoyen JOP 2030, Mountain Wilderness, France Nature Environnement Auvergne-Rhône-Alpes et France Nature Environnement Provence-Alpes-Côte d’Azur ont déposé, samedi, un recours devant la cour administrative…
-- [06/12 16:50] franceinfo — Présidentielle : "Si la France tombe en 2027" du côté de l'extrême droite, "toute l'Europe tombera", lance Raphaël Glucksmann lors de son premier meeting de campagne à Paris
-  https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]
-  Plus de 12 000 personnes sont rassemblées à La Villette, dans le 19e arrondissement, revendique l'équipe du candidat Place publique-Parti socialiste.
 - [06/12 16:48] Le Figaro — «Une baisse de 20 à 30 % de chiffre d’affaires» : entre déconsommation et manifestations, l’automne noir des cavistes
   https://avis-vin.lefigaro.fr/economie-du-vin/une-baisse-de-20-a-30-de-chiffre-d-affaires-entre-deconsommation-et-manifestations-l-automne-noir-des-cavistes-20261206
   Les manifestations qui ont secoué plusieurs villes françaises ces dernières semaines ont aussi des répercussions sur les commerces de proximité. À Paris et à Lyon, cavistes et bars à vin témoignent, en espérant un rebon…
-- [06/12 16:48] Le Figaro — EN DIRECT - Présidentielle :«Sitôt élu président j’instaurerai la proportionnelle», lance Raphaël Glucksmann au cours de son premier meeting
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206
-  Au lendemain du grand raout de Jean-Luc Mélenchon, le social-démocrate a donné rendez-vous à ses soutiens au «Paris Event Center» ce dimanche après-midi. Fabien Roussel tente pendant ce temps de relancer sa candidature…
-- [06/12 16:47] Ouest-France — Présidentielle 2027. Marine Le Pen et Giorgia Meloni sont d’accord sur une chose : le fantasme de l’islamisation et de la gauche wokiste
-  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-et-giorgia-meloni-sont-daccord-sur-une-chose-le-fantasme-de-lislamisation-et-de-la-gauche-wokiste-94f7fef6-f161-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La candidate d’extrême droite à la présidentielle française Marine Le Pen ⁠a été invitée par la cheffe du gouvernement italien Giorgia Meloni dimanche à Rome après plusieurs ‌années de relations tendues. Mais si elles s…
 - [06/12 16:40] franceinfo — "Il nous faut une gauche qui sache rassembler" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne
   https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-[lestitres]
   Le candidat du PCF à la présidentielle a tenu son premier grand meeting de campagne, dimanche, à Avion (Pas-de-Calais).
-- [06/12 16:38] Ouest-France — Le bagad de Vannes réussit sa percée, Teddy Bear confirme son ascension… Les temps forts de la 48e édition des Trans Musicales de Rennes
-  https://www.ouest-france.fr/festivals/trans-musicales/le-bagad-de-vannes-reussit-sa-percee-teddy-bear-confirme-son-ascension-les-temps-forts-de-la-48e-edition-des-trans-musicales-de-rennes-0b80cf00-f165-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Samedi 5 décembre 2026, un bagad breton – celui de Vannes – s’est produit, pour la première fois, sur la scène des Trans Musicales de Rennes, festival dédié aux musiques actuelles. Le rappeur et chanteur belge Teddy Bea…
-- [06/12 16:30] Ouest-France — « Tout le monde savait mais personne n’avait jamais osé » : en Corse, des dizaines de plaintes pour agressions sexuelles visent un médecin
-  https://www.ouest-france.fr/societe/faits-divers/tout-le-monde-savait-mais-personne-navait-jamais-ose-en-corse-des-dizaines-de-plaintes-pour-agressions-sexuelles-visent-un-medecin-eba6bad2-f164-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un endocrinologue de Porto-Vecchio (Corse-du-Sud) est visé par plusieurs dizaines de plaintes pour des agressions sexuelles après que l’association Donne e zitelli di Corsica (Femmes et enfants de Corse) a lancé un appe…
 - [06/12 16:28] Le Figaro — La mémoire des séniors s’améliore de génération en génération
   https://sante.lefigaro.fr/medecine/la-memoire-des-seniors-s-ameliore-de-generation-en-generation-20261206
   DÉCRYPTAGE - Contrairement à ce qu’on pourrait penser, les personnes âgées ont aujourd’hui de meilleures capacités cognitives que celles qui avaient le même âge il y a 20 ans.
 - [06/12 16:23] Le Figaro — Édouard Philippe admet traverser «des sondages qui ne sont pas très bons»
   https://www.lefigaro.fr/elections/presidentielles/edouard-philippe-admet-traverser-des-sondages-qui-ne-sont-pas-tres-bons-20261206
   Le maire du Havre, largement devancé par David Lisnard dans les sondages, se dit favorable à un débat avec les quatre candidats de son camp.
-- [06/12 16:15] Ouest-France — Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour un débat devant des parlementaires
-  https://www.ouest-france.fr/elections/presidentielle/presidentielles-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-daccord-pour-un-debat-devant-des-parlementaires-c1c0412a-f182-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Après une tribune signée par près de 200 parlementaires et publiée dimanche 6 décembre, trois candidats du centre et de la droite à l’élection présidentielle ont donné leur accord pour un débat qui pourrait être organis…
 - [06/12 16:09] Le Monde — En Algérie, la célèbre journaliste Hadda Hazem condamnée à de la prison ferme pour avoir regretté que des enfants soient incités à se rendre à l’aube dans les mosquées
   https://www.lemonde.fr/afrique/article/2026/12/06/en-algerie-une-celebre-journaliste-condamnee-a-de-la-prison-ferme-pour-avoir-regrette-que-des-enfants-soient-incites-a-se-rendre-a-l-aube-dans-les-mosquees_6818828_3212.html
   Hadda Hazem, directrice du quotidien arabophone « El Fadjr », a été condamnée à une peine d’un an de prison ferme pour s’être opposée aux « Hommes de l’aube ». Cette campagne, lancée sur les réseaux sociaux dans plusieu…
@@ -112,9 +118,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [06/12 15:28] franceinfo — "C'est beau, c'est féerique" : la magie de la Fête des Lumières opère à Lyon
   https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html#xtor=RSS-3-[lestitres]
   La très attendue Fête des Lumières a débuté samedi 5 décembre à Lyon. Jusqu'à mardi, la ville se transforme avec des projections monumentales, des trompe-l’œil ou encore des hologrammes. La tradition née en 1852 est dev…
-- [06/12 15:19] Le Monde — EN DIRECT, présidentielle 2027 | Raphaël Glucksmann à Paris : la France « n’est pas et ne sera pas ce second tour suicidaire : fureur contre fureur, meute contre meute, Poutine contre Poutine »
+- [06/12 15:19] Le Monde — EN DIRECT, présidentielle 2027 | Raphaël Glucksmann compte instaurer la proportionnelle avant de dissoudre l’Assemblée nationale s’il est élu à l’Elysée
   https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html
-  Olivier Faure, Karim Bouamrane, Yannick Jadot et Emmanuel Grégoire sont venus soutenir l’essayiste à l’occasion de son premier grand meeting. Marine Le Pen a pris la parole à Rome au cours du festival organisé par le pa…
+  La France « n’est pas et ne sera pas ce second tour suicidaire : fureur contre fureur, meute contre meute, Poutine contre Poutine », a par ailleurs déclaré l’essayiste et candidat pendant son premier grand meeting à Par…
 - [06/12 15:10] franceinfo — Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police
   https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]
   La municipalité va rebaptiser l'avenue Lamoricière, qui porte le nom d'une figure de la colonisation française de l'Algérie. Elle l'annonce alors qu'elle commémore, dimanche, la mémoire de cet étudiant français d'origin…
@@ -154,9 +160,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [06/12 12:28] Le Figaro — Un coup de froid attendu sur la France en ce début de semaine, des températures sous les normales de saison
   https://www.lefigaro.fr/meteo/un-coup-de-froid-attendu-sur-la-france-en-ce-debut-de-semaine-des-temperatures-sous-les-normales-de-saison-20261206
   Des brouillards givrants et une grisaille persistante pourraient bien ternir l’ambiance.
-- [06/12 12:00] Le Monde — « Parler de ma rupture m’a permis de valider ma période d’essai » : quand la vie privée s’invite au bureau
-  https://www.lemonde.fr/campus/article/2026/12/06/parler-de-ma-rupture-m-a-permis-de-valider-ma-periode-d-essai-quand-la-vie-privee-s-invite-au-bureau_6818802_4401467.html
-  Relations familiales, santé, vie amoureuse… Au travail, les confidences peuvent rapprocher ou permettre de débloquer une situation. Si certains jeunes cadres attendent de la part de leur manageur écoute et compréhension…
 - [06/12 12:00] Le Monde — A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »
   https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html
   L’initiative lancée par l’ingénieur spécialiste des thématiques climatiques et énergétiques en est à mi-parcours. En février, les 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant…
@@ -190,9 +193,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [06/12 08:30] franceinfo — Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard
   https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html#xtor=RSS-3-%5Bpolitique%5D
   Lors d'un meeting au Havre (Seine-Maritime) où il a encore galvanisé la foule, samedi 5 décembre, Jean-Luc Mélenchon n'a pas manqué l'occasion d'égratigner Édouard Philippe, maire de la ville, et David Lisnard, sur ses…
-- [06/12 08:23] franceinfo — Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi
-  https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html#xtor=RSS-3-%5Bpolitique%5D
-  Le ministre du Logement, Vincent Jeanbrun, souhaite que son texte, dans une impasse, soit adopté "avant fin janvier", et dit avoir proposé cette suppression dans un "esprit de compromis".
 - [06/12 06:30] Le Monde — Présidentielle 2027 : Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html
   Pour parer l’opposition des membres de l’institution à l’organisation d’un référendum constitutionnel sur l’immigration au titre de l’article 11, la candidate d’extrême droite a commandé des notes sur la possibilité de…
@@ -211,16 +211,16 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 19:09] Le Monde — Jean-Luc Mélenchon appelle LFI à « élargir sa base électorale » afin d’accèder au second tour de l’élection présidentielle
   https://www.lemonde.fr/politique/video/2026/12/05/video-presidentielle-2027-jean-luc-melenchon-appelle-lfi-a-elargir-sa-base-electorale-afin-d-acceder-au-second-tour-de-l-election-presidentielle_6818586_823448.html
   Au Havre, le candidat de la France Insoumise a tenu son deuxième meeting de campagne devant environ 5 000 personnes et se pose en rempart contre l’ultralibéralisme sur les retraites, le climat, l’école.
-- [05/12 19:01] Le Monde — Banquet du Canon français à Vannes : les convives ont pu participer sans encombre à l’événement, la manifestation d’opposants s’est dispersée « dans le calme »
-  https://www.lemonde.fr/politique/article/2026/12/05/banquet-du-canon-francais-a-vannes-les-convives-ont-pu-participer-sans-encombre-a-l-evenement-la-manifestation-d-opposants-s-est-dispersee-dans-le-calme_6818585_823448.html
-  Le préfet a salué le fait que les organisateurs de la manifestation avaient respecté le caractère uniquement « statique » du rassemblement. Tout en critiquant les « violences » menées par 250 personnes, qui ont, selon l…
 - [05/12 11:57] Le Figaro — En bord de mer, plus d’un propriétaire sur deux a 65 ans ou plus
   https://www.lefigaro.fr/actualite-france/en-bord-de-mer-plus-d-un-proprietaire-sur-deux-a-65-ans-ou-plus-20261205
   EXCLUSIF - Le littoral français attire les jeunes retraités, souvent franciliens et diplômés, pendant que les jeunes actifs, recalés par les prix, migrent vers l’intérieur des terres. Analyse.
 
 ## Gendarmerie-police-justice
+- [06/12 17:00] Le Monde — Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo
+  https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html
+  La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échan…
 - [06/12 13:40] franceinfo — Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement
-  https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-%5Bpolitique%5D
   Mathieu Lefèvre juge également que La France insoumise devrait "désavouer" et "exclure" son député, après un article du "Figaro" sur des messages échangés entre ce dernier et des militants antifascistes mis en cause dan…
 - [06/12 13:26] Zone Militaire — L’armée de l’Air & de l’Espace veut louer des avions de voltige à propulsion électrique
   https://www.opex360.com/2026/12/06/larmee-de-lair-de-lespace-veut-louer-des-avions-de-voltige-a-propulsion-electrique/
@@ -252,6 +252,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [05/12 20:37] franceinfo — "Je suis traumatisée" : dans la banlieue lyonnaise, une grave collision entre un tramway et une voiture fait dix blessés
   https://www.franceinfo.fr/faits-divers/accident/je-suis-traumatisee-dans-la-banlieue-lyonnaise-une-grave-collision-entre-un-tramway-et-une-voiture-fait-dix-blesses_8316504.html#xtor=RSS-3-%5Bfaits-divers%5D
   Dix personnes ont été blessées, dont une grièvement, dans la collision entre une voiture et un tramway à Vénissieux, près de Lyon, dans la soirée du vendredi 4 décembre. Celui-ci est sorti de ses rails avant de percuter…
+- [05/12 19:01] Le Monde — Banquet du Canon français à Vannes : les convives ont pu participer sans encombre à l’événement, la manifestation d’opposants s’est dispersée « dans le calme »
+  https://www.lemonde.fr/politique/article/2026/12/05/banquet-du-canon-francais-a-vannes-les-convives-ont-pu-participer-sans-encombre-a-l-evenement-la-manifestation-d-opposants-s-est-dispersee-dans-le-calme_6818585_823448.html
+  Le préfet a salué le fait que les organisateurs de la manifestation avaient respecté le caractère uniquement « statique » du rassemblement. Tout en critiquant les « violences » menées par 250 personnes, qui ont, selon l…
 - [05/12 16:26] franceinfo — Des tensions autour du banquet du Canon français à Vannes, trois personnes ont été placées en garde à vue
   https://www.franceinfo.fr/societe/le-canon-francais/des-tensions-signalees-autour-du-canon-francais-a-vannes-trois-personnes-ont-ete-placees-en-garde-a-vue_8316246.html#xtor=RSS-3-%5Bfaits-divers%5D
   Dès la fin de matinée, les forces de l'ordre ont utilisé un canon à eau et des grenades lacrymogènes avant de charger pour repousser un groupe de manifestants venus dénoncer la tenue de cet événement, organisé par une e…
@@ -269,4 +272,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Reprenant les grandes lignes de l’Initiative de défense stratégique [IDS, surnommée «Guerre des étoiles»] abandonnée après la fin de la Guerre Froide, le programme Golden Dome [«Dôme d’or»], dévoilé par le président Tru…
 
 ## Diagnostic
-- Tri : 24 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 21 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
