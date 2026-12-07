@@ -1,25 +1,67 @@
-VEILLE — généré le 2026-12-07 14:38 (heure de Paris)
+VEILLE — généré le 2026-12-07 16:03 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [07/12 16:03] Ouest-France — Qui est Michel Bosio, l’homme d’affaires qui a giflé le milliardaire Vincent Bolloré au tribunal judiciaire de Paris ?
+  https://www.ouest-france.fr/societe/faits-divers/qui-est-michel-bosio-lhomme-daffaires-qui-a-gifle-le-milliardaire-vincent-bollore-au-tribunal-judiciaire-de-paris-c58e11c8-f23c-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les deux hommes se sont retrouvés en milieu de journée de lundi 7 décembre dans l’enceinte du tribunal judiciaire de Paris. Mais ces retrouvailles se sont mal passées. Un homme d’affaires, Michel Bosio, a asséné une gif…
+- [07/12 16:00] Le Figaro — Tesla chute de 12 % à Wall Street après l’abandon du projet de fusion avec SpaceX
+  https://www.lefigaro.fr/secteur/high-tech/tesla-chute-de-12-a-wall-street-apres-l-abandon-du-projet-de-fusion-avec-spacex-20261207
+  Tesla dégringole de plus de 12 % lundi à Wall Street après l’échec des négociations sur une fusion avec SpaceX, soit près de 200 milliards de dollars de capitalisation partis en fumée depuis vendredi.
+- [07/12 15:59] Ouest-France — Afrique du Sud : au Cap, les habitants de Bo-Kaap disent stop au tourisme de masse
+  https://www.ouest-france.fr/tourisme/au-cap-les-habitants-de-bo-kaap-disent-stop-au-tourisme-de-masse-9e469824-f23c-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les habitants de Bo-Kaap, un quartier malais créé vers 1760 et particulièrement prisé des visiteurs, n’en peuvent plus du surtourisme. Depuis le 1er décembre, les riverains demandent aux agences touristiques extérieures…
+- [07/12 15:54] franceinfo — "Il faut savoir faire des concessions pour pouvoir avancer" : les Israéliens divisés après l'annonce d'une coalition menée par Gadi Eisenkot
+  https://www.franceinfo.fr/monde/israel/il-faut-savoir-faire-des-concessions-pour-pouvoir-avancer-les-israeliens-divises-apres-l-annonce-d-une-coalition-menee-par-gadi-eisenkot_8318397.html#xtor=RSS-3-%5Bmonde%5D
+  L'équation semblait impossible, tant le résultat des législatives empêchait de dégager une majorité claire au parlement. Mais Gadi Eisenkot l'a assuré, dimanche soir : il peut former un gouvernement et, donc, mettre fin…
+- [07/12 15:53] franceinfo — Le Premier ministre annonce 30 000 nouvelles places et 100 000 boursiers supplémentaires dans l'enseignement supérieur dès l'année prochaine
+  https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html#xtor=RSS-3-[lestitres]
+  Le Premier ministre a détaillé lundi plusieurs mesures pour répondre à la mobilisation des lycéens et des étudiants.
+- [07/12 15:52] franceinfo — Les quatre changements auxquels s'attendre maintenant que l'Espagne est passée à droite
+  https://www.franceinfo.fr/monde/europe/les-quatre-changements-auxquels-s-attendre-maintenant-que-l-espagne-est-passee-a-droite_8318421.html#xtor=RSS-3-[lestitres]
+  Après huit ans à la tête du pays, la gauche de Pedro Sanchez a perdu sa majorité au profit de la droite et de l'extrême droite. La RTBF analyse ces résultats avec Alvaro Oleart, chercheur postdoctoral au Cevipol et à l'…
+- [07/12 15:51] Le Monde — « Bloqué dans le noir, tu ne sais jamais ce qu’il y a en face de toi » : en Ukraine, dans la région de Kharkiv, la bataille souterraine
+  https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html
+  Depuis près d’un an, une partie de la guerre contre la Russie se déroule dans un immense réseau de pipelines hérité de l’époque soviétique. Côté ukrainien, certains militaires peuvent y passer plus d’un mois.
+- [07/12 15:50] Le Figaro — Belgique : une détenue condamnée pour assassinat s’évade d’une prison en se faisant passer pour sa fille
+  https://www.lefigaro.fr/faits-divers/belgique-une-detenue-condamnee-pour-l-assassinat-de-son-ex-mari-s-evade-de-la-prison-de-haren-en-se-faisant-passer-pour-sa-fille-20261207
+  Jessica Lancini, condamnée à 30 ans de réclusion pour l’assassinat de son ex-mari, a profité d’une visite familiale pour échanger ses vêtements avec ceux de sa fille. Elle est toujours recherchée.
+- [07/12 15:39] Le Monde — Etats-Unis : vif émoi après le tabassage à mort d’un immigré chinois à New York ; trois adolescents arrêtés
+  https://www.lemonde.fr/international/article/2026/12/07/etats-unis-vif-emoi-apres-le-tabassage-a-mort-d-un-immigre-chinois-a-new-york-trois-adolescents-arretes_6819124_3210.html
+  Deux garçons, de 17 et 12 ans, ont été inculpés de « tentative de meurtre », et une fille de 15 ans est poursuivie pour « agression en bande ». Le procureur de Brooklyn va demander la requalification en « meurtre » des…
+- [07/12 15:27] Le Monde — Au Qatar, l’Iran affiche son assurance malgré les menaces d’une nouvelle guerre
+  https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html
+  Au Forum de Doha, le chef de la diplomatie iranien a assuré que son pays était prêt à faire face à une nouvelle offensive américaine, tout en plaidant pour une solution négociée. Sa visite témoigne de la place incontour…
+- [07/12 15:18] franceinfo — "Vous avez volé Michel Rocard" : le milliardaire Vincent Bolloré giflé à son arrivée au tribunal de Paris pour son procès pour corruption au Togo, une enquête ouverte
+  https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html#xtor=RSS-3-[lestitres]
+  L'homme a été immédiatement interpellé par deux policiers. Son geste a été condamné par le garde des Sceaux.
+- [07/12 15:09] Le Monde — Yémen : les houthistes accusent l’Arabie saoudite de nouvelles frappes, au lendemain d’une attaque du mouvement pro-iranien sur Riyad
+  https://www.lemonde.fr/international/article/2026/12/07/yemen-les-houthistes-accuse-l-arabie-saoudite-de-nouvelles-frappes-au-lendemain-d-une-attaque-du-mouvement-pro-iranien-sur-riyad_6819120_3210.html
+  Les échanges de frappes entre les houthistes et la coalition militaire menée par le royaume saoudien sont quasiment quotidiens depuis octobre, après la reprise des hostilités cet été.
+- [07/12 15:09] Le Figaro — Affaire des «ports africains» : Vincent Bolloré giflé dans l’enceinte du Palais de justice de Paris
+  https://www.lefigaro.fr/actualite-france/affaire-des-ports-africains-vincent-bollore-gifle-dans-l-enceinte-du-palais-de-justice-de-paris-20261207
+  Vincent Bolloré est jugé à partir de lundi en lien avec le chapitre africain de sa carrière de capitaine d’industrie, soupçonné de corruption du président du Togo il y a 15 ans en échange de contrats portuaires.
+- [07/12 14:55] franceinfo — Disparition du vol MH370 : pourquoi les recherches reprennent pour retrouver l'avion disparu il y a 12 ans
+  https://www.franceinfo.fr/monde/asie/boeing-disparu/disparition-du-vol-mh370-pourquoi-les-recherches-reprennent-pour-retrouver-l-avion-disparu-il-y-a-12-ans_8318325.html#xtor=RSS-3-[lestitres]
+  L’État malaisien promet 70 millions de dollars à l'entreprise chargée des recherches si elle retrouve l’épave du vol MH370. Volatilisée en 2014 avec 239 personnes à son bord, la disparition de l'appareil alimente les th…
+- [07/12 14:48] franceinfo — "La dernière fois que je l'ai vue, c'était en décembre 2021" : Diana Fomenko veut être "la voix" de sa sœur détenue en secret en Russie
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-la-derniere-fois-que-je-l-ai-vue-c-etait-en-decembre-2021-diana-fomenko-veut-etre-la-voix-de-sa-s-ur-detenue-en-secret-en-russie_8318388.html#xtor=RSS-3-[lestitres]
+  Cette professeure d'histoire de l'art à Kiev n'a plus de nouvelles de sa sœur Anastasia, depuis un coup de filet du FSB à Melitopol, ville du sud-est de l'Ukraine que la Russie occupe depuis 2022.
+- [07/12 14:46] franceinfo — Une détenue s'évade d'une prison belge en se faisant passer pour sa fille
+  https://www.franceinfo.fr/monde/europe/belgique/une-detenue-s-evade-d-une-prison-belge-en-se-faisant-passer-pour-sa-fille_8318412.html#xtor=RSS-3-[lestitres]
+  "Au moment où on a constaté le changement de personne, c'était trop tard, la porte de sortie était déjà ouverte", a relaté une porte-parole de l'Administration pénitentiaire.
 - [07/12 14:30] Le Monde — Chez Mercedes-Benz, le syndicat IG Metall accepte un allongement du temps de travail pour garantir le maintien des usines
   https://www.lemonde.fr/economie/article/2026/12/07/chez-mercedes-benz-le-syndicat-ig-metall-accepte-un-allongement-du-temps-de-travail-pour-garantir-le-maintien-des-usines_6819116_3234.html
   Le constructeur haut de gamme promet de ne fermer aucun site de production avant 2032. En échange, les salariés travailleront 2,5 heures de plus par semaine, sans hausse de leur rémunération. Un compromis conclu sous fo…
 - [07/12 14:29] franceinfo — "L'AfD va tenter d'exercer une influence sur les contenus qu'on présente" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt
   https://www.franceinfo.fr/monde/europe/allemagne/l-afd-va-tenter-d-exercer-une-influence-sur-les-contenus-qu-on-presente-la-culture-se-mobilise-face-au-risque-d-une-majorite-d-extreme-droite-en-saxe-anhalt_8317878.html#xtor=RSS-3-[lestitres]
   Le parti d'extrême droite, risque de devenir majoritaire au parlement régional de ce Land. Après les différentes déclarations de membres de l'AfD, le milieu de la culture sait que leur majorité au parlement entraînera d…
-- [07/12 14:29] franceinfo — "Vous avez volé Michel Rocard" : le milliardaire Vincent Bolloré giflé à son arrivée au tribunal de Paris pour son procès pour corruption au Togo
-  https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html#xtor=RSS-3-[lestitres]
-  L'homme a été immédiatement interpellé par deux policiers.
 - [07/12 14:24] Le Monde — Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo
   https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html
-  « Vous êtes un voleur. Vous avez volé Michel Rocard », a déclaré, lundi 7 décembre, l’homme auteur de la gifle.
-- [07/12 13:46] Le Figaro — Allemagne : un prédateur de mineurs en ligne condamné pour meurtre
-  https://www.lefigaro.fr/international/allemagne-un-predateur-de-mineurs-en-ligne-condamne-pour-meurtre-20261207
-  L’accusé a fait trente victimes, âgées de 11 à 17 ans, résidant en Allemagne, au Canada, en Finlande et aux États-Unis. Dans le cadre d’un réseau d’exploitation d’enfants en ligne, il repérait et manipulait des mineurs…
-- [07/12 13:28] Le Figaro — Affaire des «ports africains» : Vincent Bolloré giflé dans l’enceinte du Palais de justice de Paris
-  https://www.lefigaro.fr/actualite-france/affaire-des-ports-africains-vincent-bollore-gifle-dans-l-enceinte-du-palais-de-justice-de-paris-20261207
-  Vincent Bolloré est jugé à partir de lundi en lien avec le chapitre africain de sa carrière de capitaine d’industrie, soupçonné de corruption du président du Togo il y a 15 ans en échange de contrats portuaires.
+  « Vous êtes un voleur. Vous avez volé Michel Rocard », a déclaré, lundi 7 décembre, Michel Bosio, l’auteur de la gifle.
+- [07/12 14:10] franceinfo — Les négociations de fusion entre SpaceX et Tesla, les deux groupes phares d'Elon Musk, échouent
+  https://www.franceinfo.fr/internet/spacex/les-negociations-de-fusion-entre-les-deux-groupes-phares-d-elon-musk-spacex-et-tesla-echouent_8318376.html#xtor=RSS-3-%5Bmonde%5D
+  "Les sociétés ont mis un terme à leurs discussions", a précisé l'autorité américaine des marchés.
 - [07/12 12:59] Le Monde — Nigeria : le gouvernement déclare le pays exempt d’Ebola, après quarante-deux jours sans nouveau cas
   https://www.lemonde.fr/afrique/article/2026/12/07/nigeria-le-gouvernement-declare-le-pays-exempt-d-ebola-apres-quarante-deux-jours-sans-nouveau-cas_6819111_3212.html
   Le ministre de la santé du Nigeria, Muhammad Ali Pate, a déclaré lundi 7 décembre que son pays était désormais exempt d’Ebola. Le premier cas de la maladie avait été signalé en octobre.
@@ -29,12 +71,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [07/12 12:58] Le Monde — EN DIRECT, guerre en Ukraine : le Royaume-Uni annonce une nouvelle livraison de missiles Storm Shadow à l’Ukraine
   https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-a-londres-volodymyr-zelensky-appelle-la-communaute-internationale-a-accentuer-la-pression-sur-moscou_6818765_3210.html
   A Londres, Volodymyr Zelensky a par ailleurs appelé la communauté internationale à accentuer la pression sur Moscou. Il estime que l’armée russe est affaiblie comme elle ne l’a jamais été depuis plusieurs années.
+- [07/12 12:00] Le Monde — Au Kenya, les familles misent sur le sport pour intégrer les universités nord-américaines
+  https://www.lemonde.fr/intimites/article/2026/12/07/au-kenya-les-familles-misent-sur-le-sport-pour-integrer-les-universites-nord-americaines_6819106_6190330.html
+  « Darons d’ailleurs ». Deux fois par mois, un de nos journalistes à l’étranger explore la parentalité hors de nos frontières. Dans ce pays d’Afrique de l’Est, exceller dans des disciplines comme le golf ou la natation e…
 - [07/12 11:45] Le Monde — Israël : Gadi Eisenkot soutiendrait des frappes israélo-américaines contre l’Iran, assure son parti
   https://www.lemonde.fr/international/article/2026/12/07/israel-gadi-eisenkot-soutiendrait-des-frappes-israelo-americaines-contre-l-iran-assure-son-parti_6819101_3210.html
   Cette déclaration est une réponse au ministre de la défense, Israel Katz, qui l’accuse d’avoir précipité la constitution de sa coalition pour empêcher une telle opération.
-- [07/12 11:44] franceinfo — Disparition du vol MH370 : les recherches pour retrouver l'avion ont repris dans l'océan Indien
-  https://www.franceinfo.fr/monde/asie/boeing-disparu/les-recherches-pour-retrouver-le-vol-mh370-disparu-ont-repris-dans-l-ocean-indien_8317785.html#xtor=RSS-3-%5Bmonde%5D
-  Le 8 mars 2014, un Boeing 777 de Malaysia Airlines, qui reliait la capitale malaisienne Kuala Lumpur à Pékin, avec 239 personnes à son bord, a disparu des écrans radars. Le mystère reste entier depuis.
 - [07/12 11:22] Le Figaro — « On les laisse marcher, jusqu’à ce qu’ils n’en puissent plus » : au Mexique, des migrants venus d’Amérique centrale rêvent des États-Unis
   https://www.lefigaro.fr/international/on-les-laisse-marcher-jusqu-a-ce-qu-ils-n-en-puissent-plus-au-mexique-des-migrants-venus-d-amerique-centrale-revent-des-etats-unis-20261207
   REPORTAGE - Depuis novembre et la victoire des démocrates aux « midterms », deux caravanes sont arrivées au Chiapas. Cette région devient un sas dans l’attente d’un assouplissement de la politique migratoire américaine.
@@ -44,27 +86,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [07/12 11:00] Le Monde — Au Royaume-Uni, les entreprises subissent la hausse des prix de l’énergie : « Pour économiser sur nos factures, nous faisons la semaine de quatre jours »
   https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html
   Les factures d’électricité et de gaz des entreprises britanniques sont parmi les plus élevées au monde. Cela les oblige à reporter des investissements et à licencier du personnel. Certaines songent à la délocalisation.
-- [07/12 10:30] Le Monde — « GTA VI » : « Comment le soleil à douze rayons de Taïwan a-t-il pu se retrouver sur le Centre auto d’Emilio ? »
-  https://www.lemonde.fr/economie/article/2026/12/07/gta-vi-comment-le-soleil-a-douze-rayons-de-taiwan-a-t-il-pu-se-retrouver-sur-le-centre-auto-d-emilio_6819094_3234.html
-  Entre Rockstar Games et Netflix, régulièrement, le piège géopolitique se referme sur les géants du divertissement. Le drapeau taïwanais qui apparaît sur la devanture d’un garage dans le jeu vidéo phénomène a provoqué la…
 - [07/12 10:25] Le Figaro — « Il y a de grandes chances que l’on aille au 49.3 dès cette semaine » : à l’Assemblée, dernière ligne droite pour le budget
   https://www.lefigaro.fr/politique/il-y-a-de-grandes-chances-que-l-on-aille-au-49-3-des-cette-semaine-a-l-assemblee-derniere-ligne-droite-pour-le-budget-20261206
   RÉCIT - Alors que les discussions budgétaires n’avancent pas et que l’impossibilité d’un compromis est totale au Palais Bourbon, le gouvernement pourrait devoir passer en force très prochainement.
-- [07/12 10:25] franceinfo — Disparition du vol MH370 : les recherches reprennent
-  https://www.franceinfo.fr/monde/asie/boeing-disparu/disparition-du-vol-mh370-les-recherches-reprennent_8318016.html#xtor=RSS-3-%5Bmonde%5D
-  Connaîtra-t-on enfin les conditions de la disparition du vol MH370 ? Depuis lundi 7 décembre, c’est officiel, les recherches reprennent. L’avion qui avait à son bord 239 passagers dont quatre Français, disparaissait en…
-- [07/12 09:25] Le Monde — Le documentaire « Naza » sur les frappes israéliennes à Gaza disponible en streaming gratuit
-  https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/07/le-documentaire-naza-sur-les-frappes-israeliennes-a-gaza-disponible-en-streaming-gratuit_6819085_6325529.html
-  Avec sa diffusion, ses réalisateurs espèrent ouvrir un débat public inédit sur les méthodes de l’armée à Gaza grâce à sa diffusion mondiale en ligne.
-- [07/12 09:22] franceinfo — Malik Oussekine : Paris lui a rendu hommage
-  https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/malik-oussekine-paris-lui-a-rendu-hommage_8317887.html#xtor=RSS-3-%5Bmonde%5D
-  Malik Oussekine, étudiant français d'origine algérienne, avait été tué il y a 40 ans par des policiers. Le maire de Paris, Emmanuel Grégoire, lui a rendu hommage, dimanche 6 décembre.
-- [07/12 08:50] franceinfo — Guerre en Ukraine : "La Russie n'étant pas en situation de gagner et n'ayant pas fait le choix de négocier, il faut s'attendre à une escalade", estime la ministre déléguée aux Armées
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-n-etant-pas-en-situation-de-gagner-et-n-ayant-pas-fait-le-choix-de-negocier-il-faut-s-attendre-a-une-escalade-estime-la-ministre-deleguee-aux-armees_8317896.html#xtor=RSS-3-%5Bmonde%5D
-  Sur France Inter lundi, la ministre Alice Rufo affirme s'attendre à un renforcement des attaques russes "dans les prochaines semaines et les prochains mois" contre les civils ukrainiens.
-- [07/12 08:37] Le Monde — Derrière les émeutes meurtrières en Papouasie indonésienne, un conflit indépendantiste oublié et des années de frustrations et d’injustices
-  https://www.lemonde.fr/international/article/2026/12/07/derriere-les-emeutes-meurtrieres-en-papouasie-indonesienne-un-conflit-independantiste-oublie-et-des-annees-de-frustrations-et-d-injustice_6819084_3210.html
-  Depuis le 1ᵉʳ décembre, l’île de Nouvelle-Guinée est secouée par de violentes émeutes, qui ont fait au moins 62 morts. Déclenchées par une fausse rumeur, ces violences témoignent d’un profond ressentiment, nourri par le…
 - [07/12 07:35] Le Figaro — «J’ai choisi de devenir mercenaire pour l’aventure» : le récit de l’incroyable vie de Richard Rouget, alias «Sanders»
   https://www.lefigaro.fr/international/j-ai-choisi-de-devenir-mercenaire-pour-l-aventure-le-recit-de-l-incroyable-vie-de-richard-rouget-alias-sanders-20261206
   PORTRAIT - L’ancien mercenaire en Afrique et en Irak raconte sa vie mouvementée dans un livre coécrit avec son ami Jean-Louis Tremblais, ex-grand reporter au Fig Mag. Un document édifiant et éclairant sur une activité d…
@@ -88,105 +112,84 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L’Ambassadeur des États-Unis à l’ONU, qui avait perdu son poste de Conseiller à la Sécurité nationale après le scandale du Signalgate en mai 2025, prendra ses nouvelles fonctions le 1er janvier.
 
 ## France
+- [07/12 16:02] Le Figaro — Enseignement supérieur : le gouvernement va créer 60 000 places supplémentaires pour les étudiants, annonce Sébastien Lecornu
+  https://www.lefigaro.fr/actualite-france/enseignement-superieur-le-gouvernement-va-creer-60-000-places-supplementaires-pour-les-etudiants-annonce-sebastien-lecornu-20261207
+  «On va vers une augmentation la plus importante de ces 20 dernières années. En tout cas, on est sur quelque chose qui est tout à fait inédit», a indiqué le premier ministre, qui répondait ce lundi à la crise lycéenne.
+- [07/12 15:56] Ouest-France — Un bébé décédé, des enfants intoxiqués : le lourd bilan d’un trafic de drogue entre toxicomanes dans le Maine-et-Loire
+  https://www.ouest-france.fr/societe/faits-divers/un-bebe-decede-des-enfants-intoxiques-le-lourd-bilan-dun-trafic-de-drogue-entre-toxicomanes-dans-le-maine-et-loire-09ff448c-f245-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Quatre toxicomanes ont comparu devant le tribunal correctionnel d’Angers ce lundi 7 décembre 2026 pour leur participation à un trafic de stupéfiants entre Cholet et Sèvremoine (Maine-et-Loire), révélé après la mort d’un…
+- [07/12 15:55] Le Figaro — Mort de Francis Heaulme : le « routard du crime » emporte ses macabres secrets dans la tombe
+  https://www.lefigaro.fr/actualite-france/mort-de-francis-heaulme-le-routard-du-crime-emporte-ses-macabres-secrets-dans-la-tombe-20261207
+  RÉCIT - Condamné plusieurs fois à perpétuité, il n’avait jamais voulu reconnaître sa culpabilité dans le double meurtre de Montigny-lès-Metz, en 1986. Il est mort ce lundi en prison à l’âge de 67 ans.
+- [07/12 15:55] Le Figaro — EN DIRECT - Présidentielle : l’organisation d’une primaire de la droite et du centre paraît «très compliquée», reconnaît Gabriel Attal
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207
+  L’ancien premier ministre espère toutefois qu’un débat avec Bruno Retailleau (LR), Édouard Philippe (Horizons) et David Lisnard (Nouvelle Énergie) puisse se tenir en janvier, comme demandé par les parlementaires de cet…
+- [07/12 15:53] Ouest-France — Présidentielle 2027 : qui sont les candidats en lice pour le premier tour ?
+  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-qui-sont-les-candidats-en-lice-pour-le-premier-tour-cc661d54-e4dd-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  À près de quatre mois de l’élection présidentielle en France, « Ouest-France » recense 29 candidats déclarés. Mais pour pouvoir être présent au premier tour prévu le 18 avril, il faudra d’abord se qualifier en réunissan…
+- [07/12 15:50] Ouest-France — « J’ai soudain vu un téléphone » : des volleyeuses victimes de voyeurisme dans leur vestiaire ? Un homme convoqué par la police
+  https://www.ouest-france.fr/societe/faits-divers/jai-soudain-vu-un-telephone-des-volleyeuses-victimes-de-voyeurisme-dans-leur-vestiaire-un-homme-convoque-par-la-police-00ef2bb4-f24a-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une équipe de volley-ball de Vosselaar (Belgique) aurait été victime d’un acte de voyeurisme au Sporthal Arena de Deurne le samedi 5 décembre. Un homme les aurait filmées au smartphone en utilisant un trou qui donnait d…
+- [07/12 15:35] Ouest-France — « C’était à vomir » : une association intervient chez un couple qui détenait des dizaines d’animaux à Cambrai
+  https://www.ouest-france.fr/societe/maltraitance-animale/cetait-a-vomir-une-association-intervient-chez-un-couple-qui-detenait-des-dizaines-danimaux-a-cambrai-51f6fc34-f246-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Des dizaines d’animaux vivaient dans des conditions insalubres chez un couple de Cambrai (Nord). Jeudi 3 décembre, l’association Cause animale Nord, accompagnée de la police municipale, a pu en récupérer une partie. Les…
+- [07/12 15:34] Ouest-France — Golden Globes : Virginie Efira et Léa Seydoux pour la meilleure actrice, « L’Odyssée » de Nolan présent neuf fois… Découvrez les nominations
+  https://www.ouest-france.fr/cinema/golden-globes-lodyssee-de-christopher-nolan-present-9-fois-virginie-efira-tom-cruise-lea-seydoux-decouvrez-les-nominations-c7aa2ec0-f236-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les Golden Globes ont annoncé leurs nominations ce lundi 7 décembre 2026. Cette cérémonie récompense le meilleur du cinéma et de la télévision aux États-Unis. Plusieurs films français sont nommés, tout comme l’actrice L…
+- [07/12 15:29] franceinfo — Présidentielle 2027 : posez vos questions à David Lisnard, invité de "L'Heure de vérité"
+  https://www.franceinfo.fr/politique/david-lisnard/appel-a-temoignages-presidentielle-2027-posez-vos-questions-a-david-lisnard-invite-de-l-heure-de-verite_8318241.html#xtor=RSS-3-[lestitres]
+  Le maire de Cannes, candidat du parti Nouvelle Energie à l'élection présidentielle, est l'invité de Caroline Roux jeudi soir sur France 2.
+- [07/12 15:27] Le Figaro — Gilles-William Goldnadel : « La gauche insoumise et le mensonge par diversion »
+  https://www.lefigaro.fr/vox/societe/gilles-william-goldnadel-la-gauche-insoumise-et-le-mensonge-par-diversion-20261207
+  FIGAROVOX/CHRONIQUE - La polémique sur la présence du RN à l’hommage aux victimes de l’attentat de Trappes a éclipsé des dossiers sensibles pour LFI comme la condamnation de Rima Hassan pour apologie du terrorisme, esti…
+- [07/12 15:25] Le Monde — Affaire Grégory : l’ex-journaliste Marie-France Lefèvre-Bezzina, condamnée pour diffamation, devra verser des dommages et intérêts à Christine Villemin
+  https://www.lemonde.fr/societe/article/2026/12/07/affaire-gregory-l-ex-journaliste-marie-france-lefevre-bezzina-condamnee-pour-diffamation-devra-verser-des-dommages-et-interets-a-christine-villemin_6819121_3224.html
+  L’ancienne chroniqueuse du meurtre de Grégory Villemin, petit garçon retrouvé noyé et ligoté dans la Vologne en 1984, avait accusé Christine Villemin d’avoir assassiné son fils.
+- [07/12 15:25] franceinfo — "Les drama queens, c'est bon quoi !" : Marine Le Pen qualifie de "grotesque" la polémique qui a suivi ses propos visant Mediapart
+  https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-[lestitres]
+  La candidate du Rassemblement national à la présidentielle est revenue sur ses déclarations ciblant le média d'investigation dans la foulée des révélations sur Jordan Bardella. Elle avait suggéré aux journalistes de Med…
+- [07/12 15:00] Le Figaro — François Kraus : « Chez les musulmans qui respectent les interdits alimentaires, le vote Insoumis est quasi hégémonique »
+  https://www.lefigaro.fr/vox/societe/francois-kraus-chez-les-musulmans-qui-respectent-les-interdits-alimentaires-le-vote-insoumis-est-quasi-hegemonique-20261207
+  ENTRETIEN - Pour le sondeur, les attaques contre le Canon français se heurtent à un attachement massif au terroir chez une grande majorité de Français. Dans une étude Ifop sur les comportements alimentaires, il montre p…
+- [07/12 14:46] franceinfo — Annonces de Sébastien Lecornu : vers la fin du mouvement lycéen ?
+  https://www.franceinfo.fr/replay-jt/france-2/13-heures/annonces-de-sebastien-lecornu-vers-la-fin-du-mouvement-lyceen_8318406.html#xtor=RSS-3-%5Bpolitique%5D
+  Le gouvernement va-t-il réussir à sortir de la crise lycéenne ? Après des semaines de blocages et de manifestations, Sébastien Lecornu doit faire de nouvelles annonces lundi 7 décembre. Quelles sont les pistes privilégi…
+- [07/12 14:38] Le Figaro — Entrée du Front national, courte majorité pour la droite… À qui avait profité la proportionnelle en 1986 ?
+  https://www.lefigaro.fr/elections/presidentielles/entree-du-front-national-courte-majorite-pour-la-droite-a-qui-avait-profite-la-proportionnelle-en-1986-20261207
+  DÉCRYPTAGE - Conformément à la volonté de François Mitterrand, ces législatives sont les seules à s’être déroulées au scrutin proportionnel, que Yaël Braun-Pivet, Raphaël Glucksmann ou encore Jean-Luc Mélenchon proposen…
+- [07/12 14:36] Le Figaro — Convaincre les parents à Noël : les Insoumis préparent un kit d’argumentaires pour politiser les repas de famille
+  https://www.lefigaro.fr/elections/presidentielles/convainquez-vos-parents-a-l-approche-de-noel-les-insoumis-veulent-politiser-les-repas-de-famille-20261207
+  DÉCRYPTAGE - Le mouvement de Jean-Luc Mélenchon, qui mise sur la « socialisation inversée » des jeunes vers les aînés, s’apprête à publier un petit livret des répliques prêtes à l’emploi avant les fêtes de fin d’année.
 - [07/12 14:35] Le Figaro — Audiovisuel public, IA, liberté d’informer… Ce qu’il faut retenir du grand oral de huit candidats à la présidentielle sur leur rapport à la presse
   https://www.lefigaro.fr/elections/presidentielles/audiovisuel-public-ia-liberte-d-informer-ce-qu-il-faut-retenir-du-grand-oral-de-huit-candidats-a-la-presidentielle-sur-leur-rapport-a-la-presse-20261207
   Ce lundi, huit candidats étaient interrogés par l’Association de la presse présidentielle, lors d’un grand oral qui «s’inscrit dans une réflexion plus large à l’heure où les responsables politiques sont tentés de contou…
-- [07/12 14:34] Le Figaro — EN DIRECT - Présidentielle : l’organisation d’une primaire de la droite et du centre paraît «très compliquée», reconnaît Gabriel Attal
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207
-  L’ancien premier ministre espère toutefois qu’un débat avec Bruno Retailleau (LR), Édouard Philippe (Horizons) et David Lisnard (Nouvelle Énergie) puisse se tenir en janvier, comme demandé par les parlementaires de cet…
-- [07/12 14:32] Ouest-France — Ce que l’on sait de la mort de Morgane, 28 ans, décédée après plus d’une heure d’attente au téléphone avec le Samu
-  https://www.ouest-france.fr/societe/faits-divers/ce-que-lon-sait-de-la-mort-de-morgane-28-ans-decedee-apres-plus-dune-heure-dattente-au-telephone-avec-le-samu-4c734ad6-f225-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les parents de Morgane ont déposé plainte, lundi 7 décembre, pour homicide involontaire. En avril dernier, leur fille, âgée de 28 ans, est décédée alors qu’elle téléphonait au Samu pour demander de l’aide. L’appel a dur…
-- [07/12 14:30] franceinfo — DIRECT. Mobilisation de la jeunesse : Sébastien Lecornu présente de nouvelles mesures pour les lycéens et les étudiants
-  https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html#xtor=RSS-3-%5Bpolitique%5D
-  Le Premier ministre prend la parole lors d'une conférence de presse, lundi à 15h30, alors que la mobilisation étudiante se poursuit.
-- [07/12 14:30] Ouest-France — L’équipe de la chanteuse Camille Yembe furieuse après la révélation par Nikos de son accouchement en direct dans la « Star Academy »
-  https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/lequipe-de-la-chanteuse-camille-yembe-furieuse-apres-la-revelation-par-nikos-de-son-accouchement-en-direct-dans-la-star-academy-1c04a64c-f22f-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La séquence se voulait bienveillante, mais elle a provoqué une vive réaction dans l’entourage de la chanteuse belge. En annonçant la naissance de son enfant sans son autorisation, l’animateur a déclenché la colère de so…
-- [07/12 14:24] Ouest-France — POINT DE VUE. « La mort des migrants partis du Sénégal est le symptôme d’une économie mondialisée de la misère »
-  https://www.ouest-france.fr/reflexion/point-de-vue/point-de-vue-la-mort-des-migrants-partis-du-senegal-est-le-symptome-dune-economie-mondialisee-de-la-misere-6c3fefb0-f23c-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Après le drame qui a conduit à la disparition, début décembre, de 200 migrants partis de Bargny, au Sénégal, en tentant de rejoindre les Canaries, Pierre Micheletti, médecin et président de SOS Méditerranée-France, déno…
-- [07/12 14:20] Ouest-France — Agression de Julie Martinez à Clichy : l’élue d’opposition hospitalisée à domicile, des inquiétudes sur la « viabilité » de sa grossesse
-  https://www.ouest-france.fr/societe/faits-divers/agression-de-julie-martinez-a-clichy-lelue-dopposition-hospitalisee-a-domicile-des-inquietudes-sur-la-viabilite-de-sa-grossesse-5c3fdf92-f23e-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Julie Martinez a été hospitalisée à domicile, a rapporté son avocat lundi 7 décembre. La grossesse de l’élue PS de Clichy-la-Garenne, agressée mercredi dernier, fait toujours l’objet d’une surveillance particulière et u…
-- [07/12 14:20] Ouest-France — « Une exécution, par jalousie » : un homme condamné à 15 ans de réclusion pour l’assassinat de son jumeau en Seine-et-Marne
-  https://www.ouest-france.fr/societe/justice/une-execution-par-jalousie-un-homme-condamne-a-15-ans-de-reclusion-pour-lassassinat-de-son-jumeau-en-seine-et-marne-473f0680-f235-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La cour d’assises de Seine-et-Marne a condamné un homme de 26 ans à quinze ans de réclusion criminelle, vendredi 4 décembre. Il a été reconnu coupable de l’assassinat de son frère jumeau, retrouvé mort dans un étang à M…
-- [07/12 14:20] Le Figaro — Agression d'une élue à Clichy-la-Garenne : Julie Martinez hospitalisée à domicile, la viabilité de sa grossesse suscite l’«inquiétude»
-  https://www.lefigaro.fr/politique/agression-d-une-elue-a-clichy-la-garenne-julie-martinez-hospitalisee-a-domicile-la-viabilite-de-sa-grossesse-suscite-l-inquietude-20261207
-  Le 2 décembre, la conseillère municipale et ex-candidate à la mairie de Clichy-la-Garenne a été agressée devant son domicile. La jeune femme avait dénoncé des fausses procurations à l’issue des élections municipales.
-- [07/12 14:16] Ouest-France — INFO OUEST-FRANCE. À Brest, trois coups de feu tirés contre une maison : le tireur est toujours recherché, partout dans le Finistère
-  https://www.ouest-france.fr/societe/faits-divers/info-ouest-france-a-brest-trois-coups-de-feu-tires-contre-une-maison-le-tireur-est-toujours-recherche-partout-dans-le-finistere-265d8b6e-f238-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un homme d’une trentaine d’années est actuellement recherché par la police. Il est soupçonné d’être l’auteur de trois coups de feu contre le domicile de son ex-compagne, ce week-end, à Brest (Finistère).
-- [07/12 14:16] Ouest-France — Deux anciens gendarmes de Maine-et-Loire condamnés à une amende pour avoir collectionné des armes de guerre sans autorisation
-  https://www.ouest-france.fr/societe/justice/deux-anciens-gendarmes-de-maine-et-loire-condamnes-a-une-amende-pour-avoir-collectionne-des-armes-de-guerre-sans-autorisation-43490e66-ea6c-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Jugés le 5 octobre 2026, deux ans anciens gendarmes et un tireur sportif ont été condamnés à des peines d’amende par le tribunal correctionnel d’Angers (Maine-et-Loire), ce lundi 7 décembre.
-- [07/12 14:15] Ouest-France — « Nos enfants pourraient tomber malades » : à Nantes, il fait 7 °C dans les classes de cette école privée de chauffage
-  https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nos-enfants-pourraient-tomber-malades-a-nantes-une-ecole-privee-de-chauffage-il-fait-7-c-dans-les-classes-5a0a32dc-f238-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  En panne depuis la semaine dernière, le système de chauffage de l’école publique Longchamp, à Nantes, laisse les élèves et les enseignants dans le froid. Des parents réclament des solutions d’urgence à la Ville.
-- [07/12 14:15] Le Figaro — Mort de Francis Heaulme : le «routard du crime» emporte ses macabres secrets dans la tombe
-  https://www.lefigaro.fr/actualite-france/mort-de-francis-heaulme-le-routard-du-crime-emporte-ses-macabres-secrets-dans-la-tombe-20261207
-  RÉCIT - Condamné plusieurs fois à perpétuité, il n’avait jamais voulu reconnaître sa culpabilité dans le double meurtre de Montigny-lès-Metz, en 1986. Il est mort ce lundi en prison à l’âge de 67 ans.
 - [07/12 14:14] franceinfo — INTERVIEW. "Beaucoup de choses vont encore se passer" : face à Jean-Luc Mélenchon, Raphaël Glucksmann peut-il encore inverser la tendance ?
   https://www.franceinfo.fr/elections/interview-beaucoup-de-choses-vont-encore-se-passer-face-a-jean-luc-melenchon-raphael-glucksmann-peut-il-encore-inverser-la-tendance_8318070.html#xtor=RSS-3-%5Bpolitique%5D
   Lundi, Ipsos a publié une deuxième enquête sur la campagne présidentielle dans Le Monde. Pour franceinfo, Stéphane Zumsteeg, directeur du département politique et opinions, est revenu sur les défis de la gauche pour ce…
-- [07/12 14:10] franceinfo — Les négociations de fusion entre SpaceX et Tesla, les deux groupes phares d'Elon Musk, échouent
-  https://www.franceinfo.fr/internet/spacex/les-negociations-de-fusion-entre-les-deux-groupes-phares-d-elon-musk-spacex-et-tesla-echouent_8318376.html#xtor=RSS-3-[lestitres]
-  "Les sociétés ont mis un terme à leurs discussions", a précisé l'autorité américaine des marchés.
 - [07/12 14:05] franceinfo — Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut "briser" les grands groupes et qualifie CNews de "scandale public"
-  https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html#xtor=RSS-3-%5Bpolitique%5D
   "Vos groupes seront brisés parce que nous ne permettrons pas à Vincent Bolloré de continuer ce qu'il est en train de faire", a déclaré le candidat insoumis.
-- [07/12 14:03] franceinfo — Didier Deschamps, Alexis Michalik ou encore Gautier Capuçon décorés dans la dernière promotion de l'ordre national du Mérite
-  https://www.franceinfo.fr/france/didier-deschamps-alexis-michalik-ou-encore-gautier-capucon-decores-dans-la-derniere-promotion-de-l-ordre-national-du-merite_8318355.html#xtor=RSS-3-[lestitres]
-  La liste des promus a été publiée au "Journal Officiel" dimanche. En tout, "1 235 hommes et femmes sont honorés dans la nouvelle promotion civile de l'ordre national du Mérite"
-- [07/12 13:59] franceinfo — Pose de volets, travaux dans les établissements scolaires… Ce qu'il faut retenir du plan à 50 milliards du gouvernement pour accélérer l'adaptation de la France à un climat à +4°C
-  https://www.franceinfo.fr/environnement/crise-climatique/pose-de-volets-travaux-dans-les-etablissements-scolaires-financement-ce-qu-il-faut-retenir-du-plan-du-gouvernement-pour-accelerer-l-adaptation-de-la-france-un-climat-a-4-c_8318109.html#xtor=RSS-3-[lestitres]
-  La ministre de la Transition écologique veut "mieux protéger les Français dès l'été prochain".
-- [07/12 13:50] Le Monde — EN DIRECT, discours de Sébastien Lecornu : suivez les annonces du premier ministre sur la jeunesse
+- [07/12 13:50] Le Monde — EN DIRECT, discours de Sébastien Lecornu | 60 000 places supplémentaires à l’université, davantage d’étudiants boursiers : suivez en direct les annonces de Sébastien Lecornu pour la jeunesse
   https://www.lemonde.fr/politique/live/2026/12/07/en-direct-discours-de-sebastien-lecornu-suivez-les-annonces-du-premier-ministre-sur-la-jeunesse_6819113_823448.html
-  Après plusieurs semaines de mobilisations dans les lycées, le chef du gouvernement doit dévoiler la réponse du gouvernement aux revendications des lycéens, lundi à partir de 15 h 30.
-- [07/12 13:46] franceinfo — Présidentielle 2027 : "La presse se déchaînera contre moi, c'est certain", assure Jean-Luc Mélenchon, qui propose de créer "un vrai conseil de déontologie"
-  https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]
-  Le candidat de LFI était interrogé lundi, à l'instar d'autres prétendants à l'Elysée, par l'Association de la presse présidentielle sur sa conception de la liberté des journalistes et du pluralisme dans les médias.
-- [07/12 13:42] franceinfo — Le Conseil d'État annule l'élection municipale de Vars dans les Hautes-Alpes, à cause d’un deepfake
-  https://www.franceinfo.fr/elections/municipales/le-conseil-d-etat-annule-l-election-municipale-de-vars-dans-les-hautes-alpes-a-cause-d-un-deepfake_8318343.html#xtor=RSS-3-[lestitres]
-  Selon le Conseil d’État, la diffusion d'une vidéo générée par l'intelligence artificielle a fait basculer le scrutin municipal à Vars. Les électeurs devront revoter dans un délai de trois mois maximum.
+  Après plusieurs semaines de mobilisations dans les lycées, le chef du gouvernement doit dévoiler la réponse du gouvernement aux revendications des lycéens.
 - [07/12 13:35] Le Monde — Dans le Gard, des militants s’introduisent dans une usine de pesticides pour dénoncer le projet européen Omnibus X et la loi d’urgence agricole
   https://www.lemonde.fr/societe/article/2026/12/07/dans-le-gard-des-militants-s-introduisent-dans-une-usine-de-pesticides-pour-denoncer-le-projet-europeen-omnibus-x-et-la-loi-d-urgence-agricole_6819112_3224.html
   Une centaine de militants, parmi lesquels des agriculteurs et des malades du sud-est de la France, ont bloqué l’accès du site avec des tracteurs, lundi, avant de s’y introduire pour épandre du « purin d’orties sur les o…
 - [07/12 13:33] Le Figaro — Mort de Quentin Deranque : Raphaël Arnault peut-il être déchu de son mandat de député ?
   https://www.lefigaro.fr/politique/mort-de-quentin-deranque-raphael-arnault-peut-il-etre-dechu-de-son-mandat-de-depute-20261207
   Depuis les révélations du Figaro, les appels au départ du député insoumis se multiplient, jusque dans les rangs du gouvernement. Si Yaël Braun-Pivet a joint sa voix à ces demandes ce lundi, les prérogatives de la présid…
-- [07/12 13:16] franceinfo — "Les drama queen, c'est bon quoi !" : Marine Le Pen qualifie de "grotesque" la polémique qui a suivi ses propos visant Mediapart
-  https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-[lestitres]
-  La candidate du Rassemblement national à la présidentielle est revenue sur ses déclarations ciblant le média d'investigation dans la foulée des révélations sur Jordan Bardella. Elle avait suggéré aux journalistes de Med…
 - [07/12 13:05] franceinfo — ÉDITO. Présidentielle 2027 : tous gaullistes, ou presque
   https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html#xtor=RSS-3-%5Bpolitique%5D
   De Raphaël Glucksmann à Marine Le Pen, en passant par Édouard Philippe ou Bruno Retailleau, presque tous les candidats à la présidentielle veulent leur part d'héritage gaulliste. Pourquoi le général De Gaulle reste-t-il…
-- [07/12 12:55] Le Figaro — Vitraux de Notre-Dame : « En ligne, les commentaires sont d’une violence folle et les mensonges fréquents », déplore Claire Tabouret
-  https://www.lefigaro.fr/arts-expositions/vitraux-de-notre-dame-en-ligne-les-commentaires-sont-d-une-violence-folle-et-les-mensonges-frequents-deplore-claire-tabouret-20261207
-  RENCONTRE - L’artiste française a travaillé deux ans sur les six baies commandées par Emmanuel Macron et l’archevêché. En se tenant à bonne distance des polémiques.
-- [07/12 12:52] Le Figaro — Mort de Quentin Deranque : Jean-Luc Mélenchon dénonce une «nouvelle offensive» contre Raphaël Arnault
-  https://www.lefigaro.fr/politique/mort-de-quentin-deranque-jean-luc-melenchon-denonce-une-nouvelle-offensive-contre-raphael-arnault-20261207
-  Le chef de file de LFI a réagi ce lundi aux déclarations de Yaël Braun-Pivet, qui appelle le député insoumis à démissionner après les révélations du Figaro.
-- [07/12 12:50] Le Figaro — Présidentielle 2027 : Glucksmann se défend de mettre Mélenchon et Le Pen «sur un pied d'égalité»
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-glucksmann-se-defend-de-mettre-melenchon-et-le-pen-sur-un-pied-d-egalite-20261207
-  Lors de son meeting de campagne à Paris dimanche, le candidat de gauche avait évoqué un «second tour suicidaire» entre Jean-Luc Mélenchon et Marine Le Pen, suscitant des critiques de la part de plusieurs élus de La Fran…
 - [07/12 12:47] Le Monde — Trois hommes soupçonnés de gérer Brixhub, un moteur de recherche de données volées, mis en examen
   https://www.lemonde.fr/pixels/article/2026/12/07/trois-hommes-soupconnes-de-gerer-brixhub-un-moteur-de-recherche-de-donnees-volees-mis-en-examen_6819110_4408996.html
   Les services de ce type, baptisés « lookups », permettent à n’importe qui de chercher des données personnelles en ligne à partir de simples noms et prénoms.
-- [07/12 12:38] Le Figaro — Convaincre les parents à Noël : les Insoumis préparent un kit d’argumentaires pour politiser les repas de famille
-  https://www.lefigaro.fr/elections/presidentielles/convainquez-vos-parents-a-l-approche-de-noel-les-insoumis-veulent-politiser-les-repas-de-famille-20261207
-  DÉCRYPTAGE - Le mouvement de Jean-Luc Mélenchon, qui mise sur la « socialisation inversée » des jeunes vers les aînés, s’apprête à publier un petit livret des répliques prêtes à l’emploi avant les fêtes de fin d’année.
 - [07/12 12:27] franceinfo — Mathilde Panot : "Raphaël Glucksmann doit arrêter de penser que détester Mélenchon est un programme"
   https://www.franceinfo.fr/elections/mathilde-panot-raphael-glucksmann-doit-arreter-de-penser-que-detester-melenchon-est-un-programme_8318253.html#xtor=RSS-3-%5Bpolitique%5D
   Mathilde Panot, la présidente du groupe LFI à l'Assemblée, regrette que Raphaël Glucksmann s'en prenne, selon elle, d'abord à LFI avant l'extrême droite : une faute morale et politique majeure juge la députée du Val-de-…
 - [07/12 12:05] franceinfo — Meeting de Raphaël Glucksmann : "C'est une démonstration de réussite", estime Olivier Rouquan, politologue
   https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/meeting-de-raphael-glucksmann-c-est-une-demonstration-de-reussite-estime-olivier-rouquan-politologue_8318163.html#xtor=RSS-3-%5Bpolitique%5D
   Olivier Rouquan, politologue et enseignant-chercheur en sciences politiques, était l’invité de la matinale info de franceinfo, lundi 7 décembre.
-- [07/12 12:00] Le Monde — Au Kenya, les familles misent sur le sport pour intégrer les universités nord-américaines
-  https://www.lemonde.fr/intimites/article/2026/12/07/au-kenya-les-familles-misent-sur-le-sport-pour-integrer-les-universites-nord-americaines_6819106_6190330.html
-  « Darons d’ailleurs ». Deux fois par mois, un de nos journalistes à l’étranger explore la parentalité hors de nos frontières. Dans ce pays d’Afrique de l’Est, exceller dans des disciplines comme le golf ou la natation e…
 - [07/12 11:52] Le Monde — Philippe Joutard, grand historien de la mémoire, est mort
   https://www.lemonde.fr/disparitions/article/2026/12/07/philippe-joutard-historien-specialiste-des-religions-est-mort_6819102_3382.html
   Professeur d’université et deux fois recteur d’académie, il avait en particulier travaillé sur le protestantisme en France. Il s’est éteint le 5 décembre, à l’âge de 91 ans.
@@ -211,9 +214,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [07/12 10:01] Le Monde — Francis Heaulme, tueur en série, est mort en détention, à l’âge de 67 ans
   https://www.lemonde.fr/societe/article/2026/12/07/francis-heaulme-tueur-en-serie-condamne-pour-onze-homicides-est-mort-en-detention-a-l-age-de-67-ans_6819090_3224.html
   Condamné pour 11 homicides, commis entre 1984 et 1992, il purgeait plusieurs peines de prison, dont certaines à perpétuité.
-- [07/12 10:00] Le Monde — L’IA accélère la recherche dans les laboratoires pharmaceutiques, sans encore réaliser de miracles
-  https://www.lemonde.fr/economie/article/2026/12/07/l-ia-accelere-la-recherche-dans-les-laboratoires-pharmaceutiques-sans-encore-realiser-de-miracles_6819089_3234.html
-  Les industriels utilisent massivement l’intelligence artificielle à toutes les étapes de la recherche et développement, dans l’objectif de réduire les délais de mise au point de nouveaux traitements. Mais ils n’adhèrent…
 - [07/12 09:50] Le Monde — Paris : les images d’une rupture de canalisation d’eau potable qui a paralysé le secteur de la tour Eiffel
   https://www.lemonde.fr/politique/video/2026/12/07/paris-les-images-d-une-rupture-de-canalisation-d-eau-potable-qui-a-paralyse-le-secteur-de-la-tour-eiffel_6819087_823448.html
   La fuite a été détectée à la mi-journée au niveau du quai Jacques-Chirac et de l’avenue de Suffren, entre les 7ᵉ et 15ᵉ arrondissements de la capitale. Plusieurs foyers du secteur ont été impactés, le 6 décembre 2026.
@@ -256,25 +256,22 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [06/12 11:31] Le Figaro — Présidentielle : Moscovici appelle à «laisser sa chance» à Glucksmann, face au doute d’une candidature Hollande
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206
   L’ancien ministre socialiste Pierre Moscovici accuse le flou de François Hollande sur une éventuelle candidature de défavoriser le candidat PS.
-- [06/12 10:00] Le Figaro — 200 ans après, le mystère intact de la croix géante apparue dans le ciel poitevin
-  https://www.lefigaro.fr/actualite-france/200-ans-apres-le-mystere-intact-de-la-croix-geante-apparue-dans-le-ciel-poitevin-20261206
-  RÉCIT - Aperçue par près de 2 000 personnes, le 17 décembre 1826 dans la commune de Migné-Auxances, cette immense croix lumineuse a peu à peu disparu des mémoires. Le diocèse de Poitiers s’apprête à célébrer le bicenten…
-- [06/12 09:57] Le Figaro — «Tout le monde a planté son petit clou dans le cercueil» : la droite s’est-elle piégée elle-même face à la «macronie» ?
-  https://www.lefigaro.fr/elections/presidentielles/tout-le-monde-a-plante-son-petit-clou-dans-le-cercueil-la-droite-s-est-elle-piegee-elle-meme-face-a-la-macronie-20261205
-  RÉCIT - Tiraillements, calculs, choix solitaires… Depuis 2017, Les Républicains vacillent face au camp présidentiel, au risque de compromettre leur avenir en 2027.
 
 ## Gendarmerie-police-justice
-- [07/12 14:28] franceinfo — Un sapeur-pompier de l'Oise, âgé de 16 ans, meurt "en service" dans un accident de la circulation
+- [07/12 15:56] franceinfo — Un sapeur-pompier de 16 ans meurt dans un accident de la circulation dans l'Oise, en route pour prendre sa garde
   https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-de-l-oise-age-de-16-ans-meurt-en-service-dans-un-accident-de-la-circulation_8318391.html#xtor=RSS-3-[lestitres]
-  Le jeune homme "a été victime d'un accident de la circulation tôt ce lundi matin, alors qu'il se rendait au centre de secours pour y prendre sa garde", ont précisé les pompiers.
-- [07/12 14:08] franceinfo — Mort de Francis Heaulme : qu'est-ce que le syndrome de Klinefelter dont était atteint le tueur en série ?
+  Le jeune homme "a été victime d'un accident de la circulation" tôt lundi, "alors qu'il se rendait au centre de secours", ont précisé les pompiers.
+- [07/12 15:56] Ouest-France — « Un dépôt de 250 € » : attention à cette arnaque qui usurpe l’image et la voix d’Emmanuel Macron pour promouvoir un faux placement
+  https://www.ouest-france.fr/faits-divers/arnaques/un-depot-de-250-euros-attention-a-cette-arnaque-qui-usurpe-limage-et-la-voix-demmanuel-macron-pour-promouvoir-un-faux-placement-e3d4570e-f247-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une escroquerie en ligne usurpe actuellement l’image et la voix d’Emmanuel Macron pour faire la promotion d’une plateforme d’investissement. Le faux président appelle à y placer son argent, promettant des gains importan…
+- [07/12 14:49] franceinfo — Mort de Francis Heaulme : qu'est-ce que le syndrome de Klinefelter dont était atteint le tueur en série ?
   https://www.franceinfo.fr/faits-divers/mort-de-francis-heaulme-qu-est-ce-que-le-syndrome-de-klinefelter-dont-etait-atteint-le-tueur-en-serie_8318022.html#xtor=RSS-3-%5Bfaits-divers%5D
   Francis Heaulme, condamné pour onze homicides commis entre 1984 et 1992, est mort ce lundi en détention à l'âge de 67 ans. Porteur du syndrome de Klinefelter, une anomalie chromosomique, il présentait une morphologie si…
 - [07/12 14:03] franceinfo — Elle décède après 1 h 15 d'attente au Samu, ses parents portent plainte
   https://www.franceinfo.fr/replay-jt/france-2/13-heures/elle-decede-apres-1-h-15-d-attente-au-samu-ses-parents-portent-plainte_8318334.html#xtor=RSS-3-%5Bfaits-divers%5D
   C’est un enregistrement terrible révélé ce lundi 7 décembre qui soulève de lourdes questions sur le Samu de Grenoble. En avril dernier, Morgane, 28 ans, appelle à l’aide au téléphone. Elle attend plus d’une heure qu’un…
 - [07/12 13:31] franceinfo — Après son agression à Clichy-la-Garenne, l'élue Julie Martinez a pu sortir de l'hôpital mais reste arrêtée jusqu'au terme de sa grossesse
-  https://www.franceinfo.fr/faits-divers/apres-son-agression-a-clichy-la-garenne-l-elue-julie-martinez-a-pu-sortir-de-l-hopital-mais-reste-arretee-jusqu-au-terme-de-sa-grossesse_8318331.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/apres-son-agression-a-clichy-la-garenne-l-elue-julie-martinez-a-pu-sortir-de-l-hopital-mais-reste-arretee-jusqu-au-terme-de-sa-grossesse_8318331.html#xtor=RSS-3-%5Bpolitique%5D
   L'élue d'opposition socialiste à Clichy-la-Garenne (Hauts-de-Seine), a été agressée mercredi soir devant son domicile. Un homme sera jugé en mars.
 - [07/12 13:14] Zone Militaire — Les revenus des principaux industriels de l’armement dans le monde ont atteint un niveau record en 2025
   https://www.opex360.com/2026/12/07/les-revenus-des-principaux-industriels-de-larmement-dans-le-monde-ont-atteint-un-niveau-record-en-2025/
@@ -317,4 +314,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   En octobre, le ministère des Armées a actualisé sa «Stratégie énergétique de défense» [SED] afin de prendre en compte l’hypothèse d’un engagement majeur, l’objectif étant de concilier résilience opérationnelle et transi…
 
 ## Diagnostic
-- Tri : 17 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
+- Tri : 16 article(s) écartés (sport, culture…), 8 renvoyé(s) vers International
