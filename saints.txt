@@ -1,18 +1,24 @@
-SAINTS — généré le 2026-12-06 17:35 (heure de Paris)
-Date : dimanche 6 décembre 2026 (2026-12-06)
+SAINTS — généré le 2026-12-07 06:05 (heure de Paris)
+Date : lundi 7 décembre 2026 (2026-12-07)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 2ème Dimanche de l'Avent (semaine II du Psautier)
-- Ligne 1 : 2ème Dimanche de l'Avent (semaine II du Psautier)
-- Couleur liturgique : violet
+- Jour liturgique : de la férie
+- Fête / saint : S. Ambroise, évêque, docteur de l'Église
+- Ligne 1 : lundi, 2ème Semaine de l'Avent
+- Ligne 2 : S. Ambroise, évêque, docteur de l'Église
+- Ligne 3 : Mémoire
+- Couleur liturgique : blanc
 - Temps liturgique : avent
-- Saint du jour (Nominis) : Saint Nicolas de Myre - Évêque de Myre (+ v. 350)
+- Saint du jour (Nominis) : Saint Ambroise de Milan - Évêque et Docteur de l'Église (+ 397)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Dominica II Adventus I. classis
-- Martyrologe : À Myre, la métropole de Lycie (aujourd'hui Demre en Turquie), l’anniversaire de saint Nicolas, Évêque et Confesseur. Entre autres miracles insignes, on raconte de lui ce fait mémorable, qu’il apparut en songe à l’empereur Const…
-- Martyrologe : Le même jour, le Prêtre saint Polychrone. Au temps de l’empereur Constance, il fut égorgé à l’autel par des ariens qui l’avaient surpris tandis qu’il célébrait la messe.
-- Martyrologe : En Afrique, saint Majoric, fils de sainte Denise. Étant encore jeune, il redoutait les tortures, mais, encouragé par les regards et les exhortations de sa mère, il devint le plus courageux de tous et rendit l’âme au milieu des…
-- Martyrologe : Au même lieu, les saintes femmes Denise, mère du Martyr Majoric, Dative et Léoncie, ainsi qu’un saint homme nommé Tertius, Émilien, médecin, Boniface, et trois autres Martyrs. Durant la persécution des Vandales, sous le roi ari…
-- Martyrologe : À Rome, sainte Aselle, Vierge. Selon le témoignage de saint Jérôme, elle fut bénie dès le sein de sa mère et elle vécut jusqu’à une extrême vieillesse dans le jeûne et la prière.
-- Martyrologe : À Grenade, en Espagne, la passion du Bienheureux Pierre Paschase, Évêque de Jaén et Martyr, religieux de l’Ordre de Sainte Marie de la Merci pour le rachat des captifs.
+- Jour : S. Ambrosii Episcopi Confessoris et Ecclesiæ Doctoris III. classis
+- Commemoratio: Feria II infra Hebdomadam II Adventus
+- Martyrologe : La vigile de la Conception Immaculée de la bienheureuse Vierge Marie.
+- Martyrologe : Saint Ambroise, Évêque, Confesseur et Docteur de l’Église. Il s’endormit dans le Seigneur la veille des nones d’avril (4 avril), mais sa fête se célèbre en ce jour, où lui fut confié le gouvernement de l’Église de Milan.
+- Martyrologe : À Rome, le bienheureux Pape Eutychien. De ses propres mains, il ensevelit en divers lieux trois cent quarante-deux Martyrs. Plus tard, il leur fut associé, sous l’empereur Numérien, recevant, lui aussi, la couronne du martyre.…
+- Martyrologe : À Alexandrie, l’anniversaire du bienheureux Agathon, soldat. Durant la persécution de Dèce, comme il s’opposait à quelques païens qui voulaient insulter aux cadavres des Martyrs, il souleva soudain contre lui l’émotion populair…
+- Martyrologe : À Antioche, les saints Martyrs Polycarpe et Théodore.
+- Martyrologe : À Tuburbe, en Afrique (aujourd’hui Tebourba en Tunisie), saint Serf, Martyr. Durant la persécution des Vandales, sous le roi arien Hunnéric, il fut longtemps maltraité à coups de bâton, élevé plusieurs fois en l’air au moyen de…
+- Martyrologe : À Teano, en Campanie, saint Urbain, Évêque et Confesseur.
+- Martyrologe : À Saintes, en Gaule, saint Martin, Abbé, au tombeau duquel ont lieu, par la permission divine, de très nombreux miracles.
