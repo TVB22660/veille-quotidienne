@@ -1,9 +1,5 @@
-MARÉES — Perros-Guirec — généré le 2026-12-07 22:00 (heure de Paris)
+MARÉES — Perros-Guirec — généré le 2026-12-08 06:08 (heure de Paris)
 Source : https://maree.info/66
-2026-12-07 05:04 PM 8.49 coef=69
-2026-12-07 11:24 BM 2.49
-2026-12-07 17:26 PM 8.41 coef=70
-2026-12-07 23:44 BM 2.45
 2026-12-08 05:44 PM 8.66 coef=72
 2026-12-08 12:04 BM 2.33
 2026-12-08 18:06 PM 8.51 coef=73
@@ -23,3 +19,7 @@ Source : https://maree.info/66
 2026-12-12 08:02 PM 8.66 coef=69
 2026-12-12 14:25 BM 2.38
 2026-12-12 20:22 PM 8.29 coef=67
+2026-12-13 02:37 BM 2.69
+2026-12-13 08:35 PM 8.49 coef=65
+2026-12-13 14:59 BM 2.57
+2026-12-13 20:56 PM 8.10 coef=63

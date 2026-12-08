@@ -1,24 +1,24 @@
-SAINTS — généré le 2026-12-07 22:00 (heure de Paris)
-Date : lundi 7 décembre 2026 (2026-12-07)
+SAINTS — généré le 2026-12-08 06:08 (heure de Paris)
+Date : mardi 8 décembre 2026 (2026-12-08)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : de la férie
-- Fête / saint : S. Ambroise, évêque, docteur de l'Église
-- Ligne 1 : lundi, 2ème Semaine de l'Avent
-- Ligne 2 : S. Ambroise, évêque, docteur de l'Église
-- Ligne 3 : Mémoire
+- Jour liturgique : Immaculée Conception de la Bienheureuse Vierge Marie
+- Fête / saint : Solennité
+- Rang : Solennité de la Vierge Marie
+- Ligne 1 : Immaculée Conception de la Vierge Marie
+- Ligne 2 : Solennité
 - Couleur liturgique : blanc
-- Temps liturgique : avent
-- Saint du jour (Nominis) : Saint Ambroise de Milan - Évêque et Docteur de l'Église (+ 397)
+- Saint du jour (Nominis) : Immaculée Conception -
+- Saint du jour (Nominis) : Saint Romaric - Fondateur de Remiremont (+ 653)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : S. Ambrosii Episcopi Confessoris et Ecclesiæ Doctoris III. classis
-- Commemoratio: Feria II infra Hebdomadam II Adventus
-- Martyrologe : La vigile de la Conception Immaculée de la bienheureuse Vierge Marie.
-- Martyrologe : Saint Ambroise, Évêque, Confesseur et Docteur de l’Église. Il s’endormit dans le Seigneur la veille des nones d’avril (4 avril), mais sa fête se célèbre en ce jour, où lui fut confié le gouvernement de l’Église de Milan.
-- Martyrologe : À Rome, le bienheureux Pape Eutychien. De ses propres mains, il ensevelit en divers lieux trois cent quarante-deux Martyrs. Plus tard, il leur fut associé, sous l’empereur Numérien, recevant, lui aussi, la couronne du martyre.…
-- Martyrologe : À Alexandrie, l’anniversaire du bienheureux Agathon, soldat. Durant la persécution de Dèce, comme il s’opposait à quelques païens qui voulaient insulter aux cadavres des Martyrs, il souleva soudain contre lui l’émotion populair…
-- Martyrologe : À Antioche, les saints Martyrs Polycarpe et Théodore.
-- Martyrologe : À Tuburbe, en Afrique (aujourd’hui Tebourba en Tunisie), saint Serf, Martyr. Durant la persécution des Vandales, sous le roi arien Hunnéric, il fut longtemps maltraité à coups de bâton, élevé plusieurs fois en l’air au moyen de…
-- Martyrologe : À Teano, en Campanie, saint Urbain, Évêque et Confesseur.
-- Martyrologe : À Saintes, en Gaule, saint Martin, Abbé, au tombeau duquel ont lieu, par la permission divine, de très nombreux miracles.
+- Jour : In Conceptione Immaculata Beatæ Mariæ Virginis I. classis
+- Commemoratio: Feria III infra Hebdomadam II Adventus
+- Martyrologe : La Conception Immaculée de la glorieuse et toujours Vierge Marie, Mère de Dieu, qui, par un insigne privilège de Dieu, fut, comme l’a solennellement défini en ce jour le souverain pontife Pie IX, totalement préservée de la tach…
+- Martyrologe : À Trèves, saint Euchaire, disciple du bienheureux Apôtre Pierre et premier Évêque de cette ville.
+- Martyrologe : À Alexandrie, saint Macaire, Martyr. Au temps de l’empereur Dèce, comme le juge s’efforçait par toutes sortes d’arguments de lui faire renier le Christ, il n’en apportait que plus de constance à professer sa foi. Il fut alors c…
+- Martyrologe : En Chypre, saint Sophrone, Évêque. Il devint l’admirable protecteur des petits, des orphelins et des veuves, le recours des pauvres et de tous les opprimés.
+- Martyrologe : Au monastère de Luxeuil, en France, saint Romaric, Abbé. Après avoir occupé le premier rang à la cour du roi Théodebert, il renonça au monde et surpassa ses frères par son exactitude à observer la discipline monastique.
+- Martyrologe : À Constantinople, saint Patape, solitaire, célèbre par ses vertus et ses miracles.
+- Martyrologe : À Rome, l’invention des saints Martyrs Némèse, Diacre, sa fille, la Vierge Lucille, Symphrone, le tribun Olympe, sa femme Exupérie, et leur fils Théodule. Leur mémoire est mentionnée le 8 des calendes de septembre (25 août).
+- Martyrologe : À Vérone, l’ordination de saint Zénon, Évêque.
