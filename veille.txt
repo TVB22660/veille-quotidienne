@@ -1,10 +1,19 @@
-VEILLE — généré le 2026-12-08 20:01 (heure de Paris)
+VEILLE — généré le 2026-12-08 20:44 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [08/12 19:30] Ouest-France — PORTRAIT. Alexandria Ocasio-Cortez, l’héritière de Bernie Sanders choisit de rester en dehors de la course à la Maison-Blanche
-  https://www.ouest-france.fr/monde/etats-unis/portrait-alexandria-ocasio-cortez-lheritiere-de-bernie-sanders-choisit-de-rester-en-dehors-de-la-course-a-la-maison-blanche-9000dfac-3624-11f0-a239-9c8da3da27ee?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Figure de l’aile gauche du parti démocrate, Alexandria Ocasio-Cortez a annoncé mardi sa candidature au Sénat en 2028. L’élue de 37 ans renonce du même coup à la prochaine campagne présidentielle américaine, alors qu’ell…
+- [08/12 20:30] franceinfo — Allemagne : l'extrême droite accède au pouvoir en Saxe-Anhalt pour la première fois depuis 1945
+  https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-accede-au-pouvoir-en-saxe-anhalt-pour-la-premiere-fois-depuis-1945_8320689.html#xtor=RSS-3-%5Bmonde%5D
+  Le candidat du parti d'extrême droite AfD, Ulrich Siegmund, a été élu à la tête du land de Saxe-Anhalt, mardi 8 décembre. Une victoire historique qui suscite autant d'inquiétude chez ses opposants que d'enthousiasme che…
+- [08/12 20:20] Le Figaro — Israël : en désaccord avec la stratégie de coalition d’Eisenkot, un député démissionne de la Knesset
+  https://www.lefigaro.fr/international/israel-en-desaccord-avec-la-strategie-de-coalition-d-eisenkot-un-depute-demissionne-de-la-knesset-20261208
+  «Gadi Eisenkot a accepté la décision du député Hili Tropper de démissionner de la Knesset», a indiqué le parti centriste Yashar dans un communiqué, ajoutant que M. Eisenkot avait «exprimé son regret».
+- [08/12 20:20] franceinfo — Gadi Eisenkot annonce qu'il créera une commission d'enquête sur le 7-Octobre dès sa prise de fonction comme Premier ministre d'Israël
+  https://www.franceinfo.fr/monde/israel/des-sa-prise-de-fonction-comme-premier-ministre-israelien-gadi-eisenkot-creera-une-commission-d-enquete-sur-le-7-octobre_8320650.html#xtor=RSS-3-[lestitres]
+  Avant de demander la confiance au Parlement, le centriste peaufine un accord avec le parti ultra-orthodoxe JUT prévoyant une exemption de service militaire pour les étudiants religieux, après s'être assuré le soutien sa…
+- [08/12 20:19] Le Monde — Affaire Nvidia : un intermédiaire de Megaspeed inculpé aux Etats-Unis pour contrebande de puces vers la Chine
+  https://www.lemonde.fr/international/article/2026/12/08/affaire-nvidia-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-pour-contrebande-de-puces-vers-la-chine_6819550_3210.html
+  Jensen Huang, PDG de Nvidia, a toujours affirmé ne pas croire que Megaspeed ait pu contribuer à fournir des puces à des clients chinois. L’acte d’accusation ne met pas en cause le géant américain des puces, mais des int…
 - [08/12 19:09] Le Monde — Pourquoi l’élection d’Ulrich Siegmund, premier dirigeant d’extrême droite à la tête d’un Land depuis 1949, marque une rupture historique
   https://www.lemonde.fr/international/article/2026/12/08/pourquoi-l-election-d-ulrich-siegmund-premier-dirigeant-d-extreme-droite-a-la-tete-d-un-land-depuis-1949-marque-une-rupture-historique_6819545_3210.html
   L’élu d’Alternative für Deutschland a été investi, mardi 8 décembre, ministre-président de Saxe-Anhalt, grâce au soutien de cinq élus issus d’autres partis que l’AfD, qui lui ont permis d’obtenir la majorité. Certains d…
@@ -56,21 +65,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 16:00] Le Monde — En Syrie, les zones d’ombre du Fonds souverain de l’après-Assad, entre fortunes de l’ancien régime et bouis-bouis de sandwich chawarma
   https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-zones-d-ombre-du-fonds-souverain-de-l-apres-assad-entre-fortunes-de-l-ancien-regime-et-bouis-bouis-de-sandwich-shawarma_6819500_3210.html
   Créé pour valoriser le patrimoine de l’Etat et les avoirs confisqués aux anciens protégés de Bachar Al-Assad, le fonds est devenu un acteur central de la reconstruction du pays. L’opacité de sa gestion fait toutefois cr…
-- [08/12 15:47] franceinfo — Aux Etats-Unis, la mort d'un chef cuisinier chinois agressé dans le métro suscite l'émoi de la communauté asiatique
-  https://www.franceinfo.fr/monde/usa/aux-etats-unis-la-mort-d-un-chef-cuisinier-chinois-agresse-dans-le-metro-suscite-l-emoi-de-la-communaute-asiatique_8319642.html#xtor=RSS-3-%5Bmonde%5D
-  Liang Jie Cai a succombé à ses blessures, dix jours après avoir été roué de coups sur le quai d'un métro new-yorkais. Les suspects, trois adolescents âgés de 13 à 17 ans, doivent comparaître devant la justice américaine.
-- [08/12 15:37] franceinfo — L'Irlande va créer un congé rémunéré pour les femmes touchées par une fausse couche précoce
-  https://www.franceinfo.fr/monde/europe/l-irlande-va-creer-un-conge-remunere-pour-les-femmes-touchees-par-une-fausse-couche-precoce_8320149.html#xtor=RSS-3-%5Bmonde%5D
-  Les femmes dont la grossesse s'est arrêtée avant vingt-trois semaines pourront bénéficier de cinq jours de congés rémunérés à partir de 2027. L'Irlande rejoint ainsi Malte et l'Irlande du Nord sur ce sujet. Le média pub…
-- [08/12 15:34] franceinfo — La figure de la gauche américaine Alexandria Ocasio-Cortez candidate au Sénat en 2028
-  https://www.franceinfo.fr/monde/usa/la-figure-de-la-gauche-americaine-alexandria-ocasio-cortez-candidate-au-senat-en-2028_8320206.html#xtor=RSS-3-%5Bmonde%5D
-  La députée new-yorkaise met ainsi fin aux rumeurs qui lui prêtaient une ambition présidentielle dès cette année-là.
-- [08/12 15:26] Le Monde — Alexandria Ocasio-Cortez, figure majeure de la gauche américaine, annonce sa candidature au Sénat en 2028
-  https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html
-  Actuel sénateur de New York, Chuck Schumer, âgé de 76 ans, a annoncé qu’il ne se représenterait pas dans deux ans.
-- [08/12 14:46] franceinfo — "Penser à tout ce qu’il faut faire" : plus d'une mère sur deux a le sentiment que l’organisation de Noël repose principalement sur elle
-  https://www.franceinfo.fr/decouverte/noel/penser-a-tout-ce-qu-il-faut-faire-plus-d-une-mere-sur-deux-a-le-sentiment-que-l-organisation-de-noel-repose-principalement-sur-elle_8319780.html#xtor=RSS-3-%5Bmonde%5D
-  Une enquête auprès de près de 3 000 femmes rapporte notamment que 64% d'entre elles font seules la liste des cadeaux de Noël. Ainsi, huit mères sur dix déclarent que leur charge mentale augmente à Noël.
 - [08/12 13:43] Le Figaro — Visites à Trump et à Poutine, forte activité dans le Golfe… Ahmed al-Charaa a multiplié les voyages pour sortir la Syrie de son isolement
   https://www.lefigaro.fr/international/visites-a-trump-et-a-poutine-forte-activite-dans-le-golfe-ahmed-al-charaa-a-multiplie-les-voyages-pour-sortir-la-syrie-de-son-isolement-20261208
   CARTE - Engagé dans un processus de normalisation depuis la chute de Bachar el-Assad il y a deux ans, le président de transition s’est déplacé pas moins de trente fois à l’étranger, sans se montrer trop sélectif.
@@ -91,9 +85,42 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   ENTRETIEN - Avec Quand la Chine manipule le monde (Tallandier), Valérie Niquet explore les stratégies de la Chine dans ses relations géopolitiques. Une étude précise de la puissance chinoise et de ses limites à travers…
 
 ## France
+- [08/12 20:30] Ouest-France — ENTRETIEN (1/2). Sports, réussites, échecs… Fabien Audard tire le bilan de son mandat d’adjoint à la mairie de Lorient
+  https://www.ouest-france.fr/politique/entretien-1-2-sports-reussites-echecs-fabien-audard-tire-le-bilan-de-son-mandat-dadjoint-a-la-mairie-de-lorient-477dbda4-e591-11f1-bd4e-6f30b8f49e21?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Toujours conseiller à Lorient Agglomération, Fabien Audard n’a plus son étiquette d’adjoint aux Sports à la mairie de la cité des six ports depuis la réélection, en mars 2026, de Fabrice Loher. Ce dernier lui a pourtant…
+- [08/12 20:30] Ouest-France — La chanson « Hotel California » a 50 ans : truffée de doubles sens, voici comment elle raconte « la face la plus sombre du rêve américain »
+  https://www.ouest-france.fr/leditiondusoir/2026-12-08/la-chanson-hotel-california-a-50-ans-truffee-de-doubles-sens-voici-comment-elle-raconte-la-face-la-plus-sombre-du-reve-americain-621a4bc1-d836-4c2c-8500-8431d444335c?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  En contant le revers du rêve américain et l’histoire d’un hôtel hanté de figures mythiques, la chanson « Hotel California », parue il y a cinquante ans, est un modèle du classic rock de l’époque. Et l’un des plus grands…
+- [08/12 20:25] Le Monde — Les nouveaux réacteurs nucléaires d’EDF, un jackpot à plusieurs milliards d’euros pour cinq géants français du BTP
+  https://www.lemonde.fr/economie/article/2026/12/08/les-nouveaux-reacteurs-nucleaires-d-edf-un-jackpot-a-plusieurs-milliards-d-euros-pour-cinq-geants-francais-du-btp_6819551_3234.html
+  Pour la construction des six premiers EPR2, EDF s’apprête à signer un contrat avec un consortium inédit formé de Bouygues, Vinci, Eiffage, Fayat et NGE, tous réunis dans un groupement d’intérêt économique.
+- [08/12 20:25] Le Figaro — « Business » à l’étranger, fondation, retour en 2032… Ce qu’Emmanuel Macron a en tête pour l’après-Élysée
+  https://www.lefigaro.fr/elections/presidentielles/business-a-l-etranger-fondation-retour-en-2032-ce-qu-emmanuel-macron-a-en-tete-pour-l-apres-elysee-20261208
+  RÉCIT - Si le président rechigne à évoquer ce qu’il fera après son départ, il laisse de plus en plus d’indices. Et ne compte pas s’éloigner beaucoup de la politique, lui qui cache à peine son intention de briguer un tro…
+- [08/12 20:20] Ouest-France — Dauphins de Marineland : un sanctuaire en Italie serait prêt à accueillir les derniers animaux
+  https://www.ouest-france.fr/societe/animaux/dauphins-de-marineland-un-sanctuaire-en-italie-serait-pret-a-accueillir-les-derniers-animaux-b5b0d054-f338-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un sanctuaire marin dans le sud de l’Italie est prêt pour accueillir les quatre derniers dauphins du Marineland, a annoncé l’association One Voice ce mardi 8 décembre. Mais cela n’est pas crédible pour le parc d’Antibes…
+- [08/12 20:15] franceinfo — Budget de la Sécurité sociale : "Le gouvernement ne doit pas croire qu'il a un chèque en blanc", prévient le député RN Gaëtan Dussausaye
+  https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-gouvernement-ne-doit-pas-croire-qu-il-a-un-cheque-en-blanc-previent-le-depute-rn-gaetan-dussausaye_8320662.html#xtor=RSS-3-%5Bpolitique%5D
+  Après le recours au 49.3 par Sébastien Lecornu sur le budget de la Sécurité sociale, le député du Rassemblement national des Vosges et porte-parole de la campagne de Marine Le Pen, Gaëtan Dussausaye, assure attendre le…
+- [08/12 20:14] Ouest-France — Autonomie de la Corse : Emmanuel Macron réunit des élus de l’île pour une ultime tentative de compromis sur le projet
+  https://www.ouest-france.fr/politique/emmanuel-macron/autonomie-de-la-corse-emmanuel-macron-reunit-des-elus-de-lile-pour-une-ultime-tentative-de-compromis-sur-le-projet-a5729c40-f333-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le Président réunit ce mardi 8 décembre des élus corses à l’Élysée, pour essayer de trouver un compromis à propos du projet de révision constitutionnelle sur un statut d’autonomie de l’île. Il cherche à le faire aboutir…
+- [08/12 20:10] franceinfo — Immigration : Raphaël Glucksmann veut “sortir de l’hypocrisie”
+  https://www.franceinfo.fr/elections/immigration-raphael-glucksmann-veut-sortir-de-l-hypocrisie_8320683.html#xtor=RSS-3-%5Bpolitique%5D
+  ”Il faut sortir de l’hypocrisie” concernant l’immigration. Raphaël Glucksmann, candidat PS/Place publique à la présidentielle, était l’invité de l’émission “La parole est à vous” sur France Télévisions, mardi 8 décembre…
+- [08/12 20:05] Ouest-France — « Le risque de transmission est faible » : un cas de tuberculose a été détecté dans cette école primaire du Mans
+  https://sante.ouest-france.fr/maladies/le-risque-de-transmission-est-faible-un-cas-de-tuberculose-a-ete-detecte-dans-cette-ecole-primaire-du-mans-0e2dcb4e-f328-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les enfants de l’école primaire Pierre-Belon au Mans seront testés, ce lundi 14 décembre 2026, après l’apparition d’un cas de tuberculose au sein de l’établissement. Les autorités médicales se sont montrées rassurantes…
+- [08/12 20:03] franceinfo — DIRECT. Budget de la Sécurité sociale : "Ce gouvernement a fait le choix d'une rigueur extrême", dénonce Olivier Faure après le recours au 49.3
+  https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D
+  Les socialistes d'un côté et les insoumis, associés aux Ecologistes et aux communistes, de l'autre vont déposer chacun leur motion de censure après le déclenchement du 49.3 sur la première partie du budget de la Sécurit…
+- [08/12 20:00] Le Figaro — À l’heure du bilan, la difficile défense du décennat d’Emmanuel Macron
+  https://www.lefigaro.fr/politique/a-l-heure-du-bilan-la-difficile-defense-du-decennat-d-emmanuel-macron-20261208
+  ANALYSE - Les initiatives pour soutenir les actions du président sur les dix années bientôt écoulées sont rares et les prétendants à sa succession, dans son propre camp, préfèrent s’en démarquer.
 - [08/12 19:51] Le Monde — Mort de Quentin Deranque : Raphaël Arnault redit n’être « responsable de rien » après de nouvelles révélations
   https://www.lemonde.fr/societe/article/2026/12/08/mort-de-quentin-deranque-raphael-arnault-redit-n-etre-responsable-de-rien-apres-de-nouvelles-revelations_6819548_3224.html
-  En réponse à de nouvelles révélations liées à la mort du militant d’extrême droite radicale, le député LFI, ciblé par des accusations, mais ne faisant l’objet d’aucune poursuite, a réitéré sa défense.
+  En réponse à de nouvelles révélations liées à la mort du militant d’extrême droite radicale, le député LFI, ciblé par des accusations, mais ne faisant l’objet d’aucune poursuite, a réitéré sa défense mardi.
 - [08/12 19:50] franceinfo — Présidentielle 2027 : "On a perdu du temps", déplore Edouard Philippe, qui fustige "l'instabilité ministérielle" et "l'immobilisme" du second mandat d'Emmanuel Macron
   https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-[lestitres]
   Invité sur France 5, le candidat du parti Horizons a déploré que la France soit "le seul pays en Europe incapable de descendre en dessous de 5% de déficit sur notre PIB".
@@ -103,36 +130,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 19:46] Ouest-France — ENTRETIEN. Budget 2027 : le recours au 49-3 est « un bras d’honneur » fait aux travailleurs, lance Sophie Binet, la patronne de la CGT
   https://www.ouest-france.fr/economie/budget-collectivites-etat/entretien-budget-2027-le-recours-au-49-3-est-un-bras-dhonneur-fait-aux-travailleurs-lance-sophie-binet-la-patronne-de-la-cgt-85887af2-f302-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Alors que Sébastien Lecornu a enclenché ce 8 décembre l’article 49-3 sur le budget de la Sécurité sociale, Sophie Binet, la patronne de la CGT, estime que le recours à cet article est « un bras d’honneur » fait aux sala…
-- [08/12 19:45] Le Monde — Fonction publique : avec le dégel du point d’indice, Matignon a testé une hypothèse déjà reléguée au second plan
+- [08/12 19:45] Le Monde — Salaires des fonctionnaires : avec le dégel du point d’indice, Matignon a testé une hypothèse déjà reléguée au second plan
   https://www.lemonde.fr/politique/article/2026/12/08/fonction-publique-avec-le-degel-du-point-d-indice-matignon-a-teste-une-hypothese-deja-releguee-au-second-plan_6819547_823448.html
-  A peine évoquée par Matignon lors de ses échanges avec les socialistes autour du budget 2027, la perspective d’une revalorisation générale des agents publics semble déjà s’éloigner.
-- [08/12 19:45] Le Figaro — Bosnie : plus de 200 kg de cocaïne mélangée à du café saisis à l’aéroport de Sarajevo
-  https://www.lefigaro.fr/flash-actu/bosnie-plus-de-200-kg-de-cocaine-melangee-a-du-cafe-saisis-a-l-aeroport-de-sarajevo-20261208
-  La Bosnie-Herzégovine était «la destination finale» de la drogue, qui provenait de Colombie, a indiqué la police centrale bosnienne (Sipa) dans un communiqué.
-- [08/12 19:42] Ouest-France — ENTRETIEN. Le président du Medef explique pourquoi 200 000 emplois sont menacés selon lui, et appelle à faire de la jeunesse une priorité
-  https://www.ouest-france.fr/economie/entreprises/le-president-du-medef-explique-pourquoi-200-000-emplois-sont-menaces-selon-lui-et-appelle-a-faire-de-la-jeunesse-une-priorite-7a99b37e-f332-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Patrick Martin s’inquiète de la dégradation de la conjoncture économique. Le taux de chômage pourrait remonter à 9 %, estime-t-il. Appelant, dans cet entretien accordé à « Ouest-France », à faire sauter les verrous qui…
-- [08/12 19:39] Ouest-France — Polluants chimiques, moisissures, virus… Pourquoi l’air de nos salles de sport n’est pas toujours bon à respirer
-  https://www.ouest-france.fr/leditiondusoir/2026-12-08/polluants-chimiques-moisissures-virus-pourquoi-l-air-de-nos-salles-de-sport-n-est-pas-toujours-bon-a-respirer-9a231dbc-bcdd-4457-ab40-954108f95193?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Dans le cadre d’un projet sur la qualité de l’air, des scientifiques de l’Iprem (Institut des sciences analytiques et de physico-chimie pour l’environnement et les matériaux) ont mené des mesures dans dix salles de spor…
-- [08/12 19:37] Ouest-France — Procès de l’assassinat d’un couple d’octogénaires en Sarthe : «Elle m’a toujours fait peur»… Le sombre portrait de l’aide-soignante accusée
-  https://www.ouest-france.fr/societe/justice/proces-du-double-assassinat-dun-couple-doctogenaires-en-sarthe-elle-ma-toujours-fait-peur-le-sombre-portrait-de-lune-des-accuses-3fde44d2-f302-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Stéphanie Valès et Alexandre Pacouret doivent répondre d’un double assassinat devant la cour d’assises de la Sarthe. Décédées entre 2023 et 2024 à Chahaignes, les victimes âgées de 84 ans étaient le père de l’accusé et…
-- [08/12 19:32] Ouest-France — Pas de bus ni de tramway à Angers et dans son agglo pour les soirées de réveillon de Noël et du Nouvel an : « La Ville continue à assumer »
-  https://www.ouest-france.fr/pays-de-la-loire/angers-49000/pas-de-bus-ni-de-tramway-a-angers-et-dans-son-agglo-pour-les-soirees-de-reveillon-de-noel-et-du-nouvel-an-la-ville-continue-a-assumer-6bf406ce-ed9e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Cette année, comme depuis 23 ans, les chauffeurs de bus et de tram du réseau Irigo cesseront le travail à 19 h 30 les 24 décembre, 31 décembre à Angers et dans son agglo. Une pause négociée de longue date qui durera jus…
-- [08/12 19:30] Ouest-France — « Only Murders in the Building » : la saison 6, en ligne depuis ce mercredi, signe-t-elle le début de la fin ?
-  https://programmetv.ouest-france.fr/plateformes/disney-plus/only-murders-in-the-building-la-saison-6-en-ligne-depuis-ce-mercredi-signe-t-elle-le-debut-de-la-fin-37ad98bc-f311-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La série délocalise son trio à Londres et aligne les invités britanniques prestigieux pour sa sixième saison en ligne depuis ce 8 décembre 2026 sur Disney +. Un changement de décor réjouissant, mais qui peine à masquer…
-- [08/12 19:30] Le Figaro — Football : beIN Sports surenchérit sur Disney+ et arrache les droits de la Ligue 1 pour la période 2027-2032
-  https://www.lefigaro.fr/medias/football-bein-sports-surencherit-sur-disney-et-arrache-les-droits-de-la-ligue-1-20261208
-  La LFP, qui espère sortir de la crise des droits télé, a choisi ce mardi le diffuseur franco-qatarien aux dépens de Disney+. Le prix obtenu permet de mettre fin à plusieurs saisons compliquées pour l’écosystème français.
+  A peine évoquée par Matignon lors de ses échanges avec les socialistes autour du budget 2027, la perspective d’une revalorisation générale pour les agents publics semble déjà s’éloigner.
 - [08/12 19:30] Le Figaro — EN DIRECT - Budget de la Sécu : le PS et LFI annoncent le dépôt d’une motion de censure
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-sondage-marine-le-pen-edouard-philippe-raphael-glucksmann-20261208
   Sébastien Lecornu a activé ce mardi après-midi l’article 49-3 de la Constitution pour faire adopter la première partie du projet de loi de financement de la Sécurité sociale.
-- [08/12 19:30] Le Figaro — Le conseil de politique nucléaire fixe le cap pour la prochaine décennie avec le lancement de réacteurs innovants
-  https://www.lefigaro.fr/flash-eco/le-conseil-de-politique-nucleaire-fixe-le-cap-pour-la-prochaine-decennie-avec-le-lancement-de-reacteurs-innovants-20261208
-  DÉCRYPTAGE - Au terme du Conseil de politique nucléaire, le gouvernement n’a pas seulement annoncé la construction de 6 nouveaux EPR 2. Petits réacteurs modulaires, réacteurs à neutrons rapides : les technologies nucléa…
 - [08/12 19:25] Le Figaro — Léon XIV propose d'avancer sur la communion eucharistique entre orthodoxes et catholiques
   https://www.lefigaro.fr/actualite-france/leon-xiv-propose-d-avancer-sur-la-communion-eucharistique-entre-orthodoxes-et-catholiques-20261208
   DÉCRYPTAGE - Le pape a réitéré cet appel dans une lettre adressée au patriarche de Constantinople fin novembre. Un objectif toutefois loin d’être atteint, alors que les Églises orthodoxes sont plus divisées que jamais.
@@ -145,6 +148,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 19:08] Le Monde — Violences du 17 octobre : des maires évoquent un « syndrome » propre à cette journée
   https://www.lemonde.fr/societe/article/2026/12/08/violences-du-17-octobre-des-maires-evoquent-un-syndrome-propre-a-cette-journee_6819544_3224.html
   Devant la commission des lois du Sénat, qui les a entendus mardi dans le cadre d’une mission d’information, les élus ont tous déploré l’absence d’anticipation de la part des services de renseignement et des préfectures.
+- [08/12 19:00] Le Monde — « On s’est tous réfugiés dans le mensonge » : face à l’inceste, la mécanique d’un secret de famille dans le Doubs
+  https://www.lemonde.fr/societe/article/2026/12/08/on-s-est-tous-refugies-dans-le-mensonge-face-a-l-inceste-la-mecanique-d-un-secret-de-famille-dans-le-doubs_6819539_3224.html
+  Soixante ans après avoir été violée par son oncle par alliance, Maryse Bournel-Bosson, retraitée, se fait rattraper par son passé au détour d’une manifestation contre les défaillances de la justice dans les affaires de…
 - [08/12 19:00] Le Figaro — Présidentielle 2027 : les Français font d’abord confiance à Marine Le Pen, David Lisnard et Édouard Philippe pour la défense du pays
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-francais-font-d-abord-confiance-a-marine-le-pen-david-lisnard-et-edouard-philippe-pour-la-defense-du-pays-20261208
   EXCLUSIF - Près de huit électeurs sur dix disent que l’enjeu pèsera dans leur vote en 2027, révèle une étude de l’Ifop réalisée pour l’agence Vae Solis, en partenariat avec Le Figaro.
@@ -172,9 +178,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 18:14] Le Figaro — Périscolaire à Paris : une quinzaine de plaintes, notamment pour viols, déposées dans une nouvelle école
   https://www.lefigaro.fr/actualite-france/periscolaire-a-paris-une-quinzaine-de-plaintes-notamment-pour-viols-deposees-dans-une-nouvelle-ecole-20261208
   Neuf agents de l’école Vandrezanne, dans le 13e arrondissement, ont été suspendus par la mairie de Paris à la suite de signalements pour suspicions de faits à caractère sexuel ou comportement inapproprié envers des enfa…
-- [08/12 18:13] Le Figaro — Budget de la Sécu 2027 : avec le recours au 49.3, que devrait prévoir la copie finale du gouvernement pour les retraités ?
-  https://www.lefigaro.fr/conjoncture/budget-de-la-secu-2027-avec-le-recours-au-49-3-que-devrait-prevoir-la-copie-finale-du-gouvernement-pour-les-retraites-20261208
-  Après avoir écouté les discussions budgétaires pendant plusieurs mois, l’exécutif a fini par trancher sur deux points majeurs : l’abattement fiscal de 10% sur les pensions de retraite et leur indexation sur l’inflation.
 - [08/12 18:10] Le Monde — La situation des nappes phréatiques toujours dégradée
   https://www.lemonde.fr/planete/article/2026/12/08/la-situation-des-nappes-phreatiques-toujours-degradee_6819529_3244.html
   Selon le bureau de recherches géologiques et minières, 60 % des points d’observation sont sous la normale. Des pluies excédentaires seront nécessaires tout l’hiver pour retrouver des niveaux proches de la normale, estim…
@@ -196,21 +199,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 17:53] Le Monde — EN DIRECT, budget de la Sécurité sociale : Sébastien Lecornu engage, par un 49.3, la responsabilité de son gouvernement sur la première partie du texte ; le PS et LFI déposent une motion de censure
   https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_823448.html
   Mesure phare du texte initial, la désindexation de deux tiers des pensions de retraite sur l’inflation a été abandonnée par le gouvernement. Le texte visera un déficit pour la Sécurité sociale de 14 milliards d’euros, c…
-- [08/12 17:51] Le Monde — Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans
-  https://www.lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html
-  Scénariste et dessinateur américain parmi les plus populaires, il a appliqué son style sombre aux licences de super-héros, Batman en tête, et fait quelques incursions au cinéma avec « Robocop 2 » et « 3 », « Sin City »…
-- [08/12 17:42] Le Monde — Jean-Marcel Bouguereau, ancien rédacteur en chef de « Libération », est mort
-  https://www.lemonde.fr/disparitions/article/2026/12/08/jean-marcel-bouguereau-ancien-redacteur-en-chef-de-liberation-est-mort_6819519_3382.html
-  Figure de Mai 68, le journaliste passé des luttes militantes aux grands titres de presse, a marqué l’histoire de « Libé » dans les années 1980, avant d’élargir une carrière riche et multiple à l’audiovisuel et la radio.
 - [08/12 17:42] Le Figaro — Trappes, Bobigny, Sarcelles, Montreuil… Les aides des régions à la sécurité des villes fragilisées par la justice
   https://www.lefigaro.fr/actualite-france/trappes-bobigny-sarcelles-montreuil-les-aides-des-regions-a-la-securite-des-villes-fragilisees-par-la-justice-20261208
   DÉCRYPTAGE - Un tribunal administratif a invalidé le dispositif francilien de financement de la vidéoprotection. Une décision qui bloque des millions d’euros d’aides et pourrait remettre en cause les politiques de sécur…
 - [08/12 17:32] Le Figaro — Mort de Quentin Deranque : «Je ne suis responsable de rien dans ce drame», se défend Raphaël Arnault
   https://www.lefigaro.fr/politique/mort-de-quentin-deranque-je-ne-suis-responsable-de-rien-dans-ce-drame-se-defend-raphael-arnault-20261208
   Alors que les appels à sa démission se multiplient depuis les révélations du Figaro, le député LFI du Vaucluse assure avoir ignoré la gravité de l’état de santé du jeune identitaire dans les heures qui ont suivi son agr…
-- [08/12 17:26] franceinfo — Budget de la Sécurité sociale : "Ce gouvernement a fait le choix d'une rigueur extrême", dénonce Olivier Faure après le recours au 49.3
-  https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-[lestitres]
-  Les socialistes d'un côté et les insoumis, associés aux Ecologistes et aux communistes, de l'autre vont déposer chacun leur motion de censure après le déclenchement du 49.3 sur la première partie du budget de la Sécurit…
 - [08/12 17:21] franceinfo — Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN
   https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-%5Bpolitique%5D
   Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS, de son côté, va dépose…
@@ -247,29 +241,29 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 12:58] Le Figaro — Présidentielle 2027 : ce flou juridique qui plane sur l’éligibilité de Marine Le Pen
   https://www.lefigaro.fr/actualite-france/presidentielle-2027-ce-flou-juridique-qui-plane-sur-l-eligibilite-de-marine-le-pen-20261207
   DÉCRYPTAGE - Pour la première fois, la candidate à la présidentielle a évoqué la possibilité de retirer son pourvoi en Cassation dans l’affaire des collaborateurs parlementaires, de peur que celui-ci ne finisse par lui…
-- [08/12 12:38] franceinfo — Présidentielle 2027 : selon un sondage Odoxa, David Lisnard l'emporterait au second tour face à Marine Le Pen
-  https://www.franceinfo.fr/elections/direct-presidentielle-2027-un-sondage-odoxa-donne-david-lisnard-vainqueur-au-second-tour-face-a-marine-le-pen-le-premier-depuis-mars-a-donner-le-rn-potentiellement-perdant_8319396.html#xtor=RSS-3-%5Bpolitique%5D
-  C'est le premier sondage depuis mars à donner le Rassemblement national potentiellement perdant. Encore faudrait-il que le maire de Cannes se qualifie pour le second tour.
 - [08/12 10:39] Le Figaro — Pour tourner la page de la crise lycéenne, le gouvernement paie le prix fort
   https://www.lefigaro.fr/actualite-france/pour-tourner-la-page-de-la-crise-lyceenne-le-gouvernement-paie-le-prix-fort-20261207
   DÉCRYPTAGE - Budgets revus à la hausse, 60 000 places en plus à l’université, contrôle continu au lycée… L’exécutif a dévoilé ce lundi plusieurs mesures pour répondre aux revendications des élèves. Les syndicats de gauc…
-- [08/12 10:04] franceinfo — Budget de la Sécurité sociale : "Toutes les retraites seront indexées à 100%" sur l'inflation en cas de 49.3 mais l'abattement sera plafonné à 1 000 euros, annonce le ministre du Travail
-  https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-toutes-les-retraites-seront-indexees-a-100-sur-l-inflation-en-cas-de-49-3-mais-l-abattement-sera-plafonne-a-1-000-euros-annonce-le-ministre-du-travail_8319531.html#xtor=RSS-3-%5Bpolitique%5D
-  L'abattement fiscal sur les pensions de retraite est actuellement plafonné à 4 439 euros.
 
 ## Gendarmerie-police-justice
-- [08/12 19:35] Le Figaro — Finistère : un homme soupçonné d'avoir tué un collègue avec une flèche mis en examen
-  https://www.lefigaro.fr/faits-divers/finistere-un-homme-soupconne-d-avoir-tue-un-collegue-avec-une-fleche-mis-en-examen-20261208
-  La victime, âgée de 38 ans, a été retrouvée vendredi avec une flèche plantée dans le thorax à son domicile de Relecq-Kerhuon.
+- [08/12 20:38] Ouest-France — Incendie dans une résidence seniors de Perpignan : un mort, 85 personnes évacuées, 10 intoxiquées par les fumées
+  https://www.ouest-france.fr/faits-divers/incendie/incendie-dans-une-residence-seniors-de-perpignan-un-mort-85-personnes-evacuees-10-intoxiquees-par-les-fumees-10487118-f33c-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un incendie dans une résidence seniors du quartier Saint-Assiscle à Perpignan (Pyrénées-Orientales) a fait un mort, ce mardi 8 décembre. Les services de secours ont dû évacuer 85 résidents. Une dizaine de personnes into…
+- [08/12 20:21] Ouest-France — Un accident grave entre une trottinette et une voiture, l’hélicoptère Dragon 50 mobilisé dans la Manche
+  https://www.ouest-france.fr/faits-divers/accidents/un-accident-grave-entre-une-trottinette-et-une-voiture-lhelicoptere-dragon-50-mobilise-dans-la-manche-6deae56c-f332-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un accident de la circulation s’est produit ce mardi 8 décembre 2026 à Hocquigny, entre Granville et Villedieu-les-Poêles-Rouffigny (Manche). Une personne circulant à trottinette aurait été percutée par une voiture avec…
+- [08/12 20:21] Le Figaro — Perpignan : un mort et 85 évacués après un incendie dans une résidence pour personnes âgées
+  https://www.lefigaro.fr/faits-divers/perpignan-un-mort-et-85-evacues-apres-un-incendie-dans-une-residence-pour-personnes-agees-20261208
+  Les pompiers ont précisé qu’une dizaine de personnes ont été prises en charge, intoxiquées par les fumées, dont plusieurs policiers intervenus sur les lieux. L’incendie a été maîtrisé vers 18h30.
+- [08/12 20:16] Ouest-France — La France, premier pays du monde où les journalistes couvrant des manifestations sont victimes de violences, selon Reporters sans frontières
+  https://www.ouest-france.fr/faits-divers/violences/la-france-premier-pays-du-monde-ou-les-journalistes-couvrant-des-manifestations-sont-victimes-de-violences-selon-reporters-sans-frontieres-48a63fee-f32e-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Au moins 451 journalistes couvrant des manifestations ont été victimes de violences dans 28 pays différents en 2026. C’est un constat que dresse l’ONG Reporters sans frontières, ce mardi 18 décembre. Parmi eux, 63 % ont…
 - [08/12 19:31] Zone Militaire — Avec GUEPE, un Mirage 2000D doté de la nacelle ASTAC peut analyser les signaux électromagnétiques en temps réel
   https://www.opex360.com/2026/12/08/avec-guepe-un-mirage-2000d-dote-de-la-nacelle-astac-peut-analyser-les-signaux-electromagnetiques-en-temps-reel/
   Fin novembre, à en croire les applications de suivi du trafic aérien, deux Mirage 2000D de la 3e Escadre de chasse ont effectué au moins deux vols au-dessus la mer Noire, depuis la base aérienne de Constanta, en Roumani…
 - [08/12 19:04] franceinfo — Ce que l'on sait de la mort de Margaux Tinel, dont le petit ami gendarme a été remis en liberté à l'issue de sa garde à vue
   https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-margaux-tinel-dont-le-petit-ami-gendarme-a-ete-remis-en-liberte-a-l-issue-de-sa-garde-a-vue_8319942.html#xtor=RSS-3-[lestitres]
   La jeune femme de 25 ans a été tuée d'une balle dans le thorax, avec l'arme de service de son compagnon en août dernier, alors qu'elle lui avait annoncé qu'elle souhaitait le quitter. Ses parents ne croient pas à l'hypo…
-- [08/12 19:00] Le Monde — « On s’est tous réfugiés dans le mensonge » : face à l’inceste, la mécanique d’un secret de famille dans le Doubs
-  https://www.lemonde.fr/societe/article/2026/12/08/on-s-est-tous-refugies-dans-le-mensonge-face-a-l-inceste-la-mecanique-d-un-secret-de-famille-dans-le-doubs_6819539_3224.html
-  Soixante ans après avoir été violée par son oncle par alliance, Maryse Bournel-Bosson, retraitée, se fait rattraper par son passé au détour d’une manifestation contre les défaillances de la justice dans les affaires de…
 - [08/12 19:00] franceinfo — Près de quatre ans après l'assassinat d'un homme handicapé jeté d'un pont en Dordogne, une troisième personne condamnée à six ans de prison
   https://www.franceinfo.fr/faits-divers/justice-proces/pres-de-quatre-ans-apres-l-assassinat-d-un-homme-handicape-jete-d-un-pont-en-dordogne-une-troisieme-personne-condamnee-a-six-ans-de-prison_8320587.html#xtor=RSS-3-[lestitres]
   Un jeune homme, mineur au moment des faits, a été condamné lundi par la cour d'assises des mineurs de Périgueux pour l'enlèvement et la séquestration de Dimitri Camey.
@@ -280,7 +274,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.opex360.com/2026/12/08/la-commission-europeenne-a-verse-23-milliards-deuros-a-la-france-au-titre-du-dispositif-agir-pour-la-securite-de-leurope/
   Sur les 36 milliards d’euros supplémentaires que la Loi de programmation militaire [LPM] 2024-30 actualité prévoit d’allouer à la mission Défense, 15 milliards proviendront de l’emprunt souscrit par la France auprès de…
 - [08/12 17:45] franceinfo — Comment la régulation des appels au Samu a-t-elle évolué ces dernières années ?
-  https://www.franceinfo.fr/faits-divers/comment-la-regulation-des-appels-au-samu-a-t-elle-evolue-ces-dernieres-annees_8320446.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/comment-la-regulation-des-appels-au-samu-a-t-elle-evolue-ces-dernieres-annees_8320446.html#xtor=RSS-3-%5Bfaits-divers%5D
   Les parents de Morgane, une étudiante de 28 ans morte en avril dernier, à Grenoble, ont déposé une plainte contre X pour homicide involontaire. Son appel de détresse au 15 n'avait pas donné lieu à une intervention rapid…
 - [08/12 17:34] franceinfo — "C'était notre rayon de soleil, on nous l'a retiré" : l'hommage émouvant de Nîmes à Valentin, 22 ans, tué à l'arme blanche
   https://www.franceinfo.fr/faits-divers/c-etait-notre-rayon-de-soleil-on-nous-l-a-retire-l-hommage-emouvant-de-nimes-a-valentin-22-ans-tue-a-l-arme-blanche_8320098.html#xtor=RSS-3-%5Bfaits-divers%5D
@@ -347,4 +341,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Les trois fonctionnaires ont écopé de peines allant de un an à deux ans de prison ferme avec un mandat de dépôt. Ils ne pourront plus exercer dans la police.
 
 ## Diagnostic
-- Tri : 15 article(s) écartés (sport, culture…), 0 renvoyé(s) vers International
+- Tri : 16 article(s) écartés (sport, culture…), 0 renvoyé(s) vers International
