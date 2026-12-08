@@ -1,4 +1,4 @@
-MÉTÉO — généré le 2026-12-08 14:49 (heure de Paris)
+MÉTÉO — généré le 2026-12-08 15:34 (heure de Paris)
 Source : open-meteo
 issy 2026-12-08 code=61 min=-0.3 max=4.5 pluie=0 vent=6.8 rafales=15.5 src=open-meteo
 issy 2026-12-09 code=61 min=4.5 max=11.7 pluie=38 vent=12.6 rafales=29.2 src=open-meteo

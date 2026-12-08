@@ -1,25 +1,31 @@
-VEILLE — généré le 2026-12-08 14:48 (heure de Paris)
+VEILLE — généré le 2026-12-08 15:33 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [08/12 14:42] Le Figaro — EN DIRECT - Présidentielle 2027 : un nouveau sondage donne David Lisnard vainqueur au second tour face à Marine Le Pen
+- [08/12 15:26] Le Monde — Etats-Unis : Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028
+  https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html
+  Actuel sénateur de New York, Chuck Schumer, âgé de 76 ans, a annoncé qu’il ne se représenterait pas dans deux ans.
+- [08/12 15:13] Le Monde — L’élection d’Ulrich Siegmund, candidat du parti d’extrême droite AfD, premier ministre-président d’un Land depuis 1945
+  https://www.lemonde.fr/international/video/2026/12/08/l-election-d-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-premier-ministre-president-d-un-land-depuis-1945_6819492_3210.html
+  Au deuxième tour de vote, le candidat du parti d’extrême droite allemand a obtenu 44 votes, après avoir échoué de justesse au premier tour.
+- [08/12 15:10] Le Figaro — EN DIRECT - Présidentielle 2027 : un nouveau sondage donne David Lisnard vainqueur au second tour face à Marine Le Pen
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-sondage-marine-le-pen-edouard-philippe-raphael-glucksmann-20261208
   Le candidat libéral battrait Marine Le Pen au second tour de la présidentielle, avec 53% des intentions de vote, selon un sondage Odoxa publié mardi, le premier depuis mars à donner le RN potentiellement perdant.
-- [08/12 14:33] Ouest-France — Allemagne. Après le succès de l’AfD pour diriger la Saxe-Anhalt, quelles conséquences pour le gouvernement du chancelier Friedrich Merz ?
-  https://www.ouest-france.fr/europe/allemagne/friedrich-merz/allemagne-apres-le-succes-de-lafd-pour-diriger-la-saxe-anhalt-quelles-consequences-pour-le-gouvernement-du-chancelier-friedrich-merz-282e0970-f2fe-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Pour la première fois depuis 1945, un homme politique d’extrême droite, Ulrich Siegmund, a été élu chef du gouvernement d’un des Länder du pays. Le cordon sanitaire est mis à mal outre-Rhin, plusieurs régions dirigées p…
+- [08/12 15:07] Le Figaro — Chinon, Nogent-sur-Seine… Emmanuel Macron dévoile les sites choisis pour 8 réacteurs nucléaires supplémentaires
+  https://www.lefigaro.fr/societes/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-choisis-pour-8-reacteurs-nucleaires-supplementaires-20261208
+  À l’occasion du Conseil de politique nucléaire, le gouvernement acte la construction de 8 EPR 2 en sus des 6 déjà lancés. Il s’agit de garantir l’approvisionnement en électricité de la France pour le prochain siècle, le…
+- [08/12 15:06] Le Monde — Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur
+  https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html
+  Le président de la République a demandé à EDF de lancer la construction de huit réacteurs EPR2, en plus des six déjà prévus. Les quatre sites retenus sont ceux de Chinon (Indre-et-Loire), de Nogent-sur-Seine (Aube), du…
+- [08/12 14:32] Le Figaro — « Ils nous testent, tout le temps » : à Kiev, les ambassades sous le feu des frappes russes
+  https://www.lefigaro.fr/international/ils-nous-testent-tout-le-temps-a-kiev-les-ambassades-sous-le-feu-des-frappes-russes-20261208
+  REPORTAGE - La Russie, qui intensifie ses frappes, somme les diplomates de quitter la capitale. Une attaque a endommagé mercredi la représentation allemande. Les ambassadeurs d’Allemagne, de France et de l’Union europée…
 - [08/12 14:29] Le Monde — EN DIRECT, guerre en Ukraine : une coalition européenne débloque 100 millions d’euros pour protéger la population civile ; les Etats-Unis menacent de mettre fin à leur aide
   https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-une-coalition-europeenne-debloque-100-millions-d-euros-pour-proteger-la-population-civile-les-etats-unis-menacent-de-mettre-fin-a-leur-aide_6818765_3210.html
   Cette somme doit servir en partie à la construction en urgence d’abris mobiles pour protéger les Ukrainiens contre les frappes aériennes et leur permettre de se réchauffer en cas de coupures d’électricité. Selon le « Wa…
 - [08/12 14:24] franceinfo — Présidentielle 2027 : Marine Le Pen propose d'"interdire les frais abusifs" et de "rémunérer les comptes courants"
   https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-[lestitres]
   Dans une vidéo publiée sur ses réseaux sociaux, la candidate du RN énumère une série de mesures qu'elle entend mettre en oeuvre dès son arrivée au pouvoir.
-- [08/12 14:22] Le Figaro — Procès des «ports africains» : à l’origine de la gifle assenée à Vincent Bolloré, un litige autour du projet Africarail
-  https://www.lefigaro.fr/actualite-france/proces-des-ports-africains-a-l-origine-de-la-gifle-assenee-a-vincent-bollore-un-litige-autour-du-projet-africarail-20261208
-  Un vaste projet porté notamment par Michel Rocard devait permettre de désenclaver le Sahel et d’acheminer ses ressources minières vers les ports du golfe de Guinée. Son attribution a fait l’objet d’un litige entre Vince…
-- [08/12 14:19] Ouest-France — Présidentielle 2027. « Les banques auront l’obligation de rémunérer les comptes courants », selon le programme de Marine Le Pen
-  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-banques-auront-lobligation-de-remunerer-les-comptes-courants-selon-le-programme-de-marine-le-pen-be556ddc-f306-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Marine Le Pen propose, dans le cadre de son programme pour la présidentielle 2027, de réguler fortement le secteur bancaire. Elle souhaite imposer la gratuité des services bancaires essentiels et interdire les frais abu…
 - [08/12 14:15] franceinfo — En Allemagne, le candidat de l'AfD Ulrich Siegmund élu à la tête de la Saxe-Anhalt, l'extrême droite dirigera une région pour la première fois depuis 1945
   https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-le-candidat-de-l-afd-ulrich-siegmund-elu-a-la-tete-de-la-saxe-anhalt-l-extreme-droite-dirigera-une-region-pour-la-premiere-fois-depuis-1945_8320014.html#xtor=RSS-3-[lestitres]
   Le responsable de 36 ans a été élu avec 44 voix, soit deux de plus que la majorité absolue nécessaire.
@@ -47,15 +53,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 13:30] Le Figaro — «Une rupture pour l’Allemagne» : en Saxe-Anhalt, Ulrich Siegmund de l’AfD élu ministre-président
   https://www.lefigaro.fr/international/une-rupture-pour-l-allemagne-en-saxe-anhalt-ulrich-siegmund-de-l-afd-elu-ministre-president-20261208
   REPORTAGE - Malgré la mobilisation des autres partis représentés au Parlement régional et de milliers d’opposants dans les rues de Magdebourg, le parti d’extrême droite se voit confier les rênes d’une région allemande p…
-- [08/12 13:19] franceinfo — Chinon, Nogent-sur-Seine... Emmanuel Macron dévoile les sites retenus pour accueillir huit nouveaux réacteurs nucléaires
-  https://www.franceinfo.fr/politique/emmanuel-macron/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-retenus-pour-accueillir-huit-nouveaux-reacteurs-nucleaires_8319966.html#xtor=RSS-3-[lestitres]
+- [08/12 13:19] franceinfo — CARTE. Chinon, Nogent-sur-Seine... Emmanuel Macron dévoile les sites retenus pour accueillir huit nouveaux réacteurs nucléaires
+  https://www.franceinfo.fr/politique/emmanuel-macron/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-retenus-pour-accueillir-huit-nouveaux-reacteurs-nucleaires_8319966.html#xtor=RSS-3-%5Bpolitique%5D
   Le président de la République a également annoncé avoir demandé à EDF d'envisager d'ici 2030 des réacteurs supplémentaires sur trois sites.
 - [08/12 13:10] Le Monde — Nucléaire : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires et dévoile les sites retenus
   https://www.lemonde.fr/politique/article/2026/12/08/nucleaire-emmanuel-macron-annonce-huit-reacteurs-epr2-supplementaires-et-devoile-les-sites-retenus_6819474_823448.html
-  Ces réacteurs seront construits sur quatre sites : Chinon (Indre-et-Loire), Nogent-sur-Seine (Aube), Le Blayais (Gironde) et Creys-Mépieu (Isère).
-- [08/12 13:05] Le Figaro — Chinon, Nogent-sur-Seine… Emmanuel Macron dévoile les sites choisis pour 8 réacteurs nucléaires supplémentaires
-  https://www.lefigaro.fr/societes/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-choisis-pour-8-reacteurs-nucleaires-supplementaires-20261208
-  À l’occasion du Conseil de politique nucléaire, le gouvernement acte la construction de 8 EPR 2 en sus des 6 déjà lancés. Il s’agit de garantir l’approvisionnement en électricité de la France pour le prochain siècle, le…
+  Ces nouveaux réacteurs seront construits sur quatre sites : Chinon (Indre-et-Loire), Nogent-sur-Seine (Aube), Le Blayais (Gironde) et Creys-Mépieu (à Creys-Malville, Isère).
 - [08/12 12:58] Le Figaro — Présidentielle 2027 : ce flou juridique qui plane sur l’éligibilité de Marine Le Pen
   https://www.lefigaro.fr/actualite-france/presidentielle-2027-ce-flou-juridique-qui-plane-sur-l-eligibilite-de-marine-le-pen-20261207
   DÉCRYPTAGE - Pour la première fois, la candidate à la présidentielle a évoqué la possibilité de retirer son pourvoi en Cassation dans l’affaire des collaborateurs parlementaires, de peur que celui-ci ne finisse par lui…
@@ -107,9 +110,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 08:08] franceinfo — Volodymyr Zelensky se dit "inquiet" d'une possible victoire de Marine Le Pen à la présidentielle française
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html#xtor=RSS-3-%5Bpolitique%5D
   La candidate du Rassemblement national pour l'élection présidentielle a promis qu'elle "maintiendrait durant six mois" l'aide financière à l'Ukraine si elle était élue présidente, mais qu'au-delà elle "cesserait" ce sou…
-- [08/12 07:30] Le Monde — Présidentielle 2027 : Raphaël Glucksmann veut instaurer la proportionnelle pour rompre avec la pratique « jupitérienne » d’Emmanuel Macron
-  https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html
-  Le candidat social-démocrate à l’élection présidentielle a promis, dimanche 6 décembre, de faire voter la proportionnelle avant de dissoudre l’Assemblée nationale s’il est élu. Une idée difficile à faire adopter dans un…
 - [07/12 21:48] Le Figaro — Aux États-Unis, le meurtre d’un cuisinier immigré chinois sème l’indignation
   https://www.lefigaro.fr/international/aux-etats-unis-le-meurtre-d-un-cuisinier-immigre-chinois-seme-l-indignation-20261207
   À New York, Jie Cai Liang a été tabassé à mort dans une station de métro. Trois adolescents ont été interpellés.
@@ -127,33 +127,69 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   REPORTAGE - Depuis novembre et la victoire des démocrates aux « midterms », deux caravanes sont arrivées au Chiapas. Cette région devient un sas dans l’attente d’un assouplissement de la politique migratoire américaine.
 
 ## France
-- [08/12 14:44] Le Monde — Violences sexuelles dans le périscolaire : une quinzaine de plaintes déposées dans une école parisienne, dont certaines pour viol
+- [08/12 15:30] Ouest-France — «Je l’avais un peu allumé» : pourquoi le duo Cyril Lignac et François-Régis Gaudry dans « Tous en cuisine » sur M6 n’était pas une évidence
+  https://programmetv.ouest-france.fr/personnalites/cyril-lignac/je-lavais-un-peu-allume-pourquoi-le-duo-cyril-lignac-et-francois-regis-gaudry-dans-tous-en-cuisine-sur-m6-netait-pas-une-evidence-93321ca6-f2f5-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Aujourd’hui, ils prennent plaisir à cuisiner ensemble. Pourtant, entre Cyril Lignac et François-Régis Gaudry, les premiers échanges n’avaient rien d’une recette réussie. Avant de former un tandem complice dans « Tous en…
+- [08/12 15:30] Le Figaro — Attentats du 13 Novembre : Salah Abdeslam réclame la fin de son isolement, qui le «rend fou»
+  https://www.lefigaro.fr/actualite-france/attentats-du-13-novembre-salah-abdeslam-reclame-la-fin-de-son-isolement-qui-le-rend-fou-20261208
+  Devant le tribunal administratif de Lille mardi 8 décembre, le détenu a contesté son isolement et la séparation imposée lors des visites. L’administration pénitentiaire invoque sa sécurité et l’introduction d’objets int…
+- [08/12 15:28] Le Figaro — «Des risques fondamentalement plus élevés» : pour Microsoft, l'automatisation du développement de l'IA doit être interdite
+  https://www.lefigaro.fr/secteur/high-tech/des-risques-fondamentalement-plus-eleves-pour-microsoft-l-automatisation-du-developpement-de-l-ia-doit-etre-interdite-20261208
+  Anthropic a révélé qu’en août, près de 26% de son activité de développement de nouveaux modèles s’appuyait justement sur une technique appelée amélioration récursive autonome (RSI).
+- [08/12 15:25] Ouest-France — « Mon fils est mort pour une futilité » : le père de Valentin, tué dans une rue de Nîmes à 22 ans, appelle à « rentrer les couteaux »
+  https://www.ouest-france.fr/societe/faits-divers/mon-fils-est-mort-pour-une-futilite-le-pere-de-valentin-tue-dans-une-rue-de-nimes-a-22-ans-appelle-a-rentrer-les-couteaux-64afdfd4-f30a-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Après le décès de Valentin, qui a reçu des coups de couteau lors d’une altercation à Nîmes, samedi, son père a pris la parole, lors d’un hommage rendu devant la mairie ce mardi 8 décembre. Un homme et sa compagne ont ét…
+- [08/12 15:24] Ouest-France — INFOGRAPHIES. Son utilisation « progresse fortement » : ce que dit la dernière enquête de l’Insee sur l’usage de l’IA en France
+  https://www.ouest-france.fr/high-tech/intelligence-artificielle/infographies-son-utilisation-progresse-fortement-ce-que-dit-la-derniere-etude-de-linsee-sur-lusage-de-lia-en-france-ee0a03fa-f2e6-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’Insee a publié en ce début du mois de décembre 2026 une étude décrivant le niveau d’adoption de l’intelligence artificielle en France. Voici ce qu’il faut en retenir.
+- [08/12 15:23] Le Monde — Mort d’une jeune femme lors d’un appel au SAMU : le parquet ordonne une expertise pour savoir si la victime aurait pu être sauvée
+  https://www.lemonde.fr/sante/article/2026/12/08/deces-lors-d-un-appel-au-samu-le-parquet-ordonne-une-expertise-pour-savoir-si-la-victime-aurait-pu-etre-sauvee_6819494_1651302.html
+  Morgane, étudiante de 28 ans, est morte après avoir été mise en attente au téléphone par le SAMU. Ses parents ont annoncé avoir porté plainte pour homicide involontaire. Les résultats de l’expertise sont attendus avant…
+- [08/12 15:23] Le Figaro — Un boxeur trop bavard, un parrain revanchard, une course-poursuite nocturne : à Lyon, les dessous de la dernière vendetta du clan de « Fiston »
+  https://www.lefigaro.fr/lyon/un-boxeur-trop-bavard-un-parrain-revanchard-une-course-poursuite-nocturne-a-lyon-les-dessous-de-la-derniere-vendetta-du-clan-de-fiston-20261208
+  COMPTE RENDU D’AUDIENCE - Les policiers de la BRI avaient déjoué in extremis, en octobre 2022, ce que les enquêteurs considèrent comme l’ultime expédition punitive de la guerre des gangs de la Duchère, à Lyon. Quatre an…
+- [08/12 15:17] Ouest-France — « On n’avait encore jamais vu ça » : une randonneuse découvre une énorme décharge sauvage dans le Parc national des Calanques à Marseille
+  https://www.ouest-france.fr/environnement/pollution/on-navait-encore-jamais-vu-ca-une-randonneuse-decouvre-une-enorme-decharge-sauvage-dans-le-parc-national-des-calanques-a-marseille-edf3bc0c-f30f-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une grande décharge sauvage a été trouvée dans une zone reculée du Parc national des Calanques à Marseille (Bouches-du-Rhône) début décembre. L’association Clean My Calanques et la Ville de Marseille se sont mobilisées…
+- [08/12 15:04] Ouest-France — France : la situation des nappes phréatiques reste « dégradée »
+  https://www.ouest-france.fr/environnement/eau/france-la-situation-des-nappes-phreatiques-reste-degradee-7d20e524-f30d-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Selon le BRGM, la situation des nappes phréatiques en France reste majoritairement dégradée malgré une légère amélioration début décembre. 60 % des points d’observation des nappes sont actuellement en dessous de la norm…
+- [08/12 14:59] Ouest-France — « Un immense espoir » : après quatre ans d’attente et vingt heures d’opération, un homme se fait greffer un nouveau visage à Amiens
+  https://www.ouest-france.fr/sante/un-immense-espoir-apres-quatre-ans-dattente-et-vingt-heures-doperation-un-homme-se-fait-greffer-un-nouveau-visage-a-amiens-0b73ada2-f30e-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  En février dernier, un patient de 30 ans a reçu une transplantation de visage lors d’une opération chirurgicale exceptionnelle d’une vingtaine d’heures au CHU d’Amiens (Somme). La greffe a été une véritable réussite, co…
+- [08/12 14:58] Ouest-France — Val-de-Marne : un homme utilise un insecticide toxique dans son appartement, le produit se propage dans son immeuble de douze étages
+  https://www.ouest-france.fr/societe/faits-divers/val-de-marne-un-homme-utilise-un-insecticide-toxique-dans-son-appartement-le-produit-se-propage-dans-son-immeuble-de-douze-etages-91032074-f30e-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Dimanche 6 décembre, un habitant d’Alfortville (Val-de-Marne) a utilisé du Sniper 1000, un insecticide interdit à la vente depuis 2013 pour sa toxicité. Lui et sa famille ont été pris en charge par les pompiers, qui ont…
+- [08/12 14:58] Ouest-France — « C’est ma première victoire » : gérant d’une boutique de jeux de société en Vendée, il est le champion d’une émission télévisée de France 2
+  https://programmetv.ouest-france.fr/divers/jeu/cest-ma-premiere-victoire-gerant-dune-boutique-de-jeux-de-societe-en-vendee-il-est-le-champion-dune-emission-televisee-de-france-2-30f41dd8-f2ef-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  À 35 ans, Maxime Punti-Grelet vient d’être sacré champion dans l’émission Tout le monde a son mot à dire, diffusée sur France 2. Ce titre fait la fierté de Saint-Aubin-la-Plaine (Vendée), sa commune, et de son entourage.
+- [08/12 14:55] Le Figaro — Crise lycéenne : le «droit à l’erreur», ce système d’annulation des mauvaises notes qui ne convainc personne
+  https://www.lefigaro.fr/actualite-france/crise-lyceenne-le-droit-a-l-erreur-ce-systeme-d-annulation-des-mauvaises-notes-qui-ne-convainc-personne-20261208
+  DÉCRYPTAGE - Ce lundi, le gouvernement a présenté plusieurs mesures pour améliorer le quotidien des lycéens. Pour les enseignants et les parents, certaines sont peu efficaces et pourraient dévaloriser encore le diplôme…
+- [08/12 14:52] franceinfo — Ecoles, bureaux de poste, hôpitaux... Un observatoire des mobilisations locales pour recenser les luttes et sauver les services publics
+  https://www.franceinfo.fr/societe/un-observatoire-des-mobilisations-locales-pour-recenser-les-luttes-et-sauver-les-services-publics_8320137.html#xtor=RSS-3-[lestitres]
+  "Il y a beaucoup d'habitants qui se mobilisent aujourd'hui pour sauvegarder leur service public de proximité, que ce soit un bureau de poste, une école ou un hôpital", rappelle Rémy Bajolet, cofondateur de l'initiative…
+- [08/12 14:49] franceinfo — La situation des nappes phréatiques en France reste "dégradée" en novembre
+  https://www.franceinfo.fr/environnement/la-situation-des-nappes-phreatiques-en-france-reste-degradee-en-novembre_8320140.html#xtor=RSS-3-[lestitres]
+  "Malgré des pluies excédentaires sur une large partie du territoire durant le mois de novembre, la situation des nappes reste majoritairement dégradée", précise le Bureau de recherches géologiques et minières.
+- [08/12 14:46] franceinfo — "Penser à tout ce qu’il faut faire" : plus d'une mère sur deux a le sentiment que l’organisation de Noël repose principalement sur elle
+  https://www.franceinfo.fr/decouverte/noel/penser-a-tout-ce-qu-il-faut-faire-plus-d-une-mere-sur-deux-a-le-sentiment-que-l-organisation-de-noel-repose-principalement-sur-elle_8319780.html#xtor=RSS-3-[lestitres]
+  Une enquête auprès de près de 3 000 femmes rapporte notamment que 64% d'entre elles font seules la liste des cadeaux de Noël. Ainsi, huit mères sur dix déclarent que leur charge mentale augmente à Noël.
+- [08/12 14:44] Le Monde — Violences sexuelles dans le périscolaire à Paris : une quinzaine de plaintes déposées, dont certaines pour viol
   https://www.lemonde.fr/societe/article/2026/12/08/violences-sexuelles-dans-le-periscolaire-une-quinzaine-de-plaintes-deposees-dans-une-ecole-parisienne-dont-certaines-pour-viol_6819486_3224.html
   Neuf agents dont six animateurs ont été suspendus à la suite de signalements. Une enquête a été ouverte, confiée à la brigade de protection des mineurs, qui précise que « des auditions de mineurs ont lieu cette semaine…
-- [08/12 14:36] Le Figaro — Banques : Marine Le Pen veut «interdire les frais abusifs» et «rémunérer les comptes courants»
-  https://www.lefigaro.fr/conjoncture/banques-marine-le-pen-veut-interdire-les-frais-abusifs-et-remunerer-les-comptes-courants-20261208
-  «Les banques devront assurer la gratuité des services bancaires essentiels» et se verront «interdire les frais abusifs sur les incidents mineurs», a indiqué ce mardi la candidate à l’élection présidentielle.
 - [08/12 14:28] Le Monde — Au procès en diffamation d’une ex-déléguée CGT d’Europlasma : « Elle est assignée par la fine fleur de la délinquance financière, qui ne fait que piller les fonds publics et terroriser avec des procé…
   https://www.lemonde.fr/economie/article/2026/12/08/au-proces-en-diffamation-d-une-ex-deleguee-cgt-d-europlasma-elle-est-assignee-par-la-fine-fleur-de-la-delinquance-financiere-qui-ne-fait-que-piller-les-fonds-publics-et-terroriser-avec-des-procedures-baillon_6819484_3234.html
   Déléguée syndicale durant les quatre dernières années de ses trente ans de carrière aux Forges de Tarbes, Josiane Frétier, 63 ans, a comparu lundi devant le tribunal judiciaire de Bordeaux, à la demande du groupe Europl…
 - [08/12 14:18] Le Figaro — Nucléaire, solaire, éolien… Que proposent les candidats à la présidentielle en matière d’énergie ?
   https://www.lefigaro.fr/conjoncture/nucleaire-solaire-eolien-que-proposent-les-candidats-a-la-presidentielle-en-matiere-d-energie-20261208
   Alors qu’Emmanuel Macron a annoncé la localisation de huit nouveaux réacteurs nucléaires ce mardi, Le Figaro fait le point sur la vision du futur mix énergétique français déployée par les principaux candidats à la prési…
-- [08/12 14:17] Ouest-France — « En visitant cette île perdue dans le golfe du Morbihan, je suis tombé sur des amis que je n’avais pas vus depuis quarante ans »
-  https://www.ouest-france.fr/insolite/en-visitant-ce-monument-perdu-dans-le-golfe-du-morbihan-nous-sommes-tombes-sur-des-amis-que-nous-navions-pas-vus-depuis-quarante-ans-a0395492-ed9f-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Courrier des lectrices et des lecteurs. « Ce haut lieu de la préhistoire a été un révélateur inattendu et mémorable de ma petite histoire… »
-- [08/12 14:10] Ouest-France — Une influenceuse française arrêtée et assignée en résidence au Kazakhstan : le Quai d’Orsay suit la situation de près
-  https://www.ouest-france.fr/europe/kazakhstan/une-influenceuse-francaise-arretee-et-assignee-en-residence-au-kazakhstan-le-quai-dorsay-suit-la-situation-de-pres-1cfa3ba0-f2fe-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’influenceuse française Anaïs Enyime, alias « Ladoouce », a été arrêtée au Kazakhstan alors qu’elle faisait escale dans la capitale Astana. Elle a été assignée à résidence avant d’être jugée pour violences volontaires.…
 - [08/12 14:04] Le Figaro — La Fondation pour l’enfance publie un rapport alarmant sur l’explosion des contenus pédocriminels générés par IA
   https://www.lefigaro.fr/actualite-france/la-fondation-pour-l-enfance-publie-un-rapport-alarmant-sur-l-explosion-des-contenus-pedocriminels-generes-par-ia-20261208
   Dans un rapport publié mardi, la Fondation alerte sur une pratique passée d’un phénomène encore marginal à un facteur structurant de la pédocriminalité aujourd’hui.
-- [08/12 14:03] Le Monde — EN DIRECT, budget de la Sécurité sociale 2027 : avant un probable 49.3, le gouvernement suspendu au soutien du RN pour éviter la censure
+- [08/12 14:03] Le Monde — EN DIRECT, budget de la Sécurité sociale 2027 : avant un probable 49.3, les oppositions laissent planer le doute quant au dépôt d’une motion de censure
   https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-avant-un-probable-49-3-le-gouvernement-suspendu-au-soutien-du-rn-pour-eviter-la-censure_6819389_823448.html
-  Le recours à l’article 49.3 de la Constitution fait partie des solutions envisagées par Sébastien Lecornu pour faire adopter le budget de la Sécurité sociale. Mais le RN a fait savoir qu’il n’a pas encore arrêté sa posi…
-- [08/12 14:01] Ouest-France — POINT DE VUE. Albert de Monaco et Musonda Mumba : « Face aux crues et aux sécheresses, l’urgence de restaurer les zones humides »
-  https://www.ouest-france.fr/reflexion/point-de-vue/point-de-vue-albert-de-monaco-et-musonda-mumba-face-aux-crues-et-aux-secheresses-lurgence-de-restaurer-les-zones-humides-4d46383a-f246-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Alors que se tient la Conférence des Nations unies sur l’eau, du 8 au 10 décembre à Abou Dhabi, le prince Albert II de Monaco et Musonda Mumba, secrétaire générale de la Convention sur les zones humides, lancent un appe…
+  Le recours à l’article 49.3 de la Constitution fait partie des solutions envisagées par Sébastien Lecornu pour faire adopter le budget de la Sécurité sociale. LFI a promis de déposer une motion de censure, le PS l’envis…
 - [08/12 14:00] Le Monde — Pascale Ribes, présidente d’honneur d’APF France handicap, est morte
   https://www.lemonde.fr/disparitions/article/2026/12/08/pascale-ribes-presidente-d-honneur-d-apf-france-handicap-est-morte_6819482_3382.html
   La juriste, en fauteuil roulant depuis un accident à l’adolescence, a milité plus de vingt ans pour la défense des droits des personnes en situation de handicap. Elle s’est éteinte le 6 décembre, à l’âge de 61 ans.
@@ -166,12 +202,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 13:59] franceinfo — Une quinzaine de plaintes déposées dans une école parisienne pour des faits de violences sexuelles dans le cadre du périscolaire
   https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/une-quinzaine-de-plaintes-deposees-dans-une-ecole-parisienne-pour-des-faits-de-violence-sexuelle-dans-le-cadre-du-periscolaire_8320071.html#xtor=RSS-3-[lestitres]
   Neuf agents du périscolaire d'une école du 13e arrondissement ont été suspendus à la suite de signalements pour suspicions de faits à caractère sexuel, violences sexuelles ou "comportement inapproprié" envers des enfant…
-- [08/12 13:57] Ouest-France — Double assassinat d’un couple de retraités en Sarthe : les deux accusés nient, au premier jour de leur procès devant la cour d’assises
-  https://www.ouest-france.fr/societe/justice/double-assassinat-dun-couple-de-retraites-a-chahaignes-les-deux-accuses-nient-au-premier-jour-de-leur-proces-aux-assises-au-mans-2c2ab69a-f2fe-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Au premier jour d’un procès qui doit en compter sept, devant la cour d’assises de la Sarthe, Stéphanie Valès et Alexandre Pacouret nient l’assassinat du père de ce dernier et de celle qui partageait sa vie, ce mardi 8 d…
-- [08/12 13:55] Ouest-France — « C’est ma première victoire » : gérant d’une boutique de jeux de société en Vendée, il est le champion d’une émission télévisée de France 2
-  https://programmetv.ouest-france.fr/divers/jeu/cest-ma-premiere-victoire-gerant-dune-boutique-de-jeux-de-societe-en-vendee-il-est-le-champion-dune-emission-televisee-de-france-2-30f41dd8-f2ef-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  À 35 ans, Maxime Punti-Grelet vient d’être sacré champion dans l’émission Tout le monde a son mot à dire, diffusée sur France 2. Ce titre fait la fierté de Saint-Aubin-la-Plaine (Vendée), sa commune, et de son entourage.
 - [08/12 13:55] Le Monde — L’IA est « une pression supplémentaire » sur les ressources en eau dans le monde, alerte l’ONU
   https://www.lemonde.fr/planete/article/2026/12/08/l-intelligence-artificielle-est-une-pression-supplementaire-sur-les-ressources-en-eau-dans-le-monde-alerte-le-secretaire-general-de-l-onu_6819476_3244.html
   « Les pressions se multiplient » sur l’eau, a averti Antonio Guterres lors de la conférence des Nations unies sur l’eau, citant non seulement l’IA, mais aussi les impacts du changement climatique, de la pollution, de la…
@@ -181,30 +211,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 13:05] franceinfo — ÉDITO. Pourquoi Jean-Luc Mélenchon et Marine Le Pen ciblent-ils autant les médias ?
   https://www.franceinfo.fr/elections/edito-pourquoi-jean-luc-melenchon-et-marine-le-pen-ciblent-ils-autant-les-medias_8320056.html#xtor=RSS-3-%5Bpolitique%5D
   Depuis le début de la campagne présidentielle, les médias et les journalistes sont régulièrement pris pour cible par les candidats. Lundi encore, Marine Le Pen et Jean-Luc Mélenchon, deux des principales figures de cett…
-- [08/12 13:00] Le Monde — Succession : anticiper de son vivant pour protéger ses proches
-  https://www.lemonde.fr/argent/article/2026/12/08/succession-anticiper-de-son-vivant-pour-proteger-ses-proches_6819472_1657007.html
-  Réaliser au plus tôt certaines démarches peut éviter à vos héritiers de devoir prendre des décisions à la hâte.
-- [08/12 12:42] Le Figaro — Retrouvé mort dans sa tente à Nantes, un ancien artiste à la rue aurait été écrasé avec une palette par un agresseur
-  https://www.lefigaro.fr/nantes/retrouve-mort-dans-sa-tente-a-nantes-un-ancien-artiste-a-la-rue-aurait-ete-ecrase-sous-une-palette-en-bois-20261208
-  La dépouille ensanglantée de cet ancien artiste a été signalée par un témoin lundi matin, en plein centre-ville. Les investigations se poursuivent pour retrouver un suspect. La scène a été filmée.
 - [08/12 12:28] Le Monde — Le constructeur automobile Renault et le gouvernement calment le jeu sur le projet « Made in Europe », mais des divergences profondes demeurent
   https://www.lemonde.fr/economie/article/2026/12/08/le-constructeur-automobile-renault-et-le-gouvernement-calment-le-jeu-sur-le-projet-made-in-europe-mais-des-divergences-profondes-demeurent_6819467_3234.html
   Après les critiques formulées par l’industriel à l’encontre du projet franco-allemand de défense de l’automobile européenne, le ministre délégué à l’industrie, Sébastien Martin, et le directeur général de Renault, Franç…
-- [08/12 12:25] franceinfo — L'OGC Nice se sépare des deux personnes ayant tenu des propos racistes au stade Vélodrome
-  https://www.franceinfo.fr/societe/racisme/l-ogc-nice-se-separe-des-deux-personnes-ayant-tenu-des-propos-racistes-au-stade-velodrome_8319840.html#xtor=RSS-3-[lestitres]
-  Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que "Ça pue" ou "Ça sent le sarrasin", avant le match qui a opposé M…
 - [08/12 12:19] Le Monde — La NASA dévoile les premières images impressionnantes du télescope spatial Roman
   https://www.lemonde.fr/sciences/article/2026/12/08/la-nasa-devoile-les-premieres-images-impressionnantes-du-telescope-spatial-roman_6819465_1650684.html
   Les sept images publiées lundi, lors de la réunion annuelle de l’Union américaine de géophysique, montrent le potentiel unique du télescope.
-- [08/12 12:18] Le Monde — Quatorze personnes arrêtées en France soupçonnées d’avoir commandité des viols et tortures d’enfants retransmis en direct depuis les Philippines
-  https://www.lemonde.fr/societe/article/2026/12/08/quatorze-personnes-arretees-en-france-soupconnees-d-avoir-commandite-des-viols-et-tortures-d-enfants-retransmis-en-direct-depuis-les-philippines_6819463_3224.html
-  Cette pratique pédocriminelle consiste à « payer des intermédiaires locaux pour diriger et regarder en temps réel des viols, agressions sexuelles, actes de torture et de barbarie sur des victimes mineures », selon la pr…
 - [08/12 12:13] franceinfo — DIRECT. Budget de la Sécurité sociale : le RN n'a pas encore "décidé" d'une potentielle censure du gouvernement en cas de recours au 49.3
   https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D
   Dans un climat de tensions à moins de cinq mois de l'élection présidentielle, le Premier ministre s'est dit prêt lundi à utiliser le 49.3 pour faire adopter le PLFSS.
-- [08/12 12:08] franceinfo — À Marseille, les familles de victimes du narcotrafic vont bénéficier d'une commission spécifique pour l'attribution de logements sociaux
-  https://www.franceinfo.fr/economie/immobilier/a-marseille-les-familles-de-victimes-du-narcotrafic-vont-beneficier-d-une-commission-specifique-pour-l-attribution-de-logements-sociaux_8319918.html#xtor=RSS-3-[lestitres]
-  Il y a "une quarantaine de familles de victimes du narcotrafic qui doivent être relogées", détaille Amine Kessaci, président du bailleur social Marseille Habitat, sur ICI Provence.
+- [08/12 11:45] Le Figaro — «Chez nous, David Lisnard est élu au premier tour» : la «lisnardmania» gagne le monde des affaires
+  https://www.lefigaro.fr/elections/presidentielles/chez-nous-david-lisnard-est-elu-au-premier-tour-la-lisnardmania-gagne-le-monde-des-affaires-20261208
+  ENQUÊTE - Longtemps réduit aux dirigeants de TPE et aux commerçants, l’engouement pour le maire de Cannes gagne ceux des ETI, de la finance, de la tech et même du CAC 40. Seule sa candidature à la présidentielle semble…
 - [08/12 11:00] Le Monde — Airbnb : on a compté les annonces illégales à Paris
   https://www.lemonde.fr/societe/video/2026/12/08/airbnb-on-a-compte-les-annonces-illegales-a-paris_6819449_3224.html
   « Le Monde » a compté pour la première fois les annonces touristiques illégales dans la capitale. Grâce à la complicité passive des plateformes de location, il est très facile de contourner la loi.
@@ -244,35 +262,35 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [07/12 13:33] Le Figaro — Mort de Quentin Deranque : Raphaël Arnault peut-il être déchu de son mandat de député ?
   https://www.lefigaro.fr/politique/mort-de-quentin-deranque-raphael-arnault-peut-il-etre-dechu-de-son-mandat-de-depute-20261207
   Depuis les révélations du Figaro, les appels au départ du député insoumis se multiplient, jusque dans les rangs du gouvernement. Si Yaël Braun-Pivet a joint sa voix à ces demandes ce lundi, les prérogatives de la présid…
-- [07/12 11:30] Le Figaro — La lutte contre la «domination adulte», ce nouveau grand combat pour les droits des enfants, repris dans le programme de LFI
-  https://www.lefigaro.fr/actualite-france/la-lutte-contre-la-domination-adulte-ce-nouveau-grand-combat-pour-les-droits-des-enfants-repris-dans-le-programme-de-lfi-20261205
-  D’Instagram au programme de la France insoumise. Ces trois dernières années, ce concept est sorti de la marge. Selon cette hypothèse, les enfants sont méprisés par la majorité des adultes, même les mieux intentionnés vi…
 - [07/12 10:25] Le Figaro — « Il y a de grandes chances que l’on aille au 49.3 dès cette semaine » : à l’Assemblée, dernière ligne droite pour le budget
   https://www.lefigaro.fr/politique/il-y-a-de-grandes-chances-que-l-on-aille-au-49-3-des-cette-semaine-a-l-assemblee-derniere-ligne-droite-pour-le-budget-20261206
   RÉCIT - Alors que les discussions budgétaires n’avancent pas et que l’impossibilité d’un compromis est totale au Palais Bourbon, le gouvernement pourrait devoir passer en force très prochainement.
 - [07/12 10:24] Le Figaro — Retraités, entreprises, familles : ce que pourrait contenir le budget de l’État en cas de recours au 49.3
   https://www.lefigaro.fr/conjoncture/retraites-entreprises-familles-ce-que-pourrait-contenir-le-budget-de-l-etat-en-cas-de-recours-au-49-3-20261206
   DÉCRYPTAGE - Aide aux agriculteurs, colères lycéennes… beaucoup d’annonces ont été faites depuis la présentation du budget début octobre. Le gouvernement a déjà évoqué plusieurs évolutions qu’il souhaiterait apporter au…
-- [07/12 09:39] Le Figaro — Iéseg, PSB ou ISG ? Notre palmarès 2027 des meilleures écoles de commerce post-bac
-  https://www.lefigaro.fr/actualite-france/ieseg-psb-ou-isg-notre-palmares-2027-des-meilleures-ecoles-de-commerce-post-bac-20261207
-  EXCLUSIF - Dans ce palmarès, les écoles de commerce en 5 ans accessibles sur Parcoursup ont été départagées selon un éventail de critères évaluant leur excellence académique, leur ouverture à l’international et l’employ…
 
 ## Gendarmerie-police-justice
-- [08/12 14:39] Ouest-France — Violences sexuelles dans le périscolaire : une quinzaine de plaintes déposées dans une école parisienne, plusieurs agents suspendus
-  https://www.ouest-france.fr/faits-divers/violence-sexuelle/violences-sexuelles-dans-le-periscolaire-une-quinzaine-de-plaintes-deposees-dans-une-ecole-parisienne-plusieurs-agents-suspendus-93e80372-f304-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Une quinzaine de plaintes ont été déposées, notamment pour viol, par des familles d’enfants d’une école maternelle et d’un centre de loisirs du XIIIe arrondissement de Paris. Neuf agents du périscolaire de l’école Vandr…
+- [08/12 15:20] franceinfo — Une vieille dame meurt abandonnée sur son balcon à Cannes, ses enfants écroués
+  https://www.franceinfo.fr/faits-divers/a-cannes-une-vieille-dame-meurt-abandonnee-sur-son-balcon-ses-enfants-ecroues_8320188.html#xtor=RSS-3-%5Bfaits-divers%5D
+  La septuagénaire a été retrouvée gisant au sol, visiblement décédée depuis plusieurs jours, entourée de couvertures, de coussins et de restes de nourriture moisie.
+- [08/12 15:11] Ouest-France — Féminicide en Normandie : placé en garde à vue, un trentenaire reconnaît avoir étranglé mortellement sa compagne
+  https://www.ouest-france.fr/faits-divers/feminicide/feminicide-en-normandie-place-en-garde-a-vue-un-trentenaire-reconnait-avoir-etrangle-mortellement-sa-compagne-80d74d92-f304-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une femme de 31 ans a été tuée par son conjoint, lundi 7 décembre 2026, dans leur appartement d’Évreux, dans l’Eure. Interpellé et mis en garde à vue, l’homme a reconnu le meurtre.
+- [08/12 15:07] franceinfo — De nouveaux prélèvements ADN réalisés dans le cadre de l'enquête sur la mort du petit Émile
+  https://www.franceinfo.fr/faits-divers/disparition-du-petit-emile/de-nouveaux-prelevements-adn-realises-dans-le-cadre-de-l-enquete-sur-la-mort-du-petit-emile_8320152.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Plus de trois ans après la disparition du petit Émile au Haut-Vernet (Alpes-de-Haute-Provence), de nouveaux prélèvements ADN sont effectués mardi 8 décembre. Ils concerneraient au moins quatre personnes, dont des habita…
+- [08/12 15:07] franceinfo — "Ces conditions de détention me rendent fou" : le terroriste Salah Abdeslam réclame de nouveau la fin de son régime d'isolement
+  https://www.franceinfo.fr/faits-divers/terrorisme/attaques-du-13-novembre-a-paris/arrestation-de-salah-abdeslam/ces-conditions-de-detention-me-rendent-fou-le-terroriste-salah-abdeslam-reclame-de-nouveau-la-fin-de-son-regime-d-isolement_8320155.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Condamné pour son rôle dans les attentats du 13 novembre 2015, Salah Abdeslam a assuré que ses conditions de détention constituaient "un traitement inhumain".
+- [08/12 14:55] Le Figaro — Une nouvelle campagne de prélèvement ADN réalisée dans le cadre de l’enquête sur la mort du petit Émile
+  https://www.lefigaro.fr/faits-divers/une-nouvelle-campagne-de-prelevement-adn-realisee-dans-le-cadre-de-l-enquete-sur-la-mort-du-petit-emile-20261208
+  Une première campagne de prélèvement avait été réalisée en février dernier sur des habitants du hameau du Haut-Vernet, où le petit garçon a disparu en juillet 2023.
 - [08/12 14:34] Le Figaro — Éducation privilégiée, soutenu par LFI : qui est Omar Alsoumi, le fondateur d’Urgence Palestine poursuivi pour apologie du terrorisme ?
   https://www.lefigaro.fr/faits-divers/education-privilegiee-soutenu-par-lfi-qui-est-omar-alsoumi-le-fondateur-d-urgence-palestine-poursuivi-pour-apologie-du-terrorisme-20261208
   PORTRAIT - Ce Franco-Jordanien de 45 ans comparaissait ce lundi 7 décembre pour apologie du terrorisme.
 - [08/12 14:34] Le Figaro — «L’occupant est visé non pas parce qu’il est Juif, mais parce qu’il est un colon»: à son procès, Omar Alsoumi refuse de condamner le 7 octobre
   https://www.lefigaro.fr/faits-divers/l-occupant-est-vise-non-pas-parce-qu-il-est-juif-mais-parce-qu-il-est-un-colon-a-son-proces-omar-alsoumi-refuse-de-condamner-le-7-octobre-20261208
   COMPTE RENDU D’AUDIENCE - Le 3 novembre 2023, en manifestation, le fondateur d’Urgence Palestine avait appelé à «continuer à être ce déluge d’al-Aqsa». Le parquet a requis 9 mois de prison avec sursis.
-- [08/12 14:29] Le Figaro — Une nouvelle campagne de prélèvement ADN réalisée dans le cadre de l’enquête sur la mort du petit Émile
-  https://www.lefigaro.fr/faits-divers/une-nouvelle-campagne-de-prelevement-adn-realisee-dans-le-cadre-de-l-enquete-sur-la-mort-du-petit-emile-20261208
-  Une première campagne de prélèvement avait été réalisée en février dernier sur des habitants du hameau du Haut-Vernet, où le petit garçon a disparu en juillet 2023.
-- [08/12 14:26] Le Figaro — Décès d’une jeune femme malgré son appel au Samu : le parquet ordonne une expertise
-  https://www.lefigaro.fr/faits-divers/deces-d-une-jeune-femme-malgre-son-appel-au-samu-le-parquet-ordonne-une-expertise-20261208
-  La justice va tenter de déterminer si la victime, décédée d’une «embolie pulmonaire massive», aurait pu être sauvée par une prise en charge plus rapide.
 - [08/12 12:58] Zone Militaire — MBDA et Safran s’allient avec le sud-coréen Hanwha dans le domaine des systèmes terrestres de frappe à longue portée
   https://www.opex360.com/2026/12/08/mbda-et-safran-sallient-avec-le-sud-coreen-hanwha-dans-le-domaine-des-systemes-terrestres-de-frappe-a-longue-portee/
   Doté d’une interface proche de celle du Lance-roquettes unitaire [LRU], disposant d’un large éventail de munitions et acquis en grande nombre par la Pologne et la Norvège, le lance-roquettes multiple K239 Chunmoo, du su…
@@ -300,15 +318,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 06:37] Le Monde — L’influenceur Dylan Thiry, soupçonné d’avoir détourné des cagnottes au profit de Madagascar, jugé pour « abus de confiance » à Paris
   https://www.lemonde.fr/pixels/article/2026/12/08/l-influenceur-dylan-thiry-juge-pour-abus-de-confiance-a-paris_6819429_4408996.html
   En 2022, l’ancien candidat de télé-réalité avait collecté par le biais de cagnottes en ligne 255 021 euros, qu’il est accusé d’avoir détournés. La décision du tribunal a été mise en délibéré au 18 janvier 2027.
-- [07/12 23:07] franceinfo — "Elle avait les mêmes vêtements, la même corpulence" : comment une détenue belge a-t-elle pu s'évader en se faisant passer pour sa fille ?
-  https://www.franceinfo.fr/faits-divers/elle-avait-les-memes-vetements-la-meme-corpulence-comment-une-detenue-belge-a-t-elle-pu-s-evader-en-se-faisant-passer-pour-sa-fille_8319021.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Une adolescente de 15 ans est venue rendre visite à sa mère en prison en Belgique. Mais c’est finalement la mère qui est ressortie à sa place. Jessica Lancini s’est évadée dimanche 6 décembre de la prison de Haren, à Br…
-- [07/12 22:47] franceinfo — Alerte aux vols de bouteilles de champagne dans la Marne : "Les petits producteurs", des cibles de choix à l'approche des fêtes
-  https://www.franceinfo.fr/faits-divers/alerte-aux-vols-de-bouteilles-de-champagne-dans-la-marne-les-petits-producteurs-des-cibles-de-choix-a-l-approche-des-fetes_8319009.html#xtor=RSS-3-%5Bfaits-divers%5D
-  À l’approche de Noël, les vignerons de la Marne s’inquiètent pour leurs stocks de champagne. L’un d’eux raconte qu’en une seule nuit, des cambrioleurs lui ont dérobé 1 300 bouteilles. Les gendarmes alertent les producte…
-- [07/12 22:29] franceinfo — En Belgique, une psychiatre s’évade de prison en se faisant passer pour sa propre fille.
-  https://www.franceinfo.fr/faits-divers/en-belgique-une-psychiatre-s-evade-de-prison-en-se-faisant-passer-pour-sa-propre-fille_8318997.html#xtor=RSS-3-%5Bfaits-divers%5D
-  En Belgique, une détenue s'est évadée de prison en se faisant passer pour sa propre fille qui lui rendait visite. Psychiatre de profession, elle avait avait été condamnée à 30 ans de réclusion en mars dernier, pour l’as…
 - [07/12 22:04] franceinfo — Mort de Quentin Deranque : "L'Assemblée nationale, ce n'est pas un squat pour les nostalgiques de la bagarre", affirme l'eurodéputée LR Céline Imart à propos de Raphaël Arnault
   https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-l-assemblee-nationale-ce-n-est-pas-un-squat-pour-les-nostalgiques-de-la-bagarre-affirme-l-eurodeputee-lr-celine-imart-a-propos-de-raphael-arnault_8318889.html#xtor=RSS-3-%5Bpolitique%5D
   Alors que les appels à la démission de Raphaël Arnault se multiplient, l'eurodéputée Les Républicains Céline Imart demande son exclusion de La France insoumise, lundi 7 décembre, dans le "Duel" d'"Avant le 20h". Face à…
@@ -320,7 +329,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Alors que la Chine accélère ses travaux sur les robots humanoïdes pouvant faire office de «soldat», comme en témoigne le prototype que le groupe Norinco a dévoilé lors de la 16e édition du salon Airshow China, que l’Ukr…
 - [07/12 18:20] Zone Militaire — Le ministère des Armées a lancé l’exercice de prospective «Défense 2040» pour se réapproprier la culture du temps long
   https://www.opex360.com/2026/12/07/le-ministere-des-armees-a-lance-lexercice-de-prospective-defense-2040-pour-se-reapproprier-la-culture-du-temps-long/
-  «L’avenir n’est jamais que du présent à mettre en ordre. Tu n’as pas à le prévoir, mais à le permettre», a écrit le commandant Antoine de Saint-Exupéry dans «Le petit Prince». Sauf que, de nos jours, on ne parle plus de…
+  «L’avenir n’est jamais que du présent à mettre en ordre. Tu n’as pas à le prévoir, mais à le permettre», a écrit le commandant Antoine de Saint-Exupéry dans «Citadelle». Sauf que, de nos jours, on ne parle plus de «prév…
 - [07/12 16:55] Zone Militaire — Le porte-avions britannique HMS Prince of Wales a été visé par un drone d’attaque lors de son dernier passage en mer Rouge
   https://www.opex360.com/2026/12/07/le-porte-avions-britannique-hms-prince-of-wales-a-ete-vise-par-un-drone-dattaque-lors-de-son-dernier-passage-en-mer-rouge/
   Menée entre avril et novembre 2025 par le groupe aéronaval formé autour du porte-avions britanniques HMS Prince of Wales, l’opération Highmast avait fait couler beaucoup d’encre quand l’un des dix-huit chasseurs-bombard…
@@ -341,4 +350,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Une série de vidéos retrouvées dans le téléphone portable de Robin Chalendard, assistant parlementaire du député Insoumis, accrédite l’hypothèse d’une poursuite des activités du mouvement malgré son interdiction.
 
 ## Diagnostic
-- Tri : 16 article(s) écartés (sport, culture…), 15 renvoyé(s) vers International
+- Tri : 11 article(s) écartés (sport, culture…), 12 renvoyé(s) vers International
