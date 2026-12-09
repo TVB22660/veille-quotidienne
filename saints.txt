@@ -1,24 +1,24 @@
-SAINTS — généré le 2026-12-08 20:44 (heure de Paris)
-Date : mardi 8 décembre 2026 (2026-12-08)
+SAINTS — généré le 2026-12-09 06:08 (heure de Paris)
+Date : mercredi 9 décembre 2026 (2026-12-09)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : Immaculée Conception de la Bienheureuse Vierge Marie
-- Fête / saint : Solennité
-- Rang : Solennité de la Vierge Marie
-- Ligne 1 : Immaculée Conception de la Vierge Marie
-- Ligne 2 : Solennité
-- Couleur liturgique : blanc
-- Saint du jour (Nominis) : Immaculée Conception -
-- Saint du jour (Nominis) : Saint Romaric - Fondateur de Remiremont (+ 653)
+- Jour liturgique : de la férie
+- Fête / saint : S. Juan Diego Cuauhtlatoatzin
+- Ligne 1 : mercredi, 2ème Semaine de l'Avent
+- Ligne 2 : S. Juan Diego Cuauhtlatoatzin
+- Ligne 3 : Mémoire facultative
+- Couleur liturgique : violet
+- Temps liturgique : avent
+- Saint du jour (Nominis) : Sainte Léocadie - Vierge et martyre à Tolède (+ v. 303)
+- Saint du jour (Nominis) : Saint Pierre Fourier - Prêtre à Gray, en Franche-Comté (+ 1640)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : In Conceptione Immaculata Beatæ Mariæ Virginis I. classis
-- Commemoratio: Feria III infra Hebdomadam II Adventus
-- Martyrologe : La Conception Immaculée de la glorieuse et toujours Vierge Marie, Mère de Dieu, qui, par un insigne privilège de Dieu, fut, comme l’a solennellement défini en ce jour le souverain pontife Pie IX, totalement préservée de la tach…
-- Martyrologe : À Trèves, saint Euchaire, disciple du bienheureux Apôtre Pierre et premier Évêque de cette ville.
-- Martyrologe : À Alexandrie, saint Macaire, Martyr. Au temps de l’empereur Dèce, comme le juge s’efforçait par toutes sortes d’arguments de lui faire renier le Christ, il n’en apportait que plus de constance à professer sa foi. Il fut alors c…
-- Martyrologe : En Chypre, saint Sophrone, Évêque. Il devint l’admirable protecteur des petits, des orphelins et des veuves, le recours des pauvres et de tous les opprimés.
-- Martyrologe : Au monastère de Luxeuil, en France, saint Romaric, Abbé. Après avoir occupé le premier rang à la cour du roi Théodebert, il renonça au monde et surpassa ses frères par son exactitude à observer la discipline monastique.
-- Martyrologe : À Constantinople, saint Patape, solitaire, célèbre par ses vertus et ses miracles.
-- Martyrologe : À Rome, l’invention des saints Martyrs Némèse, Diacre, sa fille, la Vierge Lucille, Symphrone, le tribun Olympe, sa femme Exupérie, et leur fils Théodule. Leur mémoire est mentionnée le 8 des calendes de septembre (25 août).
-- Martyrologe : À Vérone, l’ordination de saint Zénon, Évêque.
+- Jour : Feria IV infra Hebdomadam II Adventus III. classis
+- Martyrologe : À Carthage, saint Restitut, Évêque et Martyr, dont saint Augustin fit l’éloge dans un sermon prononcé le jour de sa fête.
+- Martyrologe : De plus, en Afrique, les saints Pierre, Successe, Bassien, Primitif et vingt autres Martyrs.
+- Martyrologe : À Tolède, en Espagne, l’anniversaire de sainte Léocadie, Vierge et Martyre. Durant la persécution de l’empereur Dioclétien, le préfet des Espagnes Dacien la tint en prison où il la fit traiter durement. Ayant entendu parler des…
+- Martyrologe : À Limoges, en Aquitaine, sainte Valérie Vierge et martyre.
+- Martyrologe : À Vérone, saint Procule Évêque. Durant la persécution de Dioclétien, il fut souffleté, maltraité à coups de bâton, puis chassé de la ville; rendu enfin à son église, il y mourut en paix.
+- Martyrologe : À Pavie, saint Syr, premier Évêque de cette ville, célèbre par ses vertus et ses miracles, comparables à ceux des Apôtres.
+- Martyrologe : À Apamée, en Syrie, le bienheureux Évêque Julien, qui brilla par sa sainteté au temps de l’empereur Sévère.
+- Martyrologe : À Gray, en Bourgogne, saint Pierre Fourier, chanoine régulier du Saint-Sauveur, fondateur des Chanoinesses Régulières de Notre-Dame vouées à l’éducation des jeunes filles. Célèbre par ses vertus et ses miracles, il a été canoni…
