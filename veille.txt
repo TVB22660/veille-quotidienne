@@ -1,28 +1,61 @@
-VEILLE — généré le 2026-12-09 20:24 (heure de Paris)
+VEILLE — généré le 2026-12-09 22:41 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [09/12 20:23] Le Figaro — La Fed va de nouveau à l’encontre de Donald Trump en augmentant ses taux d’intérêt d’un quart de point
-  https://www.lefigaro.fr/conjoncture/la-fed-va-de-nouveau-a-l-encontre-de-donald-trump-en-augmentant-ses-taux-d-interet-d-un-quart-de-point-20261209
-  La banque centrale américaine porte ses taux d’intérêt dans une fourchette entre 4% et 4,25%. En cause, une inflation toujours élevée aux États-Unis, sous la pression des droits de douane et de la guerre en Iran.
+- [09/12 22:38] Le Figaro — Colombie : le président dénonce un attentat «terroriste» dirigé contre son hélicoptère
+  https://www.lefigaro.fr/flash-actu/colombie-le-president-denonce-un-attentat-terroriste-dirige-contre-son-helicoptere-20261209
+  Depuis son arrivée au pouvoir le 7 août, le président de droite mène une politique de fermeté pour venir à bout des narcotrafiquants, mais la violence ne montre aucun signe d’essoufflement.
+- [09/12 22:35] Le Figaro — Équateur : une dizaine de crocodiles découverts dans la propriété d’un gang auraient été utilisés pour faire «disparaître ses victimes»
+  https://www.lefigaro.fr/international/equateur-une-dizaine-de-crocodiles-decouverts-dans-la-propriete-d-un-gang-auraient-ete-utilises-pour-faire-disparaitre-ses-victimes-20261209
+  Les crocodiles, «de grande taille», se trouvaient «dans une propriété utilisée par le gang Las Aguilas, où l’on présume qu’ils étaient utilisés pour faire disparaître ses victimes», a indiqué le ministère de la Défense…
+- [09/12 22:16] Le Figaro — Israël : Gadi Eisenkot dévoile les premiers noms de son gouvernement, encore soumis au vote du Parlement
+  https://www.lefigaro.fr/international/israel-gadi-eisenkot-devoile-les-premiers-noms-de-son-gouvernement-encore-soumis-au-vote-du-parlement-20261209
+  Si son gouvernement obtient la confiance du Parlement jeudi, le chef du parti Yashar a déjà annoncé qu’il nommera le nationaliste Avigdor Liberman comme ministre de la Défense et confiera au centriste Yaïr Lapid les Aff…
+- [09/12 22:09] Le Monde — Aux Etats-Unis, le spectre d’une paralysie budgétaire avant Noël s’éloigne
+  https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-le-spectre-d-une-paralysie-budgetaire-avant-noel-s-eloigne_6819849_3210.html
+  Un texte qui prévoit une prolongation de l’actuel budget fédéral a été adopté à la Chambre des représentants. Les sénateurs travaillent à leur propre version. Pour éviter un shutdown, un budget doit être approuvé par le…
+- [09/12 22:01] Le Monde — Aux Etats-Unis, la Cour suprême se penche sur la légalité des expulsions de migrants vers des pays tiers
+  https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-cour-supreme-se-penche-sur-la-legalite-des-expulsions-de-migrants-vers-des-pays-tiers_6819848_3210.html
+  Sans rendre de décision sur le fond, la plus haute juridiction du pays a examiné le recours massif de l’administration Trump aux expulsions d’immigrés en situation irrégulière vers des pays avec lesquels ils n’ont aucun…
+- [09/12 22:00] franceinfo — Gaza, pris au piège dans les ruines
+  https://www.franceinfo.fr/monde/palestine/gaza/gaza-pris-au-piege-dans-les-ruines_8322336.html#xtor=RSS-3-%5Bmonde%5D
+  À Gaza, l'hiver aggrave encore une situation humanitaire dramatique. De fortes pluies et des vents vi0lents ont inondé ou endommagé plus de 100.000 tentes ces derniers jours. Des familles entières se retrouvent sans abr…
+- [09/12 21:50] Le Monde — Nigeria : 25 élèves enlevés et un enseignant tué lors d’une attaque armée dans une école de l’Etat de Kogi
+  https://www.lemonde.fr/afrique/article/2026/12/09/nigeria-25-eleves-enleves-et-un-enseignant-tue-lors-d-une-attaque-armee-dans-une-ecole-de-l-etat-de-kogi_6819846_3212.html
+  Face à la recrudescence des attaques contre les écoles, le Nigeria mise sur la création de polices d’Etat pour renforcer la sécurité dans les zones rurales.
+- [09/12 21:47] Le Figaro — Mohammed Ali al-Hassani, du play-boy des clubs huppés londoniens au terroriste présumé pour le compte de l’Iran
+  https://www.lefigaro.fr/international/mohammed-ali-al-hassani-du-play-boy-des-clubs-huppes-londoniens-au-terroriste-presume-pour-le-compte-de-l-iran-20261209
+  RÉCIT - Les enquêtes britanniques et américaines dévoilent l’étrange profil de l’homme qui serait derrière les projets d’attentat contre la base de la RAF de Fairford et une vingtaine d’actes antisémites en Europe.
+- [09/12 21:32] franceinfo — Une "attaque massive" ukrainienne fait au moins huit morts et 77 blessés dans le sud de la Russie
+  https://www.franceinfo.fr/monde/russie/une-attaque-massive-ukrainienne-fait-au-moins-huit-morts-et-77-blesses-dans-le-sud-de-la-russie_8322315.html#xtor=RSS-3-[lestitres]
+  Le sud de la Russie est régulièrement pris pour cible par l'Ukraine, où les forces russes mènent une offensive militaire de grande ampleur depuis février 2022.
+- [09/12 21:17] Ouest-France — La perspective d’une paralysie budgétaire avant Noël s’éloigne aux États-Unis
+  https://www.ouest-france.fr/monde/etats-unis/la-perspective-dune-paralysie-budgetaire-avant-noel-seloigne-aux-etats-unis-c276a11a-f405-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La perspective d’un « shutdown » s’éloigne aux États-Unis. Les députés américains ont adopté mercredi 9 décembre un texte budgétaire. Le Sénat doit désormais agir rapidement pour éviter une paralysie de l’État fédéral a…
+- [09/12 21:17] franceinfo — "On a vraiment peur que tout s'effondre sur nous" : les Gazaouis se réfugient dans les ruines de l'enclave au péril de leur vie pour échapper aux inondations
+  https://www.franceinfo.fr/monde/palestine/gaza/on-a-vraiment-peur-que-tout-s-effondre-sur-nous-les-gazaouis-se-refugient-dans-les-ruines-de-l-enclave-au-peril-de-leur-vie-pour-echapper-aux-inondations_8322294.html#xtor=RSS-3-[lestitres]
+  A Gaza, l'hiver aggrave encore un peu plus la situation déjà dramatique : de fortes pluies et des vents violents ont inondé ou endommagé plus de 100 000 tentes ces derniers jours. Des familles entières vivent au milieu…
+- [09/12 21:15] Le Figaro — Rapprochement avec les États-Unis, soutien de l’Arabie saoudite, amitiés nouvelles avec ses voisins : la Turquie fait le choix de la diplomatie pragmatique
+  https://www.lefigaro.fr/international/rapprochement-avec-les-etats-unis-soutien-de-l-arabie-saoudite-amities-nouvelles-avec-ses-voisins-la-turquie-fait-le-choix-de-la-diplomatie-pragmatique-20261209
+  ANALYSE - Recep Tayyip Erdoğan, qui nourrissait de grandes ambitions après les révolutions arabes et brigue un nouveau mandat présidentiel en 2028, fait aujourd’hui des calculs plus mesurés à l’international.
+- [09/12 21:02] Le Monde — Violemment attaqué, le chancelier Friedrich Merz se défend d’avoir contribué à la victoire du dirigeant d’extrême droite en Saxe-Anhalt
+  https://www.lemonde.fr/international/article/2026/12/09/violemment-attaque-le-chancelier-friedrich-merz-se-defend-d-avoir-contribue-a-la-victoire-du-dirigeant-d-extreme-droite-en-saxe-anhalt_6819843_3210.html
+  Alors que l’élection d’Ulrich Siegmund s’est faite avec les voix de cinq élus non issus de l’AfD, les regards se tournent vers le parti chrétien-démocrate du chancelier allemand. Celui-ci se retranche derrière le secret…
+- [09/12 20:55] Le Figaro — Les déboires de la Turquie en Libye
+  https://www.lefigaro.fr/international/les-deboires-de-la-turquie-en-libye-20261209
+  RÉCIT - L’annulation du sommet Afrique-Turquie, prévu les 8 et 9 décembre à Tripoli, aurait dû permettre à la diplomatie d’Ankara de briller en annonçant ce que personne n’a réussi jusqu’ici : une réunification de la Li…
+- [09/12 20:54] franceinfo — "Il ne s'est jamais justifié" : au moins trois Français combattant pour la Russie sont morts en Ukraine depuis 2022, la mère de l'un d'eux témoigne
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/enquete-francetv-il-ne-s-est-jamais-justifie-au-moins-trois-francais-combattant-pour-la-russie-sont-morts-en-ukraine-depuis-2022-la-mere-de-l-un-d-eux-temoigne_8322015.html#xtor=RSS-3-[lestitres]
+  Julien, un homme de 25 ans, a été tué en septembre 2024 près du front en Ukraine. A sa mère, il avait affirmé s'être engagé pour obtenir la nationalité russe.
+- [09/12 20:45] Le Figaro — « MBS doit absolument renforcer la sécurité de son pays » : la modernisation saoudienne menacée par la guerre contre les houthistes
+  https://www.lefigaro.fr/international/mbs-doit-absolument-renforcer-la-securite-de-son-pays-la-modernisation-saoudienne-menacee-par-la-guerre-contre-les-houthistes-20261209
+  DÉCRYPTAGE - Les insurgés yéménites frappent des tours emblématiques de Riyad, défiant le prince héritier Mohammed Ben Salman.
 - [09/12 20:17] Le Monde — Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe
   https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-visite-de-volodymyr-zelensky-a-paris-initialement-prevue-demain-est-reportee_6818765_3210.html
   Le président ukrainien était attendu jeudi à Paris pour des discussions sur le renforcement de la défense antiaérienne ukrainienne. La visite a été reportée « d’un commun accord », a annoncé mercredi soir l’Elysée.
-- [09/12 20:14] Ouest-France — EN IMAGES. Toitures arrachées, arbres déracinés, véhicules renversés… Une violente tempête fait au moins onze morts au Paraguay
-  https://www.ouest-france.fr/monde/paraguay/en-images-toitures-arrachees-arbres-deracines-vehicules-renverses-une-violente-tempete-fait-au-moins-onze-morts-au-paraguay-fadde86e-f3f7-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Une violente tempête a fait au moins onze morts au Paraguay dans la nuit du mardi 8 au mercredi 9 décembre. Le nouveau président du pays Pedro Alliana a convoqué une réunion d’urgence.
-- [09/12 20:10] Ouest-France — États-Unis : qu’est-ce que le syndrome de la Havane dont la CIA aurait minimisé les symptômes médicaux chez ses agents ?
-  https://www.ouest-france.fr/monde/etats-unis/etats-unis-quest-ce-que-le-syndrome-de-la-havane-dont-la-cia-aurait-minimise-les-symptomes-medicaux-chez-ses-agents-42c7dcf6-f3e0-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Vertiges, maux de tête, nausées… Depuis 2016, des centaines d’agents de la CIA et de diplomates américains ont été atteints par des symptômes invalidant à travers le monde. Selon un rapport d’une commission parlementair…
 - [09/12 20:07] Le Figaro — Sept mois tapis sous la mer sans voir le jour : les sous-marins nucléaires britanniques, entre missions records et crise des moyens
   https://www.lefigaro.fr/international/sept-mois-tapis-sous-la-mer-sans-voir-le-jour-les-sous-marins-nucleaires-britanniques-entre-missions-records-et-crise-des-moyens-20261209
   RÉCIT - En accomplissant une patrouille sous-marine de 217 jours, le HMS « Vengeance » vient de réaliser une forme d’exploit, mais, derrière cette endurance, se cachent de gros problèmes de disponibilité des SNLE assura…
-- [09/12 20:03] Le Figaro — Inde: le virus Nipah provoque la mort de cinq personnes dans le centre du pays, 700 personnes en quarantaine
-  https://www.lefigaro.fr/international/inde-le-virus-nipah-provoque-la-mort-de-cinq-personnes-dans-le-centre-du-pays-700-personnes-en-quarantaine-20261209
-  Selon un bulletin de santé publié par les autorités de l’État, il y a eu deux autres «morts suspectes avec des symptômes similaires» dans le district de Jagtial, mais l’existence d’une infection par le virus Nipah n’a p…
-- [09/12 20:03] Ouest-France — Guerre en Ukraine : la rencontre prévue ce jeudi à Paris entre Emmanuel Macron et Volodymyr Zelensky reportée
-  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-emmanuel-macron-va-recevoir-volodymyr-zelensky-ce-jeudi-a-paris-8d566012-f3f9-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le président de la République devait recevoir son homologue ukrainien Volodymyr Zelenksy jeudi 10 décembre à l’Élysée, pour réitérer le soutien de la France, mais aussi dialoguer sur le renforcement des capacités de déf…
 - [09/12 19:05] Le Figaro — Aux États-Unis, un mystérieux spot publicitaire pro-Poutine diffusé en plein Times Square
   https://www.lefigaro.fr/international/aux-etats-unis-un-mysterieux-spot-publicitaire-pro-poutine-diffuse-en-plein-times-square-20261209
   Un des fameux panneaux publicitaires de Times Square, à New York, a projeté une promotion de la séance de questions-réponses annuelle organisée par le président russe ce jeudi 10 décembre.
@@ -53,12 +86,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [09/12 16:30] franceinfo — Pénuries d’énergie : l’Iran décrète un jour férié pour faire des économies
   https://www.franceinfo.fr/monde/conflit-israel-iran/penuries-d-energie-l-iran-decrete-un-jour-ferie-pour-faire-des-economies_8321898.html#xtor=RSS-3-%5Bmonde%5D
   Les administrations et les établissements publics iraniens sont fermés, mercredi 9 décembre. Les autorités ont décrété cette journée fériée pour limiter la consommation d’énergie, alors que le pays fait face à des pénur…
-- [09/12 16:04] Le Monde — Expulsions par les Etats-Unis vers des pays tiers : l’ONU redoute de « graves violations » du droit international
-  https://www.lemonde.fr/international/article/2026/12/09/expulsions-par-les-etats-unis-vers-des-pays-tiers-l-onu-redoute-de-graves-violations-du-droit-international_6819806_3210.html
-  Le haut-commissaire de l’ONU aux droits de l’homme, Volker Türk, a exprimé sa profonde inquiétude face à cette pratique. Son bureau avait décidé d’examiner « attentivement » la question.
-- [09/12 15:50] Le Monde — Australie : TikTok condamné à une amende pour non-respect de la loi interdisant les réseaux sociaux aux moins de 16 ans
-  https://www.lemonde.fr/pixels/article/2026/12/09/australie-tiktok-condamne-a-une-amende-pour-non-respect-de-la-loi-interdisant-les-reseaux-sociaux-aux-moins-de-16-ans_6819802_4408996.html
-  Cette sanction, la première prononcée en vertu de cette législation, a été saluée par le premier ministre, Anthony Albanese, comme un « message clair » adressé aux géants de la technologie.
 - [09/12 15:40] franceinfo — En Italie, Giorgia Meloni crée un fonds "nouveau-nés", un compte épargne abondé par l'Etat pour chaque enfant
   https://www.franceinfo.fr/monde/italie/en-italie-giorgia-meloni-cree-un-fonds-nouveau-nes-un-compte-epargne-abonde-par-l-etat-pour-chaque-enfant_8321763.html#xtor=RSS-3-%5Bmonde%5D
   Utilisable à partir de 18 ans, la somme doit permettre aux jeunes Italiens de financer des projets, ou de se constituer une première épargne retraite. Le compte pourra aussi être alimenté par les proches des enfants.
@@ -71,21 +98,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [09/12 15:00] Le Figaro — Robert Malley, ex-négociateur américain : « On ne peut fonder un processus de paix sur un malentendu ! »
   https://www.lefigaro.fr/livres/robert-malley-ex-negociateur-americain-on-ne-peut-fonder-un-processus-de-paix-sur-un-malentendu-20261209
   ENTRETIEN - Dans un livre passionnant, Demain c’est hier (Max Milo Éditeur), coécrit avec le Palestinien Hussein Agha, le diplomate américain explique pourquoi le processus de paix ne peut pas avancer entre Israéliens e…
-- [09/12 14:36] Le Monde — Israël arrête de nouveau Khalida Jarrar, universitaire palestinienne connue pour son engagement au sein du Front populaire de libération de la Palestine
-  https://www.lemonde.fr/international/article/2026/12/09/israel-arrete-de-nouveau-khalida-jarrar-universitaire-palestinienne-connue-pour-son-engagement-au-sein-du-front-populaire-de-liberation-de-la-palestine_6819798_3210.html
-  Khalida Jarrar, enseignante à l’université de Birzeit et militante des droits des femmes, a été arrêtée par les forces israéliennes, annoncent sa famille et son université. Après sa dernière détention, elle s’était larg…
-- [09/12 14:30] Le Monde — Stéphane Séjourné, vice-président de la Commission : « Face aux menaces commerciales, l’Union européenne veut pouvoir parler le langage de la force »
-  https://www.lemonde.fr/economie/article/2026/12/09/stephane-sejourne-vice-president-de-la-commission-face-aux-menaces-commerciales-l-union-europeenne-veut-pouvoir-parler-le-langage-de-la-force_6819797_3234.html
-  Le vice-président de la Commission européenne et le commissaire au commerce, Maros Sefcovic, ont présenté, mercredi, trois textes qui doivent permettre à Bruxelles de contrer plus rapidement les menaces commerciales. St…
-- [09/12 12:41] franceinfo — A Gaza, plus de 100 000 tentes ont été inondées ou endommagées par les intempéries, affectant plus de 220 000 personnes
-  https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-plus-de-100-000-tentes-ont-ete-inondees-ou-endommagees-par-les-intemperies-affectant-plus-de-220-000-personnes_8320557.html#xtor=RSS-3-%5Bmonde%5D
-  Alors que les Palestiniens s'apprêtent à affronter leur quatrième hiver depuis le début de la guerre en 2023, les pluies torrentielles qui ont commencé à s'abattre en novembre ont déjà fait six morts, dont quatre enfant…
-- [09/12 12:28] franceinfo — L'influenceuse française arrêtée au Kazakhstan condamnée à 350 euros d'amende pour "coups et blessures"
-  https://www.franceinfo.fr/monde/l-influenceuse-francaise-arretee-au-kazakhstan-condamnee-a-350-euros-d-amende-pour-coups-et-blessures_8321574.html#xtor=RSS-3-%5Bmonde%5D
-  L'influenceuse, alias "ladoouceee" qui comptabilise 470 000 abonnés sur TikTok, et son amie vont pouvoir rentrer en France.
-- [09/12 11:30] franceinfo — OpenAI est accusé d'avoir laissé ChatGPT aider la suspecte d'une tuerie au Canada
-  https://www.franceinfo.fr/internet/intelligence-artificielle/openai-est-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-d-une-tuerie-au-canada_8321169.html#xtor=RSS-3-%5Bmonde%5D
-  Neuf mois avant la tuerie qui avait fait fait neuf morts en février 2026, Jesse Van Rootselaar avait longuement interagi avec ChatGPT, jusqu'à lui demander de rédiger le récit de sa mort dans une fusillade.
 - [09/12 11:00] Le Figaro — Cayetana Álvarez de Toledo, le visage de la droite espagnole offensive et décomplexée
   https://www.lefigaro.fr/international/cayetana-alvarez-de-toledo-le-visage-de-la-droite-espagnole-offensive-et-decomplexee-20261209
   PORTRAIT - Marquise, historienne, journaliste et redoutable femme politique, Cayetana Álvarez de Toledo devient, après la déroute de la gauche aux dernières élections législatives, le visage d’une droite de combat, intr…
@@ -98,74 +110,89 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 21:30] Le Figaro — « Les autorités n’ont pas confiance en la société civile » : deux ans après la chute de Bachar el-Assad, la révolution n’est pas terminée en Syrie
   https://www.lefigaro.fr/international/les-autorites-n-ont-pas-confiance-en-la-societe-civile-deux-ans-apres-la-chute-de-bachar-el-assad-la-revolution-n-est-pas-terminee-en-syrie-20261208
   REPORTAGE - S’il est parvenu à ramener la sécurité et à rendre aux Syriens leurs libertés, Ahmed al-Charaa est critiqué pour sa gouvernance qui ne répond plus aux exigences du peuple.
-- [08/12 20:45] Le Figaro — Avec l’aide à l’Ukraine, le bras de fer se durcit entre Donald Trump et les démocrates
-  https://www.lefigaro.fr/international/avec-l-aide-a-l-ukraine-le-bras-de-fer-se-durcit-entre-donald-trump-et-les-democrates-20261208
-  RÉCIT - Le président américain menace d’arrêter les livraisons d’armes à Kiev, et même de retirer les troupes américaines d’Europe, si les démocrates ne votent pas le budget de la défense.
-- [08/12 18:42] Zone Militaire — La Commission européenne a versé 2,3 milliards d’euros à la France au titre du dispositif «Agir pour la sécurité de l’Europe»
-  https://www.opex360.com/2026/12/08/la-commission-europeenne-a-verse-23-milliards-deuros-a-la-france-au-titre-du-dispositif-agir-pour-la-securite-de-leurope/
-  Sur les 36 milliards d’euros supplémentaires que la Loi de programmation militaire [LPM] 2024-30 actualisée prévoit d’allouer à la mission Défense, 15 milliards proviendront de l’emprunt souscrit par la France auprès de…
-- [08/12 17:45] Le Figaro — « Ils nous testent, tout le temps » : à Kiev, les ambassades sous le feu des frappes russes
-  https://www.lefigaro.fr/international/ils-nous-testent-tout-le-temps-a-kiev-les-ambassades-sous-le-feu-des-frappes-russes-20261208
-  REPORTAGE - La Russie, qui intensifie ses frappes, somme les diplomates de quitter la capitale. Une attaque a endommagé mercredi la représentation allemande. Les ambassadeurs d’Allemagne, de France et de l’Union europée…
 
 ## France
-- [09/12 20:23] Ouest-France — Un ascenseur chute du 19e étage d’un immeuble à Argenteuil : deux techniciens hospitalisés en urgence absolue
-  https://www.ouest-france.fr/societe/faits-divers/un-ascenseur-chute-du-19e-etage-dun-immeuble-deux-techniciens-ont-du-etre-hospitalises-en-urgence-absolue-a-argenteuil-c717b920-f3e7-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Deux techniciens ont chuté du 19 e étage d’un immeuble ce mercredi 9 décembre, alors qu’ils intervenaient pour une opération de maintenance dans l’ascenseur d’un immeuble d’Argenteuil (Val-d’Oise).
+- [09/12 22:30] Le Monde — Bien-être animal : la Commission européenne engage une interdiction historique des cages pour les volailles mais ne s’attaque pas aux densités des élevages
+  https://www.lemonde.fr/planete/article/2026/12/09/bien-etre-animal-la-commission-europeenne-engage-une-interdiction-historique-des-cages-pour-les-volailles-mais-ne-s-attaque-pas-aux-densites-des-elevages_6819850_3244.html
+  Les associations de défense animale saluent une avancée majeure mais relèvent l’absence de mesures contre le recours aux poulets à croissance rapide.
+- [09/12 22:28] Le Figaro — Ginette Kolinka, la «sur-vivante»
+  https://www.lefigaro.fr/actualite-france/ginette-kolinka-la-sur-vivante-20230313
+  REPORTAGE - Décédée mercredi à 101 ans, l’ancienne déportée sillonnait encore, inlassablement, la France en 2023 pour raconter la guerre et sa déportation à Birkenau. Nous l’avions suivie lors de l’une de ses interventi…
+- [09/12 22:27] Le Figaro — «Il a perdu beaucoup de crédibilité» : Jensen Huang, le patron de Nvidia, pris au piège de ses «trous de mémoire»
+  https://www.lefigaro.fr/societes/il-a-perdu-beaucoup-de-credibilite-jensen-huang-le-patron-de-nvidia-pris-au-piege-de-ses-trous-de-memoire-20261209
+  DÉCRYPTAGE - Le patron du fabricant de puces IA se présente jeudi devant la commission du renseignement. Entre omissions et déclarations d’une naïveté coupable sur le volet espionnage lié à la Chine, il a passablement a…
+- [09/12 22:20] Le Figaro — Agression d’une élue à Clichy-la-Garenne : un suspect mis en examen
+  https://www.lefigaro.fr/flash-actu/agression-d-une-elue-a-clichy-la-garenne-un-suspect-mis-en-examen-20261209
+  Julie Martinez, élue PS et enceinte de plusieurs mois, avait été agressée devant son domicile le 2 décembre. L’auteur présumé, qui «conteste les faits», sera jugé le 30 mars pour menaces de crime ou délit envers un élu.
+- [09/12 22:15] Le Figaro — Ginette Kolinka, rescapée d’Auschwitz-Birkenau, est morte à 101 ans
+  https://www.lefigaro.fr/actualite-france/ginette-kolinka-rescapee-d-auschwitz-birkenau-est-morte-a-101-ans-20261209
+  DISPARITION - Déportée en avril 1944, à 19 ans, Ginette Kolinka avait survécu à trois camps nazis avant de devenir l’une des grandes voix françaises de la mémoire de la Shoah.
+- [09/12 22:09] Le Figaro — Retraites : Jean-Luc Mélenchon dévoile sa pension et s’invite dans la bataille de l’abattement fiscal
+  https://www.lefigaro.fr/politique/retraites-jean-luc-melenchon-devoile-sa-pension-et-s-invite-dans-la-bataille-de-l-abattement-fiscal-20261209
+  À quelques jours de l’adoption du budget, le candidat insoumis à la présidentielle a révélé toucher «plus de 4 000 euros» de retraite et s’est dit prêt à payer davantage, à condition que les pensions modestes soient épa…
+- [09/12 21:54] Le Monde — Agression de Julie Martinez à Clichy : l’auteur présumé mis en examen pour violences aggravées
+  https://www.lemonde.fr/politique/article/2026/12/09/agression-de-julie-martinez-a-clichy-l-auteur-presume-mis-en-examen-pour-violences-aggravees_6819847_823448.html
+  La sécurité de Julie Martinez a été renforcée et un rassemblement de soutien organisé, alors que l’enquête explore toujours les circonstances de l’agression.
+- [09/12 21:37] franceinfo — Budget 2027 : pas de censure du Rassemblement national, pour l’instant
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html#xtor=RSS-3-%5Bpolitique%5D
+  Les impôts des retraités peuvent-ils faire tomber le gouvernement de Sébastien Lecornu ? Pour l’heure, le Rassemblement national annonce qu’il ne votera pas les motions de censure déposées par la gauche. Pour la suite,…
+- [09/12 21:30] Ouest-France — « Son visage se fissurait » : l’incroyable opération menée sur la plus grande madone de France, près de Lyon
+  https://www.ouest-france.fr/leditiondusoir/2026-12-09/son-visage-se-fissurait-l-incroyable-operation-menee-sur-la-plus-grande-madone-de-france-pres-de-lyon-ed9b0350-5d62-456a-b65c-db8feb52b90e?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Haute de 32,84 mètres, la vierge du Mas Rillier, dont une partie du nez menaçait de tomber, fait l’objet d’une spectaculaire réhabilitation à Miribel (Ain).
+- [09/12 21:29] Le Monde — Après la révélation des propos antisémites de Jordan Bardella, le RN doute de sa défense : « S’il a tort, c’est très grave et il s’est suicidé »
+  https://www.lemonde.fr/politique/article/2026/12/09/apres-la-revelation-des-propos-antisemites-de-jordan-bardella-le-rn-doute-de-sa-defense-s-il-a-tort-c-est-tres-grave-et-il-s-est-suicide_6819844_823448.html
+  Rares sont les élus d’extrême droite à défendre la thèse du complot portée par Jordan Bardella, dont le destin semble désormais à la merci de l’enquête judiciaire ouverte pour « faux ». Au sein de la communauté juive, l…
+- [09/12 21:15] Ouest-France — « Tombée amoureuse du marin et du métier » : après un coup de foudre, elle se lance dans la vente de coquilles Saint-Jacques en Bretagne
+  https://www.ouest-france.fr/mer/peche/tombee-amoureuse-du-marin-et-du-metier-apres-un-coup-de-foudre-elle-se-lance-dans-la-vente-de-coquilles-saint-jacques-en-bretagne-cf6c652e-f3da-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Stéphanie Bourdut et Valentin Honvault travaillent ensemble depuis Dinard (Ille-et-Vilaine). Lui est pêcheur, elle vient de lancer une entreprise et un site internet baptisé « Sacré Jacques ». Ils vendent en ligne des c…
+- [09/12 21:07] franceinfo — Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans
+  https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html#xtor=RSS-3-[lestitres]
+  Arrêtée en 1944 à 19 ans, elle était une des dernières rescapées encore en vie du camp d'extermination d'Auschwitz.
+- [09/12 21:00] franceinfo — Jean-Luc Mélenchon : quel rapport aux médias ?
+  https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-quel-rapport-aux-medias_8322300.html#xtor=RSS-3-%5Bpolitique%5D
+  Lors d'un meeting au Havre (Seine-Maritime), samedi 5 décembre, Jean-Luc Mélenchon s'en est de nouveau pris à BFMTV, qui a interrompu la diffusion de son discours. La cellule "Vrai ou Faux" de Franceinfo revient sur qui…
+- [09/12 21:00] franceinfo — « Je serais parti si j'avais eu le moindre doute sur le fait qu'Emmanuel Macron jouait avec l'extrême droite... » : Marc Ferracci, député (Renaissance)
+  https://www.franceinfo.fr/politique/emmanuel-macron/je-serais-parti-si-j-avais-eu-le-moindre-doute-sur-le-fait-qu-emmanuel-macron-jouait-avec-l-extreme-droite-marc-ferracci-depute-renaissance_8322288.html#xtor=RSS-3-%5Bpolitique%5D
+  Marc Ferracci est député Ensemble pour la République des Français établis hors de France (6ème circonscription). Dans l'émission "C Ce Soir" du 9 décembre 2026, il est revenu sur les accusations faites à Emmanuel Macron…
+- [09/12 20:47] Le Monde — Ginette Kolinka, survivante du camp d’extermination d’Auschwitz-Birkenau, est morte
+  https://www.lemonde.fr/disparitions/article/2026/12/09/ginette-kolinka-survivante-du-camp-d-extermination-d-auschwitz-birkenau-est-morte_6819839_3383.html
+  Déportée avec plusieurs membres de sa famille en 1944, elle avait réchappé de l’enfer et gardé le silence durant cinquante ans avant de livrer son récit. Passeuse de mémoire, elle alla dans les écoles et les lycées pour…
+- [09/12 20:43] Le Monde — La France commande à ArianeGroup le développement d’un missile conventionnel de frappe dans la profondeur
+  https://www.lemonde.fr/economie/article/2026/12/09/la-france-commande-a-arianegroup-le-developpement-d-un-missile-conventionnel-de-frappe-dans-la-profondeur_6819842_3234.html
+  Cette arme, pouvant atteindre une cible à plus de 2 500 km, pourrait être livrée aux forces à l’horizon 2035. Paris et la Commission s’inquiètent des lacunes européennes dans ce domaine face à la Russie.
+- [09/12 20:33] franceinfo — Suicide ou féminicide ? Les parents de Margaux Tinel veulent la vérité
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/suicide-ou-feminicide-les-parents-de-margaux-tinel-veulent-la-verite_8322273.html#xtor=RSS-3-[lestitres]
+  Comment Margaux Tinel a-t-elle perdu la vie à la gendarmerie de Soissons (Aisne) le 21 août dernier ? La jeune femme y est morte d’une balle dans le thorax. Son compagnon gendarme parle d’un suicide, les parents de Marg…
 - [09/12 20:19] Le Monde — EN DIRECT, budget 2027 : le groupe RN ne votera pas les motions de censure déposées par la gauche
   https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-groupe-rn-ne-votera-pas-les-motions-de-censure-deposees-par-la-gauche_6819389_823448.html
   Sébastien Lecornu a engagé mardi la responsabilité du gouvernement sur l’article liminaire de la première partie du projet de budget de la « Sécu », déclenchant le dépôt de deux motions de censure, qui seront examinées…
-- [09/12 20:14] Le Figaro — Val-d’Oise : deux ouvriers retrouvés morts dans un logement, possiblement intoxiqués au monoxyde de carbone
-  https://www.lefigaro.fr/flash-actu/val-d-oise-deux-ouvriers-retrouves-morts-dans-un-logement-possiblement-intoxiques-au-monoxyde-de-carbone-20261209
-  Les corps sans vie des deux hommes ont été retrouvés sur le sol par la propriétaire du domicile, dans la commune de Pierrelaye, au nord de Paris.
-- [09/12 20:10] Ouest-France — QUIZ. Êtes-vous incollable sur les animaux ?
-  https://www.ouest-france.fr/leditiondusoir/2026-12-09/quiz-etes-vous-incollable-sur-les-animaux-309c63de-abe5-44c1-8918-875bbcc8c937?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Ce jeudi 10 décembre, c’est la Journée internationale pour les droits des animaux. Faune sauvage, animaux d’élevage ou de compagnie, connaissez-vous bien nos amies les bêtes ? À vous de jouer !
-- [09/12 20:10] Le Figaro — L’éditorial de Gaëtan de Capèle : « L’épreuve du budget ou le grand n’importe quoi »
-  https://www.lefigaro.fr/vox/economie/l-editorial-de-gaetan-de-capele-l-epreuve-du-budget-ou-le-grand-n-importe-quoi-20261209
-  Alors que les marchés financiers attendent de la France une réelle volonté de redresser les comptes publics, les discussions et décisions autour du budget donnent à voir depuis le premier jour un spectacle consternant.
+- [09/12 20:09] franceinfo — Fusillade mortelle à Saint-Nazaire. Un jeune homme de 16 ans tué, un deuxième blessé dans le quartier de la Bouletterie
+  https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/saint-nazaire/fusillade-a-saint-nazaire-un-jeune-homme-de-16-ans-tue-un-deuxieme-blesse-dans-le-quartier-de-la-bouletterie-3463721.html#xtor=RSS-3-[lestitres]
+  Drame dans le quartier de la Bouletterie à Saint-Nazaire ce mercredi 9 décembre. Un jeune homme de 16 ans a été tué par balles, un second a été blessé lors d'une fusillade qui a éclaté dans l'après-midi.
 - [09/12 20:02] Le Monde — Négociations commerciales : les industriels de l’agroalimentaire inquiets face aux premières offres des distributeurs
   https://www.lemonde.fr/economie/article/2026/12/09/negociations-commerciales-les-industriels-de-l-agroalimentaire-inquiets-face-aux-premieres-offres-des-distributeurs_6819838_3234.html
   Le lobby des entreprises du secteur a insisté, mercredi 9 décembre, sur la fragilité de la filière, déplorant les exigences déraisonnables de la grande distribution, selon les premiers retours de ses adhérents.
-- [09/12 19:58] Le Figaro — David Lisnard, ses réseaux, sa stratégie : plongée dans la galaxie du candidat Nouvelle Énergie
-  https://www.lefigaro.fr/elections/presidentielles/david-lisnard-ses-reseaux-sa-strategie-plongee-dans-la-galaxie-du-candidat-nouvelle-energie-20261209
-  EXCLUSIF - Avec un socle de près de 180.000 adhérents, le candidat peut s’appuyer sur une galaxie de fidèles auprès desquels il se nourrit régulièrement d’informations et d’analyses.
+- [09/12 20:00] franceinfo — Les petits travaux d'économie d'énergie exclus de MaPrimeRénov', le dispositif amputé de plus d'un milliard d'euros
+  https://www.franceinfo.fr/environnement/energie/les-petits-travaux-d-economie-d-energie-exclus-de-maprimerenov-le-dispositif-ampute-de-plus-d-un-milliard-d-euros_8321985.html#xtor=RSS-3-%5Bpolitique%5D
+  Le budget des aides pour les rénovations globales de logements individuels et celles effectuées en copropriété n'échappent pas non plus au régime sec.
 - [09/12 19:56] Le Monde — Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques
   https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html
   Elaboré avec les services de renseignement, les forces de l’ordre et plus de 500 entreprises, le plan présenté, mercredi, réunit une quarantaine de mesures, pour certaines déjà connues.
-- [09/12 19:56] Ouest-France — « C’est injuste, incompréhensible » : dans cet hôpital normand, leur bébé est mort cinq heures après sa naissance
-  https://www.ouest-france.fr/sante/hopital/cest-injuste-incomprehensible-dans-cet-hopital-normand-leur-bebe-est-mort-cinq-heures-apres-sa-naissance-7ed5a9a0-e9b1-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Laura Durieux et Timothée Gouedard ont perdu leur bébé, le vendredi 20 novembre 2026, lors de sa naissance à la maternité de l’hôpital Mémorial de Saint-Lô (Manche). Les parents s’interrogent sur les circonstances de l’…
 - [09/12 19:55] franceinfo — Budget 2027 : le Sénat adopte le projet de loi de finances, sur lequel le Premier ministre devrait avoir recours au 49.3 à l'Assemblée
   https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-[lestitres]
   Sébastien Lecornu devrait engager la responsabilité de son gouvernement, vendredi, pour faire adopter le projet de budget de l'Etat par les députés, à condition de résister à deux premières motions de censure, le même j…
-- [09/12 19:47] Ouest-France — Son gouvernement et le budget 2027 pourraient chuter par la censure : pas serein, Sébastien Lecornu est sur le fil du rasoir
-  https://www.ouest-france.fr/economie/budget-collectivites-etat/son-gouvernement-et-le-budget-2027-pourraient-chuter-vendredi-par-la-censure-pas-serein-sebastien-lecornu-sur-le-fil-du-rasoir-7454a9e4-f3da-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Face à une Marine Le Pen de plus en plus exigeante, le Premier ministre Sébastien Lecornu se sent fragilisé. Au risque de passer à la trappe dans les prochains jours. Il exhorte donc les députés « à ne pas précipiter le…
-- [09/12 19:44] Ouest-France — Il y a 50 ans, cet album enregistré seul dans son appartement par Jean-Michel Jarre devenait un succès mondial et lançait une carrière XXL
-  https://www.ouest-france.fr/leditiondusoir/2026-12-09/il-y-a-50-ans-cet-album-enregistre-seul-dans-son-appartement-par-jean-michel-jarre-devenait-un-succes-mondial-et-lancait-une-carriere-xxl-62d564f2-6bbb-4afe-a80a-a53445636427?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le musicien français, qui s’apprête à célébrer les 50 ans de son album « Oxygène » avec une tournée européenne, a toujours détonné par son goût du spectacle électronique et visuel. Il est aussi un musicien exigeant et s…
 - [09/12 19:39] franceinfo — "Un jour historique", salue le mouvement Be Brave France après le vote de l'imprescriptibilité des crimes sexuels sur mineurs
   https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html#xtor=RSS-3-[lestitres]
   L'Assemblée nationale a adopté mercredi le projet de loi de protection des enfants, qui consacre notamment l'imprescriptibilité des crimes sexuels commis sur des mineurs, avant un ultime vote au Sénat le 17 décembre pro…
-- [09/12 19:36] Le Figaro — EN DIRECT - Les sénateurs adoptent le projet de budget de l’État pour 2027, promis au 49.3
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-livre-david-lisnard-sondage-marine-le-pen-censure-20261209
-  Le premier ministre Sébastien Lecornu a déjà engagé mardi la responsabilité du gouvernement sur le budget de la Sécurité sociale, déclenchant le dépôt de deux motions de censure à gauche, qui seront débattues vendredi à…
 - [09/12 19:31] franceinfo — Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche
   https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-[lestitres]
   Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale.
-- [09/12 19:30] Ouest-France — Jugé pour des violences sexuelles commises sur près de 40 élèves : vingt ans de prison requis contre l’ancien instituteur
-  https://www.ouest-france.fr/societe/justice/juge-pour-des-violences-sexuelles-commises-sur-pres-de-40-eleves-vingt-ans-de-prison-requis-contre-lancien-instituteur-0b94c8b6-f3ea-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Au procès de l’ancien instituteur Gilles Delignac, à Bordeaux, l’avocate générale a requis vingt ans de réclusion criminelle. Il est jugé pour avoir commis des violences sexuelles, durant quinze ans, sur près de quarant…
-- [09/12 19:30] Le Monde — En Ethiopie, le féminicide de l’athlète Firehiwot Gesese, dernier en date d’une série de meurtres touchant des sportives de haut niveau
-  https://www.lemonde.fr/afrique/article/2026/12/09/en-ethiopie-le-feminicide-de-l-athlete-firehiwot-gesese-dernier-en-date-d-une-serie-de-meurtres-touchant-des-sportives-de-haut-niveau_6819835_3212.html
-  La coureuse de fond de 20 ans a été tuée chez elle par son mari. Un drame qui met en lumière la vulnérabilité des femmes confrontées aux violences conjugales alors que la prévention de ces actes reste un angle mort des…
 - [09/12 19:30] Le Monde — « Tout ce qu’on pouvait craindre s’est matérialisé » : avis de tempête sur la cybersécurité, confrontée aux progrès de l’IA
   https://www.lemonde.fr/pixels/article/2026/12/09/tout-ce-qu-on-pouvait-craindre-s-est-materialise-avis-de-tempete-sur-la-cybersecurite-confrontee-aux-progres-de-l-ia_6819834_4408996.html
   Vulnérabilités, attaques automatisées, menaces sur le chiffrement : depuis plusieurs mois et les progrès exponentiels de l’intelligence artificielle en matière de cybersécurité, les signaux d’alerte se multiplient.
-- [09/12 19:30] Le Figaro — Croissance proche de zéro, déficit incontrôlable : la France en zone à risque
-  https://www.lefigaro.fr/conjoncture/croissance-proche-de-zero-deficit-incontrolable-la-france-en-zone-a-risque-20261209
-  Le gouvernement a révisé fortement à la baisse les prévisions de croissance sur lesquelles il a bâti son budget 2027. Il lui faut trouver - difficilement - de nouvelles sources d’économies.
+- [09/12 19:30] Le Monde — En Ethiopie, le féminicide de l’athlète Firehiwot Gesese, dernier en date d’une série de meurtres touchant des sportives de haut niveau
+  https://www.lemonde.fr/afrique/article/2026/12/09/en-ethiopie-le-feminicide-de-l-athlete-firehiwot-gesese-dernier-en-date-d-une-serie-de-meurtres-touchant-des-sportives-de-haut-niveau_6819835_3212.html
+  La coureuse de fond de 20 ans a été tuée chez elle par son mari. Un drame qui met en lumière la vulnérabilité des femmes confrontées aux violences conjugales alors que la prévention de ces actes reste un angle mort des…
 - [09/12 19:21] Le Monde — Présidentielle 2027 : dans son nouveau livre, Edouard Philippe, en difficulté dans les sondages, déroule sa vision du pouvoir
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/09/presidentielle-2027-dans-son-nouveau-livre-edouard-philippe-en-difficulte-dans-les-sondages-deroule-sa-vision-du-pouvoir_6819833_6205049.html
   Dans « Le Pari de la vérité », paru mercredi, le candidat Horizons défend un redressement budgétaire du pays durant les six premiers mois du prochain quinquennat. Quitte à passer nombre de réformes par ordonnances et ré…
@@ -173,12 +200,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lefigaro.fr/actualite-france/quand-les-dealers-voient-la-police-ils-ont-juste-a-franchir-la-riviere-pour-etre-en-suisse-en-haute-savoie-une-frontiere-sous-tension-face-au-trafic-de-drogue-20261209
   REPORTAGE - Ces derniers mois, l’agglomération d’Annemasse a fait face à une série de fusillades, sur fond de guerre de territoire liée au narcotrafic. Sur le terrain, la proximité avec la Suisse complexifie la lutte co…
 - [09/12 19:16] franceinfo — Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux
-  https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-%5Bpolitique%5D
   Après les différentes polémiques autour du candidat à la présidentielle sur l'éventuelle utilisation massive de bots ou une possible ingérence étrangère, l'agence d'analyse Agoratlas publie une étude sur le "buzz Lisnar…
 - [09/12 19:05] Le Monde — L’Assemblée nationale adopte le projet de loi de protection des enfants, dont l’imprescriptibilité des crimes sexuels commis sur des mineurs
   https://www.lemonde.fr/politique/article/2026/12/09/l-assemblee-nationale-adopte-le-projet-de-loi-de-protection-des-enfants-dont-l-imprescriptibilite-des-crimes-sexuels-commis-sur-des-mineurs_6819832_823448.html
   Initialement conçu par le gouvernement pour répondre à la crise de l’aide sociale à l’enfance (ASE), le projet de loi a été progressivement recentré sur la lutte contre la pédocriminalité, au gré de plusieurs affaires.…
-- [09/12 19:00] Le Monde — En Afrique du Sud, la décrépitude de Johannesburg, qui ne possède plus que six jours de trésorerie
+- [09/12 19:00] Le Monde — Les beaux livres d’histoire sélectionnés par « Le Monde des livres » : l’expédition d’Egypte, un atlas subjectif, le Moyen Age imaginaire…
+  https://www.lemonde.fr/livres/article/2026/12/09/les-beaux-livres-d-histoire-selectionnes-par-le-monde-des-livres-l-expedition-d-egypte-un-atlas-subjectif-le-moyen-age-imaginaire_6819829_3260.html
+  L’Egypte avec l’œil des savants de Bonaparte, le pouvoir de persuasion des cartes, une histoire culturelle de l’artichaut… Des journalistes de la rédaction du « Monde » vous proposent, pour les fêtes, leurs choix de bea…
+- [09/12 19:00] Le Monde — En Afrique du Sud, la décrépitude de Johannesburg, qui ne possède plus que « huit jours de trésorerie »
   https://www.lemonde.fr/afrique/article/2026/12/09/en-afrique-du-sud-la-decrepitude-de-johannesburg-qui-ne-possede-plus-que-six-jours-de-tresorerie_6819828_3212.html
   De retour au pouvoir grâce à un jeu de coalition, Herman Mashaba, le chef du parti de centre droit ActionSA, a dressé un portrait très sombre des finances de la ville, lundi 7 décembre. La capitale économique sud-africa…
 - [09/12 18:45] Le Monde — MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement
@@ -187,42 +217,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [09/12 18:37] Le Monde — Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin
   https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html
   Le chef de l’Etat a demandé, mercredi 9 décembre, au ministre de l’intérieur, Laurent Nuñez, de « procéder à de nouvelles consultations » sur le calendrier électoral, alors que le choix du 2 mai pour la tenue du second…
-- [09/12 18:24] Le Figaro — Mouvement lycéen : plus de 1 000 élèves exclus définitivement de leur établissement, annonce Édouard Geffray
-  https://www.lefigaro.fr/actualite-france/mouvement-lyceen-plus-de-1-000-eleves-exclus-definitivement-de-leur-etablissement-annonce-edouard-geffray-20261209
-  Fin novembre, le ministre de l’Éducation nationale comptait «un peu plus de 400» exclusions définitives. Mercredi, devant le Sénat, il en a annoncé plus de 1 000 depuis le début de la mobilisation lycéenne, ainsi que «p…
-- [09/12 18:21] Le Figaro — Budget 2027 : Sébastien Lecornu exhorte le Parlement à ne pas «précipiter le pays dans le ravin et l'incertitude» en le censurant
-  https://www.lefigaro.fr/politique/budgets-2027-le-premier-ministre-exhorte-le-parlement-a-ne-pas-precipiter-le-pays-dans-le-ravin-et-l-incertitude-en-le-censurant-20261209
-  À deux jours du vote de deux motions de censure de la gauche, Sébastien Lecornu a mis en garde mercredi devant le Sénat contre le risque de «précipiter le pays dans le ravin et dans l’incertitude».
-- [09/12 18:19] Le Monde — Epargne-retraite : des gestions très coûteuses
-  https://www.lemonde.fr/argent/article/2026/12/09/epargne-retraite-des-gestions-tres-couteuses_6819823_1657007.html
-  Théoriquement, le PER ménage de nombreuses options pour capitaliser dans la durée. Mais ces leviers financiers sont grippés par de lourds frais de fonctionnement qui absorbent une partie de la performance.
-- [09/12 18:15] franceinfo — Air France recrute 1 200 mécaniciennes pour la maintenance de ses avions
-  https://www.franceinfo.fr/economie/emploi/air-france-recrute-1-200-mecaniciennes-pour-la-maintenance-de-ses-avions_8322117.html#xtor=RSS-3-[lestitres]
-  Quelque 100 000 emplois sont à pourvoir dans l'industrie de la défense d'ici 2030. La filière engrange des contrats et peine à recruter. L'industrie, elle, opère une transformation et se féminise. Exemple chez Air Franc…
-- [09/12 18:08] franceinfo — Présidentielle : comment Radio France enquête sur les ingérences étrangères sans donner de visibilité aux infox
-  https://www.franceinfo.fr/vrai-ou-fake/presidentielle-comment-franceinfo-enquete-sur-les-ingerences-etrangeres-sans-donner-de-visibilite-aux-infox_8322009.html#xtor=RSS-3-[lestitres]
-  Plus de 200 fausses informations ont ciblé depuis l'été trois candidats à la présidentielle, dans le cadre de campagnes de désinformation sur les réseaux sociaux, selon un rapport de l'entreprise spécialisée Newsguard.…
-- [09/12 18:05] franceinfo — Vous fêtez Noël entre amis et non en famille ? Racontez-nous pourquoi
-  https://www.franceinfo.fr/decouverte/noel/appel-a-temoignages-vous-fetez-noel-entre-amis-et-non-en-famille-racontez-nous-pourquoi_8321904.html#xtor=RSS-3-[lestitres]
-  Alors que les célébrations du 24 et du 25 décembre sont associées à un moment familial, franceinfo s'intéresse à ceux qui passent cette fête avec leurs amis.
 - [09/12 18:05] franceinfo — Le RN voulait-il supprimer en 2024 la niche fiscale des retraités qu'il veut désormais sacraliser sous peine de censurer le gouvernement ?
-  https://www.franceinfo.fr/economie/budget/le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retraites-qu-il-veut-desormais-sacraliser-sous-peine-de-censurer-le-gouvernement_8321811.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/economie/budget/le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retraites-qu-il-veut-desormais-sacraliser-sous-peine-de-censurer-le-gouvernement_8321811.html#xtor=RSS-3-%5Bpolitique%5D
   Marine Le Pen exige le maintien intégral de l'abattement fiscal de 10% pour les retraités, mais des élus du centre et de la droite rappellent que le RN avait défendu une position inverse à l'automne 2024.
-- [09/12 17:59] franceinfo — "J'étais aveuglé par l'argent facile" : à Marseille, le procès d'un policier soupçonné de corruption au profit de narcotrafiquants
-  https://www.franceinfo.fr/societe/drogue/j-etais-aveugle-par-l-argent-facile-a-marseille-le-proces-d-un-policier-soupconne-de-corruption-au-profit-de-narcotrafiquants_8322099.html#xtor=RSS-3-[lestitres]
-  L'homme est soupçonné d'avoir consulté environ 2 000 fichiers de police pour les transmettre à un garagiste, qui revendait ensuite ses renseignements sur les réseaux sociaux.
 - [09/12 17:37] franceinfo — Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray
   https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html#xtor=RSS-3-%5Bpolitique%5D
   Le ministre de l'Education nationale a livré ce bilan actualisé au Sénat mercredi. Fin novembre, il avait fait état d'"un peu plus de 400 exclusions définitives" sur quelque 3 000 procédures disciplinaires engagées.
-- [09/12 17:15] Le Monde — Publicités pour des produits « minceur » : la justice lituanienne ouvre une enquête sur l’entreprise Kilo
-  https://www.lemonde.fr/pixels/article/2026/12/09/publicites-pour-des-produits-minceur-la-justice-lituanienne-ouvre-une-enquete-sur-l-entreprise-kilo_6819813_4408996.html
-  Un consortium de médias, dont « Le Monde », a analysé des dizaines de milliers de publicités douteuses pour des produits miracles qui renvoient vers l’écosystème de Kilo.
 - [09/12 17:09] Le Figaro — Léon XIV propose d'avancer sur la communion eucharistique entre orthodoxes et catholiques
   https://www.lefigaro.fr/actualite-france/leon-xiv-propose-d-avancer-sur-la-communion-eucharistique-entre-orthodoxes-et-catholiques-20261208
   DÉCRYPTAGE - Le pape a réitéré cet appel dans une lettre adressée au patriarche de Constantinople fin novembre. Un objectif toutefois loin d’être atteint, alors que les Églises orthodoxes sont plus divisées que jamais.
-- [09/12 17:07] Le Monde — Le coût des catastrophes naturelles en France estimé à 7,3 milliards d’euros en 2026, un « record » selon le ministre de l’économie
-  https://www.lemonde.fr/planete/article/2026/12/09/le-cout-des-catastrophes-naturelles-en-france-estime-a-7-3-milliards-d-euros-en-2026-un-record-selon-le-ministre-de-l-economie_6819812_3244.html
-  La sécheresse représenterait à elle seule 6 milliards d’euros, a précisé Roland Lescure, du fait du phénomène dévastateur de retrait-gonflement des argiles (RGA), qui fragilise les maisons.
 - [09/12 16:56] Le Figaro — Ces 8 millions d’euros que l’Église cherche encore pour couvrir le coût de la visite du pape en France
   https://www.lefigaro.fr/actualite-france/ces-8-millions-d-euros-que-l-eglise-cherche-encore-pour-couvrir-le-cout-de-la-visite-du-pape-en-france-20261209
   DÉCRYPTAGE - En lançant son appel annuel pour le denier du culte, l’Église de France a fait le bilan des frais engagés pour le voyage de Léon XIV.
@@ -238,27 +241,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [09/12 16:09] Le Figaro — «Faire d’une histoire personnelle quelque chose d’universel» : le combat de l’élue Lamia El Aaraje, mariée à un homme atteint de la maladie de Charcot
   https://www.lefigaro.fr/politique/faire-d-une-histoire-personnelle-quelque-chose-d-universel-le-combat-de-l-elue-lamia-el-aaraje-mariee-a-un-homme-atteint-de-la-maladie-de-charcot-20261209
   PORTRAIT - La première adjointe au maire de Paris et figure montante du Parti socialiste raconte dans un livre les défaillances des services publics face à la maladie neurodégénérative dont souffre son mari. Un récit po…
-- [09/12 16:09] franceinfo — Les deux motions de censure contre le gouvernement de Sébastien Lecornu seront débattues vendredi matin, les ministres réunis en séminaire en amont
-  https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-les-deux-motions-de-censure-seront-debattues-vendredi-matin-un-seminaire-gouvernemental-organise-en-amont-des-debats_8321835.html#xtor=RSS-3-%5Bpolitique%5D
-  Le Rassemblement national fait toujours planer le suspense sur sa décision de joindre ou non ses voix à celles de la gauche pour faire tomber le gouvernement, après le recours au 49.3 pour faire adopter la première part…
 - [09/12 16:01] Le Figaro — L’ex-LFI Thomas Guénolé lance une formation à la désobéissance civile en cas de victoire du RN à la présidentielle
   https://www.lefigaro.fr/politique/l-ex-lfi-thomas-guenole-lance-une-formation-a-la-desobeissance-civile-en-cas-de-victoire-du-rn-a-la-presidentielle-20261209
   Le politologue Thomas Guénolé a ouvert le 3 décembre «Campus Résistance», une formation en ligne sur YouTube pour initier à la résistance «face à un gouvernement d’extrême droite».
-- [09/12 16:00] franceinfo — Abaissement à 1 000 euros du plafond de l'abattement fiscal des retraites : qui seraient les perdants et les gagnants ?
-  https://www.franceinfo.fr/economie/retraite/abaissement-a-1-000-euros-du-plafond-de-l-abattement-fiscal-des-retraites-qui-seraient-les-perdants-et-les-gagnants_8321709.html#xtor=RSS-3-%5Bpolitique%5D
-  Sous pression, le gouvernement renonce au gel des pensions de retraite pour le budget 2027, espérant ainsi éviter le vote de censure du RN face aux motions de la gauche. En échange, le plafond de l'abattement fiscal de…
 - [09/12 16:00] Le Monde — Amine Kessaci, à la tête de Marseille Habitat, concrétise son projet de relogement de familles victimes du narcotrafic
   https://www.lemonde.fr/societe/article/2026/12/09/amine-kessaci-a-la-tete-de-marseille-habitat-concretise-son-projet-de-relogement-de-familles-victimes-du-narcotrafic_6819803_3224.html
   Trois premiers appartements ont été attribués, mardi 8 décembre, par le logeur social marseillais, à l’initiative de son président, qui appelle à appliquer la démarche nationalement.
 - [09/12 15:27] Le Figaro — Comment Charles de Gaulle a réformé la France en seulement six mois à Matignon
   https://www.lefigaro.fr/vox/politique/comment-charles-de-gaulle-a-reforme-la-france-en-seulement-six-mois-a-matignon-20261208
   BIBLIOTHÈQUE DES ESSAIS - Dans un ouvrage consacré aux six mois passés par de Gaulle à Matignon en 1958, Pierre Manenti et Christophe Tardieu décortiquent l’extraordinaire parcours de modernisation économique et sociale…
-- [09/12 15:09] franceinfo — Pourquoi les dates de la présidentielle risquent de ne satisfaire personne
-  https://www.franceinfo.fr/elections/pourquoi-les-dates-de-la-presidentielle-risquent-de-ne-satisfaire-personne_8321712.html#xtor=RSS-3-%5Bpolitique%5D
-  Emmanuel Macron a demandé de "nouvelles consultations" sur les dates de l'élection. Entre les vacances et les manifestations du 1er-mai, difficile de satisfaire tout le monde.
-- [09/12 14:41] franceinfo — "Ce n'est absolument pas du marchandage", assure le député RN Laurent Jacobelli à propos du vote du budget
-  https://www.franceinfo.fr/economie/budget/ce-n-est-absolument-pas-du-marchandage-assure-le-depute-rn-laurent-jacobelli-a-propos-du-vote-du-budget_8321733.html#xtor=RSS-3-%5Bpolitique%5D
-  Le parti de Marine Le Pen "n'a pas encore décidé" s'il censurera le gouvernement, alors que le Premier ministre Sébastien Lecornu a déclenché mardi l'article 49-3 pour adopter le budget de la Sécurité sociale.
 - [09/12 13:27] Le Monde — Bruno Retailleau assure qu’il ne remettra pas en cause la reconnaissance de l’Etat palestinien par la France, s’il est élu président
   https://www.lemonde.fr/politique/article/2026/12/09/bruno-retailleau-assure-qu-il-ne-remettra-pas-en-cause-la-reconnaissance-de-l-etat-palestinien-par-la-france-s-il-est-elu-president_6819784_823448.html
   L’ancien ministre de l’intérieur veut en effet que « la France soit un partenaire (…) fiable qui ne change pas au gré des vents », défendant une position « assez classique » sur le dossier israélo-palestinien.
@@ -280,15 +271,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [09/12 10:00] Le Monde — Présidentielle 2027 : de la suppression du droit du sol aux plans de régularisation, l’immigration s’impose comme un marqueur politique essentiel
   https://www.lemonde.fr/societe/article/2026/12/09/presidentielle-2027-de-la-suppression-du-droit-du-sol-aux-plans-de-regularisation-l-immigration-s-impose-comme-un-marqueur-politique-essentiel_6819761_3224.html
   L’association d’aide à l’inclusion des personnes exilées Singa, dirigée par l’ancien socialiste Benoît Hamon, a interrogé les candidats à la présidentielle pour connaître leurs programmes sur l’immigration.
-- [09/12 09:14] Le Monde — Budget de la « Sécu » : contraint à des concessions, Sébastien Lecornu aboutit à un déficit prévisionnel de 14 milliards d’euros en 2027
-  https://www.lemonde.fr/politique/article/2026/12/09/budget-de-la-secu-contraint-a-des-concessions-sebastien-lecornu-aboutit-a-un-deficit-de-14-milliards-d-euros-en-2027_6819754_823448.html
-  Sous la pression des oppositions, notamment du RN, le gouvernement a adapté, mardi, plusieurs points importants de son texte. Des corrections qui augmentent de 1,3 milliard d’euros le déficit prévu en 2027 comparé au pr…
 - [09/12 09:05] Le Figaro — Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites
   https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208
   DÉCRYPTAGE - Depuis plusieurs jours, Marine Le Pen et ses troupes laissent entendre qu’ils ne veulent pas « provoquer le chaos » et qu’ils ne censureront pas le gouvernement. Mais en coulisse, les coups de pression se s…
-- [09/12 07:06] Le Monde — Présidentielle 2027 : Edouard Philippe en visite à Berlin pour défendre le couple franco-allemand, jugé trop « romantique » par Le Pen et Mélenchon
-  https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-haro-sur-le-couple-franco-allemand-trop-romantique-pour-marine-le-pen-et-jean-luc-melenchon_6819743_823448.html
-  Alors que le RN et LFI multiplient les attaques contre Berlin, Edouard Philippe y est attendu jeudi 10 décembre. Germanophone, l’ancien premier ministre défend le renforcement des liens entre la France et l’Allemagne po…
 - [08/12 19:21] Le Figaro — «Je n’ai pas compris, pourquoi vous voulez mourir ?» : derrière la mort de Morgane après un appel au 15, la difficile prise en charge des urgences
   https://www.lefigaro.fr/actualite-france/je-n-ai-pas-compris-pourquoi-vous-voulez-mourir-derriere-la-mort-de-morgane-apres-un-appel-au-15-la-difficile-prise-en-charge-des-urgences-20261208
   Une jeune femme de 28 ans est décédée d’une «embolie pulmonaire massive» après avoir appelé le 15. Le régulateur n’a pas déclenché d’intervention médicale immédiate malgré l’urgence de l’état de la patiente.
@@ -309,21 +294,39 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Alors que les appels à sa démission se multiplient depuis les révélations du Figaro, le député LFI du Vaucluse assure avoir ignoré la gravité de l’état de santé du jeune identitaire dans les heures qui ont suivi son agr…
 
 ## Gendarmerie-police-justice
+- [09/12 22:22] franceinfo — Grossesse "à haut risque", suspect sous contrôle judiciaire, patrouilles de surveillance… Une semaine après l'agression de Julie Martinez à Clichy, où en est l'affaire ?
+  https://www.franceinfo.fr/faits-divers/grossesse-a-haut-risque-suspect-sous-controle-judiciaire-patrouilles-de-surveillance-une-semaine-apres-l-agression-de-julie-martinez-a-clichy-ou-en-est-l-affaire_8321643.html#xtor=RSS-3-[lestitres]
+  Le ministre de l'Intérieur a dénoncé mardi "une agression extrêmement violente". Un rassemblement de soutien à la conseillère municipale des Hauts-de-Seine est organisé mercredi à Clichy-la-Garenne. Le suspect de l'agre…
+- [09/12 22:14] franceinfo — Seine-Saint-Denis : un centre sportif ravagé par un violent incendie à Rosny-sous-Bois
+  https://www.franceinfo.fr/france/ile-de-france/seine-saint-denis/seine-saint-denis-un-centre-sportif-ravage-par-un-violent-incendie-a-rosny-sous-bois_8322354.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Un important incendie s'est déclaré dans un complexe sportif, mercredi 9 décembre, à Rosny-sous-Bois, en Seine-Saint-Denis. Si les dégâts matériels sont considérables, aucune victime n'est à déplorer.
+- [09/12 22:07] Le Figaro — «Je suis venu en France pour être libre d’écrire des romans» : accusé d’avoir raconté la vie d’une Algérienne malgré elle, Kamel Daoud défend son roman Houris
+  https://www.lefigaro.fr/faits-divers/je-suis-venu-en-france-pour-etre-libre-d-ecrire-des-romans-accuse-d-avoir-raconte-la-vie-d-une-algerienne-malgre-elle-kamel-daoud-defend-son-roman-houris-20261209
+  COMPTE RENDU D’AUDIENCE - Houris (prix Goncourt 2024) raconte l’histoire d’Aube, une rescapée de la décennie noire en Algérie, qui porte au cou les stigmates de son égorgement. Saâda Arbane, qui se reconnaît dans ce per…
+- [09/12 21:52] Ouest-France — Des accidents en cascade sur la rocade du Mans, cinq personnes blessées et près de quarante pompiers engagés
+  https://www.ouest-france.fr/faits-divers/accidents/des-accidents-en-cascade-sur-la-rocade-du-mans-cinq-personnes-blessees-et-pres-de-quarante-pompiers-engages-3647970e-f40e-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Ce mercredi 9 décembre 2026, quatre accidents impliquant plusieurs véhicules se sont produits sur la rocade de Mans, en moins de trois heures. Cinq personnes ont été blessées légèrement.
+- [09/12 21:45] franceinfo — Plusieurs centaines de personnes réunies à Clichy en soutien à Julie Martinez, une semaine après l'agression de l'élue
+  https://www.franceinfo.fr/faits-divers/plusieurs-centaines-de-personnes-reunies-a-clichy-en-soutien-a-julie-martinez-une-semaine-apres-l-agression-de-l-elue_8322339.html#xtor=RSS-3-[lestitres]
+  De nombreuses personnalités politiques étaient présentes, dont Xavier Bertrand, Boris Vallaud, Jérôme Guedj ou encore la présidente de l'Assemblée nationale, Yaël Braun-Pivet, qui a pris la parole.
+- [09/12 20:56] franceinfo — Cannes : une septuagénaire retrouvée morte sur son balcon, ses enfants mis en examen
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/une-septuagenaire-retrouvee-morte-sur-son-balcon-ses-enfants-mis-en-examen_8322285.html#xtor=RSS-3-%5Bfaits-divers%5D
+  À Cannes (Alpes-Maritimes), une femme de 76 ans a été retrouvée morte sur le balcon de son appartement. Son fils et sa fille, qui vivaient avec elle, sont soupçonnés de l’y avoir enfermée à répétition depuis des semaine…
+- [09/12 20:54] franceinfo — Une piscine dévastée par un incendie
+  https://www.franceinfo.fr/faits-divers/incendie/une-piscine-devastee-par-un-incendie_8322297.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Un incendie a ravagé une piscine à Rosny-sous-bois. Les flammes ont gagné le toit, qui a fini par s’effondrer. Tous ceux qui se trouvaient dans la piscine ont pu sortir indemnes avant l’arrivée des secours.
 - [09/12 19:19] Zone Militaire — La Défense belge va envoyer l’un de ses hélicoptères NH90 TTH au musée
   https://www.opex360.com/2026/12/09/la-defense-belge-va-envoyer-lun-de-ses-helicopteres-nh90-tth-au-musee/
   En 2025, la Défense belge a retiré prématurément du service les quatre hélicoptères NH90 TTH [Tactical Transport Helicopter] qui lui avaient été livrés environ dix ans plus tôt par le consortium NHIndustries, formé par…
-- [09/12 18:49] Le Figaro — Val-d’Oise : un ascenseur s’écrase depuis le 19e étage à Argenteuil, deux techniciens hospitalisés en urgence absolue
-  https://www.lefigaro.fr/faits-divers/val-d-oise-un-ascenseur-s-ecrase-depuis-le-19e-etage-a-argenteuil-deux-techniciens-hospitalises-en-urgence-absolue-20261209
-  Âgés de 28 et 44 ans, les deux hommes intervenaient sur un appareil dans une copropriété privée. L’un des deux blessés travaillait sans contrat, selon le directeur de cabinet du maire.
-- [09/12 18:44] franceinfo — Grossesse "à haut risque", suspect sous contrôle judiciaire, patrouilles de surveillance… Une semaine après l'agression de Julie Martinez à Clichy, où en est l'affaire ?
-  https://www.franceinfo.fr/faits-divers/grossesse-a-haut-risque-suspect-sous-controle-judiciaire-patrouilles-de-surveillance-une-semaine-apres-l-agression-de-julie-martinez-a-clichy-ou-en-est-l-affaire_8321643.html#xtor=RSS-3-%5Bpolitique%5D
-  Le ministre de l'Intérieur a dénoncé mardi "une agression extrêmement violente". Un rassemblement de soutien à la conseillère municipale des Hauts-de-Seine est organisé mercredi à Clichy-la-Garenne. Le suspect de l'agre…
 - [09/12 18:15] Zone Militaire — Le Pérou a commandé douze chasseurs-bombardiers F-16 Viper supplémentaires
   https://www.opex360.com/2026/12/09/le-perou-a-commande-douze-chasseurs-bombardiers-f-16-viper-supplementaires/
   L’an passé, des rumeurs insistantes affirmèrent que la force aérienne péruvienne [FAP – Fuerza Aérea del Perú] avait choisi le JAS-39 Gripen E/F du groupe suédois Saab pour remplacer ses Mirage 2000D/DP et ses MiG-29 Fu…
 - [09/12 18:10] franceinfo — Morte a 76 ans sur son balcon, les enfants soupçonnés
   https://www.franceinfo.fr/faits-divers/morte-a-76-ans-sur-son-balcon-les-enfants-soupconnes_8322000.html#xtor=RSS-3-%5Bfaits-divers%5D
   À Cannes, une femme de 76 ans a été retrouvée morte sur le balcon de son appartement... Ses deux enfants, âgés d'une quarantaine d'années, ont été mis en examen pour "séquestration suivie de mort".
+- [09/12 17:59] franceinfo — "J'étais aveuglé par l'argent facile" : à Marseille, le procès d'un policier soupçonné de corruption au profit de narcotrafiquants
+  https://www.franceinfo.fr/societe/drogue/j-etais-aveugle-par-l-argent-facile-a-marseille-le-proces-d-un-policier-soupconne-de-corruption-au-profit-de-narcotrafiquants_8322099.html#xtor=RSS-3-%5Bfaits-divers%5D
+  L'homme est soupçonné d'avoir consulté environ 2 000 fichiers de police pour les transmettre à un garagiste, qui revendait ensuite ses renseignements sur les réseaux sociaux.
 - [09/12 17:36] franceinfo — A Niort, un lycéen visé par une enquête pour apologie du terrorisme
   https://www.franceinfo.fr/faits-divers/a-niort-un-lyceen-vise-par-une-enquete-pour-apologie-du-terrorisme_8322048.html#xtor=RSS-3-%5Bfaits-divers%5D
   L’Éducation nationale a fait part aux gendarmes de "propos et comportements qualifiés d’inquiétants rapportés par des élèves et enseignants, qui évoquaient une menace d’attentat et des propos antisémites et racistes", s…
@@ -336,21 +339,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [09/12 15:38] franceinfo — Dans les Deux-Sèvres, un enfant de 10 ans est mort en rentrant de l'école à vélo, percuté par une voiture
   https://www.franceinfo.fr/societe/securite-routiere/dans-les-deux-sevres-un-enfant-de-10-ans-est-mort-en-rentrant-de-l-ecole-a-velo-percute-par-une-voiture_8321613.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le conducteur de la voiture mise en cause circulait sur la voie opposée et s'est endormi au volant, selon les premiers éléments de l'enquête, rapporte ICI Poitou.
-- [09/12 15:24] franceinfo — Une septuagénaire retrouvée morte sur son balcon : les enfants mis en cause
-  https://www.franceinfo.fr/cannes/une-septuagenaire-retrouvee-morte-sur-son-balcon-les-enfants-mis-en-cause_8321772.html#xtor=RSS-3-%5Bfaits-divers%5D
-  À Cannes (Alpes-Maritimes), c’est l’émotion et l’indignation après la mort d’une femme de 76 ans. Elle a été découverte sur le balcon de son appartement. Ses deux enfants, âgés d’une quarantaine d’années, ont été mis en…
-- [09/12 15:17] franceinfo — Mort de Margaux Tinel : pas "d'indices graves et concordants" à l'encontre de son conjoint gendarme, déclare le parquet
-  https://www.franceinfo.fr/faits-divers/mort-par-balle-de-margaux-tinel-a-la-caserne-de-soissons-pas-d-indices-graves-et-concordants-a-l-encontre-de-son-conjoint-gendarme-declare-le-parquet_8321448.html#xtor=RSS-3-%5Bfaits-divers%5D
-  La jeune femme de 25 ans a été retrouvée morte d'une balle dans le thorax le 21 août dans l'appartement de son compagnon, au sein de la caserne de Soissons. En garde à vue, Thibaut Z. a avancé l'hypothèse d'un suicide.…
-- [09/12 15:10] franceinfo — Crash d'un hélicoptère en Maurienne : que s'est-il passé ?
-  https://www.franceinfo.fr/replay-jt/france-2/13-heures/crash-d-un-helicoptere-en-maurienne-que-s-est-il-passe_8321760.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Dans la vallée de la Maurienne, un crash d’hélicoptère, qui a eu lieu sur la commune de Montricher-Albanne, a fait deux blessés légers. Les mauvaises conditions météo pourraient être à l’origine de l’accident. La carcas…
-- [09/12 14:41] franceinfo — Mort de Quentin Deranque : les messages de Raphaël Arnault le jour de l'agression
-  https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-les-messages-de-raphael-arnault-le-jour-de-l-agression_8321742.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Que disait en privé le député LFI Raphaël Arnault le jour de l’agression mortelle de Quentin Deranque, à Lyon ? Nous nous sommes procuré ses messages et les avons analysés.
-- [09/12 14:27] franceinfo — Une septuagénaire retrouvée morte sur son balcon
-  https://www.franceinfo.fr/faits-divers/une-septuagenaire-retrouvee-morte-sur-son-balcon_8321715.html#xtor=RSS-3-%5Bfaits-divers%5D
-  La septuagénaire a été retrouvée gisant au sol, visiblement décédée depuis plusieurs jours, entourée de couvertures, de coussins et de restes de nourriture moisie.
 - [09/12 14:00] Le Monde — Mort de Margaux Tinel : l’enquête ne permet pas, à ce stade, de départager la thèse du suicide de celle du féminicide, affirme le parquet
   https://www.lemonde.fr/societe/article/2026/12/09/mort-de-margaux-tinel-l-enquete-ne-permet-pas-a-ce-stade-de-departager-la-these-du-suicide-de-celle-du-feminicide-affirme-le-parquet_6819790_3224.html
   Le 21 août, Margaux Tinel, 25 ans, compagne d’un gendarme dans l’Aisne, a perdu la vie dans l’appartement qu’elle partageait avec son conjoint, dont elle était en train de se séparer. Placé lundi en garde à vue pour meu…
@@ -369,6 +357,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 19:00] Le Monde — « On s’est tous réfugiés dans le mensonge » : face à l’inceste, la mécanique d’un secret de famille dans le Doubs
   https://www.lemonde.fr/societe/article/2026/12/08/on-s-est-tous-refugies-dans-le-mensonge-face-a-l-inceste-la-mecanique-d-un-secret-de-famille-dans-le-doubs_6819539_3224.html
   Soixante ans après avoir été violée par son oncle par alliance, Maryse Bournel-Bosson, retraitée, se fait rattraper par son passé au détour d’une manifestation contre les défaillances de la justice dans les affaires de…
+- [08/12 18:42] Zone Militaire — La Commission européenne a versé 2,3 milliards d’euros à la France au titre du dispositif «Agir pour la sécurité de l’Europe»
+  https://www.opex360.com/2026/12/08/la-commission-europeenne-a-verse-23-milliards-deuros-a-la-france-au-titre-du-dispositif-agir-pour-la-securite-de-leurope/
+  Sur les 36 milliards d’euros supplémentaires que la Loi de programmation militaire [LPM] 2024-30 actualisée prévoit d’allouer à la mission Défense, 15 milliards proviendront de l’emprunt souscrit par la France auprès de…
 - [08/12 18:00] Le Monde — Les questions que pose l’agression de l’élue socialiste de Clichy Julie Martinez, à l’origine de révélations sur une possible fraude électorale aux municipales
   https://www.lemonde.fr/societe/article/2026/12/08/les-questions-que-pose-l-agression-de-l-elue-socialiste-de-clichy-julie-martinez-a-l-origine-de-revelations-sur-une-possible-fraude-electorale-aux-municipales_6819525_3224.html
   Enceinte de quelques mois, la candidate à la mairie aux élections en mars a été hospitalisée après avoir été attaquée devant son domicile, le 2 décembre. Ses soutiens font le lien, encore non prouvé, avec les accusation…
@@ -378,9 +369,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [08/12 17:00] Le Monde — A Paris, la clinique Bizet en partie paralysée après une cyberattaque
   https://www.lemonde.fr/pixels/article/2026/12/08/a-paris-la-clinique-bizet-en-partie-paralysee-apres-une-cyberattaque_6819513_4408996.html
   L’attaque a rendu inaccessibles les logiciels et les serveurs de cet établissement privé du groupe Hexagone Santé, situé dans le 16ᵉ arrondissement et traitant des dizaines de patients chaque jour.
-- [08/12 16:02] Le Monde — A Nîmes, un hommage rendu à Valentin, tué à coups de couteau : « Nous ne devons ni nous résigner à la violence ni nous habituer à l’inacceptable »
-  https://www.lemonde.fr/societe/article/2026/12/08/a-nimes-un-hommage-rendu-a-valentin-tue-a-coups-de-couteau-nous-ne-devons-ni-nous-resigner-a-la-violence-ni-nous-habituer-a-l-inacceptable_6819504_3224.html
-  Valentin, employé municipal de 22 ans, a été tué samedi après une altercation. Sa famille et le maire de la préfecture du Gard ont organisé un rassemblement, mardi, pour lui rendre hommage.
 
 ## Diagnostic
-- Tri : 15 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
+- Tri : 15 article(s) écartés (sport, culture…), 0 renvoyé(s) vers International
