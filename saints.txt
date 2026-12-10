@@ -1,24 +1,23 @@
-SAINTS — généré le 2026-12-10 22:21 (heure de Paris)
-Date : jeudi 10 décembre 2026 (2026-12-10)
+SAINTS — généré le 2026-12-11 00:30 (heure de Paris)
+Date : vendredi 11 décembre 2026 (2026-12-11)
 
 ## Calendrier romain actuel (AELF, France)
 - Jour liturgique : de la férie
-- Fête / saint : Bienheureuse Vierge Marie de Lorette
-- Ligne 1 : jeudi, 2ème Semaine de l'Avent
-- Ligne 2 : Bienheureuse Vierge Marie de Lorette
+- Fête / saint : S. Damase Ier, pape
+- Ligne 1 : vendredi, 2ème Semaine de l'Avent
+- Ligne 2 : S. Damase Ier, pape
 - Ligne 3 : Mémoire facultative
 - Couleur liturgique : violet
 - Temps liturgique : avent
 - Saint du jour (Nominis) : Sainte Eulalie - Vierge et martyre à Mérida (+ 304)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Feria V infra Hebdomadam II Adventus III. classis
-- Commemoratio : S. Melchiadis Papæ et Martyris
-- Martyrologe : Saint Melchiade, Pape et Martyr, dont l’anniversaire est mentionné le 3 des ides de janvier (11 janvier).
-- Martyrologe : À Rome, sur la voie d’Ostie, la Dédicace de la basilique de l’Apôtre saint Paul. On en célèbre l’anniversaire le 14 des calendes de décembre (18 novembre), en même temps que celui de la dédicace de la basilique de saint Pierre,…
-- Martyrologe : Le même jour, les saints Martyrs Carpophore, Prêtre, et Abonde, Diacre. Durant la persécution de Dioclétien, ils furent d’abord très cruellement meurtris de coups de bâton, puis jetés en prison, privés de toute nourriture et de…
-- Martyrologe : À Alexandrie, les saints Martyrs Mennas, Hermogène et Eugraphe, qui souffrirent sous Galère Maximien.
-- Martyrologe : À Lentini, en Sicile, les saints Martyrs Mercure et ses compagnons soldats, qui périrent par le glaive sous le préfet Tertille, au temps de l’empereur Licinius.
-- Martyrologe : À Ancyre, en Galatie, saint Gémelle, Martyr. Après avoir souffert de cruelles tortures sous Julien l’Apostat, il consomma son martyre par le supplice de la croix.
-- Martyrologe : À Merida, en Espagne, la passion de sainte Eulalie, Vierge. Âgée de douze ans, elle souffrit sous l’empereur Maximien et par ordre du préfet Dacien de nombreux tourments pour avoir confessé le Christ. En dernier lieu, elle fut…
-- Martyrologe : Dans cette même ville, sainte Julie, Vierge et Martyre. Elle fut la compagne de la bienheureuse Eulalie et lui demeura intimement attachée jusque dans sa marche au martyre.
+- Jour : S. Damasi Papæ et Confessoris III. classis
+- Commemoratio: Feria VI infra Hebdomadam II Adventus
+- Martyrologe : À Rome, saint Damase Ier, Pape et Confesseur, qui condamna l’hérésiarque Apollinaire, et rétablit Pierre, Évêque d’Alexandrie, qu’on avait chassé de son siège. Il découvrit les corps de nombreux saints Martyrs, et orna leurs to…
+- Martyrologe : À Rome encore, la passion de saint Trason. Comme il employait sa fortune à nourrir les chrétiens condamnés à travailler dans les thermes, exténués par d’autres travaux publics et détenus en prison, il fut arrêté par ordre de l’…
+- Martyrologe : À Amiens, en Gaule, les saints Martyrs Victoric et Fuscien. Sous le même empereur, le préfet Rictiovare ordonna de leur enfoncer des broches de fer dans le nez et les oreilles, de leur percer les tempes avec des clous rougis au…
+- Martyrologe : En Perse, saint Barsabas, Martyr.
+- Martyrologe : En Espagne, saint Eutyche, Martyr.
+- Martyrologe : À Plaisance, saint Savin, Évêque, célèbre par ses miracles.
+- Martyrologe : À Constantinople, saint Danielle, Stylite.

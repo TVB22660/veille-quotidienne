@@ -1,5 +1,90 @@
-JORF — généré le 2026-12-10 22:19 (heure de Paris)
-Archives lues : 7 ; textes retenus : 366 ; JO trouvés : 2026-12-10, 2026-12-09, 2026-12-08
+JORF — généré le 2026-12-11 00:29 (heure de Paris)
+Archives lues : 8 ; textes retenus : 455 ; JO trouvés : 2026-12-11, 2026-12-10, 2026-12-09, 2026-12-08
+
+# JO du 2026-12-11 (n° 0289) — 89 textes au total
+## Présidence de la République
+- rien
+
+## Premier ministre
+Textes :
+- Avis de vacance d'un emploi d'expert de haut niveau
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233967
+- Avis de vacance d'un emploi de chef de service
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233988
+
+## Intérieur
+Textes :
+- Arrêté du 8 décembre 2026 approuvant les modifications apportées aux statuts de la fondation reconnue d'utilité publique dite « Fondation Brigitte Bardot »
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233350
+- Arrêté du 9 décembre 2026 portant interdiction de déplacement des supporters du club de football de l'Olympique de Marseille lors de la rencontre du dimanche 13 décembre 2026 à 20 h 45 avec l'Olympique Lyonnais
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233358
+- Avis de vacance d'un emploi de directeur départemental interministériel (direction départementale de l'emploi, du travail et des solidarités de la Somme)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055234008
+- Avis de vacance d'un emploi de directeur départemental interministériel (direction départementale des territoires de l'Aube)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055234039
+Mesures nominatives :
+- Décision du 4 décembre 2026 modifiant la décision du 14 août 2026 portant délégation de signature (direction générale de la gendarmerie nationale - commandement de la gendarmerie pour les réserves et la jeunesse)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233369
+
+## Justice
+Textes :
+- Décret du 9 décembre 2026 portant placement en disponibilité (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233724
+- Arrêté du 9 décembre 2026 portant maintien à disposition (Conseil d'Etat)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233789
+Mesures nominatives :
+- Arrêté du 27 novembre 2026 fixant le nombre de postes offerts aux concours externe et premier concours interne à affectation nationale organisés au titre de la 1re session de l'année 2027 pour le recrutement de surveillants de l'administration pénitentiaire
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233413
+- Arrêté du 27 novembre 2026 fixant le nombre de postes offerts aux concours externe et premier concours interne à affectation locale organisés au titre de la 1re session de l'année 2027 pour le recrutement de surveillants de l'administration pénitentiaire
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233426
+- Décret du 8 décembre 2026 portant détachement (magistrature) - M. MARTINVILLE (Erick)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233698
+- Décret du 9 décembre 2026 portant nomination (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233711
+- Décret du 9 décembre 2026 portant nomination (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233715
+- Décret du 9 décembre 2026 portant nomination (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233719
+- Décret du 9 décembre 2026 portant nomination (magistrature) - Mme PRIVAT (Florence)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233736
+- Arrêté du 7 décembre 2026 portant dissolution d'une société civile professionnelle et nomination d'une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233742
+- Arrêté du 7 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233752
+- Arrêté du 7 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233756
+- Arrêté du 7 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233760
+- Arrêté du 7 décembre 2026 portant nomination d'une notaire (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233764
+- Arrêté du 7 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233770
+- Arrêté du 8 décembre 2026 portant nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233774
+- Arrêté du 8 décembre 2026 portant titularisation dans le corps interministériel des attachés d'administration de l'Etat (Conseil d'Etat et Cour nationale du droit d'asile)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233785
+- Arrêté du 8 décembre 2026 portant nomination à un emploi de direction du ministère de la justice (groupe III)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233787
+
+## Armées
+Textes :
+- Arrêté du 9 décembre 2026 modifiant l'arrêté du 4 septembre 2026 fixant le nombre et la répartition des postes ouverts en 2026 au concours sur titres pour l'attribution du niveau de qualification de praticien confirmé en qualifications hospitalières aux médecins des armées servant en vertu d'un contrat
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233379
+Mesures nominatives :
+- Décision du 9 décembre 2026 portant délégation de signature (direction des ressources humaines du ministère de la défense)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233384
+- Arrêté du 26 novembre 2026 portant admission à la retraite (attachés d'administration de l'Etat)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233680
+- Arrêté du 26 novembre 2026 portant nomination des candidats admis au concours de recrutement sur épreuves organisé en 2026 dans le corps des directeurs des soins relevant du statut des militaires infirmiers et techniciens des hôpitaux des armées
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233682
+- Arrêté du 7 décembre 2026 portant nomination et titularisation dans le corps des attachés d'administration de l'Etat au titre de l'année 2026
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233684
+- Arrêté du 7 décembre 2026 portant nomination (régisseur et mandataire suppléant de recettes et d'avances)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233686
+- Arrêté du 7 décembre 2026 portant admission à la retraite (ingénieurs civils de la défense)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233690
+- Liste des élèves ingénieurs diplômés de l'Ecole polytechnique en 2026 issus des promotions X 2018, X 2019, X 2020, X 2021, X 2022 et X 2023
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233692
 
 # JO du 2026-12-10 (n° 0288) — 184 textes au total
 ## Présidence de la République
