@@ -1,11 +1,11 @@
-SAINTS — généré le 2026-12-11 23:24 (heure de Paris)
-Date : vendredi 11 décembre 2026 (2026-12-11)
+SAINTS — généré le 2026-12-12 00:55 (heure de Paris)
+Date : samedi 12 décembre 2026 (2026-12-12)
 
 ## Calendrier romain actuel (AELF, France)
 - Jour liturgique : de la férie
-- Fête / saint : S. Damase Ier, pape
-- Ligne 1 : vendredi, 2ème Semaine de l'Avent
-- Ligne 2 : S. Damase Ier, pape
+- Fête / saint : Bienheureuse Vierge Marie de Guadaloupé
+- Ligne 1 : samedi, 2ème Semaine de l'Avent
+- Ligne 2 : Bienheureuse Vierge Marie de Guadaloupé
 - Ligne 3 : Mémoire facultative
 - Couleur liturgique : violet
 - Temps liturgique : avent
@@ -13,12 +13,9 @@ Date : vendredi 11 décembre 2026 (2026-12-11)
 - Saint du jour (Nominis) : Saint Daniel le Stylite - Prêtre au Proche-Orient (+ 489)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : S. Damasi Papæ et Confessoris III. classis
-- Commemoratio: Feria VI infra Hebdomadam II Adventus
-- Martyrologe : À Rome, saint Damase Ier, Pape et Confesseur, qui condamna l’hérésiarque Apollinaire, et rétablit Pierre, Évêque d’Alexandrie, qu’on avait chassé de son siège. Il découvrit les corps de nombreux saints Martyrs, et orna leurs to…
-- Martyrologe : À Rome encore, la passion de saint Trason. Comme il employait sa fortune à nourrir les chrétiens condamnés à travailler dans les thermes, exténués par d’autres travaux publics et détenus en prison, il fut arrêté par ordre de l’…
-- Martyrologe : À Amiens, en Gaule, les saints Martyrs Victoric et Fuscien. Sous le même empereur, le préfet Rictiovare ordonna de leur enfoncer des broches de fer dans le nez et les oreilles, de leur percer les tempes avec des clous rougis au…
-- Martyrologe : En Perse, saint Barsabas, Martyr.
-- Martyrologe : En Espagne, saint Eutyche, Martyr.
-- Martyrologe : À Plaisance, saint Savin, Évêque, célèbre par ses miracles.
-- Martyrologe : À Constantinople, saint Danielle, Stylite.
+- Jour : Sabbato infra Hebdomadam II Adventus III. classis
+- Martyrologe : À Alexandrie, les saints Martyrs Épimaque et Alexandre. Sous l’empereur Dèce, ils restèrent longtemps dans les chaînes et souffrirent diverses sortes de supplices. Demeurant fermes dans la foi, ils furent livrés aux flammes. Sa…
+- Martyrologe : À Rome, saint Synèse, Martyr, qui fut ordonné Lecteur au temps du bienheureux Pape Sixte II. Comme il convertissait au Christ beaucoup d’infidèles, il fut accusé devant l’empereur Aurélien. Frappé d’un coup d’épée, il reçut la…
+- Martyrologe : Le même jour, les saints Hermogène, Donat et vingt-deux autres Martyrs.
+- Martyrologe : À Trèves, les saints Maxence, Constance, Crescent, Justin et leurs compagnons, Martyrs. Ils souffrirent durant la persécution de Dioclétien sous le préfet Rictiovare.
+- Martyrologe : À Alexandrie, les saintes Ammonaria, Vierge, Mercurie, Denise et une autre Ammonaria. La première, pendant la persécution de Dèce, surmonta toutes sortes de tourments inouïs et termina heureusement sa vie par le glaive. Quant a…
