@@ -1,19 +1,16 @@
-VEILLE — généré le 2026-12-13 21:19 (heure de Paris)
+VEILLE — généré le 2026-12-13 23:13 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [13/12 22:08] franceinfo — En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-guerre-se-deroule-aussi-dans-l-enfer-des-gazoducs_8328069.html#xtor=RSS-3-%5Bmonde%5D
+  Dans la région de Koupiansk, en Ukraine, les combats se poursuivent jusque dans les anciens gazoducs qui reliaient autrefois la Russie à l’Ukraine. Pour échapper aux drones et progresser sur le front, les soldats ukrain…
 - [13/12 21:05] Le Monde — EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, auquel Vladimir Poutine devrait participer par visioconférence, Volodymyr Zelensky demande aux participants de ne pas oublier qui…
   https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-auquel-vladimir-poutine-devrait-participer-par-visioconference-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html
   Le président ukrainien, qui n’a pas été invité, a appelé ses partenaires à « ne pas oublier » que la Russie est l’agresseur et à soutenir Kiev.
-- [13/12 20:49] Le Figaro — Changement de ton de la diplomatie israélienne, qui reconnaît la «tragédie humaine» à Gaza
-  https://www.lefigaro.fr/international/changement-de-ton-de-la-diplomatie-israelienne-qui-reconnait-la-tragedie-humaine-a-gaza-20261213
-  Le nouveau ministre des affaires étrangères, Yair Lapid, a accusé le précédent gouvernement d’avoir provoqué «la plus grave crise diplomatique de l’histoire d’Israël» et a annoncé qu’il ferait approuver lundi la créatio…
 - [13/12 20:45] Le Figaro — À Miami, Donald Trump reçoit le G20 dans le rejet du multilatéralisme
   https://www.lefigaro.fr/international/a-miami-donald-trump-recoit-le-g20-dans-le-rejet-du-multilateralisme-20261213
   ANALYSE - Le président américain accueille, lundi et mardi, les chefs d’État dans ses propriétés de Floride, pour un sommet articulé autour de sa personne.
-- [13/12 20:43] Ouest-France — Explosion dans une usine en Serbie : le bilan grimpe à 14 morts, le pays en deuil national pendant trois jours
-  https://www.ouest-france.fr/europe/serbie/explosion-dans-une-usine-en-serbie-le-bilan-grimpe-a-14-morts-le-pays-en-deuil-national-pendant-trois-jours-a73879de-f728-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Au lendemain d’une explosion toujours inexpliquée dans une usine des environs de Belgrade, la Serbie a entamé, ce dimanche 13 décembre, un deuil national de trois jours.
 - [13/12 20:42] franceinfo — En Inde, le gouvernement prévient qu'une quarantaine de mineurs sont piégés dans une mine de charbon après une explosion
   https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html#xtor=RSS-3-[lestitres]
   L'explosion s'est produite dans une mine située près de la ville d'Asansol, à environ 230 km de Kolkata, capitale du Bengale-Occidental
@@ -77,9 +74,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 16:17] franceinfo — Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris
   https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html#xtor=RSS-3-%5Bmonde%5D
   La composition du Collège des cardinaux est suivie avec attention car elle constitue l'un des principaux leviers d'influence d'un pontificat et offre des indications sur les équilibres futurs de l'Église catholique et s…
-- [13/12 15:56] franceinfo — Une cagnotte de 12 millions de dollars : le meurtre d'un cuisinier chinois émeut l'Amérique
-  https://www.franceinfo.fr/replay-jt/france-2/13-heures/une-cagnotte-de-12-millions-de-dollars-le-meurtre-d-un-cuisinier-chinois-emeut-l-amerique_8327718.html#xtor=RSS-3-%5Bmonde%5D
-  Plus de 12 millions de dollars ont été récoltés en quelques jours en faveur de la famille de Liang Jie Cai. Ce chef cuisinier chinois est décédé après avoir été passé à tabac dans le métro new-yorkais en novembre dernie…
 - [13/12 15:55] Le Figaro — L’autre cancre de la zone euro avec la France : chute du gouvernement belge faute d’accord sur le budget
   https://www.lefigaro.fr/international/l-autre-cancre-de-la-zone-euro-avec-la-france-chute-du-gouvernement-belge-faute-d-accord-sur-le-budget-20261213
   Le premier ministre Bart De Wever a remis sa démission au roi, qui l’a acceptée. La crise politique s’ajoute à l’impasse budgétaire.
@@ -104,29 +98,35 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [12/12 20:20] franceinfo — L'explosion dévastatrice d'une usine en Serbie fait au moins 11 morts et 1 700 blessés
   https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-explosion-devastatrice-d-une-usine-en-serbie-fait-au-moins-11-morts-et-1-700-blesses_8327022.html#xtor=RSS-3-%5Bfaits-divers%5D
   Dans la ville de Baric, en Serbie, une immense explosion a ravagé des centaines d’habitations ce samedi 12 décembre. C’est une usine d’armement et de munitions qui a été touchée, provoquant une intense déflagration. Le…
-- [12/12 16:33] Le Figaro — Le traité sur la répartition des eaux du Gange entre l’Inde et le Bangladesh expire le 12 décembre, sans nouvel accord prévu
-  https://www.lefigaro.fr/international/le-traite-sur-la-repartition-des-eaux-du-gange-entre-l-inde-et-le-bangladesh-expire-le-12-decembre-sans-nouvel-accord-prevu-20261211
-  Alors que le Gange connaît des sécheresses historiques, le traité négocié entre les deux voisins il y a 30 ans, vital pour assurer au Bangladesh un certain débit d’eau durant la saison sèche, s’achève le 12 décembre. Au…
-- [12/12 16:26] franceinfo — Plusieurs morts et plus de 1 000 blessés après l'explosion d'une usine en Serbie
-  https://www.franceinfo.fr/replay-jt/france-2/13-heures/plusieurs-morts-et-plus-de-1-000-blesses-apres-l-explosion-d-une-usine-en-serbie_8326632.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Le choc et la panique se sont emparés de la région de Belgrade, en Serbie, samedi 12 décembre. Plusieurs puissantes explosions ont eu lieu dans une usine de fabrication d’explosifs. Les autorités ont recensé plusieurs m…
 
 ## France
-- [13/12 21:18] Le Figaro — En Israël, le nouveau ministre des Affaires étrangères annonce rétablir sa présence diplomatique en Irlande et en Espagne
-  https://www.lefigaro.fr/flash-actu/en-israel-le-nouveau-ministre-des-affaires-etrangeres-annonce-retablir-sa-presence-diplomatique-en-irlande-et-en-espagne-20261213
-  Les tensions de l’État hébreu avec ces deux pays se sont créées au sujet de la bande de Gaza.
-- [13/12 21:15] Ouest-France — « La deuxième tempête de l’année semble tout à fait possible » en Bretagne : à quoi doit-on s’attendre dans les prochains jours ?
-  https://www.ouest-france.fr/meteo/tempete/la-deuxieme-tempete-de-lannee-semble-tout-a-fait-possible-en-bretagne-a-quoi-doit-on-sattendre-dans-les-prochains-jours-ba2d8aa8-f71d-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’heure est à la vigilance et la surveillance en Bretagne. Selon le site météorologique, Temps Breton, la situation climatique, autour du samedi 19 décembre 2026, pourrait entraîner « la deuxième tempête de l’année ». A…
+- [13/12 23:04] Ouest-France — Une pluie d’étoiles filantes, les Géminides, sera visible dans la nuit ce dimanche
+  https://www.ouest-france.fr/sciences/espace/une-pluie-detoiles-filantes-les-geminides-sera-visible-ce-dimanche-soir-89b76950-f63e-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une série d’étoiles filantes traversera le ciel ce dimanche 13 décembre dans la nuit.
+- [13/12 22:39] Ouest-France — La préfecture de police de Paris interdit « tout rassemblement non déclaré à proximité » de 16 lycées
+  https://www.ouest-france.fr/economie/social/la-prefecture-de-police-de-paris-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-f79058b8-f73a-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Il sera interdit d’organiser des rassemblements non déclarés devant les lycées lors de la dernière semaine avant les vacances de Noël, selon un arrêté publié samedi 12 décembre 2026 par la Préfecture de police de Paris.
+- [13/12 22:38] Le Figaro — Présidentielle 2027: Laurent Nuñez recevra mardi les formations politiques pour une «consultation» sur les dates du scrutin
+  https://www.lefigaro.fr/elections/presidentielles/modalites/presidentielle-2027-laurent-nunez-recevra-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-20261213
+  Le second tour du scrutin doit avoir lieu le 2 mai, au lendemain de la fête du Travail. Une date contestée par plusieurs candidats à la présidentielle.
+- [13/12 22:13] Ouest-France — Handball - N3M. « Une victoire avec du cœur » pour La Ferrière VHB face au SLAM VHB - La Roche
+  https://www.ouest-france.fr/pays-de-la-loire/la-ferriere-85280/handball-n3m-une-victoire-avec-du-cur-pour-la-ferriere-vhb-face-au-slam-vhb-la-roche-612863c6-f725-11f1-aaa2-a0a3a7f8bdc8?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La Ferrière VHB (12e) recevait le SLAM VHB - La Roche (8e), ce dimanche 13 décembre, à l’occasion de la dixième journée de Nationale 3. Grâce à une paire de gardiens étincelante cet après-midi, les Ferrièrois ont rempor…
+- [13/12 22:09] franceinfo — Présidentielle 2027 : Laurent Nuñez réunira mardi les partis politiques pour une "nouvelle consultation" sur les dates du scrutin
+  https://www.franceinfo.fr/elections/presidentielle-2027-laurent-nunez-reunira-mardi-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8328072.html#xtor=RSS-3-[lestitres]
+  À la demande du chef de l’État, le ministre de l’Intérieur réunira mardi 15 décembre les formations politiques pour une nouvelle consultation sur les dates de l’élection présidentielle de 2027. Le calendrier du scrutin,…
+- [13/12 21:41] Le Figaro — EN DIRECT - Fin des 35 heures, retraite par capitalisation, immigration par quotas… David Lisnard a déroulé son programme
+  https://www.lefigaro.fr/elections/presidentielles/melenchon-en-martinique-le-pen-a-mayotte-lisnard-en-meeting-suivez-l-actualite-politique-de-ce-dimanche-20261213
+  Fort de sa percée dans les sondages, le maire de Cannes a réuni plus de 12.000 personnes ce dimanche à Lyon pour son premier grand meeting présidentiel. Un rendez-vous crucial pour asseoir son statut de «troisième homme…
+- [13/12 21:33] franceinfo — "Privilégier le nombre de vies que vous pouvez sauver" : un médecin raconte l'horreur de Crans-Montana
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html#xtor=RSS-3-[lestitres]
+  Un médecin dévoile auprès des équipes de France Télévisions comment il s’est retrouvé au cœur du drame de Crans-Montana. Il rentrait d’une fête entre amis lorsqu’il a appris que l’incendie s’était déclaré dans un bar. I…
 - [13/12 21:03] Le Monde — Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence
   https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html
   Les salariés veulent défendre « le maintien de leurs droits sociaux » face à l’arrivée de la concurrence sur ces lignes.
-- [13/12 20:59] franceinfo — "Privilégier le nombre de vies que vous pouvez sauver" : un médecin raconte l'horreur de Crans-Montana
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html#xtor=RSS-3-[lestitres]
-  Un médecin dévoile auprès des équipes de France Télévisions comment il s’est retrouvé au cœur du drame de Crans-Montana. Il rentrait d’une fête entre amis lorsqu’il apprend que l’incendie s’est déclaré dans un bar. Il s…
-- [13/12 20:58] Le Figaro — Île-de-France: le trafic de plusieurs RER et trains de l’Ouest perturbé lundi
-  https://www.lefigaro.fr/actualite-france/ile-de-france-le-trafic-de-plusieurs-rer-et-trains-de-l-ouest-perturbe-lundi-20261213
-  Les lignes L et J, ainsi que le RER A, seront fortement touchés, a indiqué SNCF Voyageurs.
+- [13/12 20:54] Le Figaro — Présidentielle 2027 : Jadot dénonce le « naufrage politique et moral » de Tondelier, qu’il accuse de faire de l’antisémitisme un « point de détail »
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jadot-denonce-le-naufrage-politique-et-moral-de-tondelier-qu-il-accuse-de-faire-de-l-antisemitisme-un-point-de-detail-20261213
+  Invité dimanche soir du « Grand Oral 2027 BFMTV-Le Figaro », le sénateur de Paris a fustigé la trahison que constitue à ses yeux l’accord des Écologistes avec LFI et appelé les déçus à le rejoindre.
 - [13/12 20:51] Le Figaro — « Ils ne m’ont pas vu venir » : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel
   https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213
   REPORTAGE - Devant 15 000 militants dimanche, le patron de Nouvelle Énergie a salué l’émergence d’une « vague » et promet de s’engager contre le « fatalisme ».
@@ -136,38 +136,35 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 20:40] Le Monde — Affaire Riaumont : l’ombre d’« un demi-siècle de violences » sur des enfants « sans recours, rejetés de tous »
   https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html
   Six religieux de la communauté traditionaliste qui accueillait des enfants et des adolescents seront jugés les 14 et 15 décembre devant le tribunal correctionnel de Béthune pour des faits de violences sur les pensionnai…
+- [13/12 20:30] Le Figaro — Présidentielle 2027 : à Grenoble, le ralliement aux Insoumis suscite des divergences
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-a-grenoble-le-ralliement-aux-insoumis-suscite-des-divergences-20261213
+  DÉCRYPTAGE - Dans la ville laboratoire de l’écologie politique, le vote soumis de ce week-end a souligné des divergences de positions au sein des figures locales du parti, même si la base militante semble acquise à la c…
 - [13/12 20:25] Le Figaro — Présidentielle 2027 : pour Dominique de Villepin, «le phénomène Lisnard» est «un malentendu»
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-pour-dominique-de-villepin-le-phenomene-lisnard-est-un-malentendu-20261213
   «La privatisation de l’école, la mise en compétition de la Sécurité sociale, ça ne correspond pas à ce que les Français souhaitent à travers le modèle républicain», a estimé l’ancien premier ministre et candidat à la pr…
 - [13/12 20:19] franceinfo — Emmanuel Macron de retour à Saint-Martin, neuf ans après l'ouragan Irma qui avait dévasté l'île des Caraïbes
   https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-de-retour-a-saint-martin-neuf-ans-apres-l-ouragan-irma-qui-avait-devaste-l-ile-des-caraibes_8328021.html#xtor=RSS-3-[lestitres]
   D'une intensité sans précédent sur l'Atlantique, avec des vents de plus de 350 km/h, l'ouragan avait fait 11 morts à Saint-Martin.
+- [13/12 20:19] Le Figaro — Présidentielle 2027 : la nouvelle campagne en solitaire de Marine Le Pen
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-nouvelle-campagne-en-solitaire-de-marine-le-pen-20261213
+  DÉCRYPTAGE - Alors qu’elle culmine à 30 % dans les sondages, la candidate nationaliste mène enfin la campagne présidentielle qu’elle a toujours imaginée, malgré les absences et les vents contraires.
 - [13/12 20:15] Le Figaro — «Jean-Luc Mélenchon est persuadé que nous sommes des traîtres» : la délicate équation des députés purgés de La France insoumise
   https://www.lefigaro.fr/politique/jean-luc-melenchon-est-persuade-que-nous-sommes-des-traitres-la-delicate-equation-des-deputes-purges-de-la-france-insoumise-20261213
   DÉCRYPTAGE - Les cinq parlementaires qui ont quitté, de gré ou de force, la formation de Jean-Luc Mélenchon en 2024, ont été exclus de l’accord législatif récemment conclu avec Les Écologistes. Certains appellent pourta…
-- [13/12 19:47] Le Figaro — EN DIRECT - Fin des 35 heures, retraite par capitalisation, immigration par quotas… David Lisnard a déroulé son programme
-  https://www.lefigaro.fr/elections/presidentielles/melenchon-en-martinique-le-pen-a-mayotte-lisnard-en-meeting-suivez-l-actualite-politique-de-ce-dimanche-20261213
-  Fort de sa percée dans les sondages, le maire de Cannes a réuni plus de 12.000 personnes ce dimanche à Lyon pour son premier grand meeting présidentiel. Un rendez-vous crucial pour asseoir son statut de «troisième homme…
-- [13/12 19:45] Le Figaro — Guillaume Tabard : «David Lisnard, le retour de “l’espoir” à droite»
-  https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-david-lisnard-le-retour-de-l-espoir-a-droite-20261213
-  CONTRE-POINT - Macronienne dans la dynamique surprise, la candidature du maire de Cannes est cependant davantage sarkozyste dans sa nature.
-- [13/12 19:18] Le Figaro — «De là où je serai…» : aux Antilles, Emmanuel Macron à la recherche d’un adieu
-  https://www.lefigaro.fr/elections/presidentielles/de-la-ou-je-serai-aux-antilles-emmanuel-macron-a-la-recherche-d-un-adieu-20261213
-  REPORTAGE - Le chef de l’État achève ce dimanche une tournée de trois jours dans ces territoires en souffrance, entre volonté de valoriser son action et rare exercice de mea culpa.
 - [13/12 19:07] franceinfo — Pierre Hurmic annonce son départ des Écologistes, en désaccord avec leur alliance avec Jean-Luc Mélenchon
   https://www.franceinfo.fr/elections/pierre-hurmic-annonce-son-depart-des-ecologistes-en-desaccord-avec-leur-alliance-avec-jean-luc-melenchon_8327979.html#xtor=RSS-3-[lestitres]
   L'ancien maire de Bordeaux, Pierre Hurmic, a annoncé dimanche 13 décembre son départ des Écologistes, après le vote des militants en faveur d'une alliance avec Jean-Luc Mélenchon pour la présidentielle de 2027. En désac…
 - [13/12 19:06] Le Monde — Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI
   https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html
   Dimanche 13 décembre, les adhérents du parti vert ont approuvé à 67 % l’accord de coalition entre leur parti et LFI. « Ce n’est sûrement pas une décision de retrait. On va faire campagne sur une forme différente », a pr…
-- [13/12 18:58] franceinfo — Présidentielle 2027 : "Il fallait un budget pour une campagne sereine", estime le ministre des Comptes publics à propos de l'utilisation du 49.3
-  https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]
-  Le gouvernement a fait adopter plusieurs textes budgétaires, dont ceux de la Sécurité sociale, dans la semaine, avec l'aide de l'article 49.3 de la Constitution.
+- [13/12 19:00] Le Figaro — Grâce au RN, Sébastien Lecornu va échapper à la censure malgré un budget qui ne satisfait personne
+  https://www.lefigaro.fr/elections/presidentielles/grace-au-rn-sebastien-lecornu-va-echapper-a-la-censure-malgre-un-budget-qui-ne-satisfait-personne-20261213
+  DÉCRYPTAGE - Le premier ministre va affronter plusieurs motions de censure déposées par la gauche mais qui ne devraient pas être votées par le parti de Marine Le Pen.
 - [13/12 18:56] franceinfo — David Lisnard se présente en candidat du "bon sens" et se voit déjà au second tour de la présidentielle "devant Jean-Luc Mélenchon", lors de son premier meeting à Lyon
   https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D
   Le candidat de droite libérale s'est exprimé devant des sympathisants enthousiastes à l'idée qu'il puisse être au second tour de la présidentielle.
-- [13/12 18:55] franceinfo — "On vient voir l'homme providentiel" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite
-  https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]
+- [13/12 18:55] franceinfo — REPORTAGE. "On vient voir l'homme providentiel" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite
+  https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-%5Bpolitique%5D
   Le candidat de Nouvelle Energie a tenu un grand meeting de campagne à Lyon. Une démonstration de force avec près de 15 000 spectateurs revendiqués par l'entourage du maire de Cannes. Franceinfo est allé à la rencontre d…
 - [13/12 18:33] Le Monde — EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre les Ecologistes et LFI... retrouvez les dernières informations de la campagne
   https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html
@@ -255,18 +252,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Figure montante de la course à l’Elysée, le président de Nouvelle Energie promet de libérer l’économie des entraves administratives. Dans la ville dont il est maire depuis 2014, plusieurs de ses décisions ont pourtant r…
 
 ## Gendarmerie-police-justice
-- [13/12 20:04] Ouest-France — Après un « gros différend » sur ce marché du nord Finistère, un commerçant ambulant agressé au couteau de boucher
-  https://www.ouest-france.fr/faits-divers/agression/apres-un-gros-differend-sur-ce-marche-du-nord-finistere-un-commercant-ambulant-agresse-au-couteau-de-boucher-108ff5e0-f71c-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  « Intense, violente et marquante » selon les témoins, la scène s’est produite vers 11 h 30, samedi 12 décembre 2026, sur le marché de Saint-Renan (Finistère). Armé d’une « feuille de boucher », un commerçant ambulant a…
+- [13/12 21:57] franceinfo — "Quand le chauffeur a ouvert la soute, il n'y avait plus ma valise" : comment lutter contre les vols de bagages dans les cars ?
+  https://www.franceinfo.fr/faits-divers/quand-le-chauffeur-a-ouvert-la-soute-il-n-y-avait-plus-ma-valise-comment-lutter-contre-les-vols-de-bagages-dans-les-cars_8328066.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Les vols de bagages dans les soutes des autocars inquiètent les voyageurs, parfois victimes de mauvaises surprises à l’arrivée. Traceurs, vigilance lors des arrêts et objets de valeur conservés avec soi : chacun tente d…
+- [13/12 21:47] franceinfo — Le père de Marion Wagon, disparue en 1996, demande à Emmanuel Macron de publier un décret qui pourrait faire avancer l'enquête
+  https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-en-1996-le-pere-de-la-disparue-demande-a-emmanuel-macron-de-publier-un-decret-qui-pourrait-faire-avancer-l-enquete_8327631.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Dans un entretien à "Sud Ouest" paru dimanche, Michel Wagon déplore que l'enregistrement des empreintes génétiques des victimes de crimes sériels ou non élucidés dans un fichier national ne soit toujours pas appliqué.
+- [13/12 21:22] franceinfo — Affaire Marion Wagon : "Je lance un appel au président Macron pour qu'il intervienne dans notre dossier", demande le père de la jeune fille
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/affaire-marion-wagon-je-lance-un-appel-au-president-macron-pour-qu-il-intervienne-dans-notre-dossier-demande-le-pere-de-la-jeune-fille_8328051.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Trente ans après la disparition de sa fille, le père de Marion Wagon sort du silence pour interpeller le président de la République. L’un de ses derniers espoirs réside dans la comparaison de l’ADN de son enfant avec ce…
 - [13/12 16:11] franceinfo — Ces maires qui partagent leurs policiers municipaux
   https://www.franceinfo.fr/replay-jt/france-2/13-heures/ces-maires-qui-partagent-leurs-policiers-municipaux_8327730.html#xtor=RSS-3-%5Bfaits-divers%5D
   Certaines collectivités territoriales sont contraintes de s’adapter en mutualisant leurs coûts. C’est le cas du financement de la police municipale, dans la commune de Josselin (Morbihan).
 - [13/12 15:54] franceinfo — Le père de Marion Wagon en appelle à Emmanuel Macron "pour lui demander de débloquer la situation"
   https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-pere-de-marion-wagon-en-appelle-a-emmanuel-macron-pour-lui-demander-de-debloquer-la-situation_8327703.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le père de Marion Wagon en appelle au président de la République pour faire avancer l’enquête sur la disparition de sa fille. C’était en 1996 : Marion, 10 ans, n’est jamais rentrée de l’école. Depuis, l’ADN de la fillet…
-- [13/12 14:14] franceinfo — Le père de Marion Wagon, disparue en 1996, demande à Emmanuel Macron de publier un décret qui pourrait faire avancer l'enquête
-  https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-en-1996-le-pere-de-la-disparue-demande-a-emmanuel-macron-de-publier-un-decret-qui-pourrait-faire-avancer-l-enquete_8327631.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Dans un entretien à "Sud Ouest" paru dimanche, Michel Wagon déplore que l'enregistrement des empreintes génétiques des victimes de crimes sériels ou non élucidés dans un fichier national ne soit toujours pas appliqué.
 - [13/12 13:33] Zone Militaire — La Direction générale de l’armement développe une technologie «prometteuse» pour les drones d’interception
   https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/
   Constituée de «cellules» comprenant chacune une anode, une cathode et un électrolyte solide, associées à des pastilles chauffantes, une pile thermique est une source d’énergie électrique à usage unique qui, activée par…
@@ -282,12 +282,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [12/12 21:01] franceinfo — Fusillade devant une mosquée aux États-Unis
   https://www.franceinfo.fr/faits-divers/fusillade-devant-une-mosquee-aux-etats-unis_8327046.html#xtor=RSS-3-%5Bfaits-divers%5D
   C’est une attaque ciblant la communauté musulmane. À Milwaukee (États-Unis), sur le parking d’un centre islamique, un individu, qui portait une croix gammée sur son gilet pare-balles, a ouvert le feu, tuant un homme et…
-- [12/12 16:42] franceinfo — Isère : des pilleurs de mousse arrêtés en pleine forêt
-  https://www.franceinfo.fr/replay-jt/france-2/13-heures/isere-des-pilleurs-de-mousse-arretes-en-pleine-foret_8326740.html#xtor=RSS-3-%5Bfaits-divers%5D
-  En Isère, la gendarmerie a arrêté en flagrant délit deux hommes. Ils s’apprêtaient à vendre plus de 100 sacs de mousse naturelle arrachée en forêt. Ils risquent jusqu’à cinq ans d’emprisonnement et 75 000 euros d’amende.
-- [12/12 15:51] Zone Militaire — Avec la Flottille 41F, la Marine nationale disposera d’une première unité exclusivement dédiée aux drones aériens
-  https://www.opex360.com/2026/12/12/avec-la-flottille-41f-la-marine-nationale-disposera-dune-premiere-unite-exclusivement-dediee-aux-drones-aeriens/
-  Selon le dernier numéro de Cols Bleus, le magazine officiel de la Marine nationale, le Centre d’expérimentation pratiques et de réception de l’aéronautique navale [CEPA/10S] a récemment mené une expérimentation ayant co…
 
 ## Diagnostic
-- Tri : 16 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
+- Tri : 17 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
