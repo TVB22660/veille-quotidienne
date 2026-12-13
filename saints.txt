@@ -1,19 +1,23 @@
-SAINTS — généré le 2026-12-13 23:14 (heure de Paris)
-Date : dimanche 13 décembre 2026 (2026-12-13)
+SAINTS — généré le 2026-12-14 00:05 (heure de Paris)
+Date : lundi 14 décembre 2026 (2026-12-14)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 3ème Dimanche de l'Avent, de Gaudete (semaine III du Psautier)
-- Ligne 1 : 3ème Dimanche de l'Avent, de Gaudete (semaine III du Psautier)
-- Couleur liturgique : rose
+- Jour liturgique : de la férie
+- Fête / saint : S. Jean de la Croix, prêtre,docteur de l'Église
+- Ligne 1 : lundi, 3ème Semaine de l'Avent
+- Ligne 2 : S. Jean de la Croix, prêtre,docteur de l'Église
+- Ligne 3 : Mémoire
+- Couleur liturgique : blanc
 - Temps liturgique : avent
 - Saint du jour (Nominis) : Sainte Lucie de Syracuse - Vierge et martyre en Sicile (+ v. 305)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Dominica III Adventus I. classis
-- Martyrologe : À Syracuse, en Sicile, l’anniversaire de sainte Lucie, Vierge et Martyre, pendant la persécution de Dioclétien. Cette noble Vierge fut, par ordre du consulaire Paschase, livrée à des libertins pour que le peuple se fît un jeu d…
-- Martyrologe : À Moulins, en France, l’anniversaire de sainte Jeanne-Françoise Frémiot de Chantal, Veuve, fondatrice de l’Ordre des religieuses de la Visitation Sainte-Marie. Illustre par sa noblesse, par une persévérante sainteté dans quatre…
-- Martyrologe : En Arménie, la passion des saints Martyrs Eustrate, Auxence, Eugène, Mardaire et Oreste, durant la persécution de Dioclétien. Eustrate, d’abord sous Lysias, puis avec Oreste sous le préfet Agricola à Sébaste, endura des tourmen…
-- Martyrologe : Dans l’île de Solci, près de la Sardaigne, la passion de saint Antiochus, sous l’empereur Adrien.
-- Martyrologe : À Cambrai, en France, saint Aubert, Évêque et Confesseur.
-- Martyrologe : Dans le Ponthieu, en France, saint Josse, Prêtre et Confesseur.
-- Martyrologe : Au territoire de Strasbourg, sainte Odile, Vierge.
+- Jour : Feria II infra Hebdomadam III Adventus III. classis
+- Martyrologe : À Ubeda, en Espagne, l’anniversaire de saint Jean de la Croix, Prêtre et Confesseur, coopérateur de sainte Thérèse dans la réforme des Carmes. Il a été inscrit au catalogue des saints par le souverain Pontife Benoît XIII et pro…
+- Martyrologe : À Reims, en Gaule, la passion de l’Évêque saint Nicaise, de sa sœur la Vierge Eutropie, et de leurs compagnons, Martyrs, qui furent massacrés par des barbares, ennemis de l’Église.
+- Martyrologe : À Alexandrie, les saints Martyrs Héron, Arsène, Isidore et un enfant nommé Dioscore. Durant la persécution de Dèce, le juge fit déchirer le corps des trois premiers par diverses tortures, puis les voyant forts d’une égale const…
+- Martyrologe : À Antioche, l’anniversaire des saints Martyrs Druse, Zosime et Théodore.
+- Martyrologe : Le même jour, la passion des saints Just et Abonde. Sous l’empereur Numérien et le préfet Olybrius, ils furent jetés dans le feu. Mais comme ils n’en recevaient nulle atteinte, ils furent frappés du glaive.
+- Martyrologe : En Chypre, l’anniversaire du bienheureux Évêque Spiridion. Il fut l’un de ces Confesseurs à qui Galère Maximien fit arracher l’œil droit, couper le jarret gauche, et qu’il condamna aux mines. Célèbre par le don de prophétie et…
+- Martyrologe : À Bergame, saint Viateur, Évêque et Confesseur.
+- Martyrologe : À Pavie, saint Pompée, Évêque.

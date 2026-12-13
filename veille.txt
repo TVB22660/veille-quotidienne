@@ -1,8 +1,17 @@
-VEILLE — généré le 2026-12-13 23:13 (heure de Paris)
+VEILLE — généré le 2026-12-14 00:04 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [13/12 22:08] franceinfo — En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs
+- [13/12 23:50] Le Figaro — Le premier ministre britannique Andy Burnham s'engage à «interpeller» Poutine s'il participe au G20 via Zoom
+  https://www.lefigaro.fr/international/le-premier-ministre-britannique-andy-burnham-s-engage-a-interpeller-poutine-s-il-participe-au-g20-via-zoom-20261213
+  Le président russe pourrait participer au sommet par visioconférence, selon Donald Trump.
+- [13/12 23:43] Le Figaro — Dans une Serbie en pleine transition politique, l’explosion d’une usine d’armement nourrit les soupçons de sabotage
+  https://www.lefigaro.fr/international/dans-une-serbie-en-pleine-transition-politique-l-explosion-d-une-usine-d-armement-nourrit-les-soupcons-de-sabotage-20261213
+  RÉCIT - L’explosion d’une usine d’armement samedi matin, à une vingtaine de kilomètres de Belgrade, frappe un pays plongé en pleine passation des pouvoirs. Le ministre de la Défense n’exclut pas un acte malveillant.
+- [13/12 23:27] franceinfo — Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html#xtor=RSS-3-[lestitres]
+  Les interrogations demeurent après cette déflagration dans une usine d’explosifs en Serbie. Le bilan fait, pour l’heure, état de 14 morts et 1 800 blessés. Les habitants sont sous le choc et souhaitent comprendre les ra…
+- [13/12 23:10] franceinfo — En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-guerre-se-deroule-aussi-dans-l-enfer-des-gazoducs_8328069.html#xtor=RSS-3-%5Bmonde%5D
   Dans la région de Koupiansk, en Ukraine, les combats se poursuivent jusque dans les anciens gazoducs qui reliaient autrefois la Russie à l’Ukraine. Pour échapper aux drones et progresser sur le front, les soldats ukrain…
 - [13/12 21:05] Le Monde — EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, auquel Vladimir Poutine devrait participer par visioconférence, Volodymyr Zelensky demande aux participants de ne pas oublier qui…
@@ -23,9 +32,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 20:30] Le Monde — Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre la guerre en Ukraine
   https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html
   Le G20 se réunit à partir de lundi à Miami, où Steve Witkoff et Jared Kushner, les émissaires de Donald Trump, mènent la plupart de leurs discussions. Alors que leur bilan est très médiocre, surtout en Ukraine, les deux…
-- [13/12 20:29] franceinfo — Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html#xtor=RSS-3-[lestitres]
-  Les interrogations demeurent après cette déflagration dans une usine d’explosifs en Serbie. Le bilan fait pour l’heure état de 14 morts et 1 800 blessés. Les habitants sont sous le choc et souhaitent comprendre les rais…
 - [13/12 20:17] franceinfo — Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture
   https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]
   Environ 500 personnes se sont rassemblées dimanche à Nîmes pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre. La manifestation s'est tenue malgré son interdiction par la préfecture d…
@@ -77,9 +83,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 15:55] Le Figaro — L’autre cancre de la zone euro avec la France : chute du gouvernement belge faute d’accord sur le budget
   https://www.lefigaro.fr/international/l-autre-cancre-de-la-zone-euro-avec-la-france-chute-du-gouvernement-belge-faute-d-accord-sur-le-budget-20261213
   Le premier ministre Bart De Wever a remis sa démission au roi, qui l’a acceptée. La crise politique s’ajoute à l’impasse budgétaire.
-- [13/12 15:38] Le Figaro — Dans une Serbie en pleine transition politique, l’explosion d’une usine d’armement nourrit les soupçons de sabotage
-  https://www.lefigaro.fr/international/dans-une-serbie-en-pleine-transition-politique-l-explosion-d-une-usine-d-armement-nourrit-les-soupcons-de-sabotage-20261213
-  RÉCIT - L’explosion d’une usine d’armement samedi matin, à une vingtaine de kilomètres de Belgrade, frappe un pays plongé en pleine passation des pouvoirs. Le ministre de la Défense n’exclut pas un acte malveillant.
 - [13/12 14:30] Le Figaro — À Miami, Xi Jinping et Donald Trump tentent de maintenir à flot la fragile détente sino-américaine
   https://www.lefigaro.fr/international/a-miami-xi-jinping-et-donald-trump-tentent-de-maintenir-a-flot-la-fragile-detente-sino-americaine-20261213
   DÉCRYPTAGE - En quête de répit à la veille d’une année 2027 chargée sur le front intérieur, le président chinois espère devancer le retour des « faucons » à Washington dans le sillage de l’affaire Nvidia.
@@ -100,6 +103,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Dans la ville de Baric, en Serbie, une immense explosion a ravagé des centaines d’habitations ce samedi 12 décembre. C’est une usine d’armement et de munitions qui a été touchée, provoquant une intense déflagration. Le…
 
 ## France
+- [13/12 23:59] Le Figaro — Fin des 35 heures, retraite par capitalisation, immigration par quotas… David Lisnard a déroulé son programme
+  https://www.lefigaro.fr/elections/presidentielles/melenchon-en-martinique-le-pen-a-mayotte-lisnard-en-meeting-suivez-l-actualite-politique-de-ce-dimanche-20261213
+  Fort de sa percée dans les sondages, le maire de Cannes a réuni plus de 12.000 personnes ce dimanche à Lyon pour son premier grand meeting présidentiel. Un rendez-vous crucial pour asseoir son statut de «troisième homme…
+- [13/12 23:32] Le Figaro — Présidentielle 2027 : la nouvelle campagne en solitaire de Marine Le Pen
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-nouvelle-campagne-en-solitaire-de-marine-le-pen-20261213
+  DÉCRYPTAGE - Alors qu’elle culmine à 30 % dans les sondages, la candidate nationaliste mène enfin la campagne présidentielle qu’elle a toujours imaginée, malgré les absences et les vents contraires.
+- [13/12 23:25] franceinfo — Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton
+  https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D
+  Devant près de 15 000 personnes réunies près de Lyon (Rhône), selon les organisateurs, David Lisnard a défendu, dimanche 13 décembre, ses propositions économiques et sociales, tout en durcissant son discours sur l’immig…
+- [13/12 23:20] franceinfo — "Privilégier le nombre de vies que vous pouvez sauver" : un médecin raconte l'horreur de Crans-Montana
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html#xtor=RSS-3-[lestitres]
+  Un médecin dévoile auprès des équipes de France Télévisions comment il s’est retrouvé au cœur du drame de Crans-Montana. Il rentrait d’une fête entre amis lorsqu’il a appris que l’incendie s’était déclaré dans un bar. I…
 - [13/12 23:04] Ouest-France — Une pluie d’étoiles filantes, les Géminides, sera visible dans la nuit ce dimanche
   https://www.ouest-france.fr/sciences/espace/une-pluie-detoiles-filantes-les-geminides-sera-visible-ce-dimanche-soir-89b76950-f63e-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Une série d’étoiles filantes traversera le ciel ce dimanche 13 décembre dans la nuit.
@@ -115,42 +130,27 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 22:09] franceinfo — Présidentielle 2027 : Laurent Nuñez réunira mardi les partis politiques pour une "nouvelle consultation" sur les dates du scrutin
   https://www.franceinfo.fr/elections/presidentielle-2027-laurent-nunez-reunira-mardi-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8328072.html#xtor=RSS-3-[lestitres]
   À la demande du chef de l’État, le ministre de l’Intérieur réunira mardi 15 décembre les formations politiques pour une nouvelle consultation sur les dates de l’élection présidentielle de 2027. Le calendrier du scrutin,…
-- [13/12 21:41] Le Figaro — EN DIRECT - Fin des 35 heures, retraite par capitalisation, immigration par quotas… David Lisnard a déroulé son programme
-  https://www.lefigaro.fr/elections/presidentielles/melenchon-en-martinique-le-pen-a-mayotte-lisnard-en-meeting-suivez-l-actualite-politique-de-ce-dimanche-20261213
-  Fort de sa percée dans les sondages, le maire de Cannes a réuni plus de 12.000 personnes ce dimanche à Lyon pour son premier grand meeting présidentiel. Un rendez-vous crucial pour asseoir son statut de «troisième homme…
-- [13/12 21:33] franceinfo — "Privilégier le nombre de vies que vous pouvez sauver" : un médecin raconte l'horreur de Crans-Montana
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html#xtor=RSS-3-[lestitres]
-  Un médecin dévoile auprès des équipes de France Télévisions comment il s’est retrouvé au cœur du drame de Crans-Montana. Il rentrait d’une fête entre amis lorsqu’il a appris que l’incendie s’était déclaré dans un bar. I…
 - [13/12 21:03] Le Monde — Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence
   https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html
   Les salariés veulent défendre « le maintien de leurs droits sociaux » face à l’arrivée de la concurrence sur ces lignes.
-- [13/12 20:54] Le Figaro — Présidentielle 2027 : Jadot dénonce le « naufrage politique et moral » de Tondelier, qu’il accuse de faire de l’antisémitisme un « point de détail »
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jadot-denonce-le-naufrage-politique-et-moral-de-tondelier-qu-il-accuse-de-faire-de-l-antisemitisme-un-point-de-detail-20261213
-  Invité dimanche soir du « Grand Oral 2027 BFMTV-Le Figaro », le sénateur de Paris a fustigé la trahison que constitue à ses yeux l’accord des Écologistes avec LFI et appelé les déçus à le rejoindre.
 - [13/12 20:51] Le Figaro — « Ils ne m’ont pas vu venir » : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel
   https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213
   REPORTAGE - Devant 15 000 militants dimanche, le patron de Nouvelle Énergie a salué l’émergence d’une « vague » et promet de s’engager contre le « fatalisme ».
-- [13/12 20:47] franceinfo — Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton
-  https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D
-  Devant près de 15 000 personnes réunies près de Lyon (Rhône), selon les organisateurs, David Lisnard a défendu, dimanche 13 décembre, ses propositions économiques et sociales, tout en durcissant son discours sur l’immig…
 - [13/12 20:40] Le Monde — Affaire Riaumont : l’ombre d’« un demi-siècle de violences » sur des enfants « sans recours, rejetés de tous »
   https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html
   Six religieux de la communauté traditionaliste qui accueillait des enfants et des adolescents seront jugés les 14 et 15 décembre devant le tribunal correctionnel de Béthune pour des faits de violences sur les pensionnai…
-- [13/12 20:30] Le Figaro — Présidentielle 2027 : à Grenoble, le ralliement aux Insoumis suscite des divergences
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-a-grenoble-le-ralliement-aux-insoumis-suscite-des-divergences-20261213
-  DÉCRYPTAGE - Dans la ville laboratoire de l’écologie politique, le vote soumis de ce week-end a souligné des divergences de positions au sein des figures locales du parti, même si la base militante semble acquise à la c…
 - [13/12 20:25] Le Figaro — Présidentielle 2027 : pour Dominique de Villepin, «le phénomène Lisnard» est «un malentendu»
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-pour-dominique-de-villepin-le-phenomene-lisnard-est-un-malentendu-20261213
   «La privatisation de l’école, la mise en compétition de la Sécurité sociale, ça ne correspond pas à ce que les Français souhaitent à travers le modèle républicain», a estimé l’ancien premier ministre et candidat à la pr…
 - [13/12 20:19] franceinfo — Emmanuel Macron de retour à Saint-Martin, neuf ans après l'ouragan Irma qui avait dévasté l'île des Caraïbes
   https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-de-retour-a-saint-martin-neuf-ans-apres-l-ouragan-irma-qui-avait-devaste-l-ile-des-caraibes_8328021.html#xtor=RSS-3-[lestitres]
   D'une intensité sans précédent sur l'Atlantique, avec des vents de plus de 350 km/h, l'ouragan avait fait 11 morts à Saint-Martin.
-- [13/12 20:19] Le Figaro — Présidentielle 2027 : la nouvelle campagne en solitaire de Marine Le Pen
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-nouvelle-campagne-en-solitaire-de-marine-le-pen-20261213
-  DÉCRYPTAGE - Alors qu’elle culmine à 30 % dans les sondages, la candidate nationaliste mène enfin la campagne présidentielle qu’elle a toujours imaginée, malgré les absences et les vents contraires.
-- [13/12 20:15] Le Figaro — «Jean-Luc Mélenchon est persuadé que nous sommes des traîtres» : la délicate équation des députés purgés de La France insoumise
-  https://www.lefigaro.fr/politique/jean-luc-melenchon-est-persuade-que-nous-sommes-des-traitres-la-delicate-equation-des-deputes-purges-de-la-france-insoumise-20261213
-  DÉCRYPTAGE - Les cinq parlementaires qui ont quitté, de gré ou de force, la formation de Jean-Luc Mélenchon en 2024, ont été exclus de l’accord législatif récemment conclu avec Les Écologistes. Certains appellent pourta…
+- [13/12 19:45] Le Figaro — Guillaume Tabard : «David Lisnard, le retour de “l’espoir” à droite»
+  https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-david-lisnard-le-retour-de-l-espoir-a-droite-20261213
+  CONTRE-POINT - Macronienne dans la dynamique surprise, la candidature du maire de Cannes est cependant davantage sarkozyste dans sa nature.
+- [13/12 19:15] Le Figaro — L’éditorial d’Yves Thréard : «L’ambition de David Lisnard, remettre la France à l’endroit»
+  https://www.lefigaro.fr/elections/presidentielles/l-editorial-d-yves-threard-l-ambition-de-david-lisnard-remettre-la-france-a-l-endroit-20261213
+  Comme Nicolas Sarkozy, le maire de Cannes prône la rupture et la radicalité, deux mots qui ne sont pas synonymes d’extrémisme. Il ne veut pas tuer l’État, mais le repositionner à sa juste place.
 - [13/12 19:07] franceinfo — Pierre Hurmic annonce son départ des Écologistes, en désaccord avec leur alliance avec Jean-Luc Mélenchon
   https://www.franceinfo.fr/elections/pierre-hurmic-annonce-son-depart-des-ecologistes-en-desaccord-avec-leur-alliance-avec-jean-luc-melenchon_8327979.html#xtor=RSS-3-[lestitres]
   L'ancien maire de Bordeaux, Pierre Hurmic, a annoncé dimanche 13 décembre son départ des Écologistes, après le vote des militants en faveur d'une alliance avec Jean-Luc Mélenchon pour la présidentielle de 2027. En désac…
@@ -252,15 +252,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Figure montante de la course à l’Elysée, le président de Nouvelle Energie promet de libérer l’économie des entraves administratives. Dans la ville dont il est maire depuis 2014, plusieurs de ses décisions ont pourtant r…
 
 ## Gendarmerie-police-justice
-- [13/12 21:57] franceinfo — "Quand le chauffeur a ouvert la soute, il n'y avait plus ma valise" : comment lutter contre les vols de bagages dans les cars ?
+- [13/12 23:22] franceinfo — Affaire Marion Wagon : "Je lance un appel au président Macron pour qu'il intervienne dans notre dossier", demande le père de la jeune fille
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/affaire-marion-wagon-je-lance-un-appel-au-president-macron-pour-qu-il-intervienne-dans-notre-dossier-demande-le-pere-de-la-jeune-fille_8328051.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Trente ans après la disparition de sa fille, le père de Marion Wagon sort du silence pour interpeller le président de la République. L’un de ses derniers espoirs réside dans la comparaison de l’ADN de son enfant avec ce…
+- [13/12 23:14] franceinfo — "Quand le chauffeur a ouvert la soute, il n'y avait plus ma valise" : comment lutter contre les vols de bagages dans les cars ?
   https://www.franceinfo.fr/faits-divers/quand-le-chauffeur-a-ouvert-la-soute-il-n-y-avait-plus-ma-valise-comment-lutter-contre-les-vols-de-bagages-dans-les-cars_8328066.html#xtor=RSS-3-%5Bfaits-divers%5D
   Les vols de bagages dans les soutes des autocars inquiètent les voyageurs, parfois victimes de mauvaises surprises à l’arrivée. Traceurs, vigilance lors des arrêts et objets de valeur conservés avec soi : chacun tente d…
 - [13/12 21:47] franceinfo — Le père de Marion Wagon, disparue en 1996, demande à Emmanuel Macron de publier un décret qui pourrait faire avancer l'enquête
   https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-en-1996-le-pere-de-la-disparue-demande-a-emmanuel-macron-de-publier-un-decret-qui-pourrait-faire-avancer-l-enquete_8327631.html#xtor=RSS-3-%5Bfaits-divers%5D
   Dans un entretien à "Sud Ouest" paru dimanche, Michel Wagon déplore que l'enregistrement des empreintes génétiques des victimes de crimes sériels ou non élucidés dans un fichier national ne soit toujours pas appliqué.
-- [13/12 21:22] franceinfo — Affaire Marion Wagon : "Je lance un appel au président Macron pour qu'il intervienne dans notre dossier", demande le père de la jeune fille
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/affaire-marion-wagon-je-lance-un-appel-au-president-macron-pour-qu-il-intervienne-dans-notre-dossier-demande-le-pere-de-la-jeune-fille_8328051.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Trente ans après la disparition de sa fille, le père de Marion Wagon sort du silence pour interpeller le président de la République. L’un de ses derniers espoirs réside dans la comparaison de l’ADN de son enfant avec ce…
 - [13/12 16:11] franceinfo — Ces maires qui partagent leurs policiers municipaux
   https://www.franceinfo.fr/replay-jt/france-2/13-heures/ces-maires-qui-partagent-leurs-policiers-municipaux_8327730.html#xtor=RSS-3-%5Bfaits-divers%5D
   Certaines collectivités territoriales sont contraintes de s’adapter en mutualisant leurs coûts. C’est le cas du financement de la police municipale, dans la commune de Josselin (Morbihan).
