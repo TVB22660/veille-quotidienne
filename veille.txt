@@ -1,25 +1,25 @@
-VEILLE — généré le 2026-12-13 17:51 (heure de Paris)
+VEILLE — généré le 2026-12-13 18:53 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [13/12 17:44] franceinfo — A Gaza, des tirs israéliens font quatre morts, dont une enfant de sept ans
+- [13/12 18:30] Le Figaro — Dronisation et intelligence artificielle : la grande transformation de l’armée de terre avec la révolution technologique
+  https://www.lefigaro.fr/international/dronisation-et-intelligence-artificielle-la-grande-transformation-de-l-armee-de-terre-avec-la-revolution-technologique-20261213
+  DÉCRYPTAGE - Le nouveau chef d’état-major de l’armée de terre, le général de Montgros, veut doter les forces de 31 unités de drones et développer l’usage de l’intelligence artificielle.
+- [13/12 18:06] Le Monde — Gaza : quatre morts, dont une fillette de 7 ans, dans des tirs israéliens
+  https://www.lemonde.fr/international/article/2026/12/13/gaza-quatre-morts-dont-une-fillette-de-sept-ans-dans-des-tirs-israeliens_6821404_3210.html
+  Ces nouveaux tirs interviennent quelques jours après l’investiture du gouvernement de Gadi Eisenkot, qui a succédé à Benyamin Nétanyahou avec la promesse d’apaiser les divisions internes et de restaurer l’image internat…
+- [13/12 17:57] franceinfo — A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans
   https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html#xtor=RSS-3-[lestitres]
   Ces nouveaux tirs interviennent quelques jours après l'investiture du gouvernement de Gadi Eisenkot.
-- [13/12 17:42] Ouest-France — L’Australie se recueille pour le premier anniversaire de la tuerie antisémite de Sydney
-  https://www.ouest-france.fr/monde/australie/laustralie-se-recueille-pour-le-premier-anniversaire-de-la-tuerie-antisemite-de-sydney-15b7712c-f70f-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le 14 décembre 2025, deux hommes avaient ouvert le feu pendant une dizaine de minutes sur la foule rassemblée sur la plage la plus connue du pays pour célébrer la fête juive de Hanouka. L’attentat avait fait 16 morts.
+- [13/12 17:55] franceinfo — Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture
+  https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]
+  Environ 500 personnes se sont rassemblées dimanche à Nîmes pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre. La manifestation s'est tenue malgré son interdiction par la préfecture d…
 - [13/12 17:37] Le Monde — Serbie : au lendemain de l’explosion dans une usine, la population locale se mobilise
   https://www.lemonde.fr/international/video/2026/12/13/serbie-au-lendemain-de-l-explosion-dans-une-usine-la-population-locale-se-mobilise_6821398_3210.html
   La Serbie a entamé trois jours de deuil national, ce dimanche 13 décembre, à la suite de ce drame qui a fait au moins 13 morts et près de 1 800 blessés, et pulvérisé des dizaines de maisons.
-- [13/12 17:22] Ouest-France — Au sommet du G20 à Miami, Donald Trump veut parler de la paix en Ukraine mais sans Volodymyr Zelensky
-  https://www.ouest-france.fr/europe/ukraine/au-sommet-du-g20-a-miami-donald-trump-veut-parler-de-la-paix-en-ukraine-mais-sans-volodymyr-zelensky-bfadab10-f6f1-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Attendus au golf de Doral (Floride), propriété du président américain, les dirigeants des vingt plus grandes puissances économiques mondiales devraient aborder la question de la guerre en Ukraine. Sauf que le président…
 - [13/12 17:20] Le Monde — EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, Volodymyr Zelensky demande aux participants de ne pas oublier qui est l’agresseur
   https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html
   « Pour mettre durablement fin à cette guerre, nous ne devons pas oublier qui est véritablement l’agresseur », écrit le président ukrainien sur les réseaux sociaux, à la veille du sommet du G20, auquel Vladimir Poutine d…
-- [13/12 17:13] franceinfo — Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture
-  https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]
-  Environ 500 personnes se sont rassemblées dimanche à Nîmes pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre. La manifestation s'est tenue malgré son interdiction par la préfecture d…
 - [13/12 16:46] franceinfo — La nuit des Faugni : à la découverte du feu sacré des Abruzzes
   https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-nuit-des-faugni-a-la-decouverte-du-feu-sacre-des-abruzzes_8327775.html#xtor=RSS-3-%5Bmonde%5D
   Le journal de 13 Heures de France 2 vous emmène en Italie, dans les Abruzzes, pour découvrir une tradition : la fête du feu sacré. Chaque année, au milieu de la nuit, dans les rues d’Atri s’élance une longue procession…
@@ -83,12 +83,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 10:33] franceinfo — "Si vous commettez un tel crime, vous devez payer" : aux États-Unis, des centaines de milliers de personnes rendent hommage à Jacky Liang, tué dans le métro de New York
   https://www.franceinfo.fr/monde/usa/si-vous-commettez-un-tel-crime-vous-devez-payer-aux-etats-unis-des-centaines-de-personnes-rendent-hommage-a-jacky-liang-tue-dans-le-metro-de-new-york_8327442.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'émotion a saisi le pays face à la brutalité du crime et au jeune âge des trois agresseurs, tous mineurs. Une cagnotte en ligne a rassemblé la somme record de 12 millions de dollars pour aider la famille de la victime.
-- [13/12 10:03] Le Monde — La justice interdit la fermeture d’un parc de Washington dont Donald Trump souhaite faire un golf haut de gamme
-  https://www.lemonde.fr/international/article/2026/12/13/la-justice-interdit-la-fermeture-d-un-parc-de-washington-dont-donald-trump-souhaite-faire-un-golf-haut-de-gamme_6821366_3210.html
-  L’administration fédérale avait demandé en novembre la fermeture de l’East Potomac Park, que le président souhaite réaménager pour en faire un site à même d’accueillir des compétitions de haut niveau.
-- [13/12 10:00] Le Monde — Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine
-  https://www.lemonde.fr/afrique/article/2026/12/13/des-prisons-du-burkina-faso-a-celles-de-russie-l-intrigant-itineraire-d-un-combattant-finlandais-en-ukraine_6821365_3212.html
-  Né en Estonie en 1972, Daniel Grekin est devenu résident finlandais après la chute de l’URSS. Il combat dans les rangs de l’armée ukrainienne fin 2022 pendant deux ans. Il part ensuite au Burkina Faso, où il est arrêté.…
 - [12/12 21:01] franceinfo — Fusillade devant une mosquée aux États-Unis
   https://www.franceinfo.fr/faits-divers/fusillade-devant-une-mosquee-aux-etats-unis_8327046.html#xtor=RSS-3-%5Bfaits-divers%5D
   C’est une attaque ciblant la communauté musulmane. À Milwaukee (États-Unis), sur le parking d’un centre islamique, un individu, qui portait une croix gammée sur son gilet pare-balles, a ouvert le feu, tuant un homme et…
@@ -110,62 +104,74 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [12/12 13:03] Le Monde — Ce que l’on sait de l’attaque armée près d’une mosquée de Milwaukee, aux Etats-Unis
   https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-de-l-attaque-armee-pres-d-une-mosquee-de-milwaukee-aux-etats-unis_6821161_3210.html
   Le tireur, âgé de 19 ans, portait une croix gammée sur son gilet pare-balles. Les faits se sont déroulés en début d’après-midi aux abords du centre islamique Dawah, alors qu’une prière collective se tenait à l’intérieur…
-- [12/12 12:07] franceinfo — Influence néonazie, écrits complotistes, victime de 21 ans : ce que l'on sait de l'attaque devant une mosquée qui a fait un mort et un blessé à Milwaukee aux Etats-Unis
-  https://www.franceinfo.fr/faits-divers/influence-neonazie-ecrits-complotistes-victime-de-21-ans-ce-que-l-on-sait-de-l-attaque-devant-une-mosquee-qui-a-fait-un-mort-et-un-blesse-aux-etats-unis_8326392.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Les faits se sont déroulés alors qu'une prière collective se déroulait à l'intérieur du bâtiment. Après être descendu de son véhicule, le tireur a "immédiatement" ouvert le feu sur le parking du centre, selon le chef de…
 
 ## France
-- [13/12 17:47] Le Figaro — «Ils ne m’ont pas vu venir» : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel
+- [13/12 18:49] Le Figaro — «On ne joue pas dans la même cour» : à la Martinique, Jean-Luc Mélenchon trace sa route entre Marine Le Pen et David Lisnard
+  https://www.lefigaro.fr/elections/presidentielles/on-ne-joue-pas-dans-la-meme-cour-a-la-martinique-jean-luc-melenchon-trace-sa-route-entre-marine-le-pen-et-david-lisnard-20261213
+  REPORTAGE - En déplacement sur l’île antillaise, où il tiendra ce dimanche un meeting, l’Insoumis en chef navigue en terrain conquis dans un département qui l’avait plébiscité à 53% au premier tour de 2022.
+- [13/12 18:48] Ouest-France — « Passer toute une nuit avec les copains, c’est super » : pour Noël ces élèves de maternelle ont passé 24 heures ensemble dans leur école
+  https://www.ouest-france.fr/education/passer-toute-une-nuit-avec-les-copains-cest-super-pour-noel-ces-eleves-de-maternelle-ont-passe-24-heures-ensemble-dans-leur-ecole-ca7c2888-f547-11f1-aaa2-a0a3a7f8bdc8?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Vivre une veillée et une nuit entière pour préparer la venue de Noël. C’est la bonne idée du trio d’enseignants de l’école maternelle Le Petit Monde, à La Chapelle-Saint-Aubin (Sarthe). Cette nuit du jeudi 10 au vendred…
+- [13/12 18:48] Le Figaro — « Ils ne m’ont pas vu venir » : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel
   https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213
-  REPORTAGE - Devant 15.000 militants (revendiqués) dimanche, le patron de Nouvelle Énergie a salué l’émergence d’une «vague» et promet de s’engager contre le «fatalisme».
-- [13/12 17:45] Le Figaro — EN DIRECT - Fin des 35 heures, retraite par capitalisation, immigration par quotas… David Lisnard a déroulé son programme
+  REPORTAGE - Devant 15 000 militants dimanche, le patron de Nouvelle Énergie a salué l’émergence d’une « vague » et promet de s’engager contre le « fatalisme ».
+- [13/12 18:46] franceinfo — David Lisnard se présente en candidat du "bon sens" et se voit déjà au second tour de la présidentielle "devant Jean-Luc Mélenchon", lors de son premier meeting de campagne à Lyon
+  https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-[lestitres]
+  Le candidat de droite libérale s'est exprimé devant des sympathisants enthousiastes à l'idée qu'il puisse être au second tour de la présidentielle.
+- [13/12 18:40] Le Figaro — EN DIRECT - Fin des 35 heures, retraite par capitalisation, immigration par quotas… David Lisnard a déroulé son programme
   https://www.lefigaro.fr/elections/presidentielles/melenchon-en-martinique-le-pen-a-mayotte-lisnard-en-meeting-suivez-l-actualite-politique-de-ce-dimanche-20261213
   Fort de sa percée dans les sondages, le maire de Cannes a réuni plus de 12.000 personnes ce dimanche à Lyon pour son premier grand meeting présidentiel. Un rendez-vous crucial pour asseoir son statut de «troisième homme…
-- [13/12 17:38] Ouest-France — ENTRETIEN. Contrôles, gardiennage, JO… : « Nous avons besoin des agents de sécurité privée », rappelle le ministre Jean-Didier Berger
-  https://www.ouest-france.fr/societe/securite/entretien-controles-gardiennage-jo-nous-avons-besoin-des-agents-de-securite-privee-rappelle-le-ministre-jean-didier-berger-f88ac5e0-f6ff-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Jean-Didier Berger est à Rennes ce lundi 14 décembre pour lancer la première consultation régionale du « Beauvau de la sécurité privée ». Objectifs : améliorer le niveau de formation, d’habilitation et de contrôle des 3…
-- [13/12 17:27] franceinfo — Présidentielle 2027 : David Lisnard promet de sortir "du carcan rigide des 35 heures", lors de son premier grand meeting de campagne à Lyon
+- [13/12 18:33] Le Monde — EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre écologistes et LFI... retrouvez les dernières informations de la campagne
+  https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html
+  Le candidat libéral du parti Nouvelle Energie a pris la parole dimanche après-midi à Lyon devant près de 15 000 personnes. Jean-Luc Mélenchon poursuit son déplacement aux Antilles et Marine Le Pen à Mayotte, où elle a i…
+- [13/12 18:30] Le Figaro — Perte d’identité, déficit d’apprentissage, érosion du collectif… Les effets secondaires de l’IA constatés en entreprise
+  https://www.lefigaro.fr/secteur/high-tech/perte-d-identite-deficit-d-apprentissage-erosion-du-collectif-les-effets-secondaires-de-l-ia-constates-en-entreprise-20261213
+  DÉCRYPTAGE - Au-delà des gains de productivité espérés et d’une facture de plus en plus tangible, l’intelligence artificielle laisse derrière elle des « dettes » que les sociétés peinent à anticiper. Une étude réalisée…
+- [13/12 18:27] franceinfo — Présidentielle 2027 : "Il fallait un budget pour une campagne sereine", estime le ministre des Comptes publics au sujet du budget 2027
   https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]
-  Entre 10 000 et 15 000 personnes ont répondu à l'appel du maire de Cannes, selon son entourage, à plus de quatre mois de l'élection présidentielle.
-- [13/12 17:17] Ouest-France — « C’est repoussé de semaine en semaine » : la colère des abonnés d’Orange privés d’internet depuis un mois dans le Morbihan
-  https://www.ouest-france.fr/bretagne/arradon-56610/cest-repousse-de-semaine-en-semaine-la-colere-des-abonnes-dorange-prives-dinternet-depuis-un-mois-743f73fc-f610-11f1-aaa2-a0a3a7f8bdc8?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Depuis le 11 novembre 2026, 29 foyers d’Arradon (Morbihan) n’ont plus accès à leur wifi. Tous abonnés chez Orange et Sosh, ils se plaignent de n’avoir aucune explication claire sur l’origine de la panne et surtout pas d…
-- [13/12 17:15] Le Figaro — Ran Halévi : « Le trumpisme est en train de sortir de l’histoire »
-  https://www.lefigaro.fr/vox/monde/ran-halevi-le-trumpisme-est-en-train-de-sortir-de-l-histoire-20261213
-  TRIBUNE - La débâcle des républicains aux élections de mi-mandat en novembre dernier n’a pas signé la fin du populisme, dont les ressorts restent intacts, mais celle du trumpisme, qui n’a pas tenu ses promesses et a vu…
+  Le gouvernement a fait adopter plusieurs textes budgétaires, dont ceux de la Sécurité sociale, dans la semaine, avec l'aide de l'article 49.3 de la constitution.
+- [13/12 18:23] Le Monde — Meurtre de Valentin à Nîmes : une marche non autorisée, à l’appel de plusieurs groupes d’ultradroite, rassemble plusieurs centaines de personnes
+  https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html
+  La marche, à laquelle s’est opposée la famille de Valentin, s’est achevée dimanche en fin d’après-midi à l’endroit où est mort le jeune homme. La marche n’avait pas fait l’objet d’une déclaration, a déploré la préfectur…
+- [13/12 18:23] Le Monde — En Egypte, le procès de six journalistes accusés de terrorisme reporté, deux d’entre eux remis en liberté
+  https://www.lemonde.fr/afrique/article/2026/12/13/en-egypte-le-proces-de-six-journalistes-accuses-de-terrorisme-reporte-deux-d-entre-eux-remis-en-liberte_6821406_3212.html
+  Ces six journalistes composent l’ensemble de la rédaction de « Matsadaash » (« N’y crois pas » en arabe), spécialisée dans la vérification d’informations et qui remet souvent en cause les déclarations des autorités et d…
+- [13/12 18:18] Ouest-France — REPORTAGE. « Nous avons quatre mois pour convaincre » : pour son premier meeting, David Lisnard a endossé le costume de présidentiable
+  https://www.ouest-france.fr/elections/presidentielle/reportage-nous-avons-quatre-mois-pour-convaincre-pour-son-premier-meeting-david-lisnard-a-endosse-le-costume-de-presidentiable-49d60286-f58c-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Devant près de 15 000 personnes au parc Eurexpo de Chassieu, près de Lyon (Rhône) ce dimanche 13 décembre, le maire de Cannes et candidat Nouvelle énergie a longuement déroulé sa vision pour le pays si les Français l’él…
+- [13/12 18:09] Le Figaro — Présidentielle 2027 : pourquoi David Lisnard veut mettre la Sécurité sociale en concurrence avec les complémentaires santé
+  https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211
+  DÉCRYPTAGE - Le candidat Nouvelle Énergie s’inspire en partie du système de soins en vigueur aux Pays-Bas.
+- [13/12 18:06] Le Monde — Entre la préférence nationale, défendue par le RN, et l’égalité des droits, une longue bataille qui jalonne l’histoire française
+  https://www.lemonde.fr/les-decodeurs/article/2026/12/13/entre-la-preference-nationale-et-l-egalite-des-droits-une-longue-bataille-qui-jalonne-l-histoire-francaise_6821403_4355770.html
+  La « préférence » ou « priorité nationale », pierre angulaire du projet de Marine Le Pen, appartient à une histoire ancienne, jalonnée de tentatives d’entorse au principe d’égalité en droit entre Français et étrangers.…
+- [13/12 18:00] Le Monde — « Mon émotion était brute et incontrôlable. J’étais tellement heureuse pour elle » : quand le bonheur de nos proches nous fait pleurer de joie
+  https://www.lemonde.fr/intimites/article/2026/12/13/mon-emotion-etait-brute-et-incontrolable-j-etais-tellement-heureuse-pour-elle-quand-le-bonheur-de-nos-proches-nous-fait-pleurer-de-joie_6821401_6190330.html
+  « Nos émotions : la joie ». Une réussite à un examen, l’arrivée d’un enfant, un nouvel amour… cette bonne nouvelle qui concerne un proche, certains la vivent si intensément que les larmes leur montent aux yeux. Une joie…
+- [13/12 18:00] Le Monde — Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet
+  https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html
+  Le syndicat des compagnies aériennes autonomes, qui rassemble huit transporteurs tricolores, va demander au conseil d’Etat de faire annuler l’autorisation donnée par l’Etat à ce chantier qui augmentera de façon sensible…
+- [13/12 18:00] Le Figaro — « C’est la fin d’un monde où cette technologie était subventionnée » : la flambée de la facture de l’IA préoccupe les entreprises
+  https://www.lefigaro.fr/secteur/high-tech/c-est-la-fin-d-un-monde-ou-cette-technologie-etait-subventionnee-la-flambee-de-la-facture-de-l-ia-preoccupe-les-entreprises-20261213
+  Le passage du banc d’essai au déploiement à grande échelle de l’intelligence artificielle réserve de mauvaises surprises aux sociétés. Les coûts explosent, souvent de manière imprévisible et incontrôlée. Les dirigeants…
+- [13/12 17:53] Le Monde — Ce qu’il faut retenir de l’actualité du week-end des 12 et 13 décembre
+  https://www.lemonde.fr/les-decodeurs/article/2026/12/13/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-12-et-13-decembre_6821399_4355770.html
+  Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures.
 - [13/12 17:08] franceinfo — Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe
   https://www.franceinfo.fr/sante/drogue-addictions/cocaine/un-francais-arrete-en-colombie-soupconne-de-coordonner-des-expeditions-de-cocaine-vers-la-martinique-et-l-europe_8327850.html#xtor=RSS-3-[lestitres]
   Bamady Diaby a été arrêté au lendemain de l'émission par Interpol d'une notice rouge à son encontre, a annoncé le président colombien.
-- [13/12 17:05] Ouest-France — « Donner la possibilité de changer de logiciel » : Angers Loire Métropole poursuit le déploiement de ses liaisons cyclables
-  https://www.ouest-france.fr/economie/transports/velo/donner-la-possibilite-de-changer-de-logiciel-angers-loire-metropole-poursuit-le-deploiement-de-ses-liaisons-cyclables-a50d11fc-f4b6-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Lancé en 2019, le plan vélo d’Angers Loire Métropole en est à la moitié de sa réalisation. Les travaux pour aménager des voies cyclables reliant les communes se poursuivent en 2027, avec notamment le début de la ligne T…
 - [13/12 16:55] franceinfo — A Lyon, David Lisnard dénonce "la violence politique portée par l'extrême gauche" et rappelle le "meurtre atroce" de Quentin Deranque
   https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html#xtor=RSS-3-[lestitres]
   Dans une allusion claire à LFI, le candidat de droite libérale a aussi jugé que "l'extrême gauche ne peut pas être mise sur le même plan que toutes les formations politiques".
-- [13/12 16:44] Le Figaro — L’acteur Lee Majors, célèbre pour la série «L’homme qui valait trois milliards», est décédé
-  https://www.lefigaro.fr/flash-actu/l-homme-qui-valait-trois-milliards-l-acteur-lee-majors-est-decede-20261213
-  DISPARITION - Vedette de séries télévisée dans les années 70 et 80, Lee Majors avait été nommé aux Golden Globes. Il s’est éteint à l’âge de 87 ans.
 - [13/12 16:23] Le Figaro — « Partout où elle passe, elle gagne » : Alexandra Borchio-Fontimp, la sénatrice qui œuvre en coulisses à l’ascension de David Lisnard
   https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213
   PORTRAIT - Ancienne directrice de campagne d’Éric Ciotti, cette sénatrice LR des Alpes-Maritimes s’impose aujourd’hui comme l’un des rouages du dispositif présidentiel de David Lisnard. Loin des caméras, elle s’emploie…
-- [13/12 16:18] Le Figaro — Paris : la préfecture de police interdit «tout rassemblement non déclaré à proximité» de 16 lycées de la capitale
-  https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-de-la-capitale-20261213
-  Face à la persistance du mouvement lycéen et aux troubles à l’ordre public, la préfecture de police interdit les rassemblements non déclarés aux abords de 16 lycées parisiens jusqu’aux vacances de Noël. L’Unef a annoncé…
 - [13/12 16:05] Le Monde — Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine
   https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html
   Le syndicat étudiant Unef a annoncé « qu’en solidarité avec les lycéens, les étudiants contesteront cette ultime décision liberticide qui vise à mater une fois de plus la colère qui perdure ».
-- [13/12 16:05] Le Figaro — «Je veux mettre tout le monde en sécurité, mais garder la main» : Nordine, 7 enfants, et une fortune de 30 millions d’euros
-  https://www.lefigaro.fr/argent/je-veux-mettre-tout-le-monde-en-securite-mais-garder-la-main-nordine-7-enfants-et-une-fortune-de-30-millions-d-euros-20261213
-  À la tête d’un patrimoine très important, ce chef d’entreprise de 50 ans anticipe dès à présent la transmission de ses biens. Mais sa situation familiale rend l’exercice particulièrement sensible.
-- [13/12 16:00] Le Monde — Et si on leur offrait un moment plutôt qu’un objet ? Huit cadeaux immatériels pour enfants et ados
-  https://www.lemonde.fr/intimites/article/2026/12/13/et-si-on-leur-offrait-un-moment-plutot-qu-un-objet-huit-cadeaux-immateriels-pour-enfants-et-ados_6821392_6190330.html
-  Fabriquer des mochis dans un écovillage, rêver dans les vestiaires de Clairefontaine, partir sur les traces de Jules Vernes ou d’Harry Potter : voici des expériences uniques à offrir aux plus jeunes, qu’ils aient une âm…
 - [13/12 16:00] Le Monde — En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza
   https://www.lemonde.fr/economie/article/2026/12/13/en-espagne-le-port-de-carthagene-est-en-passe-de-sauver-le-chimiquier-med-emre-naufrage-au-large-d-ibiza_6821391_3234.html
   Sous l’autorité de la société nationale espagnole de sécurité maritime Sasemar, de l’air comprimé a été injecté dans les ballasts du navire vendredi 11 décembre, une semaine après son arrivée au port, préalable au pompa…
-- [13/12 16:00] Le Figaro — Nicolas Baverez : «Budget 2027, un Munich économique et financier»
-  https://www.lefigaro.fr/vox/economie/nicolas-baverez-budget-2027-un-munich-economique-et-financier-20261213
-  CHRONIQUE - En l’absence de majorité, deux options s’ouvraient pour le budget de 2027. Le choix du courage imposait d’enclencher le rééquilibrage des finances publiques. Le choix du renoncement consistait à prolonger le…
 - [13/12 15:54] franceinfo — Le père de Marion Wagon en appelle à Emmanuel Macron "pour lui demander de débloquer la situation"
   https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-pere-de-marion-wagon-en-appelle-a-emmanuel-macron-pour-lui-demander-de-debloquer-la-situation_8327703.html#xtor=RSS-3-[lestitres]
   Le père de Marion Wagon en appelle au président de la République pour faire avancer l’enquête sur la disparition de sa fille. C’était en 1996 : Marion, 10 ans, n’est jamais rentrée de l’école. Depuis, l’ADN de la fillet…
@@ -181,18 +187,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 14:46] Le Monde — Abattage de loups : le quota relevé de 21 à 23 % de la population globale en 2026
   https://www.lemonde.fr/planete/article/2026/12/13/abattage-de-loups-le-quota-releve-de-21-a-23-de-la-population-globale-en-2026_6821386_3244.html
   « Les loups n’attendent pas le 1ᵉʳ janvier pour attaquer nos troupeaux ! Il était inconcevable de laisser les éleveurs sans moyens de défense », a salué la Fédération nationale ovine. Au total, 227 loups ont été abattus…
-- [13/12 14:39] Le Monde — EN DIRECT, présidentielle 2027 | David Lisnard, lors de son meeting à Lyon, redit sa volonté de créer « un contrat de travail unique », en sortant « du carcan rigide des 35 heures »
-  https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html
-  Le candidat libéral du parti Nouvelle Energie a pris la parole dimanche après-midi à Lyon devant près de 15 000 personnes. Jean-Luc Mélenchon poursuit son déplacement aux Antilles et Marine Le Pen à Mayotte, où elle a i…
 - [13/12 14:21] franceinfo — Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle
   https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bpolitique%5D
   Le Front de libération nationale kanak et socialiste espère ainsi obtenir l'indépendance de la Nouvelle-Calédonie en 2028.
 - [13/12 14:06] Le Figaro — « Le bâtonnat n’est plus l’accélérateur d’affaires qu’il fut par le passé » : quand les stars du barreau de Paris dédaignent la fonction suprême
   https://www.lefigaro.fr/actualite-france/le-batonnat-n-est-plus-l-accelerateur-d-affaires-qu-il-fut-par-le-passe-quand-les-stars-du-barreau-de-paris-dedaignent-la-fonction-supreme-20261210
   DÉCRYPTAGE - Dans un univers ultra-concurrentiel, la survie économique des cabinets prime désormais sur la course au poste de bâtonnier.
-- [13/12 14:00] Le Monde — « C’est génial de pouvoir vivre avec des personnes qui partagent la même sensibilité que moi »
-  https://www.lemonde.fr/intimites/article/2026/12/13/c-est-genial-de-pouvoir-vivre-avec-des-personnes-qui-partagent-la-meme-sensibilite-que-moi_6821384_6190330.html
-  « Remue-ménages ». Synonyme à la fois de renoncement et de nouveau départ, un déménagement n’est jamais anodin. Après plusieurs agressions transphobes, Alice, 57 ans, sans emploi, a emménagé dans la Maison de la diversi…
 - [13/12 12:35] Le Figaro — Face aux déserts médicaux, ces médecins solidaires qui sillonnent la France pour soigner les villages
   https://www.lefigaro.fr/actualite-france/face-aux-deserts-medicaux-ces-medecins-solidaires-qui-sillonnent-la-france-pour-soigner-les-villages-20261212
   REPORTAGE - Depuis quatre ans, le collectif Médecins solidaires envoie chaque semaine des généralistes volontaires dans des villages privés de docteur et apparaît comme une réelle solution pour lutter contre la désertif…
@@ -205,9 +205,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 12:00] franceinfo — "Nous ne serons pas la droite la plus bête du monde" dit Othman Nasrou, secrétaire général des Républicains
   https://www.franceinfo.fr/politique/bruno-retailleau/nous-ne-serons-pas-la-droite-la-plus-bete-du-monde-dit-othman-nasrou-secretaire-general-des-republicains_8327565.html#xtor=RSS-3-%5Bpolitique%5D
   "Il ne faudra qu'un seul candidat sur cet espace politique" de la droite "au premier tour", analyse ce dimanche, dans le "8.30 franceinfo", Othman Nasrou, secrétaire général des Républicains et soutient du candidat à la…
-- [13/12 11:25] Le Monde — Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret
-  https://www.lemonde.fr/economie/article/2026/12/13/mont-saint-michel-la-reforme-de-la-gouvernance-de-l-abbaye-et-des-remparts-formalisee-par-decret_6821369_3234.html
-  Après plusieurs années de gestion bicéphale, l’abbaye et les remparts, jusqu’ici du ressort du Centre des monuments nationaux, passent sous la responsabilité de l’établissement public du Mont-Saint-Michel, qui était aup…
 - [13/12 11:15] franceinfo — "Chaque jour qui passe" rend la primaire de la droite et du centre "moins probable", estime David Lisnard
   https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html#xtor=RSS-3-%5Bpolitique%5D
   Le maire de Cannes et candidat à l'Elysée tient son premier grand meeting de campagne dimanche à Lyon.
@@ -241,9 +238,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 07:30] Le Figaro — Suppression de la carte scolaire et instauration du chèque éducation : les propositions éducatives de David Lisnard bousculent les équilibres
   https://www.lefigaro.fr/actualite-france/suppression-de-la-carte-scolaire-et-instauration-du-cheque-education-les-propositions-educatives-de-david-lisnard-bousculent-les-equilibres-20261213
   DÉCRYPTAGE - Troisième homme de l’élection présidentielle selon les derniers sondages, David Lisnard se démarque par des propositions promouvant la liberté de choix des familles.
-- [13/12 07:02] franceinfo — VIDEO. "Ça a été un choc" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale
-  https://www.franceinfo.fr/politique/emmanuel-macron/video-ca-a-ete-un-choc-gabriel-attal-raconte-comment-il-a-appris-la-dissolution-de-l-assemblee-nationale_8302782.html#xtor=RSS-3-%5Bpolitique%5D
-  Une série documentaire interroge le fragile équilibre du couple exécutif au sommet de l'Etat à travers le témoignage de douze anciens Premiers ministres, qui lèvent le voile sur les coulisses du pouvoir.
 - [13/12 07:00] Le Figaro — «Vous êtes des apprentis résistants» : nous avons suivi la formation en ligne de Thomas Guénolé pour lutter contre le RN «en cas de victoire» en 2027
   https://www.lefigaro.fr/politique/vous-etes-des-apprentis-resistants-nous-avons-suivi-la-formation-en-ligne-de-thomas-guenole-pour-lutter-contre-le-rn-en-cas-de-victoire-en-2027-20261213
   RÉCIT - Alors que Marine Le Pen est solidement installée en tête des sondages pour la présidentielle, le politologue Thomas Guénolé entend former des résistants «en cas de victoire de l’extrême droite». Nous avons suivi…
@@ -259,17 +253,17 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [13/12 01:00] Le Monde — Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans
   https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html
   D’abord journaliste, puis figure marquante de la « Françafrique » durant les mandats de son père, avant d’être consultant, Jean-Christophe Mitterrand avait été rattrapé par plusieurs affaires judiciaires au cours des an…
-- [12/12 22:04] Le Monde — Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans
-  https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html
-  « C’était un militant, un dirigeant, d’une inépuisable fidélité à l’idéal révolutionnaire du socialisme, à la lutte antifasciste et antiraciste », a réagi Jean-Luc Mélenchon. Gérard Filoche avait été exclu du PS à la fi…
-- [12/12 21:05] Le Monde — Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure
-  https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html
-  Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, de l’éducation nationale…
 - [12/12 14:58] Le Figaro — Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI
   https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212
   TÉMOIGNAGES - Les quelque 12.000 adhérents écologistes doivent trancher d’ici dimanche sur la proposition d’une coalition sous la bannière Insoumise à la présidentielle.
 
 ## Gendarmerie-police-justice
+- [13/12 18:49] Le Figaro — Nîmes : une marche non autorisée pour Valentin rassemble des centaines de personnes
+  https://www.lefigaro.fr/faits-divers/nimes-une-marche-non-autorisee-pour-valentin-rassemble-des-centaines-de-personnes-20261213
+  La famille s’était opposée à l’organisation de cet évènement organisé à l’appel de militants nationalistes.
+- [13/12 18:46] Ouest-France — Une conductrice de 26 ans meurt et deux jeunes, âgés de 14 et 19 ans, en état d’urgence absolue après un choc frontal, au sud de Rennes
+  https://www.ouest-france.fr/faits-divers/accidents/une-conductrice-de-26-ans-decede-et-deux-jeunes-ages-de-14-et-19-ans-en-etat-durgence-absolue-apres-un-choc-frontal-au-sud-de-rennes-7c84a2ac-f710-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un grave accident de la circulation s’est produit ce dimanche 13 décembre 2026, sur la RD38, entre Guichen et Bourg-des-Comptes (Ille-et-Vilaine). Une jeune femme de 26 ans a perdu la vie. Deux autres personnes, dont un…
 - [13/12 16:11] franceinfo — Ces maires qui partagent leurs policiers municipaux
   https://www.franceinfo.fr/replay-jt/france-2/13-heures/ces-maires-qui-partagent-leurs-policiers-municipaux_8327730.html#xtor=RSS-3-%5Bfaits-divers%5D
   Certaines collectivités territoriales sont contraintes de s’adapter en mutualisant leurs coûts. C’est le cas du financement de la police municipale, dans la commune de Josselin (Morbihan).
@@ -300,12 +294,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [12/12 12:58] franceinfo — À Toulouse, un homme de 38 ans tué par balles dans le quartier de la Reynerie
   https://www.franceinfo.fr/faits-divers/a-toulouse-un-homme-de-38-ans-tue-par-balles-dans-le-quartier-de-la-reynerie_8065247.html#xtor=RSS-3-%5Bfaits-divers%5D
   Selon le procureur, "sept douilles" ont été retrouvées sur place. La victime a été touchée "par plusieurs balles".
-- [12/12 12:15] Le Monde — Présidentielle 2027 : le Syndicat de la magistrature, de plus en plus critiqué pour ses prises de position, se prépare au pire
-  https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html
-  Le syndicat, historiquement à gauche, renouvelle son bureau samedi. Bien qu’il recueille encore 25 % à 30 % des voix aux élections professionnelles, il fait l’objet de vives critiques, y compris au sein de la justice, p…
-- [12/12 12:08] Zone Militaire — Venant d’effectuer son premier vol, l’hélicoptère Tigre rénové ne sera pas opérationnel au sein de l’ALAT avant 2034
-  https://www.opex360.com/2026/12/12/venant-deffectuer-son-premier-vol-lhelicoptere-tigre-renove-ne-sera-pas-operationnel-au-sein-de-lalat-avant-2034/
-  Malgré les tergiversations de l’Allemagne qui finira par faire faux bond quelques mois plus tard, le contrat portant sur la rénovation à mi-vie [RMV ou standard 3] de l’hélicoptère de reconnaissance et d’attaque EC665 T…
 
 ## Diagnostic
-- Tri : 16 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
+- Tri : 19 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
