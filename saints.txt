@@ -1,4 +1,4 @@
-SAINTS — généré le 2026-12-14 00:05 (heure de Paris)
+SAINTS — généré le 2026-12-14 17:31 (heure de Paris)
 Date : lundi 14 décembre 2026 (2026-12-14)
 
 ## Calendrier romain actuel (AELF, France)
@@ -9,7 +9,8 @@ Date : lundi 14 décembre 2026 (2026-12-14)
 - Ligne 3 : Mémoire
 - Couleur liturgique : blanc
 - Temps liturgique : avent
-- Saint du jour (Nominis) : Sainte Lucie de Syracuse - Vierge et martyre en Sicile (+ v. 305)
+- Saint du jour (Nominis) : Saint Jean de la Croix - Carme, docteur de l'Église (+ 1591)
+- Saint du jour (Nominis) : Sainte Odile - Vierge en Alsace (+ 720)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
 - Jour : Feria II infra Hebdomadam III Adventus III. classis
