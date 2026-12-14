@@ -1,24 +1,22 @@
-SAINTS — généré le 2026-12-14 21:43 (heure de Paris)
-Date : lundi 14 décembre 2026 (2026-12-14)
+SAINTS — généré le 2026-12-15 00:23 (heure de Paris)
+Date : mardi 15 décembre 2026 (2026-12-15)
 
 ## Calendrier romain actuel (AELF, France)
 - Jour liturgique : de la férie
-- Fête / saint : S. Jean de la Croix, prêtre,docteur de l'Église
-- Ligne 1 : lundi, 3ème Semaine de l'Avent
-- Ligne 2 : S. Jean de la Croix, prêtre,docteur de l'Église
-- Ligne 3 : Mémoire
-- Couleur liturgique : blanc
+- Fête / saint : de la férie
+- Ligne 1 : mardi, 3ème Semaine de l'Avent
+- Ligne 2 : de la férie
+- Couleur liturgique : violet
 - Temps liturgique : avent
 - Saint du jour (Nominis) : Saint Jean de la Croix - Carme, docteur de l'Église (+ 1591)
 - Saint du jour (Nominis) : Sainte Odile - Vierge en Alsace (+ 720)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Feria II infra Hebdomadam III Adventus III. classis
-- Martyrologe : À Ubeda, en Espagne, l’anniversaire de saint Jean de la Croix, Prêtre et Confesseur, coopérateur de sainte Thérèse dans la réforme des Carmes. Il a été inscrit au catalogue des saints par le souverain Pontife Benoît XIII et pro…
-- Martyrologe : À Reims, en Gaule, la passion de l’Évêque saint Nicaise, de sa sœur la Vierge Eutropie, et de leurs compagnons, Martyrs, qui furent massacrés par des barbares, ennemis de l’Église.
-- Martyrologe : À Alexandrie, les saints Martyrs Héron, Arsène, Isidore et un enfant nommé Dioscore. Durant la persécution de Dèce, le juge fit déchirer le corps des trois premiers par diverses tortures, puis les voyant forts d’une égale const…
-- Martyrologe : À Antioche, l’anniversaire des saints Martyrs Druse, Zosime et Théodore.
-- Martyrologe : Le même jour, la passion des saints Just et Abonde. Sous l’empereur Numérien et le préfet Olybrius, ils furent jetés dans le feu. Mais comme ils n’en recevaient nulle atteinte, ils furent frappés du glaive.
-- Martyrologe : En Chypre, l’anniversaire du bienheureux Évêque Spiridion. Il fut l’un de ces Confesseurs à qui Galère Maximien fit arracher l’œil droit, couper le jarret gauche, et qu’il condamna aux mines. Célèbre par le don de prophétie et…
-- Martyrologe : À Bergame, saint Viateur, Évêque et Confesseur.
-- Martyrologe : À Pavie, saint Pompée, Évêque.
+- Jour : Feria III infra Hebdomadam III Adventus III. classis
+- Martyrologe : L’octave de l’Immaculée Conception de la Bienheureuse Vierge Marie.
+- Martyrologe : À Rome, les saints Irénée, Antoine, Théodore, Saturnin, Victor, et dix-sept autres Martyrs, qui souffrirent pour le Christ durant la persécution de Valérien.
+- Martyrologe : En Afrique, la passion des saints Faustin, Lucius, Candide, Célien, Marc, Janvier et Fortunat.
+- Martyrologe : En Afrique encore, saint Valérien, Évêque. Durant la persécution des Vandales, sous le roi arien Genséric, alors qu’il avait plus de quatre-vingts ans, on voulut le forcer de livrer les objets du culte, mais il refusa avec ferm…
+- Martyrologe : Dans l’Orléanais, saint Maximin, Confesseur.
+- Martyrologe : Au pays des Ibériens, au-delà du Pont-Euxin, sainte Chrétienne, servante, qui, par la vertu de ses miracles, détermina cette nation à embrasser la foi du Christ, au temps de Constantin.
+- Martyrologe : À Verceil, l’ordination de saint Eusèbe, Évêque et Martyr.
