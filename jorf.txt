@@ -1,5 +1,83 @@
-JORF — généré le 2026-12-15 00:22 (heure de Paris)
-Archives lues : 5 ; textes retenus : 215 ; JO trouvés : 2026-12-13, 2026-12-12
+JORF — généré le 2026-12-15 03:38 (heure de Paris)
+Archives lues : 6 ; textes retenus : 305 ; JO trouvés : 2026-12-15, 2026-12-13, 2026-12-12
+
+# JO du 2026-12-15 (n° 0292) — 90 textes au total
+## Présidence de la République
+- rien
+
+## Premier ministre
+Textes :
+- Arrêté du 14 décembre 2026 relatif à l'approbation de la modification du cahier des charges de l'appel à projets « Laboratoires d'excellence - LabEx 2030 »
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253068
+- Arrêté du 14 décembre 2026 relatif à la composition du cabinet du Premier ministre
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253404
+
+## Intérieur
+Textes :
+- Décret n° 2026-1172 du 14 décembre 2026 relatif au Fichier national automatisé des empreintes génétiques et au fichier automatisé des empreintes digitales
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253077
+- Arrêté du 30 novembre 2026 modifiant l'arrêté du 5 janvier 2026 modifié portant habilitation de la Fédération française de sauvetage et de secourisme pour les formations aux premiers secours
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253122
+- Arrêté du 3 décembre 2026 modifiant l'arrêté du 27 avril 2011 fixant les programmes, les conditions d'organisation et de déroulement ainsi que les coefficients attribués aux différentes épreuves des concours prévus à l'article 13-1 du décret n° 2008-952 du 12 septembre 2008 portant statut particulier du corps des sous-officiers de gendarmerie
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253134
+Mesures nominatives :
+- Arrêté du 26 novembre 2026 portant nomination des membres du jury de l'examen technique d'officier de police judiciaire de la police nationale
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253411
+- Arrêté du 3 décembre 2026 portant nomination au cabinet du ministre de l'intérieur
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253414
+
+## Justice
+Textes :
+- Arrêté du 8 décembre 2026 relatif à une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253453
+- Arrêté du 8 décembre 2026 relatif à une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253464
+- Arrêté du 9 décembre 2026 relatif à une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253507
+- Arrêté du 14 décembre 2026 portant attribution du label gestion des copropriétés en difficulté
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253556
+- Tableau du 10 décembre 2026 portant modification du tableau d'avancement pour l'accès au deuxième grade 2026 (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253561
+Mesures nominatives :
+- Arrêté du 4 décembre 2026 portant nomination complémentaire des conseillers prud'hommes pour le mandat prud'homal 2026-2029
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253433
+- Arrêté du 8 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253460
+- Arrêté du 8 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253471
+- Arrêté du 8 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253475
+- Arrêté du 8 décembre 2026 portant nomination d'une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253479
+- Arrêté du 8 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253488
+- Arrêté du 9 décembre 2026 portant nomination au cabinet du garde des sceaux, ministre de la justice
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253492
+- Arrêté du 9 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253499
+- Arrêté du 9 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253503
+- Arrêté du 9 décembre 2026 portant nomination d'un commissaire de justice salarié (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253513
+- Arrêté du 9 décembre 2026 portant nomination d'une commissaire de justice salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253518
+- Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253523
+- Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253527
+- Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253531
+- Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253535
+- Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253539
+- Arrêté du 10 décembre 2026 portant nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253543
+- Arrêté du 10 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253552
+
+## Armées
+- rien
 
 # JO du 2026-12-13 (n° 0291) — 134 textes au total
 ## Présidence de la République
