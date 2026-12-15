@@ -1,5 +1,5 @@
-JORF — généré le 2026-12-15 23:24 (heure de Paris)
-Archives lues : 7 ; textes retenus : 305 ; JO trouvés : 2026-12-15, 2026-12-13, 2026-12-12
+JORF — généré le 2026-12-16 00:17 (heure de Paris)
+Archives lues : 5 ; textes retenus : 224 ; JO trouvés : 2026-12-15, 2026-12-13
 
 # JO du 2026-12-15 (n° 0292) — 90 textes au total
 ## Présidence de la République
@@ -152,49 +152,4 @@ Mesures nominatives :
   https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241946
 - Arrêté du 10 décembre 2026 portant admission à la retraite (ingénieurs civils de la défense)
   https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241948
-
-# JO du 2026-12-12 (n° 0290) — 81 textes au total
-## Présidence de la République
-- rien
-
-## Premier ministre
-Textes :
-- Arrêté du 2 décembre 2026 relatif à l'approbation du cahier des charges de l'appel à projets « Résilience des futurs réseaux télécom »
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240205
-- Liste d'aptitude 2027 à l'emploi de président et de vice-président de chambre régionale et territoriale des comptes
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240753
-Mesures nominatives :
-- Décret du 10 décembre 2026 portant nomination (chambres régionales des comptes) - M. BERTOLA (Mathieu)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240745
-
-## Intérieur
-Textes :
-- Décret du 10 décembre 2026 portant francisation de noms et prénoms d'étrangers ayant acquis ou recouvré la nationalité française (Accès protégé)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240757
-- Arrêté du 19 novembre 2026 portant attribution de la qualité d'officier de police judiciaire aux sous-officiers de gendarmerie
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240760
-Mesures nominatives :
-- Décision du 1er décembre 2026 portant délégation de signature (inspection générale de la gendarmerie nationale)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240213
-- Arrêté du 10 décembre 2026 portant cessation de fonctions (directions départementales interministérielles)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240762
-
-## Justice
-Textes :
-- Décret n° 2026-1159 du 11 décembre 2026 relatif à la compétence des commissions pluridisciplinaires des mesures de sûretés en matière d'avis préalable à l'octroi d'une libération conditionnelle à certains condamnés
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240372
-Mesures nominatives :
-- Décret du 10 décembre 2026 portant acceptation de démission et radiation des cadres (magistrature)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240772
-- Décret du 10 décembre 2026 portant élévation de grade et détachement (magistrature) - Mme TARCZYLO (Astrée)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240778
-- Décret du 10 décembre 2026 portant détachement (magistrature) - Mme CHERIF (Alice)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240794
-- Arrêté du 9 décembre 2026 relatif à une société d'exercice libéral à responsabilité limitée et portant nomination d'une notaire (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240809
-
-## Armées
-Mesures nominatives :
-- Arrêté du 2 décembre 2026 portant nomination du directeur général de la formation militaire de l'Ecole de l'air et de l'espace
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240769
 

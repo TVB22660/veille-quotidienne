@@ -1,6 +1,6 @@
-MÉTÉO — généré le 2026-12-15 23:26 (heure de Paris)
+MÉTÉO — généré le 2026-12-16 00:18 (heure de Paris)
 Source : open-meteo
-issy 2026-12-15 code=3 min=10.4 max=12.7 pluie=0 vent=11.6 rafales=24.8 src=open-meteo
-issy 2026-12-16 code=61 min=7.2 max=10.6 pluie=0 vent=15.8 rafales=33.8 src=open-meteo
-trelevern 2026-12-15 code=3 min=10.4 max=14.3 pluie=10 vent=28 rafales=42.1 src=open-meteo
+issy 2026-12-16 code=3 min=7.3 max=10.6 pluie=0 vent=15.8 rafales=33.8 src=open-meteo
+issy 2026-12-17 code=61 min=7.8 max=10.7 pluie=38 vent=15.6 rafales=34.5 src=open-meteo
 trelevern 2026-12-16 code=61 min=9.6 max=13.9 pluie=88 vent=37.8 rafales=58.7 src=open-meteo
+trelevern 2026-12-17 code=3 min=7.2 max=11.7 pluie=18 vent=34 rafales=53.6 src=open-meteo
