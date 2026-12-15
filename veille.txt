@@ -1,7 +1,13 @@
-VEILLE — généré le 2026-12-15 03:38 (heure de Paris)
+VEILLE — généré le 2026-12-15 04:59 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [15/12 04:43] Ouest-France — La présidente du Venezuela gracie 1 200 personnes, dont des prisonniers politiques
+  https://www.ouest-france.fr/monde/venezuela/la-presidente-du-venezuela-gracie-1-200-personnes-dont-des-prisonniers-politiques-0194b326-f822-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un peu moins d’un an après la capture et la destitution de Nicolás Maduro, la présidente par intérim Delcy Rodriguez a décidé d’œuvrer à une réconciliation politique en signant la plus grande grâce présidentielle et en…
+- [15/12 04:33] Le Figaro — Mar-a-Lago, le temple kitsch de la diplomatie trumpienne
+  https://www.lefigaro.fr/international/mar-a-lago-le-temple-kitsch-de-la-diplomatie-trumpienne-20261214
+  RÉCIT - Le président américain a fait de sa résidence clinquante de Floride, où il reçoit les dirigeants du G20, le théâtre de ses représentations.
 - [15/12 03:36] Le Monde — Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques
   https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html
   La liste des personnes graciées n’a pas été communiquée mais des militaires en font partie. Environ 300 sont en prison, les autres sont soumis à des mesures de liberté surveillée.
@@ -53,9 +59,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [14/12 21:43] franceinfo — Au sommet du G20, Vladimir Poutine défend son offensive militaire contre l'Ukraine, plusieurs dirigeants occidentaux l'appellent à nouveau à mettre fin au conflit
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vladimir-poutine-defend-son-offensive-militaire-contre-l-ukraine-devant-le-g20-plusieurs-dirigeants-occidentaux-l-appellent-a-mettre-fin-au-conflit_8329305.html#xtor=RSS-3-[lestitres]
   En visioconférence depuis Moscou, le chef d'Etat russe a récusé lundi toute "invasion" de son voisin, des "mensonges" dénoncés par Kiev.
-- [14/12 21:43] Le Figaro — Mar-a-Lago, le temple kitsch de la diplomatie trumpienne
-  https://www.lefigaro.fr/international/mar-a-lago-le-temple-kitsch-de-la-diplomatie-trumpienne-20261214
-  RÉCIT - Le président américain a fait de sa résidence clinquante de Floride, où il reçoit les dirigeants du G20, le théâtre de ses représentations.
 - [14/12 21:28] franceinfo — Le cacique Raoni, célèbre défenseur de l'Amazonie et des peuples autochtones, est mort à l'âge de 94 ans
   https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html#xtor=RSS-3-[lestitres]
   Reconnaissable à son grand plateau labial, le chef du peuple Kayapo a consacré sa vie à sensibiliser le monde à la déforestation et aux menaces qui pèsent sur les terres et les peuples indigènes.
@@ -95,9 +98,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [14/12 19:30] Le Monde — En Israël, la gestion des otages au cœur de la commission d’enquête sur le 7-Octobre
   https://www.lemonde.fr/international/article/2026/12/14/en-israel-la-gestion-des-otages-au-c-ur-de-la-commission-d-enquete-sur-le-7-octobre_6821617_3210.html
   Attendue depuis trois ans par les familles, l’enquête d’Etat ne concerne pas seulement les failles sécuritaires qui ont permis au Hamas de lancer son attaque sur le territoire hébreu. Elle devrait aussi jeter une lumièr…
-- [14/12 19:14] Le Monde — Près de 13 000 nomades arabes expulsés du Niger se sont réfugiés au Nigeria
-  https://www.lemonde.fr/afrique/article/2026/12/14/pres-de-13-000-nomades-arabes-expulses-du-niger-se-sont-refugies-au-nigeria_6821616_3212.html
-  Des membres de la communauté mahamid, installée depuis des décennies dans le sud-est du Niger, sont accusés par le régime militaire de Niamey de soutenir les groupes djihadistes, en particulier Boko Haram, et sont expul…
 - [14/12 19:00] Le Figaro — En Israël, Gadi Eisenkot approuve une commission d’enquête sur les massacres du 7 Octobre
   https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-approuve-une-commission-d-enquete-sur-les-massacres-du-7-octobre-20261214
   DÉCRYPTAGE - Ses travaux examineront les choix de Benyamin Netanyahou, mais aussi ceux de plusieurs ministres du nouveau cabinet.
@@ -118,6 +118,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   RÉCIT - L’explosion d’une usine d’armement samedi matin, à une vingtaine de kilomètres de Belgrade, frappe un pays plongé en pleine passation des pouvoirs. Le ministre de la Défense n’exclut pas un acte malveillant.
 
 ## France
+- [15/12 04:15] Le Monde — Le réseau 2G disparaît définitivement en France, mardi
+  https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html
+  Après Orange en octobre, les opérateurs Bouygues Telecom et SFR vont éteindre leurs réseaux 2G. Plusieurs appareils sont concernés comme certains systèmes d’alarme d’ascenseurs, qui fonctionnent comme des téléphones pou…
+- [15/12 04:14] Ouest-France — Deux gendarmes seront jugés en Guadeloupe pour homicide involontaire après un contrôle routier
+  https://www.ouest-france.fr/region-guadeloupe/deux-gendarmes-seront-juges-en-guadeloupe-pour-homicide-involontaire-apres-un-controle-routier-c2df2b38-f818-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Six ans après le décès d’un homme d’une soixantaine d’années à la suite de son interpellation après un contrôle routier, deux gendarmes seront jugés l’année prochaine.
 - [15/12 03:00] Ouest-France — 20 ans après Les enfants de Don Quichotte, le droit au logement est-il devenu « une réalité » comme le souhaitait Jacques Chirac ?
   https://www.ouest-france.fr/societe/logement/20-ans-apres-les-enfants-de-don-quichotte-le-droit-au-logement-est-il-devenu-une-realite-comme-le-souhaitait-jacques-chirac-75c27114-f7bb-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Le texte « Dalo », promulgué le 5 mars 2007 après la mobilisation de l’association Les Enfants de Don Quichotte, oblige l’État à proposer en urgence, une solution de logement. Dans les faits, les moyens manquent et les…
@@ -154,9 +160,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [14/12 23:00] Le Figaro — Olivier Sisti, «l’immortel» affilié au grand banditisme ciblé par une septième tentative d’assassinat en 16 ans
   https://www.lefigaro.fr/actualite-france/olivier-sisti-l-immortel-affilie-au-grand-banditisme-cible-par-une-septieme-tentative-d-assassinat-en-16-ans-20261214
   PORTRAIT - Surnommé «Trompe la mort», cet homme de 52 ans, qui s’est toujours présenté comme une victime, a été visé par des tirs de chevrotines, ce lundi.
-- [14/12 22:57] Ouest-France — Mort du chef indigène Raoni : les hommages se multiplient après sa disparition, Lula décrète un deuil officiel de trois jours au Brésil
-  https://www.ouest-france.fr/necrologie/mort-du-chef-indigene-raoni-les-hommages-se-multiplient-apres-sa-disparition-lula-decrete-un-deuil-officiel-de-trois-jours-au-bresil-ab74dc86-f7eb-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le chef indigène brésilien Raoni Metuktire est mort ce lundi 14 décembre 2026, à l’âge de 94 ans. Figure mondiale de la lutte contre la déforestation et pour les droits des peuples autochtones, il a suscité de nombreux…
 - [14/12 22:13] franceinfo — Couches, protections intimes… Le Conseil d'Etat demande au gouvernement d'améliorer la prise en charge des textiles sanitaires à usage unique
   https://www.franceinfo.fr/economie/couches-protections-intimes-le-conseil-d-etat-demande-au-gouvernement-d-ameliorer-la-prise-en-charge-des-textiles-sanitaires-a-usage-unique_8329395.html#xtor=RSS-3-[lestitres]
   Une loi votée en 2020 prévoyait d'appliquer à ces produits le principe du "pollueur-payeur", mais le gouvernement avait ensuite drastiquement limité l'application du texte, le restreignant aux seules lingettes.
@@ -223,9 +226,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [14/12 18:31] Le Monde — Hommage à Ginette Kolinka : la famille s’oppose « à la présence de représentants du Rassemblement national »
   https://www.lemonde.fr/politique/article/2026/12/14/hommage-a-ginette-kolinka-la-famille-s-oppose-a-la-presence-de-representants-du-rassemblement-national_6821612_823448.html
   « Jusqu’à son dernier souffle, elle ne parlait pas politique, mais l’extrême droite, elle ne voulait pas en entendre parler », a déclaré sa belle-fille, Hélène Kolinka, épouse du fils de Ginette Kolinka, Richard Kolinka.
-- [14/12 18:16] Le Monde — Grève à la SNCF : le trafic des trains régionaux toujours perturbé mardi dans l’Ouest parisien
-  https://www.lemonde.fr/economie/article/2026/12/14/greve-a-la-sncf-le-trafic-des-trains-regionaux-toujours-perturbe-mardi-dans-l-ouest-parisien_6821609_3234.html
-  « La circulation des trains de la ligne L sera très perturbée avec un train sur trois, et le trafic du RER A sera perturbé entre Nanterre-Préfecture, Cergy-le-Haut et Poissy avec trois trains sur quatre », prévient le g…
 - [14/12 18:00] Le Monde — 101 affirmations-chocs des candidats à la présidentielle de 2027 et de leurs soutiens fact-checkées
   https://www.lemonde.fr/les-decodeurs/article/2026/12/14/presidentielle-2027-les-candidats-disent-ils-la-verite-101-declarations-passees-au-crible-de-notre-verificateur_6811018_4355771.html
   Les Décodeurs du « Monde » ont vérifié les principales déclarations des candidats à la présidentielle et de leurs entourages, en les confrontant aux faits et aux données de référence.
@@ -344,4 +344,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Laurent Burgoa, sénateur LR, dénonce lundi des faits orchestrés par l'extrême droite. Il annonce saisir les ministres de la Justice et de l'Intérieur.
 
 ## Diagnostic
-- Tri : 4 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 3 article(s) écartés (sport, culture…), 0 renvoyé(s) vers International
