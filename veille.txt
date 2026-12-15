@@ -1,16 +1,25 @@
-VEILLE — généré le 2026-12-15 21:56 (heure de Paris)
+VEILLE — généré le 2026-12-15 23:24 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [15/12 21:54] Le Figaro — EN DIRECT - G20 : la déclaration finale du sommet de Trump ne mentionne pas la guerre en Ukraine
+- [15/12 23:24] Le Figaro — EN DIRECT - G20 : Macron «regrette» que la déclaration finale «ne mentionne pas l’Ukraine»
   https://www.lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215
   Le G20 organisé par le président américain dans un de ses golfs de Floride s’est achevé avec la publication d’une déclaration, signée par la quasi-totalité des pays membres, qui ne mentionne pas la guerre en Ukraine, po…
-- [15/12 21:51] Le Figaro — En désaccord avec le constructeur, la marine espagnole refuse la livraison de son nouveau sous-marin
-  https://www.lefigaro.fr/international/en-desaccord-avec-le-constructeur-la-marine-espagnole-refuse-la-livraison-de-son-nouveau-sous-marin-20261215
-  Alors que le bâtiment devait être officiellement remis à l’Espagne par le constructeur Navantia jeudi à Carthagène, la cérémonie a été annulée. Le report pourrait avoir des conséquences sur les comptes publics espagnols.
-- [15/12 21:41] franceinfo — Sommet du G20 à Miami : le Royaume-Uni dénonce une "propagande" russe "insultante" en Floride
+- [15/12 23:02] Ouest-France — En Floride, un bébé tué dans une crèche par un raton laveur de compagnie
+  https://www.ouest-france.fr/monde/etats-unis/en-floride-un-bebe-tue-dans-une-creche-par-un-raton-laveur-de-compagnie-a8d430aa-f8cf-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un raton laveur domestique a attaqué une fillette de 4 mois laissée sans surveillance dans une crèche non déclarée de Floride. La fillette a succombé à ses blessures et le couple en charge de l’établissement a été placé…
+- [15/12 22:54] franceinfo — Les internautes proposent leurs versions de billets de banque en euros
+  https://www.franceinfo.fr/monde/europe/union-europeenne/les-internautes-proposent-leurs-versions-de-billets-de-banque-en-euros_8330958.html#xtor=RSS-3-%5Bmonde%5D
+  Clins d’œil à la réglementation européenne, références à la pop culture... Des internautes ont publié leurs versions des billets de banque en euros, réalisés en grande majorité avec l’intelligence artificielle, après qu…
+- [15/12 22:45] franceinfo — Sommet du G20 à Miami : Emmanuel Macron se félicite de "l'unité des Européens" face à la Russie en Floride
   https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html#xtor=RSS-3-[lestitres]
-  Lors du sommet organisé dans un golf de Donald Trump, le Premier ministre britannique, Andy Burnham, a dénoncé les propos du chef de la diplomatie russe, Sergueï Lavrov, sur "le régime nazi" de Volodymyr Zelensky.
+  Lors du sommet organisé dans un golf de Donald Trump, le Premier ministre britannique, Andy Burnham, a dénoncé une "propagande extrêmement insultante" du chef de la diplomatie russe, Sergueï Lavrov.
+- [15/12 22:43] Ouest-France — Quinze corps découverts en Californie dans un camion volé
+  https://www.ouest-france.fr/monde/etats-unis/los-angeles/quinze-corps-decouverts-en-californie-dans-un-camion-vole-643c01cc-f8cd-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Quinze cercueils et une dizaine d’urnes funéraires ont été découverts à l’arrière d’un camion de déménagement volé dans le comté de Los Angeles.
+- [15/12 22:22] Le Monde — EN DIRECT, guerre en Ukraine : sept morts dans une attaque de missiles balistiques sur Kiev
+  https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html
+  Selon le médiateur pour les droits humains ukrainien, Dmytro Lubinets, les victimes « se trouvaient simplement à un arrêt de transports en commun » pour « attendre leur bus ». L’attaque russe, menée mardi soir, a aussi…
 - [15/12 21:40] Le Monde — Le Parlement européen lève la procédure qu’il avait engagée contre la Hongrie au nom des « risques de violation de l’Etat de droit »
   https://www.lemonde.fr/international/article/2026/12/15/le-parlement-europeen-leve-la-procedure-qu-il-avait-engagee-contre-la-hongrie-au-nom-des-risques-de-violation-de-l-etat-de-droit_6821914_3210.html
   Les eurodéputés, jugeant suffisantes les réformes déjà adoptées par le nouveau premier ministre hongrois Peter Magyar, ont voté, mardi 15 décembre, pour mettre fin à la procédure de l’article 7 du traité sur l’Union eur…
@@ -20,15 +29,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 21:30] franceinfo — "C'est le voyage de la mort, c'est du suicide" : douze jours en enfer des traversées clandestines
   https://www.franceinfo.fr/monde/europe/migrants/c-est-le-voyage-de-la-mort-c-est-du-suicide-douze-jours-en-enfer-des-traversees-clandestines_8330853.html#xtor=RSS-3-%5Bmonde%5D
   Avec l'espoir de rallier l'Europe, de nombreux réfugiés quittent l'Afrique dans des pirogues au péril de leur vie. Chaque jour, des embarcations partent sur l'Atlantique pour une traversée extrêmement dangereuse où la m…
-- [15/12 21:30] Le Monde — En Ukraine, des familles attendent de retrouver leurs proches à l’occasion du plus large échange de prisonniers depuis le début de la guerre : « Tout tremble autour de moi, j’ai même oublié mon préno…
+- [15/12 21:30] Le Monde — En Ukraine, après quatre ans sans nouvelles, des femmes retrouvent leurs maris lors du plus large échange de prisonniers depuis le début de la guerre : « Tout tremble autour de moi, j’ai même oublié…
   https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html
   Plus de trois mille détenus, Russes et Ukrainiens, doivent être échangés entre mardi 15 et mercredi 16 décembre, dans la région de Tchernihiv, au nord de l’Ukraine. Une partie d’entre eux est arrivée en car, mardi soir,…
 - [15/12 21:30] Le Figaro — Quartiers repris, espoir pour la population civile : à Port-au-Prince, les Salvadoriens mènent la guerre contre les gangs
   https://www.lefigaro.fr/international/quartiers-repris-espoir-pour-la-population-civile-a-port-au-prince-les-salvadoriens-menent-la-guerre-contre-les-gangs-20261215
   REPORTAGE - De nombreux Haïtiens louent le président du Salvador, Nayib Bukele, l’autoproclamé « dictateur le plus cool au monde », qui a envoyé ses soldats reprendre du terrain aux groupes criminels.
-- [15/12 21:09] Le Monde — EN DIRECT, G20 de Miami : Donald Trump s’apprête à clôturer le sommet ; Andy Burnham salue « une discussion très fructueuse, gâchée par un discours de propagande totalement inexact » de la Russie
+- [15/12 21:09] Le Monde — EN DIRECT, G20 de Miami : la déclaration finale du sommet ne mentionne pas la guerre en Ukraine et n’a pas été signée par le Brésil
   https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-donnera-une-conference-de-presse-de-cloture-du-sommet-avant-de-diner-avec-xi-jinping-lors-d-une-nouvelle-rencontre_6821562_3210.html
-  Le président américain, qui reçoit en Floride 35 dirigeants, des pays membres du G20 et de 15 pays invités, doit s’adresser à la presse, avant un dîner avec le président chinois, Xi Jinping.
+  Le communiqué final, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet du G20 organisé par Donald Trump, a été signé par la quasi-totalité des pays membres. Il est par ailleurs…
 - [15/12 21:00] franceinfo — Animaux de compagnie : un jour de congé à leur m0rt ?
   https://www.franceinfo.fr/monde/europe/belgique/animaux-de-compagnie-un-jour-de-conge-a-leur-m0rt_8330604.html#xtor=RSS-3-%5Bmonde%5D
   Le décès d’un animal de compagnie mérite-t-il un jour de congé ? En Belgique, à partir du 1er janvier 2027, les employés de la commune de Molenbeek pourront en bénéficier.
@@ -68,14 +77,8 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 18:28] franceinfo — Message de la BBC, bunker, intervention militaire… Le Royaume-Uni se prépare à la guerre avec la Russie
   https://www.franceinfo.fr/monde/royaume-uni/message-de-la-bbc-bunker-intervention-militaire-le-royaume-uni-se-prepare-a-la-guerre-avec-la-russie_8330589.html#xtor=RSS-3-%5Bmonde%5D
   Face au risque croissant d’un conflit avec la Russie, Londres réactive une planification militaire héritée de la guerre froide pour protéger son territoire et soutenir les alliés de l’Otan.
-- [15/12 18:23] Le Monde — EN DIRECT, guerre en Ukraine : Kiev visée par une attaque de missiles balistiques, plusieurs explosions dans la capitale
-  https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-le-plus-important-echange-de-prisonniers-entre-moscou-et-kiev-depuis-le-debut-de-la-guerre-en-2022-a-debute_6821338_3210.html
-  « Des explosions retentissent en ville. La capitale est la cible d’attaques balistiques », a déclaré le maire de Kiev, Vitali Klitschko.
-- [15/12 18:21] Le Monde — En Syrie, SpaceX autorisé à fournir Internet par Starlink à partir du début de 2027
-  https://www.lemonde.fr/international/article/2026/12/15/en-syrie-spacex-autorise-a-fournir-internet-par-starlink-a-partir-du-debut-de-2027_6821888_3210.html
-  Ce réseau sera dans un premier temps réservé aux institutions publiques ainsi qu’aux entreprises privées, avant d’être proposé aux particuliers.
 - [15/12 18:05] franceinfo — Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20
-  https://www.franceinfo.fr/monde/g20/entre-appels-a-la-regulation-et-concurrence-internationale-l-intelligence-artificielle-est-au-centre-des-discussions-lors-du-sommet-du-g20_8330256.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/g20/entre-appels-a-la-regulation-et-concurrence-internationale-l-intelligence-artificielle-est-au-centre-des-discussions-lors-du-sommet-du-g20_8330256.html#xtor=RSS-3-%5Bmonde%5D
   Alors que les Etats-Unis de Donald Trump se livrent à une lutte effrénée sur le développement de l'IA avec la Chine de Xi Jinping, plusieurs dirigeants tentent d'imposer une régulation dont le président américain ne veu…
 - [15/12 18:03] franceinfo — L'Union européenne veut interdire aux employeurs de se reposer sur l'IA pour licencier ou sanctionner des salariés
   https://www.franceinfo.fr/internet/intelligence-artificielle/l-union-europeenne-veut-interdire-aux-employeurs-de-se-reposer-sur-l-ia-pour-licencier-ou-sanctionner-des-salaries_8330487.html#xtor=RSS-3-%5Bmonde%5D
@@ -92,9 +95,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 16:30] franceinfo — Une arrestation violente d'une femme de 70 ans pousse la police de sa ville à démissionner
   https://www.franceinfo.fr/monde/usa/une-arrestation-violente-d-une-femme-de-70-ans-pousse-la-police-de-sa-ville-a-demissionner_8330409.html#xtor=RSS-3-%5Bmonde%5D
   Linda Mattox, 70 ans, a été violemment arrêtée par un policier à Howe, en Oklahoma, le dimanche 6 décembre. En réaction, l’ensemble de la police de la ville a présenté sa démission.
-- [15/12 15:54] franceinfo — "C'est une perte pour tout le Brésil" : la mort du chef Raoni émeut le monde entier
-  https://www.franceinfo.fr/monde/bresil/c-est-une-perte-pour-tout-le-bresil-la-mort-du-chef-raoni-emeut-le-monde-entier_8330388.html#xtor=RSS-3-%5Bmonde%5D
-  Au lendemain de la mort de Raoni Metuktire, survenue lundi 14 décembre, les hommages pleuvent. Le leader indigène avait réussi à lier son mode de vie autochtone et les représentations internationales auprès des plus pui…
 - [15/12 15:12] Le Figaro — «Mettez fin à la guerre que vous avez déclenchée» : au G20 de Miami, les Européens font front face à Vladimir Poutine
   https://www.lefigaro.fr/international/au-g20-de-miami-l-ombre-de-vladimir-poutine-plane-sur-le-sommet-malgre-son-absence-20261214
   DÉCRYPTAGE - Malgré l’absence de l’Ukraine, le conflit qui déstabilise l’économie mondiale a été évoqué dès l’ouverture de la rencontre.
@@ -121,63 +121,66 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   REPORTAGE - Trahissant sa promesse, le chef de l’État gambien, élu pour un troisième mandat successif, est à l’image de ses voisins toujours tentés de confisquer le pouvoir.
 
 ## France
+- [15/12 23:24] Ouest-France — Faut-il garder les sous-préfectures ? Outre une « dimension symbolique », leurs missions et leur répartition territoriale posent question
+  https://www.ouest-france.fr/politique/institutions/cour-des-comptes/faut-il-garder-les-sous-prefectures-outre-une-dimension-symbolique-leurs-missions-et-leur-repartition-territoriale-posent-question-a359fce8-f87c-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le développement accéléré des démarches en ligne les a privées d’une partie de leurs fonctions. Dans un rapport publié ce mardi 15 décembre, la Cour des comptes appelle à repenser le rôle des sous-préfectures et leurs m…
+- [15/12 23:13] franceinfo — Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise
+  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html#xtor=RSS-3-%5Bpolitique%5D
+  Une cérémonie va être organisée, jeudi 17 décembre, en l'honneur de Ginette Kolinka. Si la rescapée d'Auschwitz s'est toujours opposée au RN, des membres du parti seront bien présents aux Invalides. Marine Le Pen a même…
+- [15/12 23:05] franceinfo — Présidentielle : "Ensemble, nous pouvons gagner", affirme Marine Tondelier lors de son premier meeting avec La France insoumise
+  https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html#xtor=RSS-3-[lestitres]
+  La secrétaire nationale des Ecologistes a partagé la tribune avec des députés insoumis, mardi soir, à Lille.
+- [15/12 22:43] Le Figaro — EN DIRECT - Présidentielle 2027 : Édouard Philippe met en garde contre toute alliance «avec l’extrême droite»
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-ecologistes-ralliement-david-lisnard-meeting-lyon-20261215
+  Invité sur BFMTV, le candidat a estimé que «toute porosité avec l’extrême droite est dangereuse pour notre pays» et dit percevoir une «même menace sur la démocratie» du côté du RN et de LFI, sans pour autant les considé…
+- [15/12 22:33] Le Figaro — L’action Nvidia a perdu 50% de sa valeur depuis son record, des milliers de milliards de dollars envolés
+  https://www.lefigaro.fr/secteur/high-tech/l-action-nvidia-a-perdu-50-de-sa-valeur-depuis-son-record-des-milliers-de-milliards-de-dollars-envoles-20261215
+  Mardi, l’action a clôturé à 119,18 dollars, soit une perte de près de 2900 milliards de dollars de valorisation boursière depuis le 6 octobre. Le titre s’affiche désormais au plus bas depuis mai 2025.
+- [15/12 22:32] Le Figaro — Deux semaines après son agression à Clichy, l’élue PS Julie Martinez dit ne pas savoir si sa grossesse «pourra aller jusqu’au bout»
+  https://www.lefigaro.fr/politique/deux-semaines-apres-son-agression-a-clichy-l-elue-ps-julie-martinez-dit-ne-pas-savoir-si-sa-grossesse-pourra-aller-jusqu-au-bout-20261215
+  Après son agression devant son domicile, l’élue socialiste de Clichy-la-Garenne, enceinte de plusieurs mois, a témoigné sur France 2. Elle s’interroge aussi sur un éventuel lien avec son combat contre les fausses procur…
+- [15/12 22:04] franceinfo — "Ma grossesse est à haut risque" : l'élue PS violemment agressée, témoigne pour la première fois.
+  https://www.franceinfo.fr/politique/ps/ma-grossesse-est-a-haut-risque-l-elue-ps-vi0lemment-agressee-temoigne-pour-la-premiere-fois_8330925.html#xtor=RSS-3-%5Bpolitique%5D
+  "Ma grossesse se passait très bien, aujourd’hui elle est à haut risque." Julie Martinez, élue PS de Clichy-la-Garenne (Hauts-de-Seine), a été victime d’une violente agression devant son domicile, le 2 décembre. Elle se…
+- [15/12 21:59] Le Monde — Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère
+  https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html
+  Le parquet de Paris a ouvert une enquête, mardi 15 décembre, contre l’ancienne chroniqueuse russe des médias du groupe de Vincent Bolloré, qui ne s’était pas inscrite au répertoire de l’influence étrangère, créé en 2024.
 - [15/12 21:51] Le Figaro — Présidentielle 2027 : Marine Le Pen assume le choc frontal avec David Lisnard
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-assume-le-choc-frontal-avec-david-lisnard-20261215
   DÉCRYPTAGE - La charge virulente de Marine Le Pen contre David Lisnard, l’accusant d’être « radical », montre à quel point la candidate RN a changé son analyse sur son concurrent, et son angle d’attaque contre lui.
 - [15/12 21:50] Le Figaro — Akira, l’empire russe du cybercrime, dans la tourmente après une traque policière sans précédent
   https://www.lefigaro.fr/secteur/high-tech/akira-l-empire-russe-du-cybercrime-dans-la-tourmente-apres-une-traque-policiere-sans-precedent-20261215
   RÉCIT - Une vaste opération de police, coordonnée entre douze pays, a porté un coup aux opérations du groupe cybercriminel que l’on pense localisé en Russie. En seulement trois ans, la bande a extorqué 355 millions d’eu…
-- [15/12 21:30] Ouest-France — Cette année-là, la Lune a disparu pendant plusieurs mois : mille ans plus tard, la science a levé le voile sur cette énigme
-  https://www.ouest-france.fr/leditiondusoir/2026-12-15/cette-annee-la-la-lune-a-disparu-pendant-plusieurs-mois-mille-ans-plus-tard-la-science-a-leve-le-voile-sur-cette-enigme-1c4fcfb4-dddc-4443-8a53-0552cc59bdf7?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Pendant plusieurs mois, en l’an 1110, la Lune est devenue invisible aux yeux de l’humanité. Des chercheurs de l’Université de Genève ont publié une étude dans la revue « Scientific Report » pour expliquer le phénomène.…
+- [15/12 21:36] Le Figaro — Lisnard, Le Pen, Royal : les lauréats du prix de l'Humour politique 2026
+  https://www.lefigaro.fr/flash-actu/lisnard-le-pen-royal-les-laureats-du-prix-de-l-humour-politique-2026-20261215
+  Pour la vingt-quatrième édition, le jury de ce prix a désigné neuf personnalités politiques qui ont prononcé «les phrases les plus drôles de l’année, qu’il s’agisse indistinctement d’humour volontaire ou involontaire».
 - [15/12 21:06] Le Figaro — Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka
   https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215
   Emmanuel Macron présidera jeudi, aux Invalides, une cérémonie d’hommage national à l’une des dernières rescapées du camp d’extermination d’Auschwitz-Birkenau, décédée mercredi dernier à l’âge de 101 ans.
-- [15/12 21:04] Ouest-France — Voici ce que le rap et le hip-hop doivent à James Brown, qui continue d’influencer ces musiques, vingt ans après sa mort
-  https://www.ouest-france.fr/leditiondusoir/2026-12-15/voici-ce-que-le-rap-et-le-hip-hop-doivent-a-james-brown-qui-continue-d-influencer-ces-musiques-vingt-ans-apres-sa-mort-d65b00f4-e149-4a03-af4e-a3f5afbca572?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Parce qu’il est très certainement l’un des artistes les plus impactants de la musique d’après-guerre, le chanteur américain, décédé le 25 décembre 2006 à l’âge de 73 ans, est encore une référence pour les artistes d’auj…
 - [15/12 21:00] franceinfo — "À gauche, on est nombreuses et nombreux à dire à Mélenchon qu'il n'est pas carré sur l'antisémitisme" : Caroline De Haas, militante de gauche
   https://www.franceinfo.fr/politique/melenchon/a-gauche-on-est-nombreuses-et-nombreux-a-dire-a-melenchon-qu-il-n-est-pas-carre-sur-l-antisemitisme-caroline-de-haas-militante-de-gauche_8330745.html#xtor=RSS-3-%5Bpolitique%5D
   Caroline De Haas est militante de gauche, formatrice sur les questions de discrimination (VSS, racisme, antisémitisme...). Invitée de l'émissions "C Ce Soir" du 15 décembre 2026, elle affirme que les militantes et milit…
-- [15/12 20:50] Ouest-France — Paris sportifs, cocaïne et défis très lucratifs : bien avant l’ultra-trail, comment la marche de fond fascinait les foules
-  https://www.ouest-france.fr/leditiondusoir/2026-12-15/paris-sportifs-cocaine-et-defis-tres-lucratifs-bien-avant-l-ultra-trail-comment-la-marche-de-fond-fascinait-les-foules-15eb1fb8-a9fb-4fb9-a158-fe9e7997f5a9?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Bien avant l’ultra-trail, des marcheurs repoussaient déjà les limites de l’endurance. Au XIXe siècle, le « pedestrianism » attirait des milliers de spectateurs et suscitait des paris considérables. L’Américain Edward We…
 - [15/12 20:47] Le Monde — A Paris, le premier budget de la mandature d’Emmanuel Grégoire voté, le sort de la taxe foncière en suspens
   https://www.lemonde.fr/politique/article/2026/12/15/a-paris-le-premier-budget-de-la-mandature-d-emmanuel-gregoire-vote-le-sort-de-la-taxe-fonciere-en-suspens_6821911_823448.html
   Le nouvel édile socialiste, Emmanuel Grégoire, entend faire du logement une priorité en augmentant de 160 millions d’euros l’enveloppe qui lui est consacrée. Les débats se cristallisent autour de la possible augmentatio…
 - [15/12 20:39] Le Monde — Budget 2027 : des lignes de TER menacées dans trois régions en raison d’une baisse des compensations annuelles versées par l’Etat
   https://www.lemonde.fr/politique/article/2026/12/15/budget-2027-des-lignes-de-ter-menacees-dans-trois-regions-en-raison-d-une-baisse-des-compensations-annuelles-versees-par-l-etat_6821910_823448.html
   Le budget 2027 prévoit la suppression de 52,5 millions d’euros de compensations annuelles versées par l’Etat aux régions Centre-Val de Loire, des Hauts-de-France et du Grand Est.
-- [15/12 20:30] Ouest-France — Quiz. Êtes-vous incollable sur les chansons d’amour ?
-  https://www.ouest-france.fr/leditiondusoir/2026-12-15/quiz-etes-vous-incollable-sur-les-chansons-d-amour-0291a9a9-c593-4674-80b8-fe4cc4e94d0f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  De Jacques Brel à Johnny Hallyday, d’Édith Piaf à Céline Dion, ces artistes ont chanté l’amour… Saurez-vous reconnaître les paroles, les interprètes, les chansons ? À vous de jouer !
 - [15/12 20:30] Le Figaro — Marine Le Pen : une étape judiciaire décisive dans la course à la présidentielle
   https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215
   DÉCRYPTAGE - La Cour de cassation doit juger, ce mercredi, si elle transmet ou non une question prioritaire de constitutionnalité. De cette décision pourrait dépendre l’éligibilité de la candidate RN.
-- [15/12 20:26] franceinfo — Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html#xtor=RSS-3-%5Bpolitique%5D
-  Une cérémonie va être organisée, jeudi 17 décembre, en l'honneur de Ginette Kolinka. Si la rescapée d'Auschwitz s'est toujours opposée au RN, des membres du parti seront bien présents aux Invalides. Marine Le Pen a même…
-- [15/12 20:25] Ouest-France — Papillomavirus : l’Académie de médecine exhorte à rendre la vaccination obligatoire
-  https://www.ouest-france.fr/sante/vaccin/papillomavirus-lacademie-de-medecine-exhorte-a-rendre-la-vaccination-obligatoire-072e9ac6-f8aa-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’Académie nationale de médecine recommande la vaccination obligatoire en France pour prévenir des milliers de cancers liés chaque année aux papillomavirus humains, jugeant sa simple recommandation insuffisante.
 - [15/12 20:16] Le Figaro — « Les Français n’en veulent plus » : déclassées, les passoires thermiques voient leur prix plonger
   https://www.lefigaro.fr/economie/les-francais-n-en-veulent-plus-declassees-les-passoires-thermiques-voient-leur-prix-plonger-20261215
   DÉCRYPTAGE - Dans un marché immobilier en berne, avec des taux de crédit qui dépassent les 4 % sur 20 ans, les logements mal notés sur l’étiquette énergie sont désormais marqués au fer rouge.
 - [15/12 20:13] Le Monde — EN DIRECT, présidentielle 2027 : les dernières informations politiques
   https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-ou-encore-segolene-royal-les-laureats-du-prix-de-l-humour-politique_6821351_823448.html
   David Lisnard (Nouvelle Energie) a annoncé qu’il se mettra en retrait de la gouvernance de l’Association des maires de France à partir du 15 janvier. Marine Le Pen (RN) a ciblé pour la première fois David Lisnard, dénon…
-- [15/12 20:10] Ouest-France — Mais au fait, pourquoi le Père Noël passe-t-il par la cheminée ?
-  https://www.ouest-france.fr/leditiondusoir/2026-12-15/mais-au-fait-pourquoi-le-pere-noel-passe-t-il-par-la-cheminee-ea5147e7-b7b8-44d8-aee5-e38933e1cd68?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Selon les croyances, la nuit de Noël, le Père Noël descend de son traîneau rempli de cadeaux pour s’engouffrer dans la cheminée et gâter petits et grands. Mais savez-vous d’où vient cette vieille légende ? C’est la « qu…
 - [15/12 20:05] Le Monde — IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger
   https://www.lemonde.fr/pixels/article/2026/12/15/ia-et-desinformation-openai-anthropic-et-meta-ont-mis-au-jour-une-operation-russe-de-recrutement-a-l-etranger_6821906_4408996.html
   Une société moscovite, Skala Technologies, avait mis sur pied une chaîne de production, de la recherche de candidats en ligne à leur acheminement vers la Russie, en ayant recours à plus de 60 technologies et à une dizai…
 - [15/12 20:03] Le Figaro — « Ils prennent leur dose et partent comme des fous » : les ravages du protoxyde d’azote sur les routes
   https://www.lefigaro.fr/actualite-france/ils-prennent-leur-dose-et-partent-comme-des-fous-les-ravages-du-protoxyde-d-azote-sur-les-routes-20261215
   EXCLUSIF - La conduite sous l’emprise de ce gaz aux effets euphorisants s’est totalement banalisée, dans des proportions désormais égales au cannabis selon une nouvelle étude.
-- [15/12 20:00] Ouest-France — Faut-il garder les sous-préfectures ? Outre une « dimension symbolique », leurs missions et leur répartition territoriale posent question
-  https://www.ouest-france.fr/politique/institutions/cour-des-comptes/faut-il-garder-les-sous-prefectures-outre-une-dimension-symbolique-leurs-missions-et-leur-repartition-territoriale-posent-question-a359fce8-f87c-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le développement accéléré des démarches en ligne les a privées d’une partie de leurs fonctions. Dans un rapport publié ce mardi 15 décembre, la Cour des comptes appelle à repenser le rôle des sous-préfectures et leurs m…
 - [15/12 20:00] Le Monde — « Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures
   https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html
   La réduction des missions et des effectifs des 232 sous-préfectures « n’a pas entraîné de révision de leur maillage géographique », regrette la Cour des comptes, dans un rapport publié mardi 15 décembre. La dernière réf…
@@ -198,7 +201,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Violette Spillebout, députée EPR et porte-parole de Gabriel Attal, et Gaëtan Dussausaye, député RN, étaient les invités du Duel de franceinfo ce mardi 15 décembre. Ils sont notamment revenus sur la présence du parti à l…
 - [15/12 19:30] Le Monde — Pour atténuer les nuisances dues aux avions, l’aide à l’insonorisation des habitations proches des aéroports est améliorée
   https://www.lemonde.fr/economie/article/2026/12/15/pour-attenuer-les-nuisances-dues-aux-avions-l-aide-a-l-insonorisation-des-habitations-proches-des-aeroports-est-amelioree_6821899_3234.html
-  Selon un plan dévoilé, mardi 15 décembre, par le ministère des transports, les travaux d’amélioration de l’habitat situé à proximité des grands aéroports seront pris en charge à 100 % et le plafond maximal sera relevé.…
+  Selon un plan dévoilé, mardi 15 décembre, par le ministère des transports, les travaux d’amélioration de l’habitat situé à proximité des grands aéroports seront pris en charge à 100 % et leur plafond maximal sera relevé…
 - [15/12 19:26] franceinfo — Les députés Renaissance dénoncent des mesures "rétroactives" du budget 2027 et veulent saisir le Conseil constitutionnel
   https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-[lestitres]
   Pourtant membres du camp gouvernemental à l'Assemblée nationale, les élus du groupe présidé par Gabriel Attal ont protesté, mardi, contre "la volonté" de Sébastien Lecornu "de modifier rétroactivement les règles fiscale…
@@ -211,6 +214,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 18:58] Le Figaro — La baisse de la natalité commence à ralentir en France
   https://www.lefigaro.fr/flash-actu/la-baisse-de-la-natalite-commence-a-ralentir-en-france-20261215
   DÉCRYPTAGE - Alors que notre pays avait atteint l’an dernier le chiffre le plus bas des naissances, la dénatalité semble « marquer une pause » en 2026, selon un rapport de l’Institut national d’études démographiques.
+- [15/12 18:55] franceinfo — La présidente de l'université de Nantes agressée par une personne masquée, l'établissement dénonce "une montée des tensions"
+  https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/elle-est-profondement-sideree-carine-bernault-la-presidente-de-l-universite-de-nantes-a-ete-agressee-3466874.html#xtor=RSS-3-[lestitres]
+  La présidente de Nantes Université a été victime d'une agression physique ce mardi 15 décembre, à trois jours de l'élection à la présidence à laquelle elle se représente. Choquée, elle porte plainte pour violences contr…
 - [15/12 18:44] Le Monde — Chemins de fer italiens : 200 milliards d’euros d’investissement sur dix ans pour moderniser le réseau et ouvrir de nouvelles lignes
   https://www.lemonde.fr/economie/article/2026/12/15/chemins-de-fer-italiens-200-milliards-d-euros-d-investissement-sur-dix-ans-pour-moderniser-le-reseau-et-ouvrir-de-nouvelles-lignes_6821894_3234.html
   Le détail des dépenses reste encore flou, mais une grande partie sera affectée à la rénovation du réseau et à la modernisation des stations. L’entreprise prévoit aussi l’ouverture de plusieurs lignes dont Milan-Munich e…
@@ -218,20 +224,14 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html
   Le comité technique des véhicules à moteur a validé, mardi 15 décembre, le système de Tesla qui permet la conduite assistée, mais oblige le conducteur à rester vigilant. La décision sera publiée en janvier et Tesla pour…
 - [15/12 18:24] franceinfo — Hommage à Ginette Kolinka : quelles sont les règles d'invitation à un hommage national ?
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-quelles-sont-les-regles-d-invitation-a-un-hommage-national_8330616.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-quelles-sont-les-regles-d-invitation-a-un-hommage-national_8330616.html#xtor=RSS-3-%5Bpolitique%5D
   Le RN confirme son intention d'être présent à l'hommage national à Ginette Kolinka, rescapée d'Auschwitz, contrairement au souhait de sa famille. Quelles sont les règles d'invitation à ce type de cérémonie ?
-- [15/12 18:23] franceinfo — Que peut-on glisser dans les "boîtes de Noël solidaires" destinées aux plus démunis ?
-  https://www.franceinfo.fr/decouverte/noel/que-peut-on-glisser-dans-les-boites-de-noel-solidaires-destinees-aux-plus-demunis_8330460.html#xtor=RSS-3-[lestitres]
-  Importée des Etats-Unis, l'initiative s'est imposée en France depuis 2020 et consiste, avant les fêtes de fin d'année, à glisser dans une boîte des objets essentiels et des petits plaisirs à destination d'une personne e…
 - [15/12 18:12] Le Monde — Présidentielle 2027 : à Mayotte, les derniers chiffres du recensement contredisent encore Marine Le Pen
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-a-mayotte-les-derniers-chiffres-du-recensement-contredisent-encore-marine-le-pen_6821887_6205049.html
   La direction interrégionale de La Réunion-Mayotte de l’Insee a présenté, mardi 15 décembre, ses données détaillées sur l’évolution de la population de l’archipel. La part de la population étrangère à Mayotte, qui à 46 %…
 - [15/12 18:05] Le Monde — L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim
   https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html
   La Comission européenne souhaite encadrer le management algorithmique pour que la gestion des ressources humaines reste entre les mains des êtres humains, et, par le même texte, veut consacrer le droit à la déconnexion.
-- [15/12 18:00] Le Monde — Les militaires français de retour au Tchad après en avoir été sèchement expulsés il y a deux ans
-  https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html
-  Les armées française et tchadienne ont mené lundi un exercice aéroterrestre conjoint, illustrant le retour en grâce de la France dans un pays où le président, Mahamat Idriss Deby, se sait menacé.
 - [15/12 18:00] franceinfo — Hommage à Ginette Kolinka : sa famille refuse la présence du RN
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-sa-famille-refuse-la-presence-du-rn_8330475.html#xtor=RSS-3-%5Bpolitique%5D
   La présence d’élus du Rassemblement national à l’hommage national à Ginette Kolinka, l’une des dernières rescapées du camp d’Auschwitz-Birkenau, fait polémique. Sa famille envisage de ne pas y assister, si le RN est pré…
@@ -256,12 +256,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 16:51] Le Monde — Raphaël Arnault dépose deux plaintes en diffamation contre Jordan Bardella et Marion Maréchal après leurs accusations autour de la mort de Quentin Deranque
   https://www.lemonde.fr/politique/article/2026/12/15/raphael-arnault-depose-deux-plaintes-en-diffamation-contre-jordan-bardella-et-marion-marechal-apres-leurs-accusations-autour-de-la-mort-de-quentin-deranque_6821867_823448.html
   Le président du Rassemblement national avait assuré, selon son avocate, que le député de La France insoumise était « le chef d’une milice qui organise des assassinats politiques dans la République française ». De son cô…
-- [15/12 16:32] Le Monde — L’Assemblée nationale rend hommage à Ginette Kolinka, un des derniers témoins de l’« indicible »
-  https://www.lemonde.fr/politique/article/2026/12/15/l-assemblee-nationale-rend-hommage-a-ginette-kolinka-un-des-derniers-temoins-de-l-indicible_6821863_823448.html
-  Lors d’un hommage suivi d’une minute de silence, mardi dans l’Hémicycle, la présidente Yaël Braun-Pivet a rappelé le combat que menait Ginette Kolinka contre la haine, « à l’heure où le venin de l’antisémitisme se répan…
-- [15/12 16:24] franceinfo — "Si j'ai été déportée, c'est bien parce qu'elle était au pouvoir" : ce que disait Ginette Kolinka à propos de l'extrême droite
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/si-j-ai-ete-deportee-c-est-bien-parce-qu-elle-etait-au-pouvoir-ce-que-disait-ginette-kolinka-a-propos-de-l-extreme-droite_8329965.html#xtor=RSS-3-%5Bpolitique%5D
-  La famille de cette figure majeure de la transmission de la mémoire de la Shoah en France, morte mercredi à l'âge de 101 ans, s'oppose à la présence du Rassemblement national à l'hommage national qui lui sera rendu jeud…
 - [15/12 16:00] Le Figaro — Disparition de Marion Wagon : ce que change le décret publié ce mardi sur l’ADN des victimes de crimes non élucidés
   https://www.lefigaro.fr/actualite-france/disparition-de-marion-wagon-ce-que-change-le-decret-publie-ce-mardi-sur-l-adn-des-victimes-de-crimes-non-elucides-20261215
   Trente ans après sa disparition, le profil génétique de Marion Wagon va enfin pouvoir être exploité. Le décret d’application d’une loi de 2021 sur l’ADN vient d’être publié, relançant l’enquête et le débat sur la protec…
@@ -288,9 +282,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - L’offre augmente-t-elle assez vite pour répondre aux besoins ? Des soignants et des députés s’inquiètent de l’opacité du PLFSS 2027 et redoutent que des patients demandent un suicide assisté sans avoir accè…
 
 ## Gendarmerie-police-justice
-- [15/12 21:55] Le Figaro — Affaire Patrick Bruel: une accusation de viol en 2000 au cœur d’une décision judiciaire qui pourrait rebattre les cartes de l’enquête
-  https://www.lefigaro.fr/faits-divers/affaire-patrick-bruel-une-accusation-de-viol-en-2000-au-coeur-d-une-decision-judiciaire-qui-pourrait-rebattre-les-cartes-de-l-enquete-20261215
-  DÉCRYPTAGE - La chambre de l’instruction de la cour d’appel de Versailles rend mercredi une décision sur la prescription qui pourrait élargir considérablement le périmètre de l’enquête visant le chanteur.
+- [15/12 22:55] Le Monde — Au procès de la Duchère à Lyon, un réquisitoire pour « sortir du piège du narcotrafic »
+  https://www.lemonde.fr/societe/article/2026/12/15/au-proces-de-la-duchere-a-lyon-un-requisitoire-pour-sortir-du-piege-du-narcotrafic_6821917_3224.html
+  Des peines de huit à trente ans de réclusion ont été requises contre les principaux accusés d’une série de crimes sur fonds de trafic de stupéfiants. Pour les deux avocats généraux, « une nouvelle stratégie judiciaire »…
+- [15/12 21:52] franceinfo — Les liens troubles entre les narcotrafiquants français et les hommes de main colombiens
+  https://www.franceinfo.fr/france/auvergne-rhone-alpes/isere/grenoble/les-liens-troubles-entre-les-narcotrafiquants-francais-et-les-hommes-de-main-colombiens_8330898.html#xtor=RSS-3-%5Bfaits-divers%5D
+  À Grenoble, cinq personnes ont été mises en examen, soupçonnées d'avoir séquestré et torturé un homme de 31 ans pendant plus d'un mois. Elles auraient été recrutées par un narcotrafiquant français détenu en Colombie, Ka…
 - [15/12 21:09] franceinfo — Coups de feu à Paris : un homme se suicide après avoir menacé son ex
   https://www.franceinfo.fr/faits-divers/coups-de-feu-a-paris-un-homme-se-suicide-apres-avoir-menace-son-ex_8330832.html#xtor=RSS-3-%5Bfaits-divers%5D
   Un homme a ouvert le feu sur des policiers lundi 14 décembre au soir avant de retourner son arme contre lui. Auparavant, il avait menacé son ex-compagne, qui est parvenue à s'échapper de son appartement.
@@ -333,15 +330,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 14:00] franceinfo — Un homme tire sur un policier après avoir menacé son ex-compagne
   https://www.franceinfo.fr/faits-divers/un-homme-tire-sur-un-policier-apres-avoir-menace-son-ex-compagne_8330280.html#xtor=RSS-3-%5Bfaits-divers%5D
   Un policier a été blessé lundi soir en plein coeur de Paris par un homme qui s'est suicidé en retournant son fusil de chasse contre lui dans sa voiture.
-- [15/12 13:10] franceinfo — Quand la police détourne le slogan "ACAB" des manifestations
-  https://www.franceinfo.fr/l-actu-pour-les-jeunes/quand-la-police-detourne-le-slogan-acab-des-manifestations_8330250.html#xtor=RSS-3-%5Bfaits-divers%5D
-  ACAB, ça veut dire "All Cops Are Bastards", mais maintenant, ça veut aussi dire "Agir avec Courage. Affronter avec Bravoure". Et ça, c'est la police qui le dit dans un plan de communication.
 - [15/12 12:47] Zone Militaire — L’Arabie saoudite va entamer des négociations avec Lockheed Martin pour acquérir 48 chasseurs-bombardiers F-35A
   https://www.opex360.com/2026/12/15/larabie-saoudite-va-entamer-des-negociations-avec-lockheed-martin-pour-acquerir-48-chasseurs-bombardiers-f-35a/
   Le 14 décembre, le président américain, Donald Trump, a confirmé que la Turquie était en bonne voie pour réintégrer le programme F-35, dont elle avait été exclue en 2019 pour avoir acquis, malgré son appartenance à l’Ot…
-- [15/12 12:21] franceinfo — "Vous êtes tellement dans le déni" : un à deux ans de prison avec sursis requis contre des policiers jugés pour des violences lors de l'interpellation de Flavel à Noisiel
-  https://www.franceinfo.fr/faits-divers/police/violences-policieres/vous-etes-tellement-dans-le-deni-un-a-deux-ans-de-prison-avec-sursis-requis-contre-des-policiers-juges-pour-des-violences-lors-de-l-interpellation-de-flavel-a-noisiel_8329488.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Trois fonctionnaires de BAC ont comparu lundi, neuf mois après la violente interpellation de Flavel en Seine-et-Marne. Les vidéos diffusées sur les réseaux sociaux, projetées à l'audience, remettent en cause leur versio…
 - [15/12 10:49] Le Monde — Pillages du 17 octobre à Paris : « près de 230 personnes » ont été présentées à la justice
   https://www.lemonde.fr/societe/article/2026/12/15/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-a-ce-stade_6821814_3224.html
   Les suspects ont été identifiés à l’aide des traces prélevées par la police technique et scientifique, de la vidéosurveillance, des données de téléphonie et de témoignages, selon la procureure de la République de Paris.
@@ -369,12 +360,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [14/12 18:42] Zone Militaire — Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur
   https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/
   Deux menaces se sont généralisées lors de la guerre en Ukraine : les drones FPV [FPV, à pilotage immersif], désormais résilients au brouillage électronique, et les drones d’attaque de type Shahed, dont les performances…
-- [14/12 16:37] Zone Militaire — En route vers la Grèce, un avion espion américain a dû faire demi-tour alors qu’il approchait la base navale de l’Île-Longue
-  https://www.opex360.com/2026/12/14/en-route-vers-la-grece-un-avion-espion-americain-a-du-faire-demi-tour-alors-quil-approchait-la-base-navale-de-lile-longue/
-  Le 12 décembre, l’un des dix-sept avions de renseignement électronique RC-135W Rivet Joint de la 55e Escadre de l’US Air Force a décollé de la base aérienne d’Offut [Nebraska] pour rejoindre celle de Pease, dans le New…
-- [14/12 16:00] Le Monde — Comment la justice française a traqué et arrêté Bassam Al-Hassan, ancien général syrien responsable des attaques chimiques en 2013
-  https://www.lemonde.fr/societe/article/2026/12/14/comment-la-justice-francaise-a-traque-et-arrete-bassam-al-hassan-ancien-general-syrien-responsable-des-attaques-chimiques-en-2013_6821584_3224.html
-  L’ancien bras droit de Bachar Al-Assad a été mis en examen et écroué le 3 décembre en France pour complicités de crimes contre l’humanité. Avant son extradition, l’ex-dignitaire syrien avait longuement été interrogé par…
 
 ## Diagnostic
-- Tri : 13 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
+- Tri : 18 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
