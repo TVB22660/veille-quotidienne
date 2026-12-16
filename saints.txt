@@ -1,4 +1,4 @@
-SAINTS — généré le 2026-12-16 18:35 (heure de Paris)
+SAINTS — généré le 2026-12-16 19:21 (heure de Paris)
 Date : mercredi 16 décembre 2026 (2026-12-16)
 
 ## Calendrier romain actuel (AELF, France)
@@ -8,7 +8,7 @@ Date : mercredi 16 décembre 2026 (2026-12-16)
 - Ligne 2 : de la férie
 - Couleur liturgique : violet
 - Temps liturgique : avent
-- Saint du jour (Nominis) : Sainte Adélaïde - Impératrice du Saint Empire (+ 999)
+- Saint du jour (Nominis) : INDISPONIBLE : URLError <urlopen error timed out>
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
 - Jour : Feria IV Quattuor Temporum in Adventu II. classis
