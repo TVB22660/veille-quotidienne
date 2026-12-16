@@ -1,11 +1,14 @@
-VEILLE — généré le 2026-12-16 03:38 (heure de Paris)
+VEILLE — généré le 2026-12-16 04:07 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [16/12 03:44] Le Figaro — En images : la Thaïlande rend un dernier hommage à la reine mère Sirikit, plus d’un an après sa mort
+  https://www.lefigaro.fr/international/en-images-la-thailande-rend-un-dernier-hommage-a-la-reine-mere-sirikit-plus-d-un-an-apres-sa-mort-20261216
+  Mère de l’actuel roi Maha Vajiralongkorn et veuve du roi Bhumibol Adulyadej, Sirikit s’est éteinte en octobre 2025 à l’âge de 93 ans.
 - [16/12 03:30] Le Monde — Au Texas, les pom-pom girls des Cowboys de Dallas bataillent pour leurs droits
   https://www.lemonde.fr/international/article/2026/12/16/au-texas-les-pom-pom-girls-des-cowboys-de-dallas-bataillent-pour-leurs-droits_6822030_3210.html
   Véritables sportives de haut niveau, les « cheerleaders » de l’équipe locale de football américain dénoncent leur faible rémunération dans un milieu où l’argent coule à flots mais dominé par les hommes et une culture pa…
-- [16/12 03:26] Le Monde — Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis
+- [16/12 03:25] Le Monde — Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis
   https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html
   La mort de cet infirmier de 37 ans, qui manifestait contre la répression de l’immigration menée par l’administration Trump dans la plus grande ville du Minnesota, ainsi que celle peu de temps avant d’une autre Américain…
 - [16/12 03:10] Le Figaro — Cuba : plus de 700 prisonniers graciés à la suite d’un accord avec le Vatican
@@ -14,9 +17,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 02:30] Le Monde — EN DIRECT, guerre en Ukraine : Vladimir Poutine « veut conclure un accord » mais pas Volodymyr Zelensky, selon Donald Trump
   https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html
   Le président américain a aussi estimé, lors du sommet du G20, que son homologue ukrainien, dont le mandat a expiré en 2024, devrait organiser sans attendre une élection présidentielle. Par ailleurs, sept personnes ont é…
-- [16/12 02:08] Le Figaro — En images : la Thaïlande rend un dernier hommage à la reine mère Sirikit, plus d’un an après sa mort
-  https://www.lefigaro.fr/international/en-images-la-thailande-rend-un-dernier-hommage-a-la-reine-mere-sirikit-plus-d-un-an-apres-sa-mort-20261216
-  Mère de l’actuel roi Maha Vajiralongkorn et veuve du roi Bhumibol Adulyadej, Sirikit s’est éteinte en octobre 2025 à l’âge de 93 ans.
 - [16/12 02:03] Le Figaro — EN DIRECT - G20 : Macron «regrette» que la déclaration finale «ne mentionne pas l’Ukraine»
   https://www.lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215
   Le G20 organisé par le président américain dans un de ses golfs de Floride s’est achevé avec la publication d’une déclaration, signée par la quasi-totalité des pays membres, qui ne mentionne pas la guerre en Ukraine, po…
@@ -140,14 +140,17 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 07:30] Le Figaro — «Ce chemin de fer, c’était comme Suez ou Ormuz» : Le Hedjaz, un train de légende à l’épreuve de la reconstruction syrienne
   https://www.lefigaro.fr/international/ce-chemin-de-fer-c-etait-comme-suez-ou-ormuz-le-hedjaz-un-train-de-legende-a-l-epreuve-de-la-reconstruction-syrienne-20261215
   REPORTAGE - Alors que la mythique ligne ferroviaire construite sous l’Empire ottoman et endommagée par la guerre civile est exclue du projet visant à faire de la Syrie un hub logistique régional, les salariés de la comp…
-- [14/12 22:02] Le Figaro — Face au risque accru de cyberattaques, les forces armées britanniques s’interrogent sur le retour des pigeons voyageurs
-  https://www.lefigaro.fr/international/face-au-risque-accru-de-cyberattaques-les-forces-armees-britanniques-s-interrogent-sur-le-retour-des-pigeons-voyageurs-20261214
-  DÉCRYPTAGE - En évoquant cette piste, le patron du renseignement militaire veut faire réfléchir à des moyens rustiques et « résilients », dans une ère de cyberattaques et autres coups bas dans l’environnement électromag…
 
 ## France
+- [16/12 04:00] Ouest-France — Grenoble vote la fin de son jumelage avec la ville israélienne de Rehovot
+  https://www.ouest-france.fr/auvergne-rhone-alpes/grenoble-38000/grenoble-vote-la-fin-de-son-jumelage-avec-la-ville-israelienne-de-rehovot-5246773e-f8e3-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La mairie de Grenoble a décidé de mettre fin à quarante-deux années de jumelage avec la ville israélienne de Rehovot, en raison de la situation à Gaza. Une décision critiquée par l’opposition de droite et la représentat…
+- [16/12 04:00] Ouest-France — INFOGRAPHIE. Les émissions mondiales de carbone liées aux incendies en baisse malgré les feux de forêts dévastateurs
+  https://www.ouest-france.fr/environnement/infographie-les-emissions-mondiales-de-carbone-liees-aux-incendies-en-baisse-malgre-les-feux-de-forets-devastateurs-603e4fb8-f86d-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Alors que plusieurs régions du monde ont été frappées par des incendies, particulièrement violents, les émissions mondiales de carbone liées aux feux ont atteint leur niveau le plus bas depuis 24 ans selon le bilan annu…
 - [16/12 03:28] Le Monde — Un gendarme condamné à vingt ans de prison pour viols avec torture ou actes de barbarie sur deux femmes
   https://www.lemonde.fr/societe/article/2026/12/16/un-gendarme-condamne-a-vingt-ans-de-prison-pour-viols-avec-torture-ou-actes-de-barbarie-sur-deux-femmes_6822029_3224.html
-  L’homme de 56 ans, parti à la retraite de manière anticipée après son interpellation fin 2022, était poursuivi pour des faits commis entre 2014 et 2022 sur deux femmes abusées par une relation d’emprise.
+  L’homme de 56 ans, parti à la retraite de manière anticipée après son interpellation, fin 2022, était poursuivi pour des faits commis entre 2014 et 2022 sur deux femmes abusées par une relation d’emprise.
 - [16/12 03:06] Le Figaro — Semi-conducteurs : TSMC va investir 22 milliards de dollars pour des sites de production au Texas
   https://www.lefigaro.fr/societes/semi-conducteurs-tsmc-va-investir-22-milliards-de-dollars-pour-des-sites-de-production-au-texas-20261216
   Le gouverneur sortant du Texas, Greg Abbott, a annoncé mardi la construction d’un nouveau complexe de production de semi-conducteurs par le groupe taïwanais.
@@ -223,6 +226,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 19:58] franceinfo — Au volant d'une voiture recouverte de guirlandes lumineuses de Noël, un automobiliste de l'Oise se fait rappeler à l'ordre
   https://www.franceinfo.fr/societe/securite-routiere/les-gendarmes-de-l-oise-rappellent-a-l-ordre-un-automobiliste-au-volant-d-une-voiture-recouverte-de-guirlandes-de-noel-lumineuses_8330817.html#xtor=RSS-3-[lestitres]
   Les militaires de la brigade motorisée de Creil ont stoppé cet homme au volant d'une Citroën C3 décorée à l'aide d'une dizaine de guirlandes lumineuses. Il a pu repartir notamment avec un rappel à l'ordre.
+- [15/12 19:50] Le Monde — Démographie : la baisse de la natalité en recul en 2026, un possible « point de bascule »
+  https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html
+  Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025 et 2,8 % en 2024. Un…
 - [15/12 19:46] franceinfo — Une trentaine d'organisations culturelles créent une alliance pour défendre l'audiovisuel public et alertent les candidats à l'élection présidentielle
   https://www.franceinfo.fr/economie/medias/audiovisuel-public/une-trentaine-d-organisations-culturelles-creent-une-alliance-pour-defendre-l-audiovisuel-public-et-alertent-les-candidats-a-l-election-presidentielle_8330784.html#xtor=RSS-3-[lestitres]
   Les signataires de cet appel demandent notamment aux candidats "de reconnaître la culture et l'audiovisuel public comme des domaines d'expression privilégiée de la souveraineté nationale, dans un monde du faux et de la…
@@ -344,4 +350,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L’homme d’affaires a été longuement interrogé, lundi 14 décembre devant le tribunal correctionnel de Paris, sur le fond du dossier qui lui vaut de comparaître pour « corruption d’agent public étranger » et « complicité…
 
 ## Diagnostic
-- Tri : 13 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
+- Tri : 11 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
