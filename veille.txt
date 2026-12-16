@@ -1,10 +1,19 @@
-VEILLE — généré le 2026-12-16 02:31 (heure de Paris)
+VEILLE — généré le 2026-12-16 03:38 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [16/12 02:11] Le Figaro — Cuba : plus de 700 prisonniers graciés à la suite d’un accord avec le Vatican
+- [16/12 03:30] Le Monde — Au Texas, les pom-pom girls des Cowboys de Dallas bataillent pour leurs droits
+  https://www.lemonde.fr/international/article/2026/12/16/au-texas-les-pom-pom-girls-des-cowboys-de-dallas-bataillent-pour-leurs-droits_6822030_3210.html
+  Véritables sportives de haut niveau, les « cheerleaders » de l’équipe locale de football américain dénoncent leur faible rémunération dans un milieu où l’argent coule à flots mais dominé par les hommes et une culture pa…
+- [16/12 03:26] Le Monde — Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis
+  https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html
+  La mort de cet infirmier de 37 ans, qui manifestait contre la répression de l’immigration menée par l’administration Trump dans la plus grande ville du Minnesota, ainsi que celle peu de temps avant d’une autre Américain…
+- [16/12 03:10] Le Figaro — Cuba : plus de 700 prisonniers graciés à la suite d’un accord avec le Vatican
   https://www.lefigaro.fr/international/cuba-plus-de-700-prisonniers-gracies-a-la-suite-d-un-accord-avec-le-vatican-20261216
   Le gouvernement cubain a annoncé mardi avoir informé le Vatican de sa décision d’accorder une grâce présidentielle à 709 personnes condamnées, à l’occasion des fêtes de Noël.
+- [16/12 02:30] Le Monde — EN DIRECT, guerre en Ukraine : Vladimir Poutine « veut conclure un accord » mais pas Volodymyr Zelensky, selon Donald Trump
+  https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html
+  Le président américain a aussi estimé, lors du sommet du G20, que son homologue ukrainien, dont le mandat a expiré en 2024, devrait organiser sans attendre une élection présidentielle. Par ailleurs, sept personnes ont é…
 - [16/12 02:08] Le Figaro — En images : la Thaïlande rend un dernier hommage à la reine mère Sirikit, plus d’un an après sa mort
   https://www.lefigaro.fr/international/en-images-la-thailande-rend-un-dernier-hommage-a-la-reine-mere-sirikit-plus-d-un-an-apres-sa-mort-20261216
   Mère de l’actuel roi Maha Vajiralongkorn et veuve du roi Bhumibol Adulyadej, Sirikit s’est éteinte en octobre 2025 à l’âge de 93 ans.
@@ -44,9 +53,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 22:54] franceinfo — Les internautes proposent leurs versions de billets de banque en euros
   https://www.franceinfo.fr/monde/europe/union-europeenne/les-internautes-proposent-leurs-versions-de-billets-de-banque-en-euros_8330958.html#xtor=RSS-3-%5Bmonde%5D
   Clins d’œil à la réglementation européenne, références à la pop culture... Des internautes ont publié leurs versions des billets de banque en euros, réalisés en grande majorité avec l’intelligence artificielle, après qu…
-- [15/12 22:22] Le Monde — EN DIRECT, guerre en Ukraine : sept morts dans une attaque de missiles balistiques sur Kiev
-  https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html
-  Selon le médiateur pour les droits humains ukrainien, Dmytro Lubinets, les victimes « se trouvaient simplement à un arrêt de transports en commun » pour « attendre leur bus ». L’attaque russe, menée mardi soir, a aussi…
 - [15/12 21:40] Le Monde — Le Parlement européen lève la procédure qu’il avait engagée contre la Hongrie au nom des « risques de violation de l’Etat de droit »
   https://www.lemonde.fr/international/article/2026/12/15/le-parlement-europeen-leve-la-procedure-qu-il-avait-engagee-contre-la-hongrie-au-nom-des-risques-de-violation-de-l-etat-de-droit_6821914_3210.html
   Les eurodéputés, jugeant suffisantes les réformes déjà adoptées par le nouveau premier ministre hongrois Peter Magyar, ont voté, mardi 15 décembre, pour mettre fin à la procédure de l’article 7 du traité sur l’Union eur…
@@ -68,6 +74,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 20:05] Le Figaro — Au G20, chez lui, Donald Trump plus isolé que jamais face aux Européens et à la Chine
   https://www.lefigaro.fr/international/au-g20-chez-lui-donald-trump-plus-isole-que-jamais-face-aux-europeens-et-a-la-chine-20261215
   DÉCRYPTAGE - Malgré la pompe et les ors du sommet de Miami, le président américain a été contredit pour son soutien à la Russie et sa politique de taxes douanières.
+- [15/12 20:05] Le Monde — IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger
+  https://www.lemonde.fr/pixels/article/2026/12/15/ia-et-desinformation-openai-anthropic-et-meta-ont-mis-au-jour-une-operation-russe-de-recrutement-a-l-etranger_6821906_4408996.html
+  Une société moscovite, Skala Technologies, avait mis sur pied une chaîne de production, de la recherche de candidats en ligne à leur acheminement vers la Russie, en ayant recours à plus de 60 technologies et à une dizai…
 - [15/12 20:00] Le Figaro — Guet-apens, élections reportées, soutien américain : au Venezuela, l’opposition désemparée face aux tenants du régime
   https://www.lefigaro.fr/international/guet-apens-elections-reportees-soutien-americain-au-venezuela-l-opposition-desemparee-face-aux-tenants-du-regime-20261215
   RÉCIT - L’Administration Trump et la présidente par intérim du pays maîtrisent le calendrier électoral, bloquant tout retour à un jeu politique normal.
@@ -89,15 +98,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 18:39] Le Monde — « 1933 ! » : le discours d’Ulrich Siegmund interrompu en Allemagne
   https://www.lemonde.fr/international/video/2026/12/15/1933-le-discours-d-ulrich-siegmund-interrompu-en-allemagne_6821893_3210.html
   Le ministre-président de la Saxe-Anhalt, appartenant au parti d’extrême droite Alternative für Deutschland, a annoncé la création d’un service chargé de la « remigration » dans son Land.
-- [15/12 18:38] Le Monde — Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain » après le départ du gouvernement Nétanyahou
-  https://www.lemonde.fr/international/article/2026/12/15/le-nouveau-gouvernement-d-israel-promet-d-agir-contre-les-violences-des-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-kaja-kallas-attend-des-actes_6821834_3211.html
-  Le ministre des affaires étrangères israélien, Yaïr Lapid, a promis de mettre fin aux nombreuses violences de colons commises envers les Palestiniens en Cisjordanie occupée, en affirmant que ceux qui les avaient critiqu…
 - [15/12 18:34] franceinfo — Des oiseaux, des fleuves, des bâtiments européens… Pourquoi ces choix sur les nouveaux billets d'euros ?
   https://www.franceinfo.fr/monde/europe/union-europeenne/des-oiseaux-des-fleuves-des-batiments-europeens-pourquoi-ces-choix-sur-les-nouveaux-billets-d-euros_8330016.html#xtor=RSS-3-%5Bmonde%5D
   Le nouveau design des billets d'euros, pourtant choisi par plus de neuf millions d'Européens, s'attire des critiques. Certains auraient préféré y voir les visages de personnalités.
-- [15/12 18:30] Le Monde — Le système de conduite assistée de Tesla devrait être fonctionnel en France en janvier 2027
-  https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html
-  Le comité technique des véhicules à moteur a validé, mardi 15 décembre, le système de Tesla qui permet la conduite assistée, mais oblige le conducteur à rester vigilant. La décision sera publiée en janvier et Tesla pour…
 - [15/12 18:30] Le Figaro — Comment les Européens cherchent à protéger le soutien à long terme à l’Ukraine en cas de victoire de Marine Le Pen
   https://www.lefigaro.fr/international/comment-les-europeens-cherchent-a-proteger-le-soutien-a-long-terme-a-l-ukraine-en-cas-de-victoire-de-marine-le-pen-20261215
   DÉCRYPTAGE - Un nouveau prêt de 45 milliards d’euros à Kiev est tributaire d’un accord sur le futur budget de l’UE, dont les négociations ont été reportées à la mi-janvier après l’alternance politique en Espagne. À Brux…
@@ -142,12 +145,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - En évoquant cette piste, le patron du renseignement militaire veut faire réfléchir à des moyens rustiques et « résilients », dans une ère de cyberattaques et autres coups bas dans l’environnement électromag…
 
 ## France
+- [16/12 03:28] Le Monde — Un gendarme condamné à vingt ans de prison pour viols avec torture ou actes de barbarie sur deux femmes
+  https://www.lemonde.fr/societe/article/2026/12/16/un-gendarme-condamne-a-vingt-ans-de-prison-pour-viols-avec-torture-ou-actes-de-barbarie-sur-deux-femmes_6822029_3224.html
+  L’homme de 56 ans, parti à la retraite de manière anticipée après son interpellation fin 2022, était poursuivi pour des faits commis entre 2014 et 2022 sur deux femmes abusées par une relation d’emprise.
+- [16/12 03:06] Le Figaro — Semi-conducteurs : TSMC va investir 22 milliards de dollars pour des sites de production au Texas
+  https://www.lefigaro.fr/societes/semi-conducteurs-tsmc-va-investir-22-milliards-de-dollars-pour-des-sites-de-production-au-texas-20261216
+  Le gouverneur sortant du Texas, Greg Abbott, a annoncé mardi la construction d’un nouveau complexe de production de semi-conducteurs par le groupe taïwanais.
 - [16/12 02:22] Le Monde — Papillomavirus humains : l’Académie de médecine plaide pour la vaccination obligatoire chez les jeunes de 11 à 14 ans
   https://www.lemonde.fr/sante/article/2026/12/16/papillomavirus-humains-l-academie-de-medecine-plaide-pour-la-vaccination-obligatoire-chez-les-jeunes-de-11-a-14-ans_6821995_1651302.html
   L’institution estime que la seule recommandation du vaccin « revient à laisser la protection contre les cancers liés aux papillomavirus humains dépendre du lieu de vie et du milieu social ». Elle rappelle qu’à ce jour,…
-- [16/12 02:01] Le Figaro — Semi-conducteurs : TSMC va investir 22 milliards de dollars pour des sites de production au Texas
-  https://www.lefigaro.fr/societes/semi-conducteurs-tsmc-va-investir-22-milliards-de-dollars-pour-des-sites-de-production-au-texas-20261216
-  Le gouverneur sortant du Texas, Greg Abbott, a annoncé mardi la construction d’un nouveau complexe de production de semi-conducteurs par le groupe taïwanais.
 - [16/12 01:23] Le Monde — L’université de Nantes condamne l’agression de sa présidente, Carine Bernault, par un « individu masqué »
   https://www.lemonde.fr/societe/article/2026/12/16/l-universite-de-nantes-condamne-l-agression-de-sa-presidente-carine-bernault-par-un-individu-masque_6821962_3224.html
   « Aucun désaccord, aucune revendication ne saurait justifier la violence, les intimidations ou les menaces », a souligné l’établissement dans un communiqué, ajoutant que Carine Bernault avait porté plainte contre X.
@@ -205,9 +211,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 20:30] Le Figaro — Marine Le Pen : une étape judiciaire décisive dans la course à la présidentielle
   https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215
   DÉCRYPTAGE - La Cour de cassation doit juger, ce mercredi, si elle transmet ou non une question prioritaire de constitutionnalité. De cette décision pourrait dépendre l’éligibilité de la candidate RN.
-- [15/12 20:05] Le Monde — IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger
-  https://www.lemonde.fr/pixels/article/2026/12/15/ia-et-desinformation-openai-anthropic-et-meta-ont-mis-au-jour-une-operation-russe-de-recrutement-a-l-etranger_6821906_4408996.html
-  Une société moscovite, Skala Technologies, avait mis sur pied une chaîne de production, de la recherche de candidats en ligne à leur acheminement vers la Russie, en ayant recours à plus de 60 technologies et à une dizai…
 - [15/12 20:03] Le Figaro — « Ils prennent leur dose et partent comme des fous » : les ravages du protoxyde d’azote sur les routes
   https://www.lefigaro.fr/actualite-france/ils-prennent-leur-dose-et-partent-comme-des-fous-les-ravages-du-protoxyde-d-azote-sur-les-routes-20261215
   EXCLUSIF - La conduite sous l’emprise de ce gaz aux effets euphorisants s’est totalement banalisée, dans des proportions désormais égales au cannabis selon une nouvelle étude.
@@ -220,9 +223,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 19:58] franceinfo — Au volant d'une voiture recouverte de guirlandes lumineuses de Noël, un automobiliste de l'Oise se fait rappeler à l'ordre
   https://www.franceinfo.fr/societe/securite-routiere/les-gendarmes-de-l-oise-rappellent-a-l-ordre-un-automobiliste-au-volant-d-une-voiture-recouverte-de-guirlandes-de-noel-lumineuses_8330817.html#xtor=RSS-3-[lestitres]
   Les militaires de la brigade motorisée de Creil ont stoppé cet homme au volant d'une Citroën C3 décorée à l'aide d'une dizaine de guirlandes lumineuses. Il a pu repartir notamment avec un rappel à l'ordre.
-- [15/12 19:50] Le Monde — Démographie : la baisse de la natalité en recul en 2026, un possible « point de bascule »
-  https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html
-  Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025 et 2,8 % en 2024. Un…
 - [15/12 19:46] franceinfo — Une trentaine d'organisations culturelles créent une alliance pour défendre l'audiovisuel public et alertent les candidats à l'élection présidentielle
   https://www.franceinfo.fr/economie/medias/audiovisuel-public/une-trentaine-d-organisations-culturelles-creent-une-alliance-pour-defendre-l-audiovisuel-public-et-alertent-les-candidats-a-l-election-presidentielle_8330784.html#xtor=RSS-3-[lestitres]
   Les signataires de cet appel demandent notamment aux candidats "de reconnaître la culture et l'audiovisuel public comme des domaines d'expression privilégiée de la souveraineté nationale, dans un monde du faux et de la…
@@ -280,9 +280,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 06:00] Le Figaro — Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?
   https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215
   ANALYSE - Les électeurs qui redoutent un duel Le Pen-Mélenchon au second tour se comportent comme s’ils faisaient défiler les candidatures sur une application de rencontres. Logique, dans une campagne où les algorithmes…
-- [14/12 21:19] Le Figaro — Cinq mois après l’adoption de la loi sur l’aide à mourir, le grand flou autour des soins palliatifs
-  https://www.lefigaro.fr/actualite-france/cinq-mois-apres-l-adoption-de-la-loi-sur-l-aide-a-mourir-le-grand-flou-autour-des-soins-palliatifs-20261214
-  DÉCRYPTAGE - L’offre augmente-t-elle assez vite pour répondre aux besoins ? Des soignants et des députés s’inquiètent de l’opacité du PLFSS 2027 et redoutent que des patients demandent un suicide assisté sans avoir accè…
 
 ## Gendarmerie-police-justice
 - [15/12 23:22] franceinfo — "Ça part très, très vite" : pourquoi des incendies se propagent dans les ports français ?
@@ -345,12 +342,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 08:02] Le Monde — Vincent Bolloré campe sur ses positions de patron « pas informé » au cours de son procès pour « corruption »
   https://www.lemonde.fr/societe/article/2026/12/15/a-son-proces-pour-corruption-vincent-bollore-campe-sur-ses-positions-de-patron-pas-informe_6821794_3224.html
   L’homme d’affaires a été longuement interrogé, lundi 14 décembre devant le tribunal correctionnel de Paris, sur le fond du dossier qui lui vaut de comparaître pour « corruption d’agent public étranger » et « complicité…
-- [15/12 06:30] Le Monde — A Marseille, huit ans après les effondrements de la rue d’Aubagne, la question du mal-logement reste « une cicatrice ouverte »
-  https://www.lemonde.fr/societe/article/2026/12/15/au-proces-en-appel-des-effondrements-de-la-rue-d-aubagne-a-marseille-la-question-du-mal-logement-reste-une-cicatrice-ouverte_6821785_3224.html
-  Alors que le procès en appel se tient jusqu’au 18 décembre, la ville fait toujours face au défi de résorber l’habitat indigne depuis le drame du 5 novembre 2018. Une tâche colossale, qui ne pourra se faire que sur le te…
-- [15/12 05:41] Le Monde — Affaire Marion Wagon : le décret permettant de comparer l’ADN de la fillette, disparue en 1996 à l’âge de 10 ans, à un fichier national a été publié
-  https://www.lemonde.fr/societe/article/2026/12/15/affaire-marion-wagon-publication-du-decret-permettant-d-integrer-l-adn-de-l-enfant-disparue-a-une-base-de-donnees-nationale-des-empreintes-genetiques_6821772_3224.html
-  Emmanuel Macron s’était engagé à répondre favorablement à l’appel du père de l’enfant disparue à l’âge de 10 ans, en 1996. L’inscription de l’ADN des victimes de crimes non élucidés au Fnaeg facilitera des recoupements.
 
 ## Diagnostic
 - Tri : 13 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
