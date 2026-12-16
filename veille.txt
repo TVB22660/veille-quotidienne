@@ -1,7 +1,22 @@
-VEILLE — généré le 2026-12-16 00:17 (heure de Paris)
+VEILLE — généré le 2026-12-16 01:13 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [16/12 01:10] Ouest-France — Un agent de l’ICE inculpé pour le meurtre d’un manifestant à Minneapolis en janvier
+  https://www.ouest-france.fr/monde/etats-unis/un-agent-de-lice-inculpe-pour-le-meurtre-dun-manifestant-a-minneapolis-en-janvier-f97b46cc-f8d1-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les procureurs du Minnesota ont inculpé un agent de la ‌police des frontières pour ‌le meurtre d’Alex Pretti, un infirmier de Minneapolis qui participait en janvier à une manifestation contre ‌les méthodes brutales empl…
+- [16/12 00:37] Le Figaro — EN DIRECT - G20 : Macron «regrette» que la déclaration finale «ne mentionne pas l’Ukraine»
+  https://www.lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215
+  Le G20 organisé par le président américain dans un de ses golfs de Floride s’est achevé avec la publication d’une déclaration, signée par la quasi-totalité des pays membres, qui ne mentionne pas la guerre en Ukraine, po…
+- [16/12 00:29] Le Monde — EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture
+  https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html
+  Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet du G20 organisé par Donald Trump, a été signé par la quasi-totalité des pays membres. Il est par ai…
+- [16/12 00:17] franceinfo — Sommet du G20 à Miami : Emmanuel Macron se félicite de "l'unité des Européens" face à la Russie en Floride
+  https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html#xtor=RSS-3-[lestitres]
+  Lors du sommet organisé dans un golf de Donald Trump, le Premier ministre britannique, Andy Burnham, a dénoncé une "propagande extrêmement insultante" du chef de la diplomatie russe, Sergueï Lavrov.
+- [16/12 00:15] franceinfo — Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale
+  https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]
+  La Russie a salué, mardi, le refus opposé par les Etats-Unis face aux tentatives européennes d'inclure "des passages politisés ou axés sur l'Ukraine" dans le texte final.
 - [15/12 23:49] Le Figaro — Face aux cyberattaques, le Canada appelle ses citoyens à conserver de l’argent liquide et à constituer des réserves
   https://www.lefigaro.fr/international/face-aux-cyberattaques-le-canada-appelle-ses-citoyens-a-conserver-de-l-argent-liquide-et-a-constituer-des-reserves-20261215
   Récemment victime d’une cyberattaque menée avec l’aide de l’IA, le gouvernement canadien a présenté mardi un plan visant à renforcer sa cybersécurité.
@@ -12,14 +27,11 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html
   Réunies mardi 15 décembre au ministère de l’intérieur pour de nouvelles consultations, les forces politiques n’ont pas réussi à s’accorder sur le très sensible calendrier électoral. La majorité réclame néanmoins l’avanc…
 - [15/12 23:42] franceinfo — Emmanuel Macron appelle le RN à "tirer les conclusions" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-%5Bpolitique%5D
+  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]
   "Les engagements de madame Kolinka, ses déclarations, les souhaits de la famille, devraient conduire chacun à en tirer les conclusions", a insisté le chef de l'Etat, mardi, en marge du sommet du G20 à Miami.
 - [15/12 23:37] franceinfo — "C'est le voyage de la mort, c'est du suicide" : douze jours en enfer des traversées clandestines
   https://www.franceinfo.fr/monde/europe/migrants/c-est-le-voyage-de-la-mort-c-est-du-suicide-douze-jours-en-enfer-des-traversees-clandestines_8330853.html#xtor=RSS-3-%5Bmonde%5D
   Avec l'espoir de rallier l'Europe, de nombreux réfugiés quittent l'Afrique dans des pirogues au péril de leur vie. Chaque jour, des embarcations partent sur l'Atlantique pour une traversée extrêmement dangereuse où la m…
-- [15/12 23:36] Le Figaro — EN DIRECT - G20 : Macron «regrette» que la déclaration finale «ne mentionne pas l’Ukraine»
-  https://www.lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215
-  Le G20 organisé par le président américain dans un de ses golfs de Floride s’est achevé avec la publication d’une déclaration, signée par la quasi-totalité des pays membres, qui ne mentionne pas la guerre en Ukraine, po…
 - [15/12 23:34] Le Figaro — En Ukraine, une influenceuse française provoque l’indignation après avoir tué un cerf dans une zone interdite à la chasse
   https://www.lefigaro.fr/international/en-ukraine-une-influenceuse-francaise-provoque-l-indignation-apres-avoir-tue-un-cerf-dans-une-zone-interdite-a-la-chasse-20261215
   Passionnée d’armes à feu et de chasse, Johanna Clermont a publié le 13 décembre une série de photos d’elle et de son butin sur ses réseaux sociaux, dans la région de Volhynie. La police a ouvert une enquête.
@@ -29,12 +41,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 22:54] franceinfo — Les internautes proposent leurs versions de billets de banque en euros
   https://www.franceinfo.fr/monde/europe/union-europeenne/les-internautes-proposent-leurs-versions-de-billets-de-banque-en-euros_8330958.html#xtor=RSS-3-%5Bmonde%5D
   Clins d’œil à la réglementation européenne, références à la pop culture... Des internautes ont publié leurs versions des billets de banque en euros, réalisés en grande majorité avec l’intelligence artificielle, après qu…
-- [15/12 22:45] franceinfo — Sommet du G20 à Miami : Emmanuel Macron se félicite de "l'unité des Européens" face à la Russie en Floride
-  https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html#xtor=RSS-3-[lestitres]
-  Lors du sommet organisé dans un golf de Donald Trump, le Premier ministre britannique, Andy Burnham, a dénoncé une "propagande extrêmement insultante" du chef de la diplomatie russe, Sergueï Lavrov.
-- [15/12 22:43] Ouest-France — Quinze corps découverts en Californie dans un camion volé
-  https://www.ouest-france.fr/monde/etats-unis/los-angeles/quinze-corps-decouverts-en-californie-dans-un-camion-vole-643c01cc-f8cd-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Quinze cercueils et une dizaine d’urnes funéraires ont été découverts à l’arrière d’un camion de déménagement volé dans le comté de Los Angeles.
 - [15/12 22:22] Le Monde — EN DIRECT, guerre en Ukraine : sept morts dans une attaque de missiles balistiques sur Kiev
   https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html
   Selon le médiateur pour les droits humains ukrainien, Dmytro Lubinets, les victimes « se trouvaient simplement à un arrêt de transports en commun » pour « attendre leur bus ». L’attaque russe, menée mardi soir, a aussi…
@@ -50,9 +56,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 21:30] Le Figaro — Quartiers repris, espoir pour la population civile : à Port-au-Prince, les Salvadoriens mènent la guerre contre les gangs
   https://www.lefigaro.fr/international/quartiers-repris-espoir-pour-la-population-civile-a-port-au-prince-les-salvadoriens-menent-la-guerre-contre-les-gangs-20261215
   REPORTAGE - De nombreux Haïtiens louent le président du Salvador, Nayib Bukele, l’autoproclamé « dictateur le plus cool au monde », qui a envoyé ses soldats reprendre du terrain aux groupes criminels.
-- [15/12 21:09] Le Monde — EN DIRECT, G20 de Miami : la déclaration finale du sommet ne mentionne pas la guerre en Ukraine, et n’a pas été signée par le Brésil en raison du « silence » sur le climat
-  https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-donnera-une-conference-de-presse-de-cloture-du-sommet-avant-de-diner-avec-xi-jinping-lors-d-une-nouvelle-rencontre_6821562_3210.html
-  Le communiqué final, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet du G20 organisé par Donald Trump, a été signé par la quasi-totalité des pays membres. Il est par ailleurs…
 - [15/12 21:00] franceinfo — Animaux de compagnie : un jour de congé à leur m0rt ?
   https://www.franceinfo.fr/monde/europe/belgique/animaux-de-compagnie-un-jour-de-conge-a-leur-m0rt_8330604.html#xtor=RSS-3-%5Bmonde%5D
   Le décès d’un animal de compagnie mérite-t-il un jour de congé ? En Belgique, à partir du 1er janvier 2027, les employés de la commune de Molenbeek pourront en bénéficier.
@@ -84,7 +87,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lemonde.fr/international/article/2026/12/15/le-nouveau-gouvernement-d-israel-promet-d-agir-contre-les-violences-des-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-kaja-kallas-attend-des-actes_6821834_3211.html
   Le ministre des affaires étrangères israélien, Yaïr Lapid, a promis de mettre fin aux nombreuses violences de colons commises envers les Palestiniens en Cisjordanie occupée, en affirmant que ceux qui les avaient critiqu…
 - [15/12 18:34] franceinfo — Des oiseaux, des fleuves, des bâtiments européens… Pourquoi ces choix sur les nouveaux billets d'euros ?
-  https://www.franceinfo.fr/monde/europe/union-europeenne/des-oiseaux-des-fleuves-des-batiments-europeens-pourquoi-ces-choix-sur-les-nouveaux-billets-d-euros_8330016.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/union-europeenne/des-oiseaux-des-fleuves-des-batiments-europeens-pourquoi-ces-choix-sur-les-nouveaux-billets-d-euros_8330016.html#xtor=RSS-3-%5Bmonde%5D
   Le nouveau design des billets d'euros, pourtant choisi par plus de neuf millions d'Européens, s'attire des critiques. Certains auraient préféré y voir les visages de personnalités.
 - [15/12 18:30] Le Monde — Le système de conduite assistée de Tesla devrait être fonctionnel en France en janvier 2027
   https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html
@@ -110,9 +113,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 16:51] franceinfo — Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html#xtor=RSS-3-%5Bmonde%5D
   Kiev et Moscou engagent le plus vaste échange de prisonniers depuis le début du conflit : 1 700 hommes de chaque camp vont rentrer chez eux. Certains sont en captivité depuis des mois ou des années.
-- [15/12 16:30] franceinfo — Une arrestation violente d'une femme de 70 ans pousse la police de sa ville à démissionner
-  https://www.franceinfo.fr/monde/usa/une-arrestation-violente-d-une-femme-de-70-ans-pousse-la-police-de-sa-ville-a-demissionner_8330409.html#xtor=RSS-3-%5Bmonde%5D
-  Linda Mattox, 70 ans, a été violemment arrêtée par un policier à Howe, en Oklahoma, le dimanche 6 décembre. En réaction, l’ensemble de la police de la ville a présenté sa démission.
 - [15/12 15:12] Le Figaro — «Mettez fin à la guerre que vous avez déclenchée» : au G20 de Miami, les Européens font front face à Vladimir Poutine
   https://www.lefigaro.fr/international/au-g20-de-miami-l-ombre-de-vladimir-poutine-plane-sur-le-sommet-malgre-son-absence-20261214
   DÉCRYPTAGE - Malgré l’absence de l’Ukraine, le conflit qui déstabilise l’économie mondiale a été évoqué dès l’ouverture de la rencontre.
@@ -136,6 +136,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - En évoquant cette piste, le patron du renseignement militaire veut faire réfléchir à des moyens rustiques et « résilients », dans une ère de cyberattaques et autres coups bas dans l’environnement électromag…
 
 ## France
+- [16/12 00:46] Le Monde — Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée
+  https://www.lemonde.fr/politique/article/2026/12/16/le-senat-adopte-a-l-unanimite-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-malgre-des-reserves-sur-sa-portee_6821929_823448.html
+  L’exécutif présente ce texte, qu’il a lui-même initié, comme une réponse à la recrudescence des actes de haine. Son examen à l’Assemblée nationale, à la mi-janvier, s’annonce plus mouvementé, tandis qu’une précédente in…
+- [16/12 00:32] Ouest-France — Malgré quelques réserves, les sénateurs approuvent le projet de loi racisme et antisémitisme
+  https://www.ouest-france.fr/societe/racisme/malgre-quelques-reserves-les-senateurs-approuvent-le-projet-de-loi-racisme-et-antisemitisme-402d6a4c-f8db-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Très réservé sur la portée du texte, le Sénat a approuvé le projet de loi de lutte contre le racisme et l’antisémitisme, une initiative gouvernementale volontairement consensuelle sur des thématiques très sensibles à l’…
+- [16/12 00:22] franceinfo — Le député RN Julien Odoul associe la gauche à une "idéologie pédophile", les députés PS réclament des sanctions
+  https://www.franceinfo.fr/politique/front-national/le-depute-rn-julien-odoul-associe-la-gauche-a-une-ideologie-pedophile-les-deputes-ps-reclament-des-sanctions_8330940.html#xtor=RSS-3-[lestitres]
+  L'élu du Rassemblement national a fait un parallèle entre les affaires de violences sexuelles dans les écoles parisiennes et le refus de la gauche de voter une mesure rendant les viols en série sur des mineurs passibles…
+- [16/12 00:15] Le Monde — EN DIRECT, présidentielle 2027 : les dernières informations politiques
+  https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-dernieres-informations-politiques_6821351_823448.html
+  David Lisnard (Nouvelle Energie) a annoncé qu’il se mettra en retrait de la gouvernance de l’Association des maires de France à partir du 15 janvier. Marine Le Pen (RN) a ciblé pour la première fois David Lisnard, dénon…
 - [16/12 00:01] Ouest-France — « Avengers : Doomsday » : une réunion mêlant nostalgie et scénario en demi-teinte dans le nouveau mastodonte signé Marvel
   https://www.ouest-france.fr/cinema/avengers-doomsday-une-reunion-melant-nostalgie-et-scenario-en-demi-teinte-dans-le-nouveau-mastodonte-signe-marvel-3e274cca-f8b0-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Le 39e film de l’univers Marvel, en salles ce mercredi 16 décembre 2026 rassemble ses trois grandes équipes de super-héros, confrontées à la bascule du multivers. Robert Downey Jr revient en force dans la peau du célèbr…
@@ -148,9 +160,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 23:13] franceinfo — Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html#xtor=RSS-3-%5Bpolitique%5D
   Une cérémonie va être organisée, jeudi 17 décembre, en l'honneur de Ginette Kolinka. Si la rescapée d'Auschwitz s'est toujours opposée au RN, des membres du parti seront bien présents aux Invalides. Marine Le Pen a même…
-- [15/12 23:05] franceinfo — Présidentielle : "Ensemble, nous pouvons gagner", affirme Marine Tondelier lors de son premier meeting avec La France insoumise
-  https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html#xtor=RSS-3-[lestitres]
-  La secrétaire nationale des Ecologistes a partagé la tribune avec des députés insoumis, mardi soir, à Lille.
 - [15/12 22:55] Le Monde — Au procès de la Duchère à Lyon, un réquisitoire pour « sortir du piège du narcotrafic »
   https://www.lemonde.fr/societe/article/2026/12/15/au-proces-de-la-duchere-a-lyon-un-requisitoire-pour-sortir-du-piege-du-narcotrafic_6821917_3224.html
   Des peines de huit à trente ans de réclusion ont été requises contre les principaux accusés d’une série de crimes sur fonds de trafic de stupéfiants. Pour les deux avocats généraux, « une nouvelle stratégie judiciaire »…
@@ -181,21 +190,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 20:30] Le Figaro — Marine Le Pen : une étape judiciaire décisive dans la course à la présidentielle
   https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215
   DÉCRYPTAGE - La Cour de cassation doit juger, ce mercredi, si elle transmet ou non une question prioritaire de constitutionnalité. De cette décision pourrait dépendre l’éligibilité de la candidate RN.
-- [15/12 20:13] Le Monde — EN DIRECT, présidentielle 2027 : les dernières informations politiques
-  https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-ou-encore-segolene-royal-les-laureats-du-prix-de-l-humour-politique_6821351_823448.html
-  David Lisnard (Nouvelle Energie) a annoncé qu’il se mettra en retrait de la gouvernance de l’Association des maires de France à partir du 15 janvier. Marine Le Pen (RN) a ciblé pour la première fois David Lisnard, dénon…
 - [15/12 20:05] Le Monde — IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger
   https://www.lemonde.fr/pixels/article/2026/12/15/ia-et-desinformation-openai-anthropic-et-meta-ont-mis-au-jour-une-operation-russe-de-recrutement-a-l-etranger_6821906_4408996.html
   Une société moscovite, Skala Technologies, avait mis sur pied une chaîne de production, de la recherche de candidats en ligne à leur acheminement vers la Russie, en ayant recours à plus de 60 technologies et à une dizai…
 - [15/12 20:03] Le Figaro — « Ils prennent leur dose et partent comme des fous » : les ravages du protoxyde d’azote sur les routes
   https://www.lefigaro.fr/actualite-france/ils-prennent-leur-dose-et-partent-comme-des-fous-les-ravages-du-protoxyde-d-azote-sur-les-routes-20261215
   EXCLUSIF - La conduite sous l’emprise de ce gaz aux effets euphorisants s’est totalement banalisée, dans des proportions désormais égales au cannabis selon une nouvelle étude.
-- [15/12 20:00] Le Monde — « Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures
-  https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html
-  La réduction des missions et des effectifs des 232 sous-préfectures « n’a pas entraîné de révision de leur maillage géographique », regrette la Cour des comptes, dans un rapport publié mardi 15 décembre. La dernière réf…
 - [15/12 20:00] Le Monde — Marché du timbre : un 1 franc vermillon à 150 000 euros et un 5 francs « Empire » rarissime à 125 000 euros
   https://www.lemonde.fr/argent/article/2026/12/15/marche-du-timbre-un-1-franc-vermillon-a-150-000-euros-et-un-5-francs-empire-rarissime-a-125-000-euros_6821904_1657007.html
   A l’approche des fêtes de Noël, il est peut-être temps pour les collectionneurs de se faire plaisir… avec des timbres de France et du Royaume-Uni bénéficiant de mises à prix à six chiffres.
+- [15/12 20:00] Le Monde — « Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures
+  https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html
+  La réduction des missions et des effectifs des 232 sous-préfectures « n’a pas entraîné de révision de leur maillage géographique », regrette la Cour, dans un rapport publié mardi 15 décembre. La dernière réforme majeure…
 - [15/12 20:00] Le Figaro — Les sous-préfectures condamnées à se réformer, sous peine de se dévitaliser
   https://www.lefigaro.fr/actualite-france/les-sous-prefectures-condamnees-a-se-reformer-sous-peine-de-se-devitaliser-20261215
   DÉCRYPTAGE - La Cour des comptes pointe la nécessité de faire évoluer ces structures de proximité dont la dernière grande réforme remonte à un siècle. C’est la conséquence de la dématérialisation des actes administratif…
@@ -217,18 +223,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 19:26] franceinfo — Les députés Renaissance dénoncent des mesures "rétroactives" du budget 2027 et veulent saisir le Conseil constitutionnel
   https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-[lestitres]
   Pourtant membres du camp gouvernemental à l'Assemblée nationale, les élus du groupe présidé par Gabriel Attal ont protesté, mardi, contre "la volonté" de Sébastien Lecornu "de modifier rétroactivement les règles fiscale…
-- [15/12 19:25] Le Monde — L’Agence spatiale européenne met le cap sur le vol spatial habité autonome
-  https://www.lemonde.fr/sciences/article/2026/12/15/l-agence-spatiale-europeenne-met-le-cap-sur-le-vol-spatial-habite-autonome_6821898_1650684.html
-  Réunis à Rome, mardi 15 décembre, les Etats membres de l’ESA ont approuvé le lancement immédiat de travaux préparatoires pour que l’agence fasse voler elle-même ses astronautes. La décision finale interviendra à la fin…
 - [15/12 19:00] Le Figaro — «Les casseurs rêvent de rejouer le chaos du 17 octobre» : les forces de l’ordre sur le qui-vive à l’approche d’un week-end à hauts risques
   https://www.lefigaro.fr/actualite-france/les-casseurs-revent-de-rejouer-le-chaos-du-17-octobre-les-forces-de-l-ordre-sur-le-qui-vive-a-l-approche-d-un-week-end-a-hauts-risques-20261215
   DÉCRYPTAGE - Alors que des appels promettent «les ténèbres avant Noël», policiers et gendarmes prévoient de déployer un dispositif XXL et les commerçants vont une fois encore devoir se barricader.
 - [15/12 18:58] Le Figaro — La baisse de la natalité commence à ralentir en France
   https://www.lefigaro.fr/flash-actu/la-baisse-de-la-natalite-commence-a-ralentir-en-france-20261215
   DÉCRYPTAGE - Alors que notre pays avait atteint l’an dernier le chiffre le plus bas des naissances, la dénatalité semble « marquer une pause » en 2026, selon un rapport de l’Institut national d’études démographiques.
-- [15/12 18:55] franceinfo — La présidente de l'université de Nantes agressée par une personne masquée, l'établissement dénonce "une montée des tensions"
-  https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/elle-est-profondement-sideree-carine-bernault-la-presidente-de-l-universite-de-nantes-a-ete-agressee-3466874.html#xtor=RSS-3-[lestitres]
-  La présidente de Nantes Université a été victime d'une agression physique ce mardi 15 décembre, à trois jours de l'élection à la présidence à laquelle elle se représente. Choquée, elle porte plainte pour violences contr…
 - [15/12 18:44] Le Monde — Chemins de fer italiens : 200 milliards d’euros d’investissement sur dix ans pour moderniser le réseau et ouvrir de nouvelles lignes
   https://www.lemonde.fr/economie/article/2026/12/15/chemins-de-fer-italiens-200-milliards-d-euros-d-investissement-sur-dix-ans-pour-moderniser-le-reseau-et-ouvrir-de-nouvelles-lignes_6821894_3234.html
   Le détail des dépenses reste encore flou, mais une grande partie sera affectée à la rénovation du réseau et à la modernisation des stations. L’entreprise prévoit aussi l’ouverture de plusieurs lignes dont Milan-Munich e…
@@ -238,9 +238,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 18:12] Le Monde — Présidentielle 2027 : à Mayotte, les derniers chiffres du recensement contredisent encore Marine Le Pen
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-a-mayotte-les-derniers-chiffres-du-recensement-contredisent-encore-marine-le-pen_6821887_6205049.html
   La direction interrégionale de La Réunion-Mayotte de l’Insee a présenté, mardi 15 décembre, ses données détaillées sur l’évolution de la population de l’archipel. La part de la population étrangère à Mayotte, qui à 46 %…
-- [15/12 18:05] Le Monde — L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim
-  https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html
-  La Comission européenne souhaite encadrer le management algorithmique pour que la gestion des ressources humaines reste entre les mains des êtres humains, et, par le même texte, veut consacrer le droit à la déconnexion.
 - [15/12 18:00] franceinfo — Hommage à Ginette Kolinka : sa famille refuse la présence du RN
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-sa-famille-refuse-la-presence-du-rn_8330475.html#xtor=RSS-3-%5Bpolitique%5D
   La présence d’élus du Rassemblement national à l’hommage national à Ginette Kolinka, l’une des dernières rescapées du camp d’Auschwitz-Birkenau, fait polémique. Sa famille envisage de ne pas y assister, si le RN est pré…
@@ -250,9 +247,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 17:21] Le Figaro — David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier
   https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215
   INFO LE FIGARO - Une collégialité paritaire de quatre élus chargés d’assurer l’intérim a été désignée mardi, lors d’une réunion du bureau politique. Le maire de Cannes veut se consacrer pleinement à sa campagne présiden…
-- [15/12 17:19] franceinfo — "Question de dignité", "exigence claire", "indécence crasse"... A l'Assemblée nationale, la volonté du RN de se rendre à l'hommage à Ginette Kolinka ne passe pas
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html#xtor=RSS-3-%5Bpolitique%5D
-  Marine Le Pen refuse d'accepter la demande qui a été faite au Rassemblement national de ne pas assister à l'hommage rendu à l'ancienne déportée. Cette décision suscite de vives critiques à l'Assemblée nationale, à gauch…
 - [15/12 17:15] Le Figaro — « Certains patients ont perdu l’usage de leurs jambes » : Christophe Riou, un médecin face aux ravages du protoxyde d’azote
   https://www.lefigaro.fr/actualite-france/certains-patients-ont-perdu-l-usage-de-leurs-jambes-christophe-riou-un-medecin-face-aux-ravages-du-protoxyde-d-azote-20261215
   ENTRETIEN - Médecin addictologue aux hospices civils de Lyon, Christophe Riou multiplie les téléconsultations de jeunes consommateurs. Il alerte sur les dangers de ce produit détourné pour une consommation festive.
@@ -354,15 +348,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 02:59] Le Monde — Affaire Claude Jean-Pierre en Guadeloupe : deux gendarmes jugés en 2027 pour homicide involontaire après la mort d’un retraité à la suite d’un contrôle routier
   https://www.lemonde.fr/outre-mer/article/2026/12/15/affaire-claude-jean-pierre-en-guadeloupe-deux-gendarmes-juges-en-2027-pour-homicide-involontaire-apres-la-mort-d-un-retraite-a-la-suite-d-un-controle-routier_6821665_1840826.html
   Claude Jean-Pierre est tombé inanimé après avoir été extrait de son véhicule lors d’un contrôle routier en 2020. Il est mort plusieurs jours plus tard au CHU de Pointe-à-Pitre, une affaire qui a connu un grand retentiss…
-- [14/12 23:45] Le Monde — Un policier blessé par balles à Paris, le tireur s’est suicidé
-  https://www.lemonde.fr/societe/article/2026/12/14/policier-blesse-par-balles-a-paris-le-tireur-presume-retourne-l-arme-contre-lui_6821631_3224.html
-  L’enquête privilégie la piste d’un différend conjugal, écartant pour l’instant toute motivation terroriste.
 - [14/12 19:24] Zone Militaire — Saab a livré aux forces suédoises un premier exemplaire de la nouvelle vedette rapide CB90 CX
   https://www.opex360.com/2026/12/14/saab-a-livre-aux-forces-suedoises-un-premier-exemplaire-de-la-nouvelle-vedette-rapide-cb90-cx/
   Selon des documents budgétaires récemment publiés par le gouvernement suédois, la France devrait acquérir jusqu’à vingt vedettes rapides CV90 dans le cadre d’une procédure de gré à gré. Ce qui signifie que ces embarcati…
-- [14/12 18:42] Zone Militaire — Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur
-  https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/
-  Deux menaces se sont généralisées lors de la guerre en Ukraine : les drones FPV [FPV, à pilotage immersif], désormais résilients au brouillage électronique, et les drones d’attaque de type Shahed, dont les performances…
 
 ## Diagnostic
-- Tri : 17 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
+- Tri : 15 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
