@@ -1,22 +1,46 @@
-VEILLE — généré le 2026-12-16 16:17 (heure de Paris)
+VEILLE — généré le 2026-12-16 17:17 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [16/12 17:11] Le Figaro — Le statut de député européen peut-il sauver Marine Le Pen de l’inéligibilité ?
+  https://www.lefigaro.fr/actualite-france/le-statut-de-depute-europeen-peut-il-sauver-marine-le-pen-de-l-ineligibilite-20261216
+  COMPTE RENDU D’AUDIENCE - C’est la question qui sous-tendait l’audience de ce mercredi, au terme de laquelle la Cour de cassation décidera de transférer ou non une question prioritaire de constitutionnalité.
+- [16/12 17:11] Le Monde — Des casques bleus népalais tués en Syrie par un tir accidentel des forces israéliennes
+  https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html
+  La chaîne N12 fait état de deux tués parmi les membres d’un bataillon népalais de casques bleus et d’une quinzaine de blessés. Les faits se sont, selon elle, produits sur les pentes du mont Hermon.
+- [16/12 17:10] franceinfo — REPORTAGE. "Je n'ai jamais vraiment subi de cyberattaques" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité
+  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html#xtor=RSS-3-%5Bmonde%5D
+  Citoyens sensibilisés, entreprises vigilantes et données publiques sauvegardées à l'étranger… Face aux menaces informatiques qui s'intensifient en Europe, les Estoniens affichent une certaine sérénité.
+- [16/12 16:51] Le Monde — Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »
+  https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html
+  L’Ethiopie, qui partage au nord-ouest une frontière de près de 750 kilomètres avec le Soudan, est régulièrement accusée d’être alliée aux paramilitaires soudanais des Forces de soutien rapide, contre l’armée soudanaise.
+- [16/12 16:46] franceinfo — Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé "au début de l'année 2027", annonce Emmanuel Macron
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]
+  Le président de la République a accueilli mercredi une réunion de la "coalition antibalistique" qui travaille sur le projet Freyja, qui vise à mettre au point un système de défense alternatif au Patriot américain.
+- [16/12 16:45] franceinfo — "S'il y a un pays qui veut la paix, c'est l'Ukraine", répond Emmanuel Macron à Donald Trump
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html#xtor=RSS-3-[lestitres]
+  Mardi soir, le président étatsunien avait estimé que Vladimir Poutine souhaitait "conclure un accord", ce qui n'est pas le cas selon lui de son homologue ukrainien Volodymyr Zelensky.
+- [16/12 16:38] franceinfo — En Allemagne, ce couple bat son propre record du monde en installant 650 sapins de Noël dans sa maison
+  https://www.franceinfo.fr/decouverte/noel/en-allemagne-ce-couple-bat-son-propre-record-du-monde-en-installant-650-sapins-de-noel-dans-sa-maison_8332074.html#xtor=RSS-3-%5Bmonde%5D
+  Thomas et Susanne Jeromin ont remporté le record du monde du nombre de sapins décorés à un seul endroit. Ils ont installé 650 arbres avec plus de 135 000 boules et 60 000 lumières.
+- [16/12 16:36] Le Figaro — En Ukraine, une influenceuse française provoque l’indignation après avoir tué un cerf dans une zone interdite à la chasse
+  https://www.lefigaro.fr/international/en-ukraine-une-influenceuse-francaise-provoque-l-indignation-apres-avoir-tue-un-cerf-dans-une-zone-interdite-a-la-chasse-20261215
+  Passionnée d’armes à feu et de chasse, Johanna Clermont a publié le 13 décembre une série de photos d’elle et de son butin sur ses réseaux sociaux, dans la région de Volhynie. La police a ouvert une enquête.
+- [16/12 16:36] Le Figaro — En Australie, une ONG réclame une «trêve estivale» pour protéger les foyers des canicules
+  https://www.lefigaro.fr/international/en-australie-une-ong-reclame-une-treve-estivale-pour-proteger-les-foyers-des-canicules-20261216
+  RÉCIT - Une organisation aborigène appelle le gouvernement à interdire les coupures de courant, même en cas d’impayés, lorsque la température dépasse 40 degrés, alors que l’Australie, sous l’influence d’El Niño, s’apprê…
+- [16/12 16:26] franceinfo — Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir "faire le bien" avec une partie de ses gains
+  https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/un-survivant-des-attaques-du-7-octobre-gagne-au-loto-en-israel-et-dit-vouloir-faire-le-bien-avec-une-partie-de-ses-gains_8331963.html#xtor=RSS-3-[lestitres]
+  Assurant vouloir conserver son mode de vie actuel, le jeune homme a fait savoir qu'il consacrerait une dîme, un dixième de ses gains, selon la tradition juive, à "faire le bien".
+- [16/12 16:13] franceinfo — Guerre en Ukraine : 3 400 prisonniers libérés dans le cadre d'une opération d'échange avec la Russie
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-3-400-prisonniers-liberes-dans-le-cadre-d-une-operation-d-echange-avec-la-russie_8332029.html#xtor=RSS-3-%5Bmonde%5D
+  Le plus important échange de prisonniers depuis le début de l'offensive russe est en cours entre l'Ukraine et la Russie. Mardi 15 décembre, une première étape a permis à 1 000 soldats et civils de rentrer chez eux.
 - [16/12 16:10] Le Figaro — Présence du RN à l’hommage à Ginette Kolinka : Emmanuel Macron «ne comprend rien à la République», estime Marine Le Pen
   https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-ne-comprend-rien-a-la-republique-estime-marine-le-pen-20261216
   Appelée par le chef de l’État à avoir la «décence» de tenir son parti à l’écart de l’hommage national à Ginette Kolinka, Marine Le Pen a répliqué en l’accusant de ne rien comprendre «ni à ce qu’est la Nation, ni à ce qu…
-- [16/12 16:06] franceinfo — Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir "faire le bien" avec une partie de ses gains
-  https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/un-survivant-des-attaques-du-7-octobre-gagne-au-loto-en-israel-et-dit-vouloir-faire-le-bien-avec-une-partie-de-ses-gains_8331963.html#xtor=RSS-3-%5Bmonde%5D
-  Assurant vouloir conserver son mode de vie actuel, le jeune homme a fait savoir qu'il consacrerait une dîme, un dixième de ses gains, selon la tradition juive, à "faire le bien".
-- [16/12 16:04] franceinfo — Guerre en Ukraine : 3 400 prisonniers libérés dans le cadre d'une opération d'échange avec la Russie
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-3-400-prisonniers-liberes-dans-le-cadre-d-une-operation-d-echange-avec-la-russie_8332029.html#xtor=RSS-3-%5Bmonde%5D
-  Le plus important échange de prisonniers depuis le début de l'offensive russe est en cours entre l'Ukraine et la Russie. Mardi 15 décembre, une première étape a permis à 1 000 soldats et civils de rentrer chez eux.
 - [16/12 16:00] Le Monde — Au Japon, un couple de franco-japonaises au cœur du combat pour la reconnaissance du mariage homosexuel
   https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html
   La ville d’Amagasaki a décidé, mardi 15 décembre, de faire appel de la décision inédite, prononcée début décembre, qui l’obligeait à reconnaître le certificat de mariage de la Japonaise Rei Watanabe-Prosper et la França…
-- [16/12 15:58] Ouest-France — David Alaime, directeur et journaliste au sein du média d’extrême droite Frontières, condamné pour diffamation
-  https://www.ouest-france.fr/societe/faits-divers/david-alaime-directeur-et-journaliste-au-sein-du-media-dextreme-droite-frontieres-condamne-pour-diffamation-bcd2d4e2-f958-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  David Alaime, directeur éditorial du média Frontières, et fondateur d’Occidentis, a été condamné pour diffamation, ce mercredi 16 décembre 2026. Poursuivi pour complicité de diffamation, Jean-Eudes Gannat, élu identitai…
 - [16/12 15:36] Le Monde — « S’il y a un pays qui veut la paix, c’est l’Ukraine » : Emmanuel Macron répond à Donald Trump
   https://www.lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html
   Lors de la conférence de presse conjointe avec Volodymyr Zelensky, le président français a répondu à Donald Trump qui a affirmé lors du G20 qu’il pensait que le président ukrainien « ne voulait pas conclure un accord »…
@@ -29,48 +53,30 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 15:15] Le Monde — « Savoir quand et où il meurt sur le champ de bataille » : comment une entreprise russe recrute et espionne des Africains pour combattre en Ukraine
   https://www.lemonde.fr/afrique/article/2026/12/16/savoir-quand-et-ou-il-meurt-sur-le-champ-de-bataille-comment-une-entreprise-russe-recrute-et-espionne-des-africains-pour-combattre-en-ukraine_6822204_3212.html
   OpenAI, Anthropic et Meta ont dévoilé, mardi, une opération de recrutement militaire pilotée, de Moscou, par une entreprise qui s’est servie de leurs outils pour attirer des candidats, organiser leur départ et s’assurer…
-- [16/12 15:12] franceinfo — Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé "au début de l'année 2027", annonce Emmanuel Macron
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]
-  Le président de la République a accueilli mercredi une réunion de la "coalition antibalistique" qui travaille sur le projet Freyja, qui vise à mettre au point un système de défense alternatif au Patriot américain.
 - [16/12 14:52] franceinfo — Qu'est-ce que le projet de défense antibalistique Freyja, sur lequel travaillent l'Ukraine et les Européens ?
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/qu-est-ce-que-le-projet-de-defense-antibalistique-freyja-sur-lequel-travaillent-l-ukraine-et-les-europeens_8331456.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/qu-est-ce-que-le-projet-de-defense-antibalistique-freyja-sur-lequel-travaillent-l-ukraine-et-les-europeens_8331456.html#xtor=RSS-3-%5Bmonde%5D
   Le projet, lancé en juillet, vise à donner des moyens de défense supplémentaires à l'Ukraine pour protéger son espace aérien des missiles balistiques russes. Neuf pays européens, dont la France, se sont associés à Kiev…
 - [16/12 14:31] Le Monde — A l’ONU, la France joue la montre pour trouver un successeur à la Finul dans le sud du Liban : « Pas de véritable plan de sortie de crise »
   https://www.lemonde.fr/international/article/2026/12/16/a-l-onu-la-france-joue-la-montre-pour-trouver-un-successeur-a-la-finul-dans-le-sud-du-liban-pas-de-veritable-plan-de-sortie-de-crise_6822199_3210.html
   La comparaison entre la première mouture du projet de résolution pour l’après-Finul au Liban proposée par la France et sa version révisée montre des concessions importantes, notamment la suppression de la mention explic…
-- [16/12 14:03] Le Figaro — EN DIRECT - Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen testé «début 2027», annonce Emmanuel Macron
-  https://www.lefigaro.fr/international/en-direct-guerre-en-ukraine-volodymyr-zelensky-paris-emmanuel-macron-defense-antiaerienne-donald-trump-20261216
-  Le président ukrainien, Volodymyr Zelensky, a assisté ce mercredi à Paris à une réunion sur un projet d’intercepteur de missiles balistiques avec les Européens, en pleine intensification des frappes russes sur son pays.
-- [16/12 13:37] Le Monde — EN DIRECT, guerre en Ukraine : Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l’Ukraine
-  https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-freyja-le-projet-de-systeme-antimissile-sera-au-centre-des-discussions-de-la-coalition-antibalistique-entre-emmanuel-macron-et-volodymyr-zelensky-a-paris_6821338_3210.html
-  « Freyja », le premier intercepteur antibalistique ukraino-européen, était au centre des discussions de la « coalition antibalistique » entre le président français et Volodymyr Zelensky, à Paris, mercredi. Un premier te…
-- [16/12 13:06] franceinfo — REPORTAGE. "Je n'ai jamais vraiment subi de cyberattaques" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité
-  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html#xtor=RSS-3-%5Bmonde%5D
-  Citoyens sensibilisés, entreprises vigilantes et données publiques sauvegardées à l'étranger… Face aux menaces informatiques qui s'intensifient en Europe, les Estoniens affichent une certaine sérénité.
-- [16/12 12:58] Le Monde — Une épidémie d’anthrax liée à la consommation de viande d’hippopotame au Kenya, au moins 5 personnes tuées
-  https://www.lemonde.fr/afrique/article/2026/12/16/au-kenya-une-epidemie-d-anthrax-liee-a-la-consommation-de-viande-d-hippopotame-a-fait-cinq-morts_6822189_3212.html
-  Plusieurs localités situées le long du fleuve Sabaki, où la dépouille d’un animal contaminé avait été retrouvée, connaissent depuis une épidémie d’anthrax, 1 456 personnes exposées à la bactérie ayant été recensées, sel…
+- [16/12 14:00] Le Monde — En Inde, les déboires de la compagnie low cost SpiceJet révèlent la vulnérabilité du secteur aérien
+  https://www.lemonde.fr/economie/article/2026/12/16/en-inde-les-deboires-de-la-compagnie-low-cost-spicejet-revelent-la-vulnerabilite-du-secteur-aerien_6822195_3234.html
+  Plombée par un manque de trésorerie et endettée, la compagnie voit son avenir s’assombrir. Sa déroute met en lumière les fragilités de l’aviation civile indienne, un paradoxe dans un pays qui a vu son nombre de passager…
+- [16/12 13:38] franceinfo — Le glyphosate reste autorisé jusqu'en 2033, après une nouvelle décision de justice européenne
+  https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/pesticides/glyphosate/la-justice-europeenne-a-deboute-des-ong-environnementales-le-glyphosate-reste-autorise-jusqu-en-2033_8331858.html#xtor=RSS-3-%5Bmonde%5D
+  L'avocate Corinne Lepage était notamment à l'origine de la contestation menée par plusieurs ONG et annonce faire appel, a appris France Inter. Mais elle dénonce un "concours de lenteur" entre les instances judiciaires e…
 - [16/12 12:14] franceinfo — Le Premier ministre israélien Gadi Eisenkot promet de réprimer les violences racistes contre les citoyens arabes
   https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-citoyens-arabes_8331507.html#xtor=RSS-3-%5Bmonde%5D
   Il a précisé que le nouveau ministre de la Sécurité nationale, Yaïr Golan, avait ordonné à la police d'arrêter les émeutiers et de faire preuve d'une "main de fer" pour prévenir de nouvelles violences.
-- [16/12 11:45] Le Monde — La Corée du Nord tire plusieurs projectiles, dont des missiles balistiques, dans un contexte de tensions avec Tokyo
-  https://www.lemonde.fr/international/article/2026/12/16/la-coree-du-nord-tire-plusieurs-projectiles-dont-des-missiles-balistiques-dans-un-contexte-de-tensions-avec-tokyo_6822183_3210.html
-  Pyongyang multiplie, ces dernières semaines, les tests de missiles et continue d’accroître son potentiel nucléaire.
 - [16/12 11:06] Le Figaro — Comment les Européens cherchent à protéger le soutien à long terme à l’Ukraine en cas de victoire de Marine Le Pen
   https://www.lefigaro.fr/international/comment-les-europeens-cherchent-a-proteger-le-soutien-a-long-terme-a-l-ukraine-en-cas-de-victoire-de-marine-le-pen-20261215
   DÉCRYPTAGE - Un nouveau prêt de 45 milliards d’euros à Kiev est tributaire d’un accord sur le futur budget de l’UE, dont les négociations ont été reportées à la mi-janvier après l’alternance politique en Espagne. À Brux…
 - [16/12 11:04] Le Figaro — Donald Trump présente le G20 comme un triomphe personnel et blâme de nouveau l’Ukraine
   https://www.lefigaro.fr/international/donald-trump-presente-le-g20-comme-un-triomphe-personnel-et-blame-de-nouveau-l-ukraine-20261216
   RÉCIT - Dans la conférence de presse qui a clôturé le sommet, le président américain a vanté la domination américaine et accusé Volodymyr Zelensky de ne pas vouloir la paix avec la Russie.
-- [16/12 10:49] franceinfo — Au G20, Donald Trump rejette "catégoriquement" toute forme de régulation mondiale de l'IA
-  https://www.franceinfo.fr/internet/intelligence-artificielle/au-g20-donald-trump-rejette-categoriquement-toute-forme-de-regulation-mondiale-de-l-ia_8331312.html#xtor=RSS-3-%5Bmonde%5D
-  Le président américain a ensuite assuré qu'il serait prêt à soutenir l'idée de "garde-fous", si la Chine en faisait de même.
 - [16/12 10:29] franceinfo — Hommage national à Ginette Kolinka : l'appel d'Emmanuel Macron au Rassemblement national
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-l-appel-d-emmanuel-macron-au-rassemblement-national_8331567.html#xtor=RSS-3-%5Bpolitique%5D
   Malgré la polémique, le Rassemblement national défend sa présence à l'hommage national à Ginette Kolinka. Emmanuel Macron juge "légitime" l'invitation du RN, mais appelle tout de même à la "décence". Marine Le Pen a con…
-- [16/12 10:22] franceinfo — 15 000 morts en un an de conflits au Nigeria
-  https://www.franceinfo.fr/monde/afrique/nigeria/15-000-morts-en-un-an-de-conflits-au-nigeria_8331591.html#xtor=RSS-3-%5Bmonde%5D
-  Salut c’est Corentin, ça dit quoi ? Selon l'ONG Acled, le Nigeria est le deuxième pays au monde le plus touché par des conflits meurtriers. En un an, il y a eu plus de 15 000 morts dans le pays, notamment à cause de "l'…
 - [16/12 10:05] Le Figaro — Au G20, chez lui, Donald Trump plus isolé que jamais face aux Européens et à la Chine
   https://www.lefigaro.fr/international/au-g20-chez-lui-donald-trump-plus-isole-que-jamais-face-aux-europeens-et-a-la-chine-20261215
   DÉCRYPTAGE - Malgré la pompe et les ors du sommet de Miami, le président américain a été contredit pour son soutien à la Russie et sa politique de taxes douanières.
@@ -89,9 +95,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 03:25] Le Monde — Un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis
   https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html
   La mort de cet infirmier de 37 ans, qui manifestait contre la répression de l’immigration menée par l’administration Trump dans la plus grande ville du Minnesota, ainsi que celle, peu de temps avant, d’une autre América…
-- [15/12 23:34] Le Figaro — En Ukraine, une influenceuse française provoque l’indignation après avoir tué un cerf dans une zone interdite à la chasse
-  https://www.lefigaro.fr/international/en-ukraine-une-influenceuse-francaise-provoque-l-indignation-apres-avoir-tue-un-cerf-dans-une-zone-interdite-a-la-chasse-20261215
-  Passionnée d’armes à feu et de chasse, Johanna Clermont a publié le 13 décembre une série de photos d’elle et de son butin sur ses réseaux sociaux, dans la région de Volhynie. La police a ouvert une enquête.
 - [15/12 21:30] Le Figaro — Quartiers repris, espoir pour la population civile : à Port-au-Prince, les Salvadoriens mènent la guerre contre les gangs
   https://www.lefigaro.fr/international/quartiers-repris-espoir-pour-la-population-civile-a-port-au-prince-les-salvadoriens-menent-la-guerre-contre-les-gangs-20261215
   REPORTAGE - De nombreux Haïtiens louent le président du Salvador, Nayib Bukele, l’autoproclamé « dictateur le plus cool au monde », qui a envoyé ses soldats reprendre du terrain aux groupes criminels.
@@ -112,9 +115,84 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   RÉCIT - Le président américain a fait de sa résidence clinquante de Floride, où il reçoit les dirigeants du G20, le théâtre de ses représentations.
 
 ## France
-- [16/12 16:15] Le Figaro — Volkswagen valide la construction de la première usine américaine de sa filiale Audi
-  https://www.lefigaro.fr/societes/volkswagen-valide-la-construction-de-la-premiere-usine-americaine-de-sa-filiale-audi-20261216
-  Ce nouveau site d’Audi sera construit dans l’État de Géorgie. Il représente un investissement de 4,2 milliards d’euros et devrait permettre la création d’environ 4500 emplois, pour un démarrage de la production prévu au…
+- [16/12 17:13] Ouest-France — « Tu as une très jolie technique » : la danseuse bretonne Élise Roquais se qualifie pour la finale de l’émission « Prodiges » sur France 2
+  https://programmetv.ouest-france.fr/actualites/tu-as-une-tres-jolie-technique-la-danseuse-bretonne-elise-roquais-se-qualifie-pour-la-finale-de-lemission-prodiges-sur-france-2-825a0552-f95c-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Élève de l’école de danse de Martine Gicquello, à Vannes (Morbihan), Élise Roquais a participé à la 13e saison de « Prodiges », diffusée mardi 15 décembre 2026, sur France 2. Cette jeune danseuse classique de 16 ans, qu…
+- [16/12 17:12] Ouest-France — Les stars du zoo de Beauval vont mettre le cap vers la Chine : comment va se dérouler le transfert des derniers pandas géants de France ?
+  https://www.ouest-france.fr/societe/animaux/les-stars-du-zoo-de-beauval-vont-mettre-le-cap-vers-la-chine-comment-va-se-derouler-le-transfert-des-derniers-pandas-geants-de-france-573010ae-f89b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Elles s’appellent Huanlili et Yuandudu et sont nées au ZooParc de Beauval, dans le Loir-et-Cher, il y a cinq ans. Elles vont s’envoler pour un long trajet à destination de la Chine jeudi 17 décembre. Comment va se dérou…
+- [16/12 17:10] Le Figaro — À Nantes, le meurtre d’un artiste sans-abri au pied de la tour Bretagne aurait été minutieusement prémédité
+  https://www.lefigaro.fr/nantes/a-nantes-le-meurtre-d-un-artiste-sans-abri-au-pied-de-la-tour-bretagne-aurait-ete-minutieusement-premedite-20261216
+  La mort de Romuald Alemanni, artiste sans-abri bien connu des habitants du centre-ville de Nantes, a suscité une vive émotion. Une semaine après la découverte de son corps, un autre SDF a été interpellé et a reconnu avo…
+- [16/12 17:02] Le Figaro — Croissance 2027 : l’économie française continue sur sa mauvaise lancée avant la présidentielle
+  https://www.lefigaro.fr/conjoncture/croissance-2027-l-economie-francaise-continue-sur-sa-mauvaise-lancee-avant-la-presidentielle-20261216
+  Plombée par un déficit qui ne redescend pas en dessous de 5 % du PIB, l’économie ne devrait croître que de 0,1 % aux deux premiers trimestres de l’année à venir, selon l’Insee.
+- [16/12 17:01] Ouest-France — « Tu préfères qu’on t’appelle il ou elle ? » : à Angers, des employeurs sensibilisés à l’accueil de salariés transgenres
+  https://www.ouest-france.fr/societe/lgbt/tu-preferes-quon-tappelle-il-ou-elle-a-angers-des-employeurs-sensibilises-a-laccueil-de-salaries-transgenres-90984f20-f88f-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Comment s’adresser à un salarié en pleine transition de genre ? Comment prévenir les comportements déplacés de la part des autres employés ? Une vingtaine d’employeurs ont partagé leurs expériences et leurs questions su…
+- [16/12 17:00] Ouest-France — Collision mortelle à l’aéroport LaGuardia de New York : deux contrôleurs aériens licenciés après avoir quitté leur poste plus tôt
+  https://www.ouest-france.fr/societe/faits-divers/collision-mortelle-a-laeroport-laguardia-de-new-york-deux-controleurs-aeriens-licencies-apres-avoir-quitte-leur-poste-plus-tot-3eada3ac-f95e-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Fin mars, un avion a percuté un véhicule de pompiers sur l’une des pistes d’atterrissage de l’aéroport de LaGuardia, à New York, faisant deux morts et une trentaine de blessés. Alors que l’enquête est toujours en cours,…
+- [16/12 17:00] Ouest-France — « Prodiges » : six jeunes talents ont décroché leur place pour la grande finale de la saison 13, découvrez leurs noms
+  https://programmetv.ouest-france.fr/chaines/programme-tv-france-2-4/prodiges-six-jeunes-talents-ont-decroche-leur-place-pour-la-grande-finale-de-la-saison-13-decouvrez-leurs-noms-aee59da8-f95b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La compétition est officiellement lancée sur France 2. Mardi 15 décembre 2026, la première demi-finale de « Prodiges » a permis à six candidats de poursuivre leur aventure. Entre chant, danse et musique instrumentale, d…
+- [16/12 17:00] Le Monde — Après le 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme
+  https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html
+  Pour éviter de nouveaux débordements, les demandes « en urgence » de placement sous surveillance administrative par les services secrets ont atteint « un niveau inhabituellement élevé ». Le gendarme des renseignements a…
+- [16/12 17:00] Le Monde — Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à la présidentielle, la baisse du pouvoir d’achat, la remontée du chômage et le coût de la…
+  https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html
+  Selon l’Insee, l’activité au quatrième trimestre progressera de 0,2 %, puis de 0,1 % pour les premier et deuxième trimestres 2027.
+- [16/12 17:00] Le Figaro — Carburants : la flambée des prix a rogné de plus de 1% le revenu de près d’un Français sur huit, selon l’Insee
+  https://www.lefigaro.fr/conso/carburants-la-flambee-des-prix-a-rogne-de-plus-de-1-le-revenu-de-pres-d-un-francais-sur-huit-selon-l-insee-20261216
+  Après prise en compte de l’aide gouvernementale «grands rouleurs», «le surcroît de dépenses moyen pour un ménage était de 89 euros» sur la période allant du 1er mars au 30 septembre 2026, «ce qui représente 0,3 % de son…
+- [16/12 16:57] Le Figaro — EN DIRECT - Présidentielle 2027 : Marine Le Pen prête à faire «campagne avec un boulet au pied» s’il «s’agit de sauver» la France
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216
+  La Cour de cassation doit statuer mercredi sur une question prioritaire de constitutionnalité (QPC) posée par Marine Le Pen dans le dossier des assistants d’eurodéputés de son parti, une étape importante mais non décisi…
+- [16/12 16:57] Le Figaro — Guillaume Tabard : «Second tour de la présidentielle, surveiller la rue ou protéger les urnes ?»
+  https://www.lefigaro.fr/politique/guillaume-tabard-second-tour-de-la-presidentielle-surveiller-la-rue-ou-proteger-les-urnes-20261216
+  CONTRE-POINT - Il ne faut pas perdre de vue que le plus grave ne serait pas que la veille du scrutin soit mouvementée mais que le scrutin lui-même soit empêché.
+- [16/12 16:57] Ouest-France — Soupçonnés d’avoir obtenu plus de 300 billets d’avion en profitant d’une faille informatique, deux clients d’Air Caraïbes jugés
+  https://www.ouest-france.fr/societe/justice/soupconnes-davoir-obtenu-plus-de-300-billets-davion-en-profitant-dune-faille-informatique-deux-clients-dair-caraibes-juges-d691734c-f963-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Deux clients d’Air Caraïbes sont soupçonnés d’avoir obtenu plus de 300 billets d’avion à eux deux, en profitant d’une faille informatique touchant le programme de fidélité de la compagnie. Ils ont été jugés mardi 15 déc…
+- [16/12 16:55] Le Figaro — Hommage à Ginette Kolinka : sa famille sera bien présente aux Invalides malgré la présence d’élus du RN
+  https://www.lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216
+  La famille de Ginette Kolinka, décédée le 9 décembre et rescapée des camps d’extermination allemands, s’oppose à la présence d’élus du Rassemblement National lors de l’hommage prévu aux Invalides ce jeudi 17 décembre.
+- [16/12 16:53] franceinfo — Le ministère de l'Education nationale prépare un décret pour modifier le cadre des conseils de discipline, trois mois après le début de la mobilisation lycéenne
+  https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-ministere-de-l-education-nationale-prepare-un-decret-pour-modifier-le-cadre-des-conseils-de-discipline-trois-mois-apres-le-debut-de-la-mobilisation-lyceenne_8332098.html#xtor=RSS-3-[lestitres]
+  Ce projet de décret prévoit d'accorder plus de pouvoir aux représentants du ministère à l'échelon départemental, un texte vivement critiqué par plusieurs syndicats du secteur.
+- [16/12 16:52] Ouest-France — Radio : concerts, histoire, podcasts et carte blanche pour les programmes de fin d’année
+  https://www.ouest-france.fr/medias/radio/radio-concerts-histoire-podcasts-et-carte-blanche-pour-les-programmes-de-fin-dannee-84a8f5f2-f547-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La radio aussi habille ses grilles pour les fêtes. Si des émissions emblématiques accueillent à cette occasion des invités particuliers, certains programmes ont spécialement été conçus pour Noël. Les radios musicales ne…
+- [16/12 16:51] franceinfo — "Honorer quelqu'un, c'est respecter sa volonté", estime Haïm Korsia à propos de la venue du RN à l'hommage national à Ginette Kolinka
+  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/haim-korsia-grand-rabbin-de-france_8331843.html#xtor=RSS-3-%5Bpolitique%5D
+  Haïm Korsia, grand-rabbin de France, regrette la polémique sur la présence du RN lors de l’hommage à Ginette Kolinka, jeudi 17 décembre aux Invalides. Et regrette, surtout, que le RN fasse la sourde oreille aux demandes…
+- [16/12 16:51] Le Figaro — «Mascarade budgétaire» : furieux, les sénateurs LR et centristes quittent l’hémicycle, Lecornu fustige un «acte 2» du bal «des faux culs»
+  https://www.lefigaro.fr/elections/presidentielles/mascarade-budgetaire-furieux-les-senateurs-lr-et-centristes-quittent-l-hemicycle-lecornu-fustige-un-acte-2-du-bal-des-faux-culs-20261216
+  Protestant contre un effort estimé à 5,4 milliards d’euros sur les collectivités, la majorité sénatoriale a acté son opposition au budget du gouvernement, qui a décidé de passer en force en utilisant l’article 49.3.
+- [16/12 16:48] Le Figaro — Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale
+  https://www.lefigaro.fr/conjoncture/le-budget-de-l-etat-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-20261216
+  En l’absence de soutien du RN, deux motions déposées d’un côté par les Insoumis, écologistes et communistes et de l’autre par le PS ont échoué à plus d’une centaine de voix de la majorité absolue nécessaire.
+- [16/12 16:42] franceinfo — Comment les virus tropicaux prennent pied en Suisse
+  https://www.franceinfo.fr/sante/maladie/chikungunya/comment-les-virus-tropicaux-prennent-pied-en-suisse_8332032.html#xtor=RSS-3-[lestitres]
+  Les premiers cas de chikungunya acquis localement en Suisse sont un signe de ce qui nous attend, préviennent les chercheurs. Quatre infections au Tessin, au sud du pays, en novembre, ont souligné l'influence du changeme…
+- [16/12 16:39] franceinfo — Marine Le Pen se dit prête à mener sa campagne présidentielle "avec un boulet au pied" pour "sauver" la France
+  https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]
+  Bientôt fixée sur le calendrier de l'examen de son pourvoi en cassation dans l'affaire des assistants des eurodéputés FN, la candidate du RN a estimé que les Français seraient "scandalisés" en cas d'exécution de sa pein…
+- [16/12 16:34] franceinfo — Mobilisation du 19 décembre : le ministre de l'Intérieur demande aux préfets d'être "très réactifs" lors de cette journée "à haut risque"
+  https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-ministre-de-l-interieur-demande-aux-prefets-d-etre-tres-reactifs-face-a-une-journee-a-haut-risque_8331915.html#xtor=RSS-3-[lestitres]
+  Dans un télégramme envoyé mardi aux préfets, Laurent Nuñez s'inquiète des risques de pillages, de dégradations des bâtiments publics et de blocages des axes de circulation.
+- [16/12 16:32] franceinfo — La famille de Ginette Kolinka confirme sa présence à l'hommage national demain
+  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]
+  Les proches de Ginette Kolinka, ancienne déportée, ont affirmé leur opposition à la présence de membres du Rassemblement national lors de l'hommage national qui lui sera rendu.
+- [16/12 16:30] Le Monde — A La Réunion, Marine Le Pen renvoyée à ses ambiguïtés sur l’esclavage
+  https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html
+  Une trentaine d’opposants ont manifesté contre le dépôt d’une gerbe devant le monument commémorant l’abolition de l’esclavage, à Saint-Pierre, perturbant le déplacement de trois jours de la candidate du RN à la présiden…
+- [16/12 16:21] franceinfo — Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la "mascarade budgétaire" du gouvernement
+  https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]
+  Par ce mouvement d'humeur rarissime, ils entendent manifester leur hostilité aux arbitrages du Premier ministre sur le budget, notamment l'effort demandé aux collectivités locales.
+- [16/12 16:15] Le Figaro — Magasins pillés le 17 octobre : « Nous allons attaquer l’État devant la justice »
+  https://www.lefigaro.fr/actualite-france/magasins-pilles-le-17-octobre-nous-allons-attaquer-l-etat-devant-la-justice-20261216
+  ENTRETIEN - Pour Me Séverine Manna, qui défend plusieurs commerçants dévalisés pendant cette journée d’émeutes, ce recours permettra à ces chefs d’entreprise d’être indemnisés, qu’ils soient assurés ou non.
 - [16/12 16:11] Le Monde — Cdiscount victime d’un piratage ; les coordonnées bancaires des clients non compromises
   https://www.lemonde.fr/pixels/article/2026/12/16/cdiscount-victime-d-un-piratage-les-coordonnees-bancaires-des-clients-non-compromises_6822218_4408996.html
   Il n’y a pas eu d’intrusion dans le système d’information de l’entreprise, mais les noms, prénoms, dates de naissance, adresses et mots de passe ont pu être récupérés, dit-elle.
@@ -124,60 +202,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 16:08] Le Figaro — «J’ai abandonné l’idée de parler anglais» : le président français peut-il vraiment se passer de la langue de Shakespeare ?
   https://www.lefigaro.fr/elections/presidentielles/j-ai-abandonne-l-idee-de-parler-anglais-le-president-francais-peut-il-vraiment-se-passer-de-la-langue-de-shakespeare-20261216
   DÉCRYPTAGE - De Gaulle y voyait une affaire de rang, Giscard une occasion de converser avec ses homologues. Alors que Marine Le Pen revendique son peu d’appétence pour l’anglais, diplomates et interprètes racontent ce q…
-- [16/12 16:07] franceinfo — Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la "mascarade budgétaire" du gouvernement
-  https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]
-  Par ce mouvement d'humeur rarissime, ils entendent manifester leur hostilité aux arbitrages du Premier ministre sur le budget, notamment l'effort demandé aux collectivités locales.
-- [16/12 16:07] Ouest-France — Budget 2027 : furieux des arbitrages de Sébastien Lecornu, de nombreux sénateurs de la droite et du centre quittent l’hémicycle
-  https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-furieux-des-arbitrages-de-sebastien-lecornu-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-lhemicycle-cb71e752-f95f-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Dans un rarissime mouvement d’humeur, des dizaines de sénateurs de la droite et du centre ont quitté l’hémicycle alors que la discussion sur le budget s’engageait dans la chambre haute, ce mercredi 16 décembre.
-- [16/12 16:05] Le Figaro — De l’occupation des campus à l’agression de sa présidente, l’inquiétante escalade des violences d’ultragauche à l’université de Nantes
-  https://www.lefigaro.fr/nantes/de-l-occupation-des-campus-a-l-agression-de-sa-presidente-l-inquietante-escalade-des-violences-d-ultragauche-a-l-universite-de-nantes-20261216
-  RÉCIT - Prise pour cible mardi par un individu masqué à sa sortie d’un déjeuner en centre-ville, Carine Bernault, la présidente de Nantes Université, a porté plainte. Cette agression physique survient après plusieurs mo…
 - [16/12 16:05] franceinfo — Hommage à Ginette Kolinka : le RN qui clame son droit d'être représenté, est mis sous pression
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-qui-clame-son-droit-d-etre-represente-est-mis-sous-pression_8332005.html#xtor=RSS-3-%5Bpolitique%5D
   La famille de Ginette Kolinka a fait savoir qu'elle ne souhaitait pas que le Rassemblement national participe à l'hommage national prévu jeudi 17 décembre. Pourtant, le parti d'extrême droite assure qu'il sera présent.
-- [16/12 16:05] Ouest-France — Manifestations du 19 décembre : « Acte X » contre la vie chère, syndicats divisés… À quoi s’attendre pour samedi
-  https://www.ouest-france.fr/societe/manifestation/manifestations-du-19-decembre-acte-x-contre-la-vie-chere-syndicats-divises-a-quoi-sattendre-pour-la-prochaine-mobilisation-eb95cf30-f937-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  De nouvelles mobilisations contre la vie chère sont prévues samedi 19 décembre, notamment à l’appel de la coordination des Gilets jaunes, alors que les syndicats partent en ordre dispersé. De son côté, le ministre de l’…
-- [16/12 16:04] Le Figaro — Meurtre d’un chauffeur VTC à Marseille : peine réduite en appel pour l’adolescent accusé d’avoir tué Nessim Ramdane
-  https://www.lefigaro.fr/marseille/meurtre-d-un-chauffeur-vtc-a-marseille-peine-reduite-en-appel-pour-l-adolescent-accuse-d-avoir-tue-nessim-ramdane-20261216
-  L’adolescent a été condamné en appel à 12 ans de prison, soit cinq ans de moins qu’en première instance. La famille de la victime, par la voix de son avocate, dénonce cette décision auprès du Figaro.
 - [16/12 16:02] Le Figaro — Marine Le Pen : une étape judiciaire décisive dans la course à la présidentielle
   https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215
   DÉCRYPTAGE - La Cour de cassation doit juger, ce mercredi, si elle transmet ou non une question prioritaire de constitutionnalité. De cette décision pourrait dépendre l’éligibilité de la candidate RN.
-- [16/12 16:00] Ouest-France — « Quotidien » : Yann Barthès recadré par Philippine Leroy-Beaulieu d’ « Emily in Paris » après une question sur son âge
-  https://programmetv.ouest-france.fr/serie/humoristique/emily-in-paris-m177106677/quotidien-yann-barthes-recadre-par-philippine-leroy-beaulieu-d-emily-in-paris-apres-une-question-sur-son-age-c4824b12-f94b-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Invitée sur le plateau de « Quotidien », Philippine Leroy-Beaulieu n’a pas caché son agacement face à une remarque de Yann Barthès sur les femmes de plus de 50 ans à l’écran. Une occasion pour la comédienne de dénoncer…
 - [16/12 15:58] Le Monde — Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation
   https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html
   Le territoire de Plaine Commune regroupant huit villes de Seine-Saint-Denis a voté un moratoire sur l’installation de nouveaux centres de données. La Seine-Saint-Denis a longtemps été un eldorado pour les opérateurs de…
-- [16/12 15:48] Le Figaro — EN DIRECT - Présidentielle 2027 : Marine Le Pen prête à faire «campagne avec un boulet au pied» s’il «s’agit de sauver» la France
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216
-  La Cour de cassation doit statuer mercredi sur une question prioritaire de constitutionnalité (QPC) posée par Marine Le Pen dans le dossier des assistants d’eurodéputés de son parti, une étape importante mais non décisi…
-- [16/12 15:47] Ouest-France — ENTRETIEN. « Un système archaïque » : pourquoi le patron des pêcheurs français dénonce le conseil européen qui fixe les quotas annuels
-  https://www.ouest-france.fr/mer/peche/entretien-un-systeme-archaique-pourquoi-le-patron-des-pecheurs-francais-denonce-le-conseil-europeen-qui-fixe-les-quotas-annuels-4768b288-f928-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le conseil des ministres de l’Union européenne qui fixe les quotas de pêche pour 2027 s’est achevé ce mercredi 16 décembre au matin. Olivier Le Nézet, président du Comité national des pêches, a accordé une interview à «…
-- [16/12 15:46] Ouest-France — Le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale, son adoption définitive espérée vendredi
-  https://www.ouest-france.fr/economie/budget-collectivites-etat/le-budget-de-letat-adopte-en-nouvelle-lecture-a-lassemblee-nationale-son-adoption-definitive-esperee-vendredi-56ed639a-f95d-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le Premier ministre engagera encore une fois la responsabilité de son gouvernement dans la soirée de ce mercredi 16 décembre, pour une adoption définitive du budget espérée vendredi, après un court passage au Sénat.
-- [16/12 15:46] Ouest-France — Covid-19 : l’OMS surveille « Perijove », un sous-variant qui gagne du terrain à l’approche des fêtes
-  https://www.ouest-france.fr/sante/virus/coronavirus/covid-19-loms-surveille-perijove-un-sous-variant-qui-gagne-du-terrain-a-lapproche-des-fetes-428dad74-f95d-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le Covid-19 est de retour cet hiver, avec un nouveau variant particulièrement transmissible. « Perijove », un variant d’Omicron, cause parfois des Covid longs et le nombre d’hospitalisations a connu une hausse ces derni…
-- [16/12 15:42] Le Figaro — Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale
-  https://www.lefigaro.fr/conjoncture/le-budget-de-l-etat-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-20261216
-  En l’absence de soutien du RN, deux motions déposées d’un côté par les Insoumis, écologistes et communistes et de l’autre par le PS ont échoué à plus d’une centaine de voix de la majorité absolue nécessaire.
 - [16/12 15:40] Le Monde — Olivier Nora sort du silence, huit mois après son éviction de la direction de Grasset
   https://www.lemonde.fr/livres/article/2026/12/16/olivier-nora-sort-du-silence-huit-mois-apres-son-eviction-de-la-direction-de-grasset_6822209_3260.html
   Son limogeage de la maison d’édition qu’il dirigeait depuis vingt-six ans reste « une séquence illisible », dit l’éditeur, dans un entretien accordé au « Nouvel Obs ». Il précise n’avoir jamais rencontré Vincent Bolloré.
-- [16/12 15:39] Le Figaro — Budget 2027 : votre député a-t-il voté les nouvelles motions de censure ?
-  https://www.lefigaro.fr/politique/budget-2027-votre-depute-a-t-il-vote-les-nouvelles-motions-de-censure-20261216
-  AU CŒUR DES DÉBATS – Avec le rejet de quatre nouvelles motions de censure, les budgets de l’État et de la Sécurité sociale sont considérés comme adoptées et partent au Sénat.
 - [16/12 15:23] Le Monde — L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027
   https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html
   Auprès du « Monde », le parquet de Marseille explique que la créatrice de contenu, suivie sur Instagram par 45 000 personnes, avait partagé, le 6 décembre, un portrait du milliardaire franco-libanais accompagné d’un émo…
-- [16/12 15:11] franceinfo — "Un message important aux Français" : le Sénat approuve en première lecture le projet de loi contre le racisme et l'antisémitisme
-  https://www.franceinfo.fr/societe/racisme/un-message-important-aux-francais-le-senat-approuve-en-premiere-lecture-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme_8331936.html#xtor=RSS-3-[lestitres]
-  Le gouvernement a salué "un front commun" contre la haine, tandis que des élus de gauche ont déploré un texte d'une portée limitée, qui n'aborde ni la prévention, ni l'éducation, ni les moyens financiers alloués à la lu…
 - [16/12 15:00] Le Monde — Les nouveaux réseaux russes de recrutement de soldats en Afrique
   https://www.lemonde.fr/afrique/article/2026/12/16/les-nouveaux-reseaux-russes-de-recrutement-de-soldats-en-afrique_6822203_3212.html
   Les recruteurs cherchent désormais des combattants ailleurs qu’au Kenya, au Ghana et en Afrique du Sud, pays dans lesquels les voies de recrutement ont été largement coupées par les autorités. Depuis 2022, 5 500 Africai…
@@ -187,36 +226,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 14:43] franceinfo — ÉDITO. Ginette Kolinka : pourquoi le RN veut-il s'imposer à l'hommage national ?
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/edito-ginette-kolinka-pourquoi-le-rn-veut-il-s-imposer-a-l-hommage-national_8331924.html#xtor=RSS-3-%5Bpolitique%5D
   Un hommage national sera rendu jeudi aux Invalides à Ginette Kolinka, rescapée du camp d’Auschwitz-Birkenau, et le Rassemblement national y participera, malgré le refus de la famille.
-- [16/12 14:27] franceinfo — "Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas" : à Paris, les commerçants redoutent la journée du 19 décembre
-  https://www.franceinfo.fr/societe/manifestations/reportage-des-qu-il-y-a-une-manif-tout-est-boucle-donc-on-ne-bosse-pas-a-paris-les-commercants-redoutent-la-journee-du-19-decembre_8331849.html#xtor=RSS-3-[lestitres]
-  Les appels à manifester samedi 19 décembre se multiplient. Dans les secteurs de République, Bastille et Nation, les commerçants parisiens, inquiets, demandent au maire Emmanuel Grégoire que la manifestation se déroule e…
 - [16/12 14:19] Le Figaro — Présidentielle 2027 : Marine Le Pen chahutée à La Réunion, lors d’un hommage à l'abolition de l'esclavage
   https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-chahutee-a-la-reunion-lors-d-un-hommage-a-l-abolition-de-l-esclavage-20261216
   La candidate du Rassemblement national a dénoncé une action «grotesque» de militants qu’elle a qualifiés d’«indignes» et d’«extrême gauche». Une quarantaine d’opposants étaient présents sur place et ont scandé des sloga…
 - [16/12 14:12] Le Monde — Inondations dans l’Himalaya en août : le Népal confirme la mort ou la disparition de 4 627 personnes
   https://www.lemonde.fr/planete/article/2026/12/16/inondations-dans-l-himalaya-le-nepal-confirme-la-mort-ou-la-disparition-de-4-627-personnes_6822198_3244.html
   Des analyses ADN inédites mobilisent des experts internationaux pour identifier les victimes, tandis que de nouvelles lois accélèrent la reconnaissance officielle des disparus au Népal.
-- [16/12 14:00] Le Monde — Dans les MBA, face à la multiplicité des crises, le développement durable en perte de vitesse
-  https://www.lemonde.fr/campus/article/2026/12/16/dans-les-mba-face-a-la-multiplicite-des-crises-le-developpement-durable-en-perte-de-vitesse_6822196_4401467.html
-  Alors que la majorité des écoles de commerce ont intégré la transition écologique dans leurs cours, l’intérêt des étudiants pour les spécialisations en durabilité s’érode face à la montée d’autres priorités, comme l’IA…
-- [16/12 14:00] Le Monde — En Inde, les déboires de la compagnie low cost SpiceJet révèlent la vulnérabilité du secteur aérien
-  https://www.lemonde.fr/economie/article/2026/12/16/en-inde-les-deboires-de-la-compagnie-low-cost-spicejet-revelent-la-vulnerabilite-du-secteur-aerien_6822195_3234.html
-  Plombée par un manque de trésorerie et endettée, la compagnie voit son avenir s’assombrir. Sa déroute met en lumière les fragilités de l’aviation civile indienne, un paradoxe dans un pays qui a vu son nombre de passager…
 - [16/12 14:00] franceinfo — Ce qu'il peut se passer au tribunal pour Marine Le Pen
   https://www.franceinfo.fr/l-actu-pour-les-jeunes/ce-qu-il-peut-se-passer-au-tribunal-pour-marine-le-pen_8331867.html#xtor=RSS-3-%5Bpolitique%5D
   Cour de cassation, constitution, condamnation : le parcours judiciaire de Marine Le Pen n'est pas toujours simple à comprendre.
-- [16/12 13:49] franceinfo — La famille de Ginette Kolinka confirme sa présence à l'hommage national demain
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]
-  Les proches de Ginette Kolinka, ancienne déportée, ont affirmé leur opposition à la présence de membres du Rassemblement national lors de l'hommage national qui lui sera rendu.
-- [16/12 13:38] franceinfo — Le glyphosate reste autorisé jusqu'en 2033, après une nouvelle décision de justice européenne
-  https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/pesticides/glyphosate/la-justice-europeenne-a-deboute-des-ong-environnementales-le-glyphosate-reste-autorise-jusqu-en-2033_8331858.html#xtor=RSS-3-[lestitres]
-  L'avocate Corinne Lepage était notamment à l'origine de la contestation menée par plusieurs ONG et annonce faire appel, a appris France Inter. Mais elle dénonce un "concours de lenteur" entre les instances judiciaires e…
-- [16/12 13:37] Le Monde — EN DIRECT, présidentielle 2027 : le budget adopté par l’Assemblée nationale ; Sébastien Lecornu défend un texte « réversible » qui « répond à toutes les crises »
+- [16/12 13:37] Le Monde — EN DIRECT, présidentielle 2027 | « Nous ne participerons pas plus longtemps à cette mascarade budgétaire » : les sénateurs LR quittent la séance de questions au gouvernement
   https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html
-  Le budget de la « Sécu », lui, a été définitivement adopté mercredi par l’Assemblée après le rejet de deux motions de censure. Les deux textes vont être transmis dans la foulée au Sénat.
-- [16/12 13:17] franceinfo — Haïm Korsia, grand-rabbin de France
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/haim-korsia-grand-rabbin-de-france_8331843.html#xtor=RSS-3-%5Bpolitique%5D
-  Haïm Korsia, grand-rabbin de France regrette que le RN fasse la sourde oreille aux demandes de la famille Kolinka.
+  S’adressant au premier ministre, le sénateur Mathieu Darnaud (Les Républicains) déclare qu’il ne s’« épancher[a] pas plus longtemps sur le contenu de ce 49.3 tant il dit tout sur l’écart qu’il y a entre ce que nous avio…
 - [16/12 12:40] franceinfo — Budget 2027 : "Il y a eu des discussions, mais pas de négociations avec le RN", affirme Laurent Panifous, ministre des Relations avec le Parlement
   https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-16-decembre-2026_8300505.html#xtor=RSS-3-%5Bpolitique%5D
   Alors que le budget pourrait être adopté sans censure, avec l'appui du Rassemblement national, le ministre Laurent Panifous l'assure, dans le "7.40" du mercredi 16 décembre : "Il n'y a pas eu de négociations" avec le pa…
@@ -234,27 +255,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Une journée décisive se joue pour Marine Le Pen ce mercredi 16 décembre. La Cour de cassation doit examiner les questions prioritaires de constitutionnalité déposées par la candidate du Rassemblement national à la prési…
 - [16/12 10:39] Le Figaro — Le RN doit-il assister à l'hommage national à Ginette Kolinka ?
   https://www.lefigaro.fr/politique/le-rn-doit-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216
-- [16/12 10:06] Le Figaro — Hommage à Ginette Kolinka : le grand rabbin de France invite le RN à faire «un pas de retrait»
-  https://www.lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216
-  Haïm Korsia a rappelé le précédent de l’hommage national à Robert Badinter, auquel le RN avait renoncé à assister à la demande de la famille, relevant toutefois la proximité de l’élection présidentielle cette fois-ci.
 - [16/12 10:00] Le Monde — Hommage national à Ginette Kolinka : le grand rabbin de France appelle le RN, qui maintient sa présence, à faire « un pas de retrait »
   https://www.lemonde.fr/politique/article/2026/12/16/hommage-national-a-ginette-kolinka-le-grand-rabbin-de-france-appelle-le-rn-qui-maintient-sa-presence-a-faire-un-pas-de-retrait_6822170_823448.html
   Malgré la volonté de la famille Kolinka et l’appel à la « décence » d’Emmanuel Macron, le parti d’extrême droite affirme vouloir représenter ses électeurs lors de l’hommage national à cette figure de la mémoire de la Sh…
 - [16/12 09:09] Le Monde — La Région Centre-Val de Loire suspend ses relations avec la Saxe-Anhalt après l’arrivée au pouvoir de l’extrême droite
   https://www.lemonde.fr/politique/article/2026/12/16/la-region-centre-val-de-loire-suspend-ses-relations-avec-la-saxe-anhalt-apres-l-arrivee-au-pouvoir-de-l-extreme-droite_6822162_823448.html
   Dénonçant un projet xénophobe et populiste, François Bonneau, président socialiste de la région Centre-Val de Loire, a suspendu, vendredi 11 décembre, la coopération avec le Land gouverné depuis le 8 décembre par le par…
-- [16/12 08:30] Le Figaro — Guillaume Tabard : «Second tour de la présidentielle, surveiller la rue ou protéger les urnes ?»
-  https://www.lefigaro.fr/politique/guillaume-tabard-second-tour-de-la-presidentielle-surveiller-la-rue-ou-proteger-les-urnes-20261216
-  CONTRE-POINT - Il ne faut pas perdre de vue que le plus grave ne serait pas que la veille du scrutin soit mouvementée mais que le scrutin lui-même soit empêché.
 - [16/12 08:00] Le Monde — Présidentielle 2027 : Marine Le Pen veut instaurer une « priorité régionale » pour les emplois dans l’outre-mer et en Corse
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/16/presidentielle-2027-marine-le-pen-veut-instaurer-une-priorite-regionale-pour-les-emplois-dans-l-outre-mer-et-en-corse_6822153_6205049.html
   La candidate du Rassemblement national veut permettre aux employeurs ultramarins et corses de favoriser l’embauche de résidents locaux. Cette mesure tomberait sous le coup de la Cour de justice de l’Union européenne car…
-- [16/12 07:00] Le Monde — Présidentielle 2027 : un schéma pour comprendre le calendrier judiciaire de Marine Le Pen et les implications sur sa campagne
-  https://www.lemonde.fr/les-decodeurs/article/2026/12/16/presidentielle-2027-un-schema-pour-comprendre-le-calendrier-judiciaire-de-marine-le-pen-et-les-implications-sur-sa-campagne_6822147_4355770.html
-  Du report de l’audience à l’annulation de sa condamnation dans l’affaire des assistants parlementaires européens du Front national, plusieurs scénarios pourraient bouleverser la campagne présidentielle de la candidate d…
-- [16/12 06:22] Le Monde — Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec LFI
-  https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html
-  Deux jours après le ralliement de son parti à Jean-Luc Mélenchon, la secrétaire nationale des Ecologistes a prôné le rassemblement, alors que les débuts de l’alliance sont fragilisés par des divisions internes et la pol…
 - [15/12 21:06] Le Figaro — Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka
   https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215
   Emmanuel Macron présidera jeudi, aux Invalides, une cérémonie d’hommage national à l’une des dernières rescapées du camp d’extermination d’Auschwitz-Birkenau, décédée mercredi dernier à l’âge de 101 ans.
@@ -284,11 +293,8 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   REPORTAGE - Depuis quatre ans, le collectif Médecins solidaires envoie chaque semaine des généralistes volontaires dans des villages privés de docteur et apparaît comme une réelle solution pour lutter contre la désertif…
 
 ## Gendarmerie-police-justice
-- [16/12 16:00] Ouest-France — « Dans les couloirs, ça sentait fort le plastique brûlé » : un incendie se déclare au CFA de Vannes, 300 élèves évacués
-  https://www.ouest-france.fr/faits-divers/incendie/dans-les-couloirs-ca-sentait-fort-le-plastique-brule-un-incendie-se-declare-au-cfa-de-vannes-300-eleves-evacues-776bd2f6-f952-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Mercredi 16 décembre 2026, dans la matinée, les pompiers sont intervenus pour un incendie du bâtiment A du Centre de formation d’apprentis (CFA) de Vannes (Morbihan). Les 300 élèves en cours à ce moment-là ont été évacu…
 - [16/12 15:34] franceinfo — Soupçonné d'avoir émis sur les fréquences radio réservées aux pilotes d'aéronefs, un jeune homme interpellé dans les Hautes-Pyrénées
-  https://www.franceinfo.fr/faits-divers/soupconne-d-avoir-emis-sur-les-frequences-radio-reservees-aux-pilotes-d-aeronefs-un-jeune-homme-interpelle-dans-les-hautes-pyrenees_8331972.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/soupconne-d-avoir-emis-sur-les-frequences-radio-reservees-aux-pilotes-d-aeronefs-un-jeune-homme-interpelle-dans-les-hautes-pyrenees_8331972.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le jeune homme de 19 ans est suspecté de lire l'alphabet international radio international, de lancer "des insanités" voire de "donner des indications de vol" sur ces fréquences captées par une quarantaine de pilotes, s…
 - [16/12 14:45] Zone Militaire — Une délégation allemande a observé l’exercice nucléaire des forces stratégiques françaises Poker 26-4
   https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/
@@ -314,6 +320,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 08:58] Le Monde — L’un des plus gros narcotrafiquants français relâché à la suite d’une erreur des juges, la chancellerie ordonne une enquête
   https://www.lemonde.fr/societe/article/2026/12/16/un-narcotraficant-de-premier-plan-relache-a-la-suite-d-une-erreur-de-delai-judiciaire_6822160_3224.html
   Mouez Kattoursi, considéré comme un importateur de cocaïne qui irrigue la région parisienne, a été remis en liberté le 10 décembre. La justice a dépassé de deux jours le délai légal pour se prononcer sur sa demande de r…
+- [16/12 07:00] Le Monde — Présidentielle 2027 : un schéma pour comprendre le calendrier judiciaire de Marine Le Pen et les implications sur sa campagne
+  https://www.lemonde.fr/les-decodeurs/article/2026/12/16/presidentielle-2027-un-schema-pour-comprendre-le-calendrier-judiciaire-de-marine-le-pen-et-les-implications-sur-sa-campagne_6822147_4355770.html
+  Du report de l’audience à l’annulation de sa condamnation dans l’affaire des assistants parlementaires européens du Front national, plusieurs scénarios pourraient bouleverser la campagne présidentielle de la candidate d…
 - [16/12 05:00] Le Monde — Violences du 17 octobre : les directeurs de la police et de la gendarmerie nationales défendent l’action de leurs troupes
   https://www.lemonde.fr/societe/article/2026/12/16/violences-du-17-octobre-les-directeurs-de-la-police-et-de-la-gendarmerie-nationales-defendent-l-action-de-leurs-troupes_6822127_3224.html
   Auditionnés mardi 15 décembre par la commission d’enquête de l’Assemblée nationale, Louis Laugier et Hubert Bonneau ont fait état d’une « convergence des violences » à propos des pillages et des exactions commis ce jour…
@@ -323,9 +332,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 01:23] Le Monde — L’université de Nantes condamne l’agression de sa présidente, Carine Bernault, par un « individu masqué »
   https://www.lemonde.fr/societe/article/2026/12/16/l-universite-de-nantes-condamne-l-agression-de-sa-presidente-carine-bernault-par-un-individu-masque_6821962_3224.html
   « Aucun désaccord, aucune revendication ne saurait justifier la violence, les intimidations ou les menaces », a souligné l’établissement dans un communiqué, ajoutant que Carine Bernault avait porté plainte contre X.
-- [16/12 00:46] Le Monde — Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée
-  https://www.lemonde.fr/politique/article/2026/12/16/le-senat-adopte-a-l-unanimite-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-malgre-des-reserves-sur-sa-portee_6821929_823448.html
-  L’exécutif présente ce texte, qu’il a lui-même amorcé, comme une réponse à la recrudescence des actes de haine. Son examen à l’Assemblée nationale, à la mi-janvier, s’annonce plus mouvementé, tandis qu’une précédente in…
 - [15/12 23:22] franceinfo — "Ça part très, très vite" : pourquoi des incendies se propagent dans les ports français ?
   https://www.franceinfo.fr/faits-divers/incendie/ca-part-tres-tres-vite-pourquoi-des-incendies-se-propagent-dans-les-ports-francais_8330838.html#xtor=RSS-3-%5Bfaits-divers%5D
   Dans la nuit du lundi 14 au mardi 15 décembre, quatre bateaux ont été ravagés par les flammes dans le port de Hyères (Var). Ces derniers mois, plusieurs incendies se sont propagés dans des zones similaires en France, av…
@@ -361,4 +367,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le 14 décembre, le président américain, Donald Trump, a confirmé que la Turquie était en bonne voie pour réintégrer le programme F-35, dont elle avait été exclue en 2019 pour avoir acquis, malgré son appartenance à l’Ot…
 
 ## Diagnostic
-- Tri : 16 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
+- Tri : 15 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
