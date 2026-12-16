@@ -1,25 +1,28 @@
-VEILLE — généré le 2026-12-16 01:13 (heure de Paris)
+VEILLE — généré le 2026-12-16 02:31 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [16/12 02:11] Le Figaro — Cuba : plus de 700 prisonniers graciés à la suite d’un accord avec le Vatican
+  https://www.lefigaro.fr/international/cuba-plus-de-700-prisonniers-gracies-a-la-suite-d-un-accord-avec-le-vatican-20261216
+  Le gouvernement cubain a annoncé mardi avoir informé le Vatican de sa décision d’accorder une grâce présidentielle à 709 personnes condamnées, à l’occasion des fêtes de Noël.
+- [16/12 02:08] Le Figaro — En images : la Thaïlande rend un dernier hommage à la reine mère Sirikit, plus d’un an après sa mort
+  https://www.lefigaro.fr/international/en-images-la-thailande-rend-un-dernier-hommage-a-la-reine-mere-sirikit-plus-d-un-an-apres-sa-mort-20261216
+  Mère de l’actuel roi Maha Vajiralongkorn et veuve du roi Bhumibol Adulyadej, Sirikit s’est éteinte en octobre 2025 à l’âge de 93 ans.
+- [16/12 02:03] Le Figaro — EN DIRECT - G20 : Macron «regrette» que la déclaration finale «ne mentionne pas l’Ukraine»
+  https://www.lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215
+  Le G20 organisé par le président américain dans un de ses golfs de Floride s’est achevé avec la publication d’une déclaration, signée par la quasi-totalité des pays membres, qui ne mentionne pas la guerre en Ukraine, po…
 - [16/12 01:10] Ouest-France — Un agent de l’ICE inculpé pour le meurtre d’un manifestant à Minneapolis en janvier
   https://www.ouest-france.fr/monde/etats-unis/un-agent-de-lice-inculpe-pour-le-meurtre-dun-manifestant-a-minneapolis-en-janvier-f97b46cc-f8d1-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Les procureurs du Minnesota ont inculpé un agent de la ‌police des frontières pour ‌le meurtre d’Alex Pretti, un infirmier de Minneapolis qui participait en janvier à une manifestation contre ‌les méthodes brutales empl…
-- [16/12 00:37] Le Figaro — EN DIRECT - G20 : Macron «regrette» que la déclaration finale «ne mentionne pas l’Ukraine»
-  https://www.lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215
-  Le G20 organisé par le président américain dans un de ses golfs de Floride s’est achevé avec la publication d’une déclaration, signée par la quasi-totalité des pays membres, qui ne mentionne pas la guerre en Ukraine, po…
 - [16/12 00:29] Le Monde — EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture
   https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html
-  Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet du G20 organisé par Donald Trump, a été signé par la quasi-totalité des pays membres. Il est par ai…
+  Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est…
 - [16/12 00:17] franceinfo — Sommet du G20 à Miami : Emmanuel Macron se félicite de "l'unité des Européens" face à la Russie en Floride
   https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html#xtor=RSS-3-[lestitres]
   Lors du sommet organisé dans un golf de Donald Trump, le Premier ministre britannique, Andy Burnham, a dénoncé une "propagande extrêmement insultante" du chef de la diplomatie russe, Sergueï Lavrov.
 - [16/12 00:15] franceinfo — Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale
   https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]
   La Russie a salué, mardi, le refus opposé par les Etats-Unis face aux tentatives européennes d'inclure "des passages politisés ou axés sur l'Ukraine" dans le texte final.
-- [15/12 23:49] Le Figaro — Face aux cyberattaques, le Canada appelle ses citoyens à conserver de l’argent liquide et à constituer des réserves
-  https://www.lefigaro.fr/international/face-aux-cyberattaques-le-canada-appelle-ses-citoyens-a-conserver-de-l-argent-liquide-et-a-constituer-des-reserves-20261215
-  Récemment victime d’une cyberattaque menée avec l’aide de l’IA, le gouvernement canadien a présenté mardi un plan visant à renforcer sa cybersécurité.
 - [15/12 23:48] Le Figaro — Présence du RN à l’hommage à Ginette Kolinka : Emmanuel Macron en appelle à «l’esprit de décence» et à la «dignité»
   https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-en-appelle-a-l-esprit-de-decence-et-a-la-dignite-20261215
   Le président de la République a estimé mardi que «l’esprit de décence et la dignité» devraient conduire les représentants du Rassemblement national à réfléchir à leur présence lors de la cérémonie.
@@ -80,6 +83,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 18:45] Le Figaro — Giorgia Meloni réaffirme son soutien à l’Ukraine et s’en prend à Vladimir Poutine
   https://www.lefigaro.fr/international/giorgia-meloni-reaffirme-son-soutien-a-l-ukraine-et-s-en-prend-a-vladimir-poutine-20261215
   DÉCRYPTAGE - Lors du sommet du G20 en Floride, la présidente du Conseil italien a vertement dénoncé devant ses pairs « le choix de la Russie d’envahir injustement l’Ukraine ».
+- [15/12 18:44] Le Monde — Chemins de fer italiens : 200 milliards d’euros d’investissement sur dix ans pour moderniser le réseau et ouvrir de nouvelles lignes
+  https://www.lemonde.fr/economie/article/2026/12/15/chemins-de-fer-italiens-200-milliards-d-euros-d-investissement-sur-dix-ans-pour-moderniser-le-reseau-et-ouvrir-de-nouvelles-lignes_6821894_3234.html
+  Le détail des dépenses reste encore flou, mais une grande partie sera affectée à la rénovation du réseau et à la modernisation des stations. L’entreprise prévoit aussi l’ouverture de plusieurs lignes dont Milan-Munich e…
 - [15/12 18:39] Le Monde — « 1933 ! » : le discours d’Ulrich Siegmund interrompu en Allemagne
   https://www.lemonde.fr/international/video/2026/12/15/1933-le-discours-d-ulrich-siegmund-interrompu-en-allemagne_6821893_3210.html
   Le ministre-président de la Saxe-Anhalt, appartenant au parti d’extrême droite Alternative für Deutschland, a annoncé la création d’un service chargé de la « remigration » dans son Land.
@@ -136,6 +142,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - En évoquant cette piste, le patron du renseignement militaire veut faire réfléchir à des moyens rustiques et « résilients », dans une ère de cyberattaques et autres coups bas dans l’environnement électromag…
 
 ## France
+- [16/12 02:22] Le Monde — Papillomavirus humains : l’Académie de médecine plaide pour la vaccination obligatoire chez les jeunes de 11 à 14 ans
+  https://www.lemonde.fr/sante/article/2026/12/16/papillomavirus-humains-l-academie-de-medecine-plaide-pour-la-vaccination-obligatoire-chez-les-jeunes-de-11-a-14-ans_6821995_1651302.html
+  L’institution estime que la seule recommandation du vaccin « revient à laisser la protection contre les cancers liés aux papillomavirus humains dépendre du lieu de vie et du milieu social ». Elle rappelle qu’à ce jour,…
+- [16/12 02:01] Le Figaro — Semi-conducteurs : TSMC va investir 22 milliards de dollars pour des sites de production au Texas
+  https://www.lefigaro.fr/societes/semi-conducteurs-tsmc-va-investir-22-milliards-de-dollars-pour-des-sites-de-production-au-texas-20261216
+  Le gouverneur sortant du Texas, Greg Abbott, a annoncé mardi la construction d’un nouveau complexe de production de semi-conducteurs par le groupe taïwanais.
+- [16/12 01:23] Le Monde — L’université de Nantes condamne l’agression de sa présidente, Carine Bernault, par un « individu masqué »
+  https://www.lemonde.fr/societe/article/2026/12/16/l-universite-de-nantes-condamne-l-agression-de-sa-presidente-carine-bernault-par-un-individu-masque_6821962_3224.html
+  « Aucun désaccord, aucune revendication ne saurait justifier la violence, les intimidations ou les menaces », a souligné l’établissement dans un communiqué, ajoutant que Carine Bernault avait porté plainte contre X.
 - [16/12 00:46] Le Monde — Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée
   https://www.lemonde.fr/politique/article/2026/12/16/le-senat-adopte-a-l-unanimite-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-malgre-des-reserves-sur-sa-portee_6821929_823448.html
   L’exécutif présente ce texte, qu’il a lui-même initié, comme une réponse à la recrudescence des actes de haine. Son examen à l’Assemblée nationale, à la mi-janvier, s’annonce plus mouvementé, tandis qu’une précédente in…
@@ -196,9 +211,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 20:03] Le Figaro — « Ils prennent leur dose et partent comme des fous » : les ravages du protoxyde d’azote sur les routes
   https://www.lefigaro.fr/actualite-france/ils-prennent-leur-dose-et-partent-comme-des-fous-les-ravages-du-protoxyde-d-azote-sur-les-routes-20261215
   EXCLUSIF - La conduite sous l’emprise de ce gaz aux effets euphorisants s’est totalement banalisée, dans des proportions désormais égales au cannabis selon une nouvelle étude.
-- [15/12 20:00] Le Monde — Marché du timbre : un 1 franc vermillon à 150 000 euros et un 5 francs « Empire » rarissime à 125 000 euros
-  https://www.lemonde.fr/argent/article/2026/12/15/marche-du-timbre-un-1-franc-vermillon-a-150-000-euros-et-un-5-francs-empire-rarissime-a-125-000-euros_6821904_1657007.html
-  A l’approche des fêtes de Noël, il est peut-être temps pour les collectionneurs de se faire plaisir… avec des timbres de France et du Royaume-Uni bénéficiant de mises à prix à six chiffres.
 - [15/12 20:00] Le Monde — « Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures
   https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html
   La réduction des missions et des effectifs des 232 sous-préfectures « n’a pas entraîné de révision de leur maillage géographique », regrette la Cour, dans un rapport publié mardi 15 décembre. La dernière réforme majeure…
@@ -217,9 +229,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 19:45] franceinfo — Hommage national à Ginette Kolinka : "Sur le plan moral, on est heurté", par la présence du RN, estime Violette Spillebout
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html#xtor=RSS-3-%5Bpolitique%5D
   Violette Spillebout, députée EPR et porte-parole de Gabriel Attal, et Gaëtan Dussausaye, député RN, étaient les invités du Duel de franceinfo ce mardi 15 décembre. Ils sont notamment revenus sur la présence du parti à l…
-- [15/12 19:30] Le Monde — Pour atténuer les nuisances dues aux avions, l’aide à l’insonorisation des habitations proches des aéroports est améliorée
-  https://www.lemonde.fr/economie/article/2026/12/15/pour-attenuer-les-nuisances-dues-aux-avions-l-aide-a-l-insonorisation-des-habitations-proches-des-aeroports-est-amelioree_6821899_3234.html
-  Selon un plan dévoilé, mardi 15 décembre, par le ministère des transports, les travaux d’amélioration de l’habitat situé à proximité des grands aéroports seront pris en charge à 100 % et leur plafond maximal sera relevé…
 - [15/12 19:26] franceinfo — Les députés Renaissance dénoncent des mesures "rétroactives" du budget 2027 et veulent saisir le Conseil constitutionnel
   https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-[lestitres]
   Pourtant membres du camp gouvernemental à l'Assemblée nationale, les élus du groupe présidé par Gabriel Attal ont protesté, mardi, contre "la volonté" de Sébastien Lecornu "de modifier rétroactivement les règles fiscale…
@@ -229,9 +238,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 18:58] Le Figaro — La baisse de la natalité commence à ralentir en France
   https://www.lefigaro.fr/flash-actu/la-baisse-de-la-natalite-commence-a-ralentir-en-france-20261215
   DÉCRYPTAGE - Alors que notre pays avait atteint l’an dernier le chiffre le plus bas des naissances, la dénatalité semble « marquer une pause » en 2026, selon un rapport de l’Institut national d’études démographiques.
-- [15/12 18:44] Le Monde — Chemins de fer italiens : 200 milliards d’euros d’investissement sur dix ans pour moderniser le réseau et ouvrir de nouvelles lignes
-  https://www.lemonde.fr/economie/article/2026/12/15/chemins-de-fer-italiens-200-milliards-d-euros-d-investissement-sur-dix-ans-pour-moderniser-le-reseau-et-ouvrir-de-nouvelles-lignes_6821894_3234.html
-  Le détail des dépenses reste encore flou, mais une grande partie sera affectée à la rénovation du réseau et à la modernisation des stations. L’entreprise prévoit aussi l’ouverture de plusieurs lignes dont Milan-Munich e…
 - [15/12 18:24] franceinfo — Hommage à Ginette Kolinka : quelles sont les règles d'invitation à un hommage national ?
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-quelles-sont-les-regles-d-invitation-a-un-hommage-national_8330616.html#xtor=RSS-3-%5Bpolitique%5D
   Le RN confirme son intention d'être présent à l'hommage national à Ginette Kolinka, rescapée d'Auschwitz, contrairement au souhait de sa famille. Quelles sont les règles d'invitation à ce type de cérémonie ?
@@ -345,12 +351,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [15/12 05:41] Le Monde — Affaire Marion Wagon : le décret permettant de comparer l’ADN de la fillette, disparue en 1996 à l’âge de 10 ans, à un fichier national a été publié
   https://www.lemonde.fr/societe/article/2026/12/15/affaire-marion-wagon-publication-du-decret-permettant-d-integrer-l-adn-de-l-enfant-disparue-a-une-base-de-donnees-nationale-des-empreintes-genetiques_6821772_3224.html
   Emmanuel Macron s’était engagé à répondre favorablement à l’appel du père de l’enfant disparue à l’âge de 10 ans, en 1996. L’inscription de l’ADN des victimes de crimes non élucidés au Fnaeg facilitera des recoupements.
-- [15/12 02:59] Le Monde — Affaire Claude Jean-Pierre en Guadeloupe : deux gendarmes jugés en 2027 pour homicide involontaire après la mort d’un retraité à la suite d’un contrôle routier
-  https://www.lemonde.fr/outre-mer/article/2026/12/15/affaire-claude-jean-pierre-en-guadeloupe-deux-gendarmes-juges-en-2027-pour-homicide-involontaire-apres-la-mort-d-un-retraite-a-la-suite-d-un-controle-routier_6821665_1840826.html
-  Claude Jean-Pierre est tombé inanimé après avoir été extrait de son véhicule lors d’un contrôle routier en 2020. Il est mort plusieurs jours plus tard au CHU de Pointe-à-Pitre, une affaire qui a connu un grand retentiss…
-- [14/12 19:24] Zone Militaire — Saab a livré aux forces suédoises un premier exemplaire de la nouvelle vedette rapide CB90 CX
-  https://www.opex360.com/2026/12/14/saab-a-livre-aux-forces-suedoises-un-premier-exemplaire-de-la-nouvelle-vedette-rapide-cb90-cx/
-  Selon des documents budgétaires récemment publiés par le gouvernement suédois, la France devrait acquérir jusqu’à vingt vedettes rapides CV90 dans le cadre d’une procédure de gré à gré. Ce qui signifie que ces embarcati…
 
 ## Diagnostic
-- Tri : 15 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
+- Tri : 13 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International

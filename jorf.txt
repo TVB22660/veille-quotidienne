@@ -1,5 +1,80 @@
-JORF — généré le 2026-12-16 01:14 (heure de Paris)
-Archives lues : 5 ; textes retenus : 224 ; JO trouvés : 2026-12-15, 2026-12-13
+JORF — généré le 2026-12-16 02:31 (heure de Paris)
+Archives lues : 6 ; textes retenus : 328 ; JO trouvés : 2026-12-16, 2026-12-15, 2026-12-13
+
+# JO du 2026-12-16 (n° 0293) — 104 textes au total
+## Présidence de la République
+- rien
+
+## Premier ministre
+Textes :
+- Avis de vacance d'un emploi de directeur de projet
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055261160
+
+## Intérieur
+Textes :
+- Décret n° 2026-1175 du 14 décembre 2026 portant diverses mesures dans le domaine des armes
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259531
+- Décret n° 2026-1176 du 14 décembre 2026 modifiant le décret n° 2014-206 du 21 février 2014 portant délimitation des cantons dans le département du Cher
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259667
+- Arrêté du 14 décembre 2026 fixant pour l'année 2027 les plafonds des effectifs des militaires appartenant aux corps de la gendarmerie nationale
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259679
+- Arrêté du 14 décembre 2026 fixant les modalités d'organisation et le nombre de postes offerts aux concours d'officiers de police de la police nationale au titre de la session 2027
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259693
+- Décret du 15 décembre 2026 rapportant un décret de naturalisation (Accès protégé)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260875
+- Avis de vacance d'un emploi d'expert de haut niveau, secrétaire général de la Conférence des Parties (COP) de la région Normandie (administration territoriale : région Normandie)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055261177
+Mesures nominatives :
+- Décision du 11 décembre 2026 portant délégation de signature (direction des libertés publiques et des affaires juridiques)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259711
+- Décret du 15 décembre 2026 portant naturalisation, réintégration, mention d'enfants mineurs bénéficiant de l'effet collectif attaché à l'acquisition de la nationalité française par leurs parents, francisation de noms et de prénoms et libération de l'allégeance française (Accès protégé)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260872
+
+## Justice
+Textes :
+- Arrêté du 14 décembre 2026 fixant le taux de référence relatif à la bourse commune des greffiers des tribunaux de commerce pour l'année 2027
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260162
+- Avis de vacance d'un emploi de direction du ministère de la justice (groupe III) (adjoint au directeur des services pénitentiaires de l'outre-mer)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055261238
+- Avis de vacance d'emploi de préfigurateur directeur interrégional outre-mer auprès du directeur de la protection judiciaire de la jeunesse
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055261254
+Mesures nominatives :
+- Arrêté du 11 décembre 2026 portant nomination au conseil d'administration de l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260882
+- Arrêté du 11 décembre 2026 portant nomination et titularisation dans le corps interministériel des attachés d'administration de l'Etat (Conseil d'Etat et Cour nationale du droit d'asile)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260884
+- Arrêté du 14 décembre 2026 portant nomination du jury du concours d'accès à la profession de greffier de tribunal de commerce prévu par l'article R. 742-6-2 du code de commerce
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260886
+- Arrêté du 14 décembre 2026 portant renouvellement d'inscription sur la liste des magistrats administratifs honoraires
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260890
+- Arrêté du 14 décembre 2026 portant renouvellement dans les fonctions de président de formation de jugement à la Cour nationale du droit d'asile (Conseil d'Etat)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260893
+
+## Armées
+Textes :
+- Décret n° 2026-1177 du 11 décembre 2026 relatif à la direction de l'immobilier et de l'infrastructure de défense et portant délégation de pouvoirs du ministre de la défense en matière environnementale
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259719
+- Décret n° 2026-1178 du 11 décembre 2026 portant création de la direction de l'immobilier et de l'infrastructure de défense et tirant ses conséquences sur divers décrets
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259734
+- Arrêté du 11 décembre 2026 relatif au comité de performance de la fonction infrastructure
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259821
+- Arrêté du 11 décembre 2026 tirant les conséquences de la création de la direction de l'immobilier et de l'infrastructure de défense
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259830
+- Arrêté du 11 décembre 2026 portant organisation de la direction de l'immobilier et de l'infrastructure de défense
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259938
+- Arrêté du 11 décembre 2026 modifiant diverses dispositions indemnitaires
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260022
+- Arrêté du 14 décembre 2026 portant attribution du brevet technique interarmées de réserve
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260879
+- Avis de vacance d'un emploi de sous-directeur
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055261206
+- Avis de vacance d'un emploi de sous-directeur
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055261222
+Mesures nominatives :
+- Arrêté du 8 décembre 2026 portant transfert d'affectation de biens du ministère des transports au bénéfice du ministère des armées et des anciens combattants
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259776
+- Arrêté du 10 décembre 2026 modifiant l'arrêté du 17 novembre 2016 fixant les règles relatives au concours d'admission de l'Ecole polytechnique
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259785
 
 # JO du 2026-12-15 (n° 0292) — 90 textes au total
 ## Présidence de la République
