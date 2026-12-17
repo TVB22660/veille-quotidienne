@@ -1,5 +1,103 @@
-JORF — généré le 2026-12-16 19:20 (heure de Paris)
-Archives lues : 6 ; textes retenus : 328 ; JO trouvés : 2026-12-16, 2026-12-15, 2026-12-13
+JORF — généré le 2026-12-17 06:04 (heure de Paris)
+Archives lues : 6 ; textes retenus : 338 ; JO trouvés : 2026-12-17, 2026-12-16, 2026-12-15
+
+# JO du 2026-12-17 (n° 0294) — 144 textes au total
+## Présidence de la République
+Mesures nominatives :
+- Décret du 16 décembre 2026 portant nomination dans l'ordre national du Mérite en faveur des militaires appartenant à l'armée active
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272759
+
+## Premier ministre
+Textes :
+- Avis de vacance d'un emploi d'expert de haut niveau
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273848
+
+## Intérieur
+Textes :
+- Décret n° 2026-1186 du 16 décembre 2026 portant délégation de pouvoir en matière disciplinaire à l'égard de personnels de la police nationale
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272765
+- Arrêté du 10 décembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours externe et d'un concours interne pour le recrutement d'adjoints administratifs principaux de 2e classe de l'intérieur et de l'outre-mer pour les services localisés en région Ile-de-France
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272776
+- Arrêté du 14 décembre 2026 portant création de zone protégée
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272797
+- Arrêté du 15 décembre 2026 autorisant l'ouverture de concours pour le recrutement de sous-officiers de gendarmerie (session de septembre 2027)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272808
+Mesures nominatives :
+- Décret du 15 décembre 2026 portant naturalisation, réintégration, mention d'enfants mineurs bénéficiant de l'effet collectif attaché à l'acquisition de la nationalité française par leurs parents et francisation de noms et de prénoms (Accès protégé)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273369
+- Décret du 16 décembre 2026 portant cessation de fonctions du sous-préfet de Béthune (groupe II) - M. BECOULET (Sébastien)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273372
+- Décret du 16 décembre 2026 portant cessation de fonctions du sous-préfet de Commercy - M. LE ROUX (Éric)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273380
+- Décret du 16 décembre 2026 portant nomination à la commission de recours contre les décisions de refus de visa d'entrée en France
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273388
+- Décret du 16 décembre 2026 portant modification de décrets portant naturalisation, réintégration, mention d'enfants mineurs bénéficiant de l'effet collectif attaché à l'acquisition de la nationalité française par leurs parents et francisation de noms et prénoms (Accès protégé)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273395
+- Arrêté du 14 décembre 2026 portant nomination d'un régisseur intérimaire d'avances et de recettes
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273398
+
+## Justice
+Textes :
+- LOI n° 2026-1185 du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (1)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272703
+- Décret n° 2026-1188 du 16 décembre 2026 relatif à l'usage des caméras installées sur des aéronefs par les services de l'administration pénitentiaire dans le cadre de leurs missions
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272911
+- Arrêté du 19 novembre 2026 modifiant l'arrêté du 23 janvier 2023 fixant les listes des établissements pénitentiaires et des quartiers des centres pénitentiaires
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272983
+- Arrêté du 14 décembre 2026 conférant l'agrément prévu par le 1° de l'article 54 de la loi n° 71-1130 du 31 décembre 1971 portant réforme de certaines professions judiciaires et juridiques
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272989
+- Arrêté du 14 décembre 2026 conférant l'agrément prévu par le 1° de l'article 54 de la loi n° 71-1130 du 31 décembre 1971 portant réforme de certaines professions judiciaires et juridiques
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272992
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273421
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273423
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273425
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273427
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273429
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273431
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273433
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273435
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273437
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273439
+- Arrêté du 10 décembre 2026 mettant fin aux fonctions de stagiaire à l'Ecole nationale de la magistrature
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273441
+- Arrêté du 14 décembre 2026 portant agrément de la liste des administrateurs judiciaires et des mandataires judiciaires susceptibles de procéder à des contrôles au cours de l'année 2027
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273443
+- Arrêté du 14 décembre 2026 portant remplacement de membres du jury de l'examen d'accès au stage professionnel d'administrateur judiciaire
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273452
+- Arrêté du 14 décembre 2026 portant remplacement de membres du jury de l'examen d'accès au stage professionnel de mandataire judiciaire
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273454
+- Arrêté du 14 décembre 2026 portant désignation des membres du jury chargé de procéder à l'examen d'aptitude d'administrateur judiciaire
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273456
+- Arrêté du 14 décembre 2026 portant désignation des membres du jury chargé de procéder à l'examen d'aptitude à la profession de mandataire judiciaire
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273465
+Mesures nominatives :
+- Décret n° 2026-1189 du 16 décembre 2026 abrogeant le décret n° 2013-626 du 16 juillet 2013 autorisant un traitement automatisé de données à caractère personnel dénommé Harmonie relatif à la gestion des ressources humaines du ministère de la justice
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272941
+- Arrêté du 27 octobre 2026 portant création d'un traitement automatisé de données à caractère personnel dénommé « SIRH ministériel » relatif à la gestion des ressources humaines du ministère de la justice
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272960
+- Arrêté du 15 décembre 2026 portant maintien en détachement (Conseil d'Etat)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273471
+- Arrêté du 15 décembre 2026 portant détachement (Conseil d'Etat) - Mme GUIBÉ (Céline)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273479
+
+## Armées
+Textes :
+- Arrêté du 11 décembre 2026 autorisant au titre de l'année 2028 l'ouverture d'un examen professionnel pour l'avancement au grade d'attaché principal de la direction générale de la sécurité extérieure
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272834
+- Arrêté du 14 décembre 2026 relatif à la commission prévue par l'article R. 4138-54-1 du code de la défense
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272854
+- Arrêté du 14 décembre 2026 portant attribution du brevet de qualification militaire supérieur
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273402
 
 # JO du 2026-12-16 (n° 0293) — 104 textes au total
 ## Présidence de la République
@@ -153,78 +251,4 @@ Mesures nominatives :
 
 ## Armées
 - rien
-
-# JO du 2026-12-13 (n° 0291) — 134 textes au total
-## Présidence de la République
-- rien
-
-## Premier ministre
-Textes :
-- Décret du 11 décembre 2026 portant fin de délégation dans les fonctions d'avocate générale (Cour des comptes) - Mme BIGAS-REBOUL (Stéphanie)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241924
-- Avis de vacance d'un emploi d'expert de haut niveau
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055243840
-- Avis de vacance d'un emploi de chef de service
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055243861
-Mesures nominatives :
-- Arrêté du 10 décembre 2026 portant admission à la retraite (administrateurs de l'Etat)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241931
-
-## Intérieur
-Textes :
-- Arrêté du 10 décembre 2026 modifiant l'arrêté du 9 octobre 2023 relatif à l'aide au retour et à la réinsertion
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241089
-- Décision du 11 décembre 2026 portant adoption de la charte de déontologie de l'inspection générale de l'administration
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241123
-- Avenant n° 3 du 19 novembre 2026 à l'accord du 16 mai 2024 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident des agents du ministère de l'intérieur et des outre-mer ainsi que ceux des établissements publics et d'une autorité administrative indépendante adhérant volontairement au contrat collectif
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055242023
-Mesures nominatives :
-- Décision du 10 décembre 2026 portant délégation de signature (centre des prestations financières)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241098
-- Décision du 11 décembre 2026 portant délégation de signature aux fins d'exercice d'astreintes (direction des libertés publiques et des affaires juridiques)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241107
-- Décret du 8 décembre 2026 portant promotion dans l'armée active
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241938
-
-## Justice
-Textes :
-- Décret n° 2026-1165 du 11 décembre 2026 relatif à l'usage des caméras embarquées par les personnels de surveillance de l'administration pénitentiaire dans le cadre de leurs missions de transfèrement et d'extraction
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241510
-- Décret du 10 décembre 2026 portant décharge de fonctions (magistrature) - Mme LELONG (Catherine)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241951
-Mesures nominatives :
-- Décret du 10 décembre 2026 portant réintégration et placement en disponibilité (magistrature)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241956
-- Arrêté du 9 décembre 2026 portant admission à la retraite d'une attachée d'administration de l'Etat (Conseil d'Etat et Cour nationale du droit d'asile)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241968
-- Arrêté du 9 décembre 2026 portant admission à la retraite (tribunaux administratifs et cours administratives d'appel)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241970
-- Arrêté du 11 décembre 2026 portant réintégration et affectation (tribunaux administratifs et cours administratives d'appel)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241972
-
-## Armées
-Textes :
-- Décret n° 2026-1161 du 11 décembre 2026 portant création de la délégation au monde combattant, à la mémoire et à la culture et tirant les conséquences de cette création
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241144
-- Arrêté du 11 décembre 2026 fixant à compter du 1er octobre 2026 les montants de l'allocation de reconnaissance définie par l'article 6 de la loi n° 2005-158 du 23 février 2005 portant reconnaissance de la Nation et contribution nationale en faveur des Français rapatriés
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241168
-- Arrêté du 11 décembre 2026 fixant à compter du 1er octobre 2026 le montant de l'allocation viagère définie par l'article 133 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241176
-- Arrêté du 11 décembre 2026 portant organisation de la délégation au monde combattant, à la mémoire et à la culture
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241182
-- Arrêté du 11 décembre 2026 relatif à l'exercice du contrôle scientifique et technique sur les archives du ministère de la défense
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241207
-- Arrêté du 11 décembre 2026 tirant les conséquences de la création de la délégation au monde combattant, à la mémoire et à la culture et modifiant divers arrêtés intéressant le ministère de la défense
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241234
-Mesures nominatives :
-- Décision du 11 décembre 2026 portant délégation de signature (direction des opérations, du maintien en condition opérationnelle et du numérique de la direction générale de l'armement)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241277
-- Décision du 11 décembre 2026 portant délégation de signature (direction générale de l'armement)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241286
-- Décision du 11 décembre 2026 portant délégation de signature (état-major des armées)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241298
-- Arrêté du 23 novembre 2026 portant admission à la retraite (attachés d'administration de l'Etat)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241946
-- Arrêté du 10 décembre 2026 portant admission à la retraite (ingénieurs civils de la défense)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241948
 

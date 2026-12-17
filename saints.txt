@@ -1,23 +1,22 @@
-SAINTS — généré le 2026-12-16 19:21 (heure de Paris)
-Date : mercredi 16 décembre 2026 (2026-12-16)
+SAINTS — généré le 2026-12-17 06:05 (heure de Paris)
+Date : jeudi 17 décembre 2026 (2026-12-17)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : de la férie
+- Jour liturgique : 17 décembre
 - Fête / saint : de la férie
-- Ligne 1 : mercredi, 3ème Semaine de l'Avent
+- Rang : Férie de l'Avent
+- Ligne 1 : 17 décembre
 - Ligne 2 : de la férie
 - Couleur liturgique : violet
-- Temps liturgique : avent
-- Saint du jour (Nominis) : INDISPONIBLE : URLError <urlopen error timed out>
+- Saint du jour (Nominis) : Saint Judicaël - Roi de Bretagne puis moine (+ 658)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Feria IV Quattuor Temporum in Adventu II. classis
-- Commemoratio : S. Eusebii Episcopi et Martyris
-- Martyrologe : Saint Eusèbe, Évêque de Verceil et Martyr, dont l’anniversaire est mentionné le jour des calendes d’août (1er août) et l’ordination le 18 des calendes de janvier (15 décembre).
-- Martyrologe : Les trois saints enfants, Ananias, Azarias et Misaël, dont les corps furent inhumés dans une grotte, près de Babylone.
-- Martyrologe : À Ravenne, les saints Martyrs Valentin, officier militaire, son fils Concorde, Naval et Agricole, qui souffrirent pour le Christ durant la persécution de Maximien.
-- Martyrologe : À Formie, en Campanie (aujourd’hui le Latium), sainte Albine, Vierge et Martyre, sous l’empereur Dèce.
-- Martyrologe : En Afrique, la passion de plusieurs saintes Vierges qui durant la persécution des Vandales, sous le roi arien Hunnéric, suspendues, ayant aux pieds de lourdes pierres et brûlées avec des lames rougies au feu, achevèrent heureus…
-- Martyrologe : À Vienne, en Gaule, le bienheureux Adon, Évêque et Confesseur.
-- Martyrologe : En Irlande, saint Béan, Évêque.
-- Martyrologe : À Gaza, en Palestine, saint Irénion, Évêque.
+- Jour : Feria V infra Hebdomadam III Adventus II. classis
+- Martyrologe : À Rome, l’anniversaire de saint Jean de Matha, Prêtre et Confesseur, fondateur de l’Ordre de la Très Sainte Trinité pour le rachat des captifs. Sa fête, par décision du Pape Innocent XI, se célèbre le 6 des ides de février (8 f…
+- Martyrologe : À Marseille, en Gaule, le bienheureux Lazare, Évêque, frère des saintes Marie-Madeleine et Marthe. L’Évangile nous apprend que le Seigneur l’appelait son ami et qu’il le ressuscita d’entre les morts.
+- Martyrologe : À Éleuthéropolis, en Palestine (aujourd’hui Beit Jibrin en Israël), les saints Martyrs Florien, Calanique et leurs compagnons au nombre de cinquante-huit. Ils furent massacrés par les Sarrasins pour la Foi du Christ au temps de…
+- Martyrologe : Au monastère de Fulda, saint Sturme, Abbé et apôtre de la Saxe. Il a été inscrit au nombre des saints par le Pape Innocent II, lors du second concile de Latran.
+- Martyrologe : À Grand-Bigard, près de Bruxelles, en Brabant, sainte Vivine, Vierge. Ses nombreux miracles témoignent de son éminente sainteté.
+- Martyrologe : À Constantinople, sainte Olympiade, Veuve.
+- Martyrologe : À Andenne, aux Sept églises, en Belgique, la bienheureuse Béggue, Veuve, sœur de sainte Gertrude.
+- Martyrologe : Le même jour, la translation de saint Ignace, Évêque et Martyr, qui, le troisième après le bienheureux Apôtre Pierre, gouverna l’Église d’Antioche. De Rome, où, sous Trajan, il avait consommé son glorieux martyre le 13 des cale…
