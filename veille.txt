@@ -1,7 +1,22 @@
-VEILLE — généré le 2026-12-17 11:53 (heure de Paris)
+VEILLE — généré le 2026-12-17 12:54 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [17/12 12:52] Ouest-France — TÉMOIGNAGES. Médicaments rares, soins hors de prix… En Iran, ils racontent comment se soigner est devenu un « fardeau »
+  https://www.ouest-france.fr/monde/iran/temoignages-medicaments-rares-soins-hors-de-prix-en-iran-ils-racontent-comment-se-soigner-est-devenu-un-fardeau-1464551e-f963-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La crise économique profonde et l’hostilité des États-Unis et d’Israël à l’égard de l’Iran plongent le pays de 90 millions d’habitants dans une situation sanitaire critique. Les Américains auraient même proposé une aide…
+- [17/12 12:40] franceinfo — Le parquet européen perquisitionne le siège du parti d'extrême droite Vox, en pleines négociations pour former un gouvernement en Espagne
+  https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html#xtor=RSS-3-[lestitres]
+  L'enquête européenne porte sur des soupçons de "fraude au détriment du budget général de l'Union européenne, un détournement de fonds publics et des faits de faux"t.
+- [17/12 12:30] Le Monde — « Tous mes amis ont émigré » : en Albanie, la fuite des cerveaux accélère le déclin de la population
+  https://www.lemonde.fr/international/article/2026/12/17/tous-mes-amis-ont-emigre-en-albanie-la-fuite-des-cerveaux-accelere-le-declin-de-la-population_6822536_3210.html
+  Le pays des Balkans figure parmi les 15 pays au monde les plus touchés par l’émigration. En dix ans, la population y a chuté de 15 %. Faute de perspectives, 79 % des étudiants veulent partir.
+- [17/12 12:15] Le Figaro — «Irremplaçables» : une frappe russe détruit trois navires de guerre du 18e siècle, trésors du musée ukrainien Tchaïka
+  https://www.lefigaro.fr/international/irremplacables-une-frappe-russe-detruit-trois-navires-de-guerre-du-18e-siecle-tresors-du-musee-ukrainien-tchaika-20261217
+  Repêchées dans le fleuve Dniepr et patiemment restaurées, ces embarcations comptaient parmi les vestiges les plus précieux de l’histoire navale de l’Ukraine.
+- [17/12 12:09] franceinfo — La commission d’enquête du Sénat conclut à des "failles structurelles" dans l'affaire Lyhanna
+  https://www.franceinfo.fr/faits-divers/disparition-de-lyhanna-dans-le-gers/la-commission-d-enquete-du-senat-conclut-a-des-failles-structurelles-dans-l-affaire-lyhanna_8333451.html#xtor=RSS-3-[lestitres]
+  Après son lancement en juin, les conclusions de la commission d'enquête sur les dysfonctionnements de la justice dans l'affaire Lyhanna ont été consultées par franceinfo jeudi. Des failles ont été relevées dans la condu…
 - [17/12 11:43] franceinfo — Le Parlement argentin suspend les primaires pour la présidentielle de 2027, permettant à Javier Milei de se présenter directement à sa réélection
   https://www.franceinfo.fr/monde/argentine/l-argentine-suspend-les-primaires-pour-la-presidentielle-de-2027-comme-voulu-par-javier-milei_8332914.html#xtor=RSS-3-[lestitres]
   La suspension des primaires ne vaut que pour 2027, quand le prochain président sera élu et le Parlement partiellement renouvelé.
@@ -20,12 +35,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 11:16] Le Figaro — Pape autoproclamé, 800 dogmes, Franco canonisé… En immersion dans l’étrange Église palmarienne en Andalousie
   https://www.lefigaro.fr/international/pape-autoproclame-800-dogmes-franco-canonise-en-immersion-dans-l-etrange-eglise-palmarienne-en-andalousie-20261216
   REPORTAGE - Fondée en 1975 après des apparitions mariales supposées, l’Église palmarienne s’est inventé ses propres dogmes, ses saints et son calendrier liturgique. Longtemps recluse, cette communauté andalouse cherche…
-- [17/12 11:09] Le Monde — EN DIRECT, guerre en Ukraine : la Russie accuse les pays européens de mener une « guerre hybride » contre Moscou
+- [17/12 11:09] Le Monde — EN DIRECT, guerre en Ukraine : Volodymyr Zelensky salue les avancées sur l’adhésion à l’UE et espère de 45 milliards d’euros supplémentaires
   https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-accuse-les-pays-europeens-de-mener-une-guerre-hybride-contre-moscou_6821338_3210.html
-  Le porte-parole du Kremlin, Dmitri Peskov, a affirmé, jeudi, que « l’environnement hostile » de Kaliningrad, exclave russe située entre la Pologne et la Lituanie, nécessitait que Moscou prenne des mesures de sécurité ap…
-- [17/12 11:01] franceinfo — La guerre au Moyen-Orient porte la consommation de charbon à un nouveau sommet en 2026
-  https://www.franceinfo.fr/environnement/energie/energies-fossiles/la-guerre-au-moyen-orient-porte-la-consommation-de-charbon-a-un-nouveau-sommet-en-2026_8333100.html#xtor=RSS-3-[lestitres]
-  La demande mondiale devrait atteindre un record de 8,9 milliards de tonnes en 2026, soit une hausse d'environ 0,7%.
+  A l’issue de sa rencontre à Bruxelles, jeudi, avec le président du Conseil européen, António Costa, et la présidente de la Commission européenne, Ursula von der Leyen, le président ukrainien s’est félicité de la décisio…
 - [17/12 10:47] franceinfo — Les réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ? Le nouveau projet de loi présenté en Conseil des ministres ce jeudi
   https://www.franceinfo.fr/internet/reseaux-sociaux/les-reseaux-sociaux-interdits-aux-moins-de-15-ans-des-avril-2027-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres-ce-jeudi_8333223.html#xtor=RSS-3-%5Bmonde%5D
   Les réseaux sociaux vont-ils être interdits aux moins de 15 ans dès le mois d'avril 2027 ? Le gouvernement le souhaite : le projet de loi sera débattu à l'Assemblée nationale à la mi-janvier.
@@ -35,7 +47,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 10:18] franceinfo — Des représentants des talibans seront-ils accueillis à Paris ?
   https://www.franceinfo.fr/monde/afghanistan/des-representants-des-talibans-seront-ils-accueillis-a-paris_8332581.html#xtor=RSS-3-%5Bmonde%5D
   Pour obtenir de Kaboul le retour de ressortissants afghans en situation irrégulière, les autorités françaises pourraient accepter la venue à Paris de deux représentants des talibans, un régime qui n'est pourtant pas rec…
-- [17/12 10:11] Le Monde — Donald Trump a conçu le sommet du G20 à Miami comme un produit de télé-réalité en faveur de son engagement prorusse
+- [17/12 10:11] Le Monde — Donald Trump a conçu le sommet du G20 à Miami comme un produit de téléréalité en faveur de son engagement prorusse
   https://www.lemonde.fr/international/article/2026/12/17/donald-trump-a-concu-le-sommet-du-g20-a-miami-comme-un-produit-de-telerealite-en-faveur-de-son-engagement-prorusse_6822520_3210.html
   La déroute aux élections de mi-mandat du 3 novembre n’a eu aucun impact sur le ton employé et le cap choisi par le président américain sur le conflit en Ukraine. Le Kremlin est conforté dans sa ligne dure par une admini…
 - [17/12 09:06] franceinfo — Guerre en Ukraine : comment l'armée russe piège des ressortissants étrangers pour les envoyer au front
@@ -44,9 +56,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 08:43] franceinfo — "Les jeunes générations doivent savoir" : à Moscou, la guerre en Ukraine s'affiche
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-jeunes-generations-doivent-savoir-a-moscou-la-guerre-en-ukraine-s-affiche_7968122.html#xtor=RSS-3-%5Bmonde%5D
   Dans la capitale russe, les références à "l'opération militaire spéciale" se multiplient dans l'espace public. Des boutiques de souvenirs aux lieux de mémoire, la guerre en Ukraine devient de plus en plus visible, jusqu…
-- [17/12 08:42] franceinfo — Allemagne : l'extrême droite cible l'audiovisuel public en Saxe-Anhalt
-  https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-cible-l-audiovisuel-public-en-saxe-anhalt_8333088.html#xtor=RSS-3-%5Bmonde%5D
-  En Allemagne, le Parlement régional de Saxe-Anhalt a voté la suppression de sa contribution au service public audiovisuel. Cette décision pourrait entraîner la fermeture de la télévision régionale d'ici 2029 et menace p…
 - [17/12 07:14] Le Monde — La famille de Hrant Dink, journaliste turc d’origine arménienne tué en pleine rue en 2007, demande la réouverture de l’enquête
   https://www.lemonde.fr/international/article/2026/12/17/turquie-la-famille-d-un-journaliste-assassine-en-2007-demande-la-reouverture-de-l-enquete_6822509_3210.html
   Deux ONG ont travaillé sur les enregistrements des caméras de surveillance situées près du lieu du meurtre à Istanbul et sur l’enregistrement de l’un des tirs responsable de l’assassinat du militant. Elles en concluent…
@@ -59,21 +68,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 06:00] Le Monde — « Riyad est sûre, sinon je ne serais pas là » : dans la capitale saoudienne, la vie continue malgré la menace houthiste
   https://www.lemonde.fr/international/article/2026/12/17/riyad-est-sure-sinon-je-ne-serais-pas-la-dans-la-capitale-saoudienne-la-vie-continue-malgre-la-menace-houthiste_6822501_3210.html
   Depuis la reprise des hostilités entre le royaume et le groupe yéménite, en juillet, la ville, régulièrement ciblée par des missiles et des drones, vit au rythme des alertes aériennes. Derrière un discours officiel qui…
+- [17/12 06:00] Le Monde — En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt
+  https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html
+  Des documents confidentiels, obtenus par « Le Monde » et ses partenaires de Lighthouse Reports et issues de cabinets d’audit congolais, attestent d’une pollution radioactive majeure liée à l’activité minière en RDC, com…
 - [17/12 05:39] Le Monde — Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky
   https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html
   Au lendemain du G20 de Miami, marqué par la complaisance de Donald Trump envers Moscou, les Vingt-Sept ont réitéré leur soutien à Kiev et ont décidé, mercredi 16 décembre, de permettre à l’Ukraine d’avancer dans les nég…
 - [17/12 05:30] Le Monde — Howard Lutnick, secrétaire au commerce et financier proche de Donald Trump, dans le cyclone de l’affaire Nvidia
   https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html
   Attendu le 17 décembre devant une commission parlementaire, il doit répondre du contournement des restrictions imposées aux entreprises américaines, en matière d’exportation de puces dernier cri.
-- [17/12 03:30] Le Monde — « On l’évoque comme un fantôme » : la grave crise économique de 2001 hante l’Argentine de Javier Milei
-  https://www.lemonde.fr/international/article/2026/12/17/le-souvenir-douloureux-de-la-crise-economique-de-2001-hante-l-argentine-de-javier-milei_6822424_3210.html
-  Un quart de siècle après sa plus sévère crise économique, le pays semble vivre une situation similaire, conséquence des politiques libérales mises en place par l’actuel président. Mais la perspective d’une insurrection…
 - [16/12 22:00] Le Figaro — La Libye divisée, une arène favorable pour l’Ukraine et la Russie
   https://www.lefigaro.fr/international/la-libye-divisee-une-arene-favorable-pour-l-ukraine-et-la-russie-20261216
   DÉCRYPTAGE - Les deux pays en guerre depuis 2014 se positionnent dans ce pays fragmenté qui leur ouvre la porte du pourtour méditerranéen et de l’Afrique.
-- [16/12 21:44] Le Figaro — Le statut de député européen peut-il sauver Marine Le Pen de l’inéligibilité ?
-  https://www.lefigaro.fr/actualite-france/le-statut-de-depute-europeen-peut-il-sauver-marine-le-pen-de-l-ineligibilite-20261216
-  COMPTE RENDU D’AUDIENCE - C’est la question qui sous-tendait l’audience de ce mercredi, au terme de laquelle la Cour de cassation décidera de transférer ou non une question prioritaire de constitutionnalité.
 - [16/12 19:10] Le Figaro — « Donald Trump ne va pas le tolérer longtemps » : à Cuba, la Chine avance méthodiquement ses pions
   https://www.lefigaro.fr/international/donald-trump-ne-va-pas-le-tolerer-longtemps-a-cuba-la-chine-avance-methodiquement-ses-pions-20261216
   DÉCRYPTAGE - Pékin, premier partenaire commercial de La Havane, profite du départ des entreprises des autres pays, en juin dernier, pour s’implanter sur l’île.
@@ -101,20 +107,71 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 15:22] Le Monde — Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes
   https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html
   Stephen Yaxley-Lennon, alias Tommy Robinson, l’un des militants d’extrême droite les plus influents en Europe, avait été à la source des émeutes islamophobes d’août 2024 qui avait secoué le Royaume-Uni.
-- [16/12 11:06] Le Figaro — Comment les Européens cherchent à protéger le soutien à long terme à l’Ukraine en cas de victoire de Marine Le Pen
-  https://www.lefigaro.fr/international/comment-les-europeens-cherchent-a-proteger-le-soutien-a-long-terme-a-l-ukraine-en-cas-de-victoire-de-marine-le-pen-20261215
-  DÉCRYPTAGE - Un nouveau prêt de 45 milliards d’euros à Kiev est tributaire d’un accord sur le futur budget de l’UE, dont les négociations ont été reportées à la mi-janvier après l’alternance politique en Espagne. À Brux…
 
 ## France
-- [17/12 11:50] Ouest-France — Non loin de Paris, cette ville médiévale fortifiée est classée au patrimoine mondial de l’Unesco
-  https://www.ouest-france.fr/tourisme/non-loin-de-paris-cette-ville-medievale-fortifiee-est-classee-au-patrimoine-mondial-de-lunesco-3f5c82c8-fa03-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Provins est une cité médiévale classée au patrimoine mondial de l’Unesco. Au milieu du Moyen Âge, elle a constitué un haut lieu de pèlerinage et de commerce. Elle a conservé de cette époque une grande partie de son patr…
-- [17/12 11:46] Le Figaro — EN DIRECT - Hommage national à Ginette Kolinka : suivez la cérémonie présidée par Emmanuel Macron aux Invalides
+- [17/12 12:53] Le Figaro — Hommage à Ginette Kolinka : Emmanuel Macron dénonce l'«offense insupportable» de Jean-Marie Le Pen sur «le point de détail»
+  https://www.lefigaro.fr/politique/hommage-a-ginette-kolinka-emmanuel-macron-denonce-l-offense-insupportable-de-jean-marie-le-pen-sur-le-point-de-detail-20261217
+  Lors de la cérémonie organisée jeudi, le chef de l’État a également appelé à combattre l’antisémitisme «en bloc», sans distinction ni hiérarchisation, en allusion à la polémique sur la présence d’élus du Rassemblement n…
+- [17/12 12:46] franceinfo — Toulouse dépasse Lyon et devient officiellement la troisième ville de France, selon l'Insee
+  https://www.franceinfo.fr/france/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france-selon-l-insee_8333484.html#xtor=RSS-3-[lestitres]
+  Paris reste de son côté largement en tête, avec quelque 2,1 millions d'habitants recensés au 1er janvier 2025. Marseille est deuxième avec 891 000 habitants.
+- [17/12 12:45] Ouest-France — Mobilisation contre le contournement de Marcey-les-Grèves, dans la Manche : des agriculteurs bloquent la D973, de la terre déversée
+  https://www.ouest-france.fr/normandie/marcey-les-greves-50300/mobilisation-contre-le-contournement-de-marcey-les-greves-dans-la-manche-des-agriculteurs-bloquent-la-d973-de-la-terre-deversee-930c9e30-f9fe-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les Jeunes agriculteurs (JA) et la Fédération départementale des syndicats d’exploitants agricoles (FDSEA) se sont rassemblés pour un acte de blocage de la RD973, à hauteur Marcey-les-Grèves, près d’Avranches (Manche),…
+- [17/12 12:45] Ouest-France — Sydney, Chicago, Valence… Cette Normande a réalisé son défi de courir douze marathons en douze mois pour l’année de ses 40 ans
+  https://www.ouest-france.fr/normandie/carentan-les-marais-50500/sydney-chicago-valence-cette-normande-a-realise-son-defi-de-courir-douze-marathons-en-douze-mois-pour-lannee-de-ses-40-ans-ac8f9c64-f96c-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Jeune quadragénaire, Émeline Allix est passionnée par la course à pied. Et pour l’année de ses 40 ans, elle s’est fixé le défi de courir douze marathons en douze mois. Défi réussi pour l’habitante de Carentan-les-Marais…
+- [17/12 12:42] franceinfo — Hommage national à Ginette Kolinka : Emmanuel Macron dénonce l'"offense insupportable" de Jean-Marie Le Pen sur "le point de détail"
+  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]
+  La famille de Ginette Kolinka a assisté à la cérémonie présidée par Emmanuel Macron, malgré la présence critiquée du Rassemblement national.
+- [17/12 12:41] Le Figaro — Toulouse devient la troisième ville la plus peuplée de France, devant Lyon
+  https://www.lefigaro.fr/actualite-france/toulouse-depasse-lyon-et-devient-la-troisieme-ville-la-plus-peuplee-de-france-20261217
+  Selon les dernières données de l’Insee, publiées jeudi, la Ville rose compte désormais près de 5 000 habitants de plus que Lyon. À l’échelle des agglomérations, la métropole lyonnaise conserve toutefois une nette avance.
+- [17/12 12:33] Ouest-France — Elle accueille « 1 000 nouveaux habitants chaque année » : la ville d’Angers reste attractive, son maire Christophe Béchu s’en félicite
+  https://www.ouest-france.fr/economie/demographie/elle-accueille-1-000-nouveaux-habitants-chaque-annee-la-ville-dangers-reste-attractive-son-maire-christophe-bechu-sen-felicite-8456a65e-fa00-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’Insee a fait connaître le recensement de la population au 1er janvier 2025. Les chiffres confirment que la ville d’Angers continue à gagner mille habitants par an, tandis qu’Angers Loire Métropole est l’intercommunali…
+- [17/12 12:30] Le Monde — Guy Le Néouannic, figure du syndicalisme, est mort
+  https://www.lemonde.fr/disparitions/article/2026/12/17/guy-le-neouannic-figure-du-syndicalisme-est-mort_6822537_3382.html
+  L’ancien secrétaire général de la Fédération de l’éducation nationale, qui fut instituteur dans les années 1960 en Algérie et conseiller d’Etat, s’est éteint, le 13 décembre, à l’âge de 84 ans.
+- [17/12 12:30] Le Figaro — EN DIRECT - Hommage à Ginette Kolinka : Emmanuel Macron dénonce ceux qui ont voulu «réduire les chambres à gaz» à «un point de détail de l’histoire»
   https://www.lefigaro.fr/actualite-france/en-direct-hommage-national-ginette-kolinka-famille-rn-emmanuel-macron-ceremonie-invalides-20261217
   Emmanuel Macron préside jeudi une cérémonie nationale d’hommage à Ginette Kolinka, une des dernières rescapées des camps de la mort nazis décédée la semaine dernière, à laquelle participent des représentants du RN en dé…
-- [17/12 11:42] Le Figaro — Lyon : pour réenchanter son marché de Noël, la ville étudie son déménagement sur la place Bellecour
-  https://www.lefigaro.fr/lyon/lyon-pour-reenchanter-son-marche-de-noel-la-ville-etudie-son-demenagement-sur-la-place-bellecour-20261217
-  Actuellement installé place Carnot, le marché fait depuis plusieurs années l’objet de critiques. Mais le potentiel déménagement ne pourra pas avoir lieu avant 2028.
+- [17/12 12:29] Le Monde — Climat : le fonds international pour les pertes et dommages va verser 83,6 millions de dollars à cinq pays vulnérables
+  https://www.lemonde.fr/planete/article/2026/12/17/climat-le-fonds-international-pour-les-pertes-et-dommages-va-verser-83-6-millions-de-dollars-a-cinq-pays-vulnerables_6822535_3244.html
+  Avec ces indemnisations, l’Arménie, la Côte d’Ivoire, la Jamaïque, la Somalie et le Vanuatu vont pouvoir renforcer leurs infrastructures ou tenter de s’adapter, par exemple, à des inondations à répétition.
+- [17/12 12:23] Le Monde — Notre sélection de trois adresses parisiennes pour un réveillon festif et végétarien !
+  https://www.lemonde.fr/m-styles/article/2026/12/17/notre-selection-de-trois-adresses-parisiennes-pour-un-reveillon-festif-et-vegetarien_6822534_4497319.html
+  Des menus à 10 ou 8 temps, du caviar d’algues bretonnes, de la betterave fumée… dans ces restaurants, les amateurs de cuisine végétale pourront aussi faire bombance.
+- [17/12 12:19] Le Figaro — L’UE condamne TikTok à 1,9 milliard d’euros d’amende pour avoir exposé ses utilisateurs à des fonctionnalités addictives
+  https://www.lefigaro.fr/economie/l-ue-condamne-tiktok-a-2-milliards-d-euros-d-amende-pour-avoir-expose-ses-utilisateurs-a-des-fonctionnalites-addictives-20261217
+  Bruxelles met en cause des fonctionnalités au cœur du modèle du réseau social chinois de vidéos courtes, comme le défilement infini ou la lecture automatique des contenus.
+- [17/12 12:08] franceinfo — Éric Dupond-Moretti s'exprime sur l'antisémitisme attribué à Jean-Luc Mélenchon
+  https://www.franceinfo.fr/politique/eric-dupond-moretti-s-exprime-sur-l-antisemitisme-attribue-a-jean-luc-melenchon_8333478.html#xtor=RSS-3-%5Bpolitique%5D
+  Alors que Marine Tondelier réclame un "moment de clarification" sur l'antisémitisme attribué à Jean-Luc Mélenchon au moment de rallier la campagne de l'insoumis pour 2027, l'écologiste dit ne pas croire que Jean-Luc Mél…
+- [17/12 12:06] Le Figaro — Qu’est-ce que le répertoire de l’influence étrangère, auquel l’ex-chroniqueuse russe Xenia Fedorova ne s’est pas inscrite ?
+  https://www.lefigaro.fr/actualite-france/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-auquel-l-ex-chroniqueuse-russe-xenia-fedorova-ne-s-est-pas-inscrite-20261217
+  Le parquet de Paris a indiqué ce jeudi mener une enquête préliminaire contre l’ancienne patronne de la chaîne d’État Russia Today France pour «non-communication par une personne agissant pour le compte d’un mandant étra…
+- [17/12 12:05] Le Monde — EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : Emmanuel Macron appelle à « combattre en bloc » le « fléau » de l’antisémitisme
+  https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html
+  La survivante d’Auschwitz-Birkenau, devenue passeuse de mémoire des déportés, est morte le 9 décembre à l’âge de 101 ans. Si sa famille est aux Invalides, un des petits-fils de Ginette Kolinka a annoncé qu’il n’y assist…
+- [17/12 12:01] Ouest-France — « Plus belle la vie, encore plus belle » : pourquoi cet épisode est-il déconseillé aux moins de 10 ans ?
+  https://programmetv.ouest-france.fr/feuilleton/realiste/plus-belle-la-vie-encore-plus-belle-m294219938/plus-belle-la-vie-encore-plus-belle-pourquoi-cet-episode-est-il-deconseille-aux-moins-de-10-ans-78612828-f9fc-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un rapprochement attendu depuis longtemps va enfin se concrétiser dans « Plus belle la vie, encore plus belle ». Jeudi 17 décembre sur TF1, Ulysse et Apolline vont enfin céder à leur attirance dans une séquence particul…
+- [17/12 12:00] Ouest-France — CARTE. Population : combien y a-t-il d’habitants dans votre commune du département de la Sarthe ?
+  https://www.ouest-france.fr/economie/demographie/carte-population-combien-y-a-t-il-dhabitants-dans-votre-commune-du-departement-de-la-sarthe-bc41e768-f893-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’Insee a dévoilé ce jeudi 17 décembre 2026 les chiffres officiels de la population en Sarthe pour l’année 2025. Quelles sont les communes les plus peuplées et les moins peuplées du département ? Le Maine Libre fait le…
+- [17/12 12:00] Ouest-France — CARTE. Recensement de la population : votre commune a-t-elle gagné ou perdu des habitants ?
+  https://www.ouest-france.fr/economie/demographie/carte-recensement-de-la-population-votre-commune-a-t-elle-gagne-ou-perdu-des-habitants-40ef5824-f9f7-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’Insee publie, ce jeudi 17 décembre 2026, les nouveaux chiffres des populations municipales qui entreront en vigueur au 1er janvier 2027. Découvrez si votre commune a gagné ou perdu des habitants.
+- [17/12 12:00] Le Monde — TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »
+  https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html
+  Dans une sanction publiée jeudi, l’exécutif communautaire reproche au réseau social chinois sa « conception addictive » et l’impact néfaste de celle-ci sur « le bien-être physique et mental des utilisateurs, en particul…
+- [17/12 11:52] franceinfo — "Indécent", "indigne" : à l'hommage national à Ginette Kolinka, la classe politique outrée par la présence d'élus du Rassemblement national
+  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/indecent-indigne-a-l-hommage-national-a-ginette-kolinka-la-classe-politique-outree-par-la-presence-d-elus-du-rassemblement-national_8333436.html#xtor=RSS-3-[lestitres]
+  La présence d'élus du Rassemblement national à l'hommage national rendu à Ginette Kolinka aux Invalides, indigne de nombreux élus de la classe politique.
+- [17/12 11:49] franceinfo — "On ne peut qu'être inquiet" : les hôpitaux, déjà sous tension, s'apprêtent à faire face à une triple épidémie
+  https://www.franceinfo.fr/sante/hopital/crise/reportage-on-ne-peut-qu-etre-inquiet-les-hopitaux-deja-sous-tension-s-appretent-a-faire-face-a-une-triple-epidemie_8333205.html#xtor=RSS-3-[lestitres]
+  Grippe, Covid, bronchiolite… Ces virus circulent activement en France à l'approche des fêtes, une situation qui inquiète les professionnels de santé. Au CHU de Rangueil, à Toulouse, les syndicats alertent sur l'état de…
 - [17/12 11:36] franceinfo — La vice-présidente des Philippines, Sara Duterte, destituée par le Sénat pour "enrichissement inexpliqué"
   https://www.franceinfo.fr/environnement/crise-climatique/el-nino/la-vice-presidente-des-philippines-sara-duterte-destituee-par-le-senat-pour-enrichissement-inexplique_8332911.html#xtor=RSS-3-[lestitres]
   La fille de l'ancien président Rodrigo Duterte était accusée d'avoir perçu près de 12 millions d'euros sans pouvoir en justifier la source. Elle a dénoncé un procès politique.
@@ -124,33 +181,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 11:32] Le Figaro — EN DIRECT - Présidentielle 2027 : David Lisnard affirme vouloir «additionner pour gagner», du RN à la gauche, en passant par Sarah Knafo
   https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217
   «Je ne gouvernerai pas avec le RN, pas plus que je ne suis allé au macronisme», assure David Lisnard, au coude à coude dans les sondages avec Jean-Luc Mélenchon pour la deuxième place derrière Marine Le Pen.
-- [17/12 11:29] franceinfo — Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]
-  La famille de Ginette Kolinka assistera bien à la cérémonie présidée par Emmanuel Macron, malgré la présence critiquée du Rassemblement national.
-- [17/12 11:27] Ouest-France — « Une détection très préoccupante » : des tortillas rappelées en urgence partout en France à cause d’un risque de botulisme
-  https://www.ouest-france.fr/economie/consommation/rappel-produit/une-detection-tres-preoccupante-des-tortillas-rappelees-en-urgence-partout-en-france-a-cause-dun-risque-de-botulisme-abb35934-fa02-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Deux références de tortillas vendues dans les magasins Aldi et Lidl de la France entière ont été retirées de la vente en urgence car elles sont suspectées de contenir la bactérie responsable du botulisme. Le ministère d…
-- [17/12 11:22] Le Figaro — La fin du rêve américain pour Patrick Drahi, obligé de céder son opérateur à ses créanciers
-  https://www.lefigaro.fr/flash-eco/optimum-communications-ex-altice-usa-trouve-un-accord-pour-reduire-sa-dette-de-pres-de-18-milliards-de-dollars-20261217
-  L’homme d’affaires vient de céder son opérateur Optimum, ex-Altice USA, à ses créanciers en échange d’une réduction de dette de 17,9 milliards de dollars. Après SFR en France, un autre gros morceau de son empire des tél…
-- [17/12 11:13] Le Figaro — Trois blessés, dont deux graves, par des tirs policiers après un refus d’obtempérer près de Toulon
-  https://www.lefigaro.fr/marseille/refus-d-obtemperer-trois-blesses-dont-deux-graves-par-des-tirs-policiers-pres-de-toulon-20261217
-  Parmi les trois blessés, deux présentent « un pronostic vital engagé », tandis que le troisième « a pris un projectile », selon une source proche de l’enquête interrogée par l’AFP sur les faits survenus à La Garde.
-- [17/12 11:12] Ouest-France — À Mayotte, où la surpopulation carcérale atteint 250 %, le projet de deuxième prison avance, mais suscite des réserves
-  https://www.ouest-france.fr/societe/prison/a-mayotte-ou-la-surpopulation-carcerale-atteint-250-pourcent-le-projet-de-deuxieme-prison-avance-mais-suscite-des-reserves-59e13c04-f9f6-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’acquisition du terrain destiné au futur centre pénitentiaire de Tsingoni a été officiellement actée le 11 décembre. Une étape attendue depuis près de cinq ans, alors que le centre pénitentiaire de Majicavo approche de…
-- [17/12 11:12] franceinfo — Pour interdire les réseaux sociaux aux moins de 15 ans, le gouvernement compte sur le dispositif européen
-  https://www.franceinfo.fr/internet/reseaux-sociaux/pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-compte-sur-la-procedure-mise-en-place-par-l-ue_8332602.html#xtor=RSS-3-[lestitres]
-  Le gouvernement présente jeudi une mise à jour de sa loi pour interdire les réseaux sociaux aux moins de 15 ans, à partir d'avril 2027. L'âge sera vérifié dès l'inscription grâce à un système européen anonyme.
-- [17/12 11:05] franceinfo — Avec la Côte d'Opale et les pavés au programme, le Tour de France femmes 2028 débutera dans les Hauts-de-France
-  https://www.franceinfo.fr/tour-de-france/femmes/avec-la-cote-d-opale-et-les-paves-au-programme-le-tour-de-france-femmes-2028-debutera-dans-les-hauts-de-france_8332248.html#xtor=RSS-3-[lestitres]
-  Marion Rousse, directrice du Tour de France femmes, a dévoilé, jeudi, le tracé des deux premières étapes de l'édition 2028.
-- [17/12 11:02] Ouest-France — « Je suis très fière de monter deux fois sur le podium » : cette Bretonne remporte deux médailles aux Championnats du monde de line dance
-  https://www.ouest-france.fr/bretagne/kervignac-56700/je-suis-tres-fiere-de-monter-deux-fois-sur-le-podium-melanie-madec-fait-honneur-a-kervignac-aux-championnats-du-monde-de-line-dance-b52ca366-f878-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Mélanie Madec a fait forte impression aux Championnats du monde de line dance, un type de danse en ligne, en décembre 2026, aux Pays-Bas, en remportant deux médailles de bronze. La jeune femme de 35 ans se tourne déjà v…
-- [17/12 11:01] Ouest-France — « On passerait à 80 % de chances de guérison » : des pneumologues et radiologues bretons expérimentent le dépistage du cancer du poumon
-  https://sante.ouest-france.fr/cancer/on-passerait-a-80-pourcent-de-chances-de-guerison-des-praticiens-de-saint-brieuc-et-de-lannion-experimentent-le-depistage-du-cancer-du-poumon-9b734114-f2f6-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Depuis fin novembre 2026, des pneumologues et radiologues des Côtes-d’Armor ont commencé à dépister le cancer du poumon chez des patients à risque entre 50 et 74 ans. Une dizaine de médecins sur le territoire participen…
 - [17/12 10:56] Le Monde — La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat
   https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html
   Selon l’Autorité des marchés financiers, LCL a privilégié des fonds plus coûteux pour ses clients, malgré l’existence d’options moins onéreuses, et n’a pas reversé certaines rétrocessions.
@@ -160,15 +190,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 10:21] franceinfo — REPORTAGE. "Un discours très difficile à transformer en vote" : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré
   https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html#xtor=RSS-3-%5Bpolitique%5D
   Le candidat Horizons mise sur le décalage avec David Lisnard, et écarte les positions radicales et les grands meetings.
-- [17/12 10:14] Le Monde — EN DIRECT, présidentielle 2027 | « Marine Le Pen a tout intérêt à ce que son pourvoi soit rejeté, mais le plus tard possible »
+- [17/12 10:14] Le Monde — EN DIRECT, présidentielle 2027 : les dernières informations et nos réponses à vos questions
   https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html
-  La Cour de cassation a refusé, mercredi, de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité soumises par la défense. Franck Johannès, grand reporter au « Monde », répond à vos que…
-- [17/12 10:00] Le Monde — Logement à Lyon : Grégory Doucet veut augmenter au maximum la taxe sur les logements vacants pour répondre à la crise
+  La Cour de cassation a refusé, mercredi, de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité soumises par la défense.
+- [17/12 10:00] Le Monde — Logement à Lyon : Grégory Doucet veut augmenter au maximum la taxe sur les biens vacants pour répondre à la crise
   https://www.lemonde.fr/societe/article/2026/12/17/a-lyon-le-maire-veut-augmenter-au-maximum-la-taxe-sur-les-logements-vacants_6822518_3224.html
   Le maire souhaite faire adopter jusqu’à 60 % de hausse au conseil municipal du jeudi 17 décembre. L’élu écologiste tente d’afficher son volontarisme malgré les dissensions avec la métropole dirigée par Les Républicains.
-- [17/12 10:00] Le Figaro — En entreprise ou en famille : comment les commerçants surfent sur la mode des «Secret Santa»
-  https://www.lefigaro.fr/conso/en-entreprise-ou-en-famille-comment-les-commercants-surfent-sur-la-mode-des-secret-santa-20261217
-  Les magasins sont de plus en plus nombreux à mettre en avant une sélection de leurs produits à petits prix pour tenter de capter ce nouveau marché. Certains proposent même une offre dédiée.
 - [17/12 09:56] franceinfo — "Ça risque de peser d'une manière qui n'est pas juste sur le vote" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen
   https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D
   De retour de La Réunion, Marine Le Pen ne s'est pas encore exprimée après la décision de la Cour de cassation mercredi. L'institution a rejeté les questions prioritaires de constitutionnalité dans l'affaire des assistan…
@@ -180,7 +207,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Auditionnés mardi 15 décembre par la commission d’enquête de l’Assemblée nationale, Louis Laugier, DGPN, et le Général d’armée Hubert Bonneau, DGGN, ont contesté l’idée d’une défaillance générale, soulignant le caractèr…
 - [17/12 09:42] Le Monde — Marcelin Pleynet, écrivain aussi secret que prolifique, est mort à l’âge de 92 ans
   https://www.lemonde.fr/disparitions/article/2026/12/17/marcelin-pleynet-ecrivain-aussi-secret-que-prolifique-est-mort_6822517_3382.html
-  L’auteur, qui avait publié des recueils de poésie, des romans, des essais sur la littérature et l’art, ainsi que neuf volumes de son Journal, s’est éteint mardi 15 décembre à l’âge de 92 ans.
+  L’auteur, qui avait publié des recueils de poésie, des romans, des essais sur la littérature et l’art, ainsi que neuf volumes de son journal, s’est éteint mardi 15 décembre, à l’âge de 92 ans.
 - [17/12 09:34] Le Monde — Présidentielle 2027 : en Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec les indépendantistes
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/17/presidentielle-2027-en-martinique-jean-luc-melenchon-assume-son-alliance-de-campagne-avec-les-independantistes_6822515_6205049.html
   Sur l’île des Antilles qui l’avait placé largement en tête du premier tour en 2022, le candidat « insoumis » bénéficie du soutien du parti Péyi-A, qui compte deux députés à l’Assemblée et prône la fin de « toutes les fo…
@@ -196,54 +223,42 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 08:46] Le Figaro — Licence : la réussite à l’université a-t-elle progressé en dix ans ?
   https://www.lefigaro.fr/actualite-france/licence-la-reussite-a-l-universite-a-t-elle-progresse-en-dix-ans-20261217
   INFOGRAPHIES - En droit et sciences politiques, le taux de réussite en licence est très variable d’une université à l’autre. Voici les taux de réussite en licence par université et discipline, ainsi que l’évolution au c…
-- [17/12 08:44] Le Monde — EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : la cérémonie débute à 11 h 30 aux Invalides
-  https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-rescapee-de-la-shoah-les-dernieres-informations-sur-la-ceremonie-aux-invalides_6822513_3224.html
-  La survivante d’Auschwitz-Birkenau, devenue passeuse de mémoire des déportés, est morte le 9 décembre à l’âge de 101 ans. Si sa famille sera aux Invalides, selon l’Elysée, un des petits-fils de Ginette Kolinka a annoncé…
+- [17/12 08:42] Le Figaro — Présidentielle 2027 : à Bordeaux, Édouard Philippe en campagne pour éviter un échec à la Juppé
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-a-bordeaux-edouard-philippe-en-campagne-pour-eviter-un-echec-a-la-juppe-20261216
+  REPORTAGE - « En immersion » auprès d’artisans, puis en visite express dans la ville de son mentor, Édouard Philippe s’est présenté mercredi en allié des entrepreneurs contre l’excès de normes et d’impôts, un thème agit…
 - [17/12 08:07] franceinfo — REPORTAGE. "Le RN n'a pas sa place" : l'UEJF colle des affiches au siège du parti pour dénoncer sa présence à l'hommage national rendu à Ginette Kolinka
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-le-rn-n-a-pas-sa-place-l-uejf-colle-des-affiches-au-siege-du-parti-pour-denoncer-sa-presence-a-l-hommage-national-rendu-a-ginette-kolinka_8332956.html#xtor=RSS-3-%5Bpolitique%5D
   L'Union des étudiants juifs de France (UEJF) a mené une action de collage dans la nuit de mercredi à jeudi au siège du Rassemblement national, pour dénoncer la présence du parti d'extrême droite à la cérémonie d'hommage…
-- [17/12 08:04] franceinfo — Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle
-  https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html#xtor=RSS-3-%5Bpolitique%5D
-  La Cour de cassation a refusé de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité déposées par Marine Le Pen, mercredi 16 décembre. La candidate du Rassemblement national pourrait…
+- [17/12 08:00] Le Figaro — « Jamais je ne quitterai cette alliance avec le RN » : Éric Ciotti en mode « j’y suis, j’y reste » pour Marine Le Pen à la présidentielle
+  https://www.lefigaro.fr/elections/presidentielles/jamais-je-ne-quitterai-cette-alliance-avec-le-rn-eric-ciotti-en-mode-j-y-suis-j-y-reste-pour-marine-le-pen-a-la-presidentielle-20261217
+  EXCLUSIF - Pressé par David Lisnard de « rompre » son alliance avec la candidate RN, le président de l’UDR jure fidélité à celle qui, à ses yeux, est la seule à incarner « un vrai changement ». Il nous annonce qu’en gag…
 - [17/12 07:45] Le Figaro — Guillaume Tabard : «Ginette Kolinka mérite un hommage sans exclusives»
   https://www.lefigaro.fr/politique/guillaume-tabard-ginette-kolinka-merite-un-hommage-sans-exclusives-20261217
   CONTRE-POINT - Pour un hommage national ou une panthéonisation, la personnalité honorée n’appartient plus aux siens seulement ; elle appartient à tout le monde, ou du moins à tous ceux qui veulent lui rendre hommage. Et…
-- [17/12 07:04] franceinfo — "C'est une victoire pour la société et pour la République" : le "devoir conjugal" va disparaître du Code civil
-  https://www.franceinfo.fr/societe/harcelement-sexuel/c-est-une-victoire-pour-la-societe-et-pour-la-republique-le-devoir-conjugal-va-disparaitre-du-code-civil_8332392.html#xtor=RSS-3-%5Bpolitique%5D
-  Après les députés, les sénateurs doivent entériner jeudi la fin du "devoir conjugal". Le Code civil va désormais préciser que le mariage n'oblige pas à avoir des relations sexuelles.
 - [17/12 07:04] Le Figaro — «Ces adultes qui vivent une révolution par procuration sont irresponsables» : comment des profs d’extrême gauche attisent le feu de la révolte lycéenne
   https://www.lefigaro.fr/actualite-france/ces-adultes-qui-vivent-une-revolution-par-procuration-sont-irresponsables-comment-des-profs-d-extreme-gauche-attisent-le-feu-de-la-revolte-lyceenne-20261217
   RÉCIT - En novembre, le premier ministre avait dénoncé la «complicité» de certains personnels dans les blocus de lycées. Le ministère de l’Éducation fait état d’«une trentaine» de procédures disciplinaires visant des ag…
 - [17/12 07:00] Le Monde — Mobilisations sociales : la Ligue des droits de l’homme tente de faire le difficile recensement des victimes de violences policières
   https://www.lemonde.fr/societe/article/2026/12/17/violences-policieres-la-ligue-des-droits-de-l-homme-tente-de-faire-le-difficile-recensement-des-blesses-des-mobilisations-sociales_6822507_3224.html
   La LDH a recueilli 431 témoignages de personnes disant avoir subi ou constaté des comportements problématiques des forces de l’ordre depuis le début du mouvement lycéen. Elle a aussi cherché à montrer des dimensions plu…
-- [17/12 06:25] Le Monde — La bataille pour la souveraineté économique, un nouvel impératif pour contrer le recul du multilatéralisme
-  https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html
-  Médicaments, semi-conducteurs, intelligence artificielle, automobile… Malgré ses ambitions de réindustrialisation et ses efforts pour sécuriser ses approvisionnements, la France peine à s’affranchir de ses dépendances é…
-- [17/12 06:00] Le Monde — En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt
-  https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html
-  Des documents confidentiels, obtenus par « Le Monde » et ses partenaires de Lighthouse Reports et issues de cabinets d’audit congolais, attestent d’une pollution radioactive majeure liée à l’activité minière en RDC, com…
-- [17/12 06:00] Le Monde — Parcoursup : tout ce qui change en 2027, avant son remplacement annoncé pour 2028
-  https://www.lemonde.fr/campus/article/2026/12/17/tout-ce-qui-change-sur-parcoursup-en-2027-refus-explique-epreuve-de-maths-ajoutee-au-dossier-nouveau-parcours-sante_6822502_4401467.html
-  La plateforme d’orientation ouvre ce jeudi dans une version réformée. Les nouveautés portent essentiellement sur la transparence des critères et les informations transmises aux candidats. Le remplacement du dispositif e…
-- [17/12 05:30] Le Monde — Malgré les critiques contre le 49.3, les candidats à l’Elysée se projettent dans un exercice du pouvoir sans compromis
+- [17/12 05:30] Le Monde — Présidentielle 2027 : malgré leurs critiques contre le 49.3, les candidats se préparent à gouverner sans garantie de disposer d’une majorité parlementaire
   https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-malgre-les-critiques-contre-le-49-3-les-candidats-se-projettent-dans-un-exercice-du-pouvoir-sans-compromis_6822496_823448.html
-  Contempteurs de la faiblesse du gouvernement actuel et de son recours à l’article lui permettant de faire passer un texte sans vote en engageant sa responsabilité, les prétendants à l’Elysée n’évoquent pas la possibilit…
+  Contempteurs de la faiblesse du gouvernement actuel et de son recours à l’article lui permettant de faire passer un texte sans vote en engageant sa responsabilité, les prétendants à l’Elysée font mine d’ignorer la fragi…
 - [17/12 05:00] Le Monde — A la Martinique, le « bout du monde » tourne le dos à l’élection présidentielle : « Rien ne marche ici et vous voulez qu’on vote ? »
   https://www.lemonde.fr/outre-mer/article/2026/12/17/en-martinique-le-bout-du-monde-tourne-le-dos-a-l-election-presidentielle-rien-ne-marche-ici-et-vous-voulez-qu-on-vote_6822492_1840826.html
   A Grand’Rivière, commune la plus isolée et la moins peuplée de l’île, la défaillance des services publics, le chômage et le dépeuplement nourrissent une forte abstention. A quelques mois du scrutin, les habitants ne cro…
 - [16/12 23:02] Le Monde — La Ville de Paris héberge en urgence 300 personnes, dont une partie dans la Halle des Blancs-Manteaux
   https://www.lemonde.fr/societe/article/2026/12/16/la-ville-de-paris-heberge-en-urgence-300-personnes-dont-une-partie-dans-la-halle-des-blancs-manteaux_6822282_3224.html
   La mairie avait procédé à deux opérations similaires, lancées par des associations, au Conseil de Paris en octobre et en novembre, où elle avait mobilisé notamment l’Académie du climat pour y héberger en urgence 180 per…
+- [16/12 21:44] Le Figaro — Le statut de député européen peut-il sauver Marine Le Pen de l’inéligibilité ?
+  https://www.lefigaro.fr/actualite-france/le-statut-de-depute-europeen-peut-il-sauver-marine-le-pen-de-l-ineligibilite-20261216
+  COMPTE RENDU D’AUDIENCE - C’est la question qui sous-tendait l’audience de ce mercredi, au terme de laquelle la Cour de cassation décidera de transférer ou non une question prioritaire de constitutionnalité.
 - [16/12 21:44] Le Figaro — Ce qui attend Marine Le Pen après le rejet des QPC par la Cour de cassation
   https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215
   DÉCRYPTAGE - La Cour devrait tenir l’audience de la recevabilité des pourvois le 4 mars pour une décision le 1er avril, à 17 jours du premier tour de la présidentielle.
 - [16/12 21:34] Le Monde — Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation
   https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html
   La chambre criminelle a estimé, mercredi, que les onze questions prioritaires de constitutionnalité déposées par la candidate du RN à l’élection présidentielle de 2027 et les députés européens de son parti n’étaient pas…
-- [16/12 21:18] Le Monde — Mobilisation lycéenne : la région Ile-de-France suspend une aide à la ville de Saint-Denis
-  https://www.lemonde.fr/politique/article/2026/12/16/mobilisation-lyceenne-la-region-ile-de-france-suspend-une-aide-a-la-ville-de-saint-denis_6822277_823448.html
-  La majorité de droite de la région suspend une subvention à la commune de Saint-Denis - Pierrefitte. Elle reproche au maire La France insoumise Bally Bagayoko des propos qui auraient semblé légitimer la violence lors du…
 - [16/12 20:03] Le Figaro — Deux mois après le 17 octobre, la détresse des magasins des centres-villes
   https://www.lefigaro.fr/actualite-france/deux-mois-apres-le-17-octobre-la-detresse-des-magasins-des-centres-villes-20261216
   RÉCIT - Des vitrines sont toujours bardées de panneaux en bois, les indemnités tardent à venir… La magie de Noël est loin d’être au rendez-vous.
@@ -267,11 +282,8 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 11:39] franceinfo — Le plongeur de la Marine nationale recherché après un accident lors d'un entraînement a été retrouvé mort au large de Bonifacio
   https://www.franceinfo.fr/faits-divers/le-plongeur-de-la-marine-nationale-recherche-apres-un-accident-lors-d-un-entrainement-retrouve-mort-au-large-de-bonifacio_8333394.html#xtor=RSS-3-[lestitres]
   L'homme avait disparu dans la matinée de mercredi. Un important dispositif, comprenant notamment deux hélicoptères, a permis de retrouver son corps, rapportent jeudi ICI Provence et ICI RCFM.
-- [17/12 11:20] Le Figaro — Hauts-de-Seine : une adolescente de 13 ans souffrant d’un état grippal retrouvée sans vie dans son lit, une enquête ouverte
-  https://www.lefigaro.fr/faits-divers/hauts-de-seine-une-adolescente-de-13-ans-souffrant-d-un-etat-grippal-retrouvee-sans-vie-dans-son-lit-une-enquete-ouverte-20261217
-  Une collégienne de 13 ans est morte mardi matin au domicile familial, dans la commune de Châtillon. La justice cherche à établir les circonstances de son décès, survenu en pleine épidémie de grippe saisonnière.
-- [17/12 10:48] franceinfo — Deux des quatre policiers municipaux impliqués dans l'affaire de la vidéo raciste à Carcassonne ont été radiés
-  https://www.franceinfo.fr/faits-divers/police/deux-des-quatre-policiers-impliques-dans-l-affaire-de-la-video-raciste-a-carcassonne-radies_8333226.html#xtor=RSS-3-[lestitres]
+- [17/12 10:48] franceinfo — Deux des quatre policiers impliqués dans l'affaire de la vidéo raciste à Carcassonne radiés
+  https://www.franceinfo.fr/faits-divers/police/deux-des-quatre-policiers-impliques-dans-l-affaire-de-la-video-raciste-a-carcassonne-radies_8333226.html#xtor=RSS-3-%5Bfaits-divers%5D
   Les quatre policiers avaient déjà été suspendus de leurs fonctions début septembre par le parquet, après la diffusion d'une vidéo montrant les agents tenir des propos racistes et misogynes. Deux d'entre eux ont été radi…
 - [17/12 10:35] franceinfo — Contresens mortel sur l'autoroute A9 : ces automobilistes adeptes de la prise de risque, un phénomène qui inquiète
   https://www.franceinfo.fr/faits-divers/accident/contresens-mortel-sur-l-autoroute-a9-ces-automobilistes-adeptes-de-la-prise-de-risque-un-phenomene-qui-inquiete_8333217.html#xtor=RSS-3-%5Bfaits-divers%5D
@@ -341,4 +353,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le quinquagénaire, soupçonné d’être lié à la mafia insulaire, sans que la justice n’ait pu l’attester, a été blessé par balle, ainsi que sa compagne, lundi 14 décembre. Depuis 2010, il a réchappé à huit tentatives d’ass…
 
 ## Diagnostic
-- Tri : 19 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
+- Tri : 16 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
