@@ -1,29 +1,41 @@
-VEILLE — généré le 2026-12-17 10:57 (heure de Paris)
+VEILLE — généré le 2026-12-17 11:53 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [17/12 10:52] franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html#xtor=RSS-3-%5Bmonde%5D
+- [17/12 11:43] franceinfo — Le Parlement argentin suspend les primaires pour la présidentielle de 2027, permettant à Javier Milei de se présenter directement à sa réélection
+  https://www.franceinfo.fr/monde/argentine/l-argentine-suspend-les-primaires-pour-la-presidentielle-de-2027-comme-voulu-par-javier-milei_8332914.html#xtor=RSS-3-[lestitres]
+  La suspension des primaires ne vaut que pour 2027, quand le prochain président sera élu et le Parlement partiellement renouvelé.
+- [17/12 11:34] franceinfo — Guerre en Ukraine : "L'urgence absolue, c'est de donner à l'Ukraine les moyens de défendre son ciel", souligne la ministre déléguée auprès de la ministre des Armées
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-urgence-absolue-c-est-de-donner-a-l-ukraine-les-moyens-de-defendre-son-ciel-souligne-la-ministre-deleguee-aupres-de-la-ministre-des-armees_8333313.html#xtor=RSS-3-%5Bmonde%5D
+  Ministre déléguée auprès de la ministre des Armées et des Anciens combattants, Alice Rufo revient sur la rencontre, mercredi, entre les dirigeants de l'UE, dont Emmanuel Macron, et Volodymyr Zelensky, à laquelle elle a…
+- [17/12 11:30] franceinfo — Guerre en Ukraine, concurrence de Starlink... On vous explique pourquoi les satellites d'Eutelsat sont présentés comme stratégiques pour la souveraineté européenne
+  https://www.franceinfo.fr/sciences/espace/guerre-en-ukraine-concurrence-de-starlink-on-vous-explique-pourquoi-les-satellites-d-eutelsat-sont-presentes-comme-strategiques-pour-la-souverainete-europeenne_8332350.html#xtor=RSS-3-[lestitres]
+  L'opérateur européen de satellites de communication a annoncé début décembre le lancement d'une trentaine de satellites. Les premiers déployés dans le cadre du renouvellement de OneWeb, son offre de connexion internet.
+- [17/12 11:26] franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html#xtor=RSS-3-[lestitres]
   Les 27 ont fait un pas supplémentaire dans le très long processus qui pourrait conduire, à terme, à une adhésion de l'Ukraine à l'UE.
+- [17/12 11:22] franceinfo — Donald Trump bloque une loi sur la transparence du dossier Epstein
+  https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-bloque-une-loi-sur-la-transparence-du-dossier-epstein_8333358.html#xtor=RSS-3-%5Bmonde%5D
+  Donald Trump a mis son veto, mercredi 16 décembre, à une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l’affaire Epstein et à divulguer davantage de documents sur l’enquête.
+- [17/12 11:16] Le Figaro — Pape autoproclamé, 800 dogmes, Franco canonisé… En immersion dans l’étrange Église palmarienne en Andalousie
+  https://www.lefigaro.fr/international/pape-autoproclame-800-dogmes-franco-canonise-en-immersion-dans-l-etrange-eglise-palmarienne-en-andalousie-20261216
+  REPORTAGE - Fondée en 1975 après des apparitions mariales supposées, l’Église palmarienne s’est inventé ses propres dogmes, ses saints et son calendrier liturgique. Longtemps recluse, cette communauté andalouse cherche…
+- [17/12 11:09] Le Monde — EN DIRECT, guerre en Ukraine : la Russie accuse les pays européens de mener une « guerre hybride » contre Moscou
+  https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-accuse-les-pays-europeens-de-mener-une-guerre-hybride-contre-moscou_6821338_3210.html
+  Le porte-parole du Kremlin, Dmitri Peskov, a affirmé, jeudi, que « l’environnement hostile » de Kaliningrad, exclave russe située entre la Pologne et la Lituanie, nécessitait que Moscou prenne des mesures de sécurité ap…
+- [17/12 11:01] franceinfo — La guerre au Moyen-Orient porte la consommation de charbon à un nouveau sommet en 2026
+  https://www.franceinfo.fr/environnement/energie/energies-fossiles/la-guerre-au-moyen-orient-porte-la-consommation-de-charbon-a-un-nouveau-sommet-en-2026_8333100.html#xtor=RSS-3-[lestitres]
+  La demande mondiale devrait atteindre un record de 8,9 milliards de tonnes en 2026, soit une hausse d'environ 0,7%.
 - [17/12 10:47] franceinfo — Les réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ? Le nouveau projet de loi présenté en Conseil des ministres ce jeudi
   https://www.franceinfo.fr/internet/reseaux-sociaux/les-reseaux-sociaux-interdits-aux-moins-de-15-ans-des-avril-2027-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres-ce-jeudi_8333223.html#xtor=RSS-3-%5Bmonde%5D
   Les réseaux sociaux vont-ils être interdits aux moins de 15 ans dès le mois d'avril 2027 ? Le gouvernement le souhaite : le projet de loi sera débattu à l'Assemblée nationale à la mi-janvier.
-- [17/12 10:41] Ouest-France — ONU : manque de moyens et de considération , le blues du Casque bleu
-  https://www.ouest-france.fr/monde/organismes-internationaux/onu/manque-de-moyens-et-de-consideration-le-blues-du-casque-bleu-718ee170-f94d-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  C’est l’un des dossiers les plus délicats du futur ou de la future secrétaire général de l’Onu : le maintien de la paix. La cure d’austérité en cours à l’Onu aura un impact sur les actuelles dix opérations de maintien d…
-- [17/12 10:37] Ouest-France — Présidentielle 2027. «Aucun candidat n’a demandé à être sensibilisé aux questions de défense», selon Catherine Vautrin, ministre des Armées
-  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-aucun-candidat-na-demande-a-etre-sensibilise-aux-questions-de-defense-selon-catherine-vautrin-ministre-des-armees-6e64c760-f9f9-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Aucun candidat à l’élection présidentielle de 2027 n’a encore sollicité le dispositif de sensibilisation aux questions de défense. La ministre des Armées, Catherine Vautrin, a précisé que ce dispositif vise à favoriser…
-- [17/12 10:37] Le Figaro — Israël : le nouveau ministre de la Défense salue l’approbation de projets de logements dans des colonies de Cisjordanie
-  https://www.lefigaro.fr/international/israel-le-nouveau-ministre-de-la-defense-salue-l-approbation-de-projets-de-logements-dans-des-colonies-de-cisjordanie-20261217
-  Cette décision intervient dans un contexte de tensions persistantes autour des colonies israéliennes en Cisjordanie, régulièrement condamnées par la communauté internationale.
 - [17/12 10:36] Le Monde — Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE
   https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html
   L’enquête porte sur des soupçons de « fraude au détriment du budget général de l’Union européenne, un détournement de fonds publics et des faits de faux », a précisé dans un communiqué le parquet européen.
 - [17/12 10:18] franceinfo — Des représentants des talibans seront-ils accueillis à Paris ?
-  https://www.franceinfo.fr/monde/afghanistan/des-representants-des-talibans-seront-ils-accueillis-a-paris_8332581.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/afghanistan/des-representants-des-talibans-seront-ils-accueillis-a-paris_8332581.html#xtor=RSS-3-%5Bmonde%5D
   Pour obtenir de Kaboul le retour de ressortissants afghans en situation irrégulière, les autorités françaises pourraient accepter la venue à Paris de deux représentants des talibans, un régime qui n'est pourtant pas rec…
-- [17/12 10:11] Le Monde — Donald Trump a conçu le sommet du G20 à Miami comme un produit de téléréalité en faveur de son engagement prorusse
+- [17/12 10:11] Le Monde — Donald Trump a conçu le sommet du G20 à Miami comme un produit de télé-réalité en faveur de son engagement prorusse
   https://www.lemonde.fr/international/article/2026/12/17/donald-trump-a-concu-le-sommet-du-g20-a-miami-comme-un-produit-de-telerealite-en-faveur-de-son-engagement-prorusse_6822520_3210.html
   La déroute aux élections de mi-mandat du 3 novembre n’a eu aucun impact sur le ton employé et le cap choisi par le président américain sur le conflit en Ukraine. Le Kremlin est conforté dans sa ligne dure par une admini…
 - [17/12 09:06] franceinfo — Guerre en Ukraine : comment l'armée russe piège des ressortissants étrangers pour les envoyer au front
@@ -35,18 +47,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 08:42] franceinfo — Allemagne : l'extrême droite cible l'audiovisuel public en Saxe-Anhalt
   https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-cible-l-audiovisuel-public-en-saxe-anhalt_8333088.html#xtor=RSS-3-%5Bmonde%5D
   En Allemagne, le Parlement régional de Saxe-Anhalt a voté la suppression de sa contribution au service public audiovisuel. Cette décision pourrait entraîner la fermeture de la télévision régionale d'ici 2029 et menace p…
-- [17/12 08:23] franceinfo — Les hôpitaux français se préparent à l'arrivée de patients en cas de conflit à l'Est de l'Europe
-  https://www.franceinfo.fr/sante/hopital/les-hopitaux-francais-se-preparent-a-l-arrivee-de-patients-en-cas-de-conflit-a-l-est-de-l-europe_8333085.html#xtor=RSS-3-%5Bmonde%5D
-  Une simulation s'est tenue au mois de décembre non loin de Paris dans la plus grande discrétion, révèle jeudi France Inter. Près de 300 personnes ont participé à cet exercice fictif d'accueil de blessés de guerre.
-- [17/12 08:21] franceinfo — Guerre en Ukraine : Moscou et Kiev procèdent à un nouvel échange massif de prisonniers
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-et-kiev-procedent-a-un-nouvel-echange-massif-de-prisonniers_8333073.html#xtor=RSS-3-%5Bmonde%5D
-  La Russie et l'Ukraine ont procédé à un nouvel échange de 1 000 prisonniers, mercredi 16 décembre, au lendemain d'une opération similaire. Après presque cinq années de conflit, les États-Unis appellent une nouvelle fois…
 - [17/12 07:14] Le Monde — La famille de Hrant Dink, journaliste turc d’origine arménienne tué en pleine rue en 2007, demande la réouverture de l’enquête
   https://www.lemonde.fr/international/article/2026/12/17/turquie-la-famille-d-un-journaliste-assassine-en-2007-demande-la-reouverture-de-l-enquete_6822509_3210.html
   Deux ONG ont travaillé sur les enregistrements des caméras de surveillance situées près du lieu du meurtre à Istanbul et sur l’enregistrement de l’un des tirs responsable de l’assassinat du militant. Elles en concluent…
-- [17/12 06:58] Le Monde — EN DIRECT, guerre en Ukraine : les attaques russes ont fait cinq morts et 59 blessés à Kharkiv et à Zaporijia en vingt-quatre heures
-  https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-nous-preservons-notre-unite-se-felicite-volodymyr-zelensky-apres-le-sommet-de-l-union-europeenne_6821338_3210.html
-  Le gouverneur de l’oblast de Kharkiv, Oleh Syniehoubov, a fait état, jeudi sur Telegram, de quatre morts et de 36 blessés dans la deuxième ville d’Ukraine. Des immeubles d’habitation, des maisons, une entreprise, un ins…
 - [17/12 06:32] Le Monde — Affaire Epstein : Donald Trump bloque une loi pour davantage de transparence, la Chambre des représentants va voter pour passer outre ce veto
   https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html
   Le président américain a refusé, mercredi soir, de promulguer une loi adoptée à la quasi-unanimité par le Congrès, qui visait à contraindre le ministère de la justice à divulguer davantage de documents.
@@ -65,9 +68,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 03:30] Le Monde — « On l’évoque comme un fantôme » : la grave crise économique de 2001 hante l’Argentine de Javier Milei
   https://www.lemonde.fr/international/article/2026/12/17/le-souvenir-douloureux-de-la-crise-economique-de-2001-hante-l-argentine-de-javier-milei_6822424_3210.html
   Un quart de siècle après sa plus sévère crise économique, le pays semble vivre une situation similaire, conséquence des politiques libérales mises en place par l’actuel président. Mais la perspective d’une insurrection…
-- [16/12 23:32] franceinfo — Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html#xtor=RSS-3-%5Bpolitique%5D
-  Le premier intercepteur antibalistique ukraino-européen sera testé "au début de l'année 2027", a aussi annoncé le chef de l'Etat lors d'une réunion avec Volodymyr Zelensky à Paris.
 - [16/12 22:00] Le Figaro — La Libye divisée, une arène favorable pour l’Ukraine et la Russie
   https://www.lefigaro.fr/international/la-libye-divisee-une-arene-favorable-pour-l-ukraine-et-la-russie-20261216
   DÉCRYPTAGE - Les deux pays en guerre depuis 2014 se positionnent dans ce pays fragmenté qui leur ouvre la porte du pourtour méditerranéen et de l’Afrique.
@@ -104,79 +104,73 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 11:06] Le Figaro — Comment les Européens cherchent à protéger le soutien à long terme à l’Ukraine en cas de victoire de Marine Le Pen
   https://www.lefigaro.fr/international/comment-les-europeens-cherchent-a-proteger-le-soutien-a-long-terme-a-l-ukraine-en-cas-de-victoire-de-marine-le-pen-20261215
   DÉCRYPTAGE - Un nouveau prêt de 45 milliards d’euros à Kiev est tributaire d’un accord sur le futur budget de l’UE, dont les négociations ont été reportées à la mi-janvier après l’alternance politique en Espagne. À Brux…
-- [16/12 11:04] Le Figaro — Donald Trump présente le G20 comme un triomphe personnel et blâme de nouveau l’Ukraine
-  https://www.lefigaro.fr/international/donald-trump-presente-le-g20-comme-un-triomphe-personnel-et-blame-de-nouveau-l-ukraine-20261216
-  RÉCIT - Dans la conférence de presse qui a clôturé le sommet, le président américain a vanté la domination américaine et accusé Volodymyr Zelensky de ne pas vouloir la paix avec la Russie.
 
 ## France
-- [17/12 10:52] Le Figaro — EN DIRECT - Hommage national à Ginette Kolinka : les représentants du RN Sébastien Chenu et Edwige Diaz sont arrivés aux Invalides pour la cérémonie
+- [17/12 11:50] Ouest-France — Non loin de Paris, cette ville médiévale fortifiée est classée au patrimoine mondial de l’Unesco
+  https://www.ouest-france.fr/tourisme/non-loin-de-paris-cette-ville-medievale-fortifiee-est-classee-au-patrimoine-mondial-de-lunesco-3f5c82c8-fa03-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Provins est une cité médiévale classée au patrimoine mondial de l’Unesco. Au milieu du Moyen Âge, elle a constitué un haut lieu de pèlerinage et de commerce. Elle a conservé de cette époque une grande partie de son patr…
+- [17/12 11:46] Le Figaro — EN DIRECT - Hommage national à Ginette Kolinka : suivez la cérémonie présidée par Emmanuel Macron aux Invalides
   https://www.lefigaro.fr/actualite-france/en-direct-hommage-national-ginette-kolinka-famille-rn-emmanuel-macron-ceremonie-invalides-20261217
   Emmanuel Macron préside jeudi une cérémonie nationale d’hommage à Ginette Kolinka, une des dernières rescapées des camps de la mort nazis décédée la semaine dernière, à laquelle participent des représentants du RN en dé…
-- [17/12 10:46] Le Figaro — La Corée du Sud, qui tire 30% de son électricité du charbon, prévoit enfin de sortir de cette énergie très polluante
-  https://www.lefigaro.fr/conjoncture/la-coree-du-sud-qui-tire-30-de-son-electricite-du-charbon-prevoit-enfin-de-sortir-de-cette-energie-tres-polluante-20261217
-  Les 60 grandes centrales qui alimentent le pays en électricité seront fermées d’ici à 2040.
-- [17/12 10:44] franceinfo — Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah à partir de 11h30 aux Invalides
+- [17/12 11:42] Le Figaro — Lyon : pour réenchanter son marché de Noël, la ville étudie son déménagement sur la place Bellecour
+  https://www.lefigaro.fr/lyon/lyon-pour-reenchanter-son-marche-de-noel-la-ville-etudie-son-demenagement-sur-la-place-bellecour-20261217
+  Actuellement installé place Carnot, le marché fait depuis plusieurs années l’objet de critiques. Mais le potentiel déménagement ne pourra pas avoir lieu avant 2028.
+- [17/12 11:36] franceinfo — La vice-présidente des Philippines, Sara Duterte, destituée par le Sénat pour "enrichissement inexpliqué"
+  https://www.franceinfo.fr/environnement/crise-climatique/el-nino/la-vice-presidente-des-philippines-sara-duterte-destituee-par-le-senat-pour-enrichissement-inexplique_8332911.html#xtor=RSS-3-[lestitres]
+  La fille de l'ancien président Rodrigo Duterte était accusée d'avoir perçu près de 12 millions d'euros sans pouvoir en justifier la source. Elle a dénoncé un procès politique.
+- [17/12 11:32] Le Figaro — Présidentielle 2027 : le centriste et doyen de l’Assemblée, Charles de Courson, soutient David Lisnard
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-le-centriste-et-doyen-de-l-assemblee-charles-de-courson-soutient-david-lisnard-20261217
+  Le député LIOT, élu depuis 1993, annonce soutenir le candidat Nouvelle Énergie dans la course à l’Élysée. « C’est aujourd’hui la meilleure solution pour battre l’extrême droite et Marine Le Pen », a-t-il assuré auprès d…
+- [17/12 11:32] Le Figaro — EN DIRECT - Présidentielle 2027 : David Lisnard affirme vouloir «additionner pour gagner», du RN à la gauche, en passant par Sarah Knafo
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217
+  «Je ne gouvernerai pas avec le RN, pas plus que je ne suis allé au macronisme», assure David Lisnard, au coude à coude dans les sondages avec Jean-Luc Mélenchon pour la deuxième place derrière Marine Le Pen.
+- [17/12 11:29] franceinfo — Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah
   https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]
   La famille de Ginette Kolinka assistera bien à la cérémonie présidée par Emmanuel Macron, malgré la présence critiquée du Rassemblement national.
-- [17/12 10:41] franceinfo — Pimkie : les secrets d’une vente ou comment la famille Mulliez s’est séparée de la marque
-  https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-[lestitres]
-  La famille Mulliez a revendu la marque Pimkie à des repreneurs en 2023. "Cash Investigation" révèle les dessous de cette vente totalement confidentielle, et très particulière puisqu’il s’agit d’une vente dite "à prix né…
-- [17/12 10:38] franceinfo — Mauvaise surprise pour les salariés en situation de licenciement ou de rupture conventionnelle : le gouvernement veut instaurer une taxe sur les indemnités... et la rendre rétroactive
-  https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-[lestitres]
-  Le projet de loi de finances présenté par le gouvernement prévoit de taxer les indemnités de rupture de contrat supérieures à 48 000 euros. Une mesure qui doit concerner, de manière rétroactive, des salariés licenciés c…
-- [17/12 10:37] Ouest-France — « Ils filmaient leurs délits » : des jeunes Morbihannais de 13 à 15 ans rackettaient et publiaient leurs vidéos sur les réseaux sociaux
-  https://www.ouest-france.fr/bretagne/saint-ave-56890/ils-filmaient-leurs-delits-des-jeunes-morbihannais-de-13-a-15-ans-rackettaient-et-publiaient-leurs-videos-sur-les-reseaux-sociaux-28d193ce-f975-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Depuis une quinzaine de jours, un groupe de cinq jeunes, que la gendarmerie a interpellés lundi 14 décembre 2026, rackettaient d’autres jeunes, qu’ils croisaient au hasard dans la rue, à Vannes ou à Saint-Avé (Morbihan)…
-- [17/12 10:37] Le Figaro — Mobilisation du 19 décembre : le patron du Medef Patrick Martin appelle au «calme et à la raison»
-  https://www.lefigaro.fr/social/mobilisation-du-19-decembre-le-patron-du-medef-patrick-martin-appelle-au-calme-et-a-la-raison-20261217
-  Selon Patrick Martin, les commerçants s’inquiètent de potentielles violences lors des manifestations prévues ce samedi 19 décembre dans toute la France, dans la période «déterminante» des fêtes de fin d’année.
-- [17/12 10:35] franceinfo — "J'ai vécu avec la peur au ventre, sans vacances, ni sorties" : pour les victimes des airbags Takata, l'accord d'indemnisation avec Stellantis est loin du compte
-  https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/temoignages-airbags-defectueux-takata-j-ai-vecu-avec-la-peur-au-ventre-sans-vacances-ni-sorties-l-accord-d-indemnisation-avec-stellantis-loin-du-compte-pour-les-victimes-3467195.html#xtor=RSS-3-[lestitres]
-  Après des mois de silence, d’immobilisation et de démarches parfois éprouvantes, les automobilistes concernés par les airbags Takata vont pouvoir demander une indemnisation à Stellantis. Un accord conclu avec Que Choisi…
-- [17/12 10:34] Ouest-France — Après Galeries Lafayette et BHV, ce grand magasin historique du centre-ville d’Angers va encore changer de nom
-  https://www.ouest-france.fr/economie/commerce/apres-galeries-lafayette-et-bhv-ce-grand-magasin-historique-du-centre-ville-dangers-va-encore-changer-de-nom-eb23a1e2-f9f2-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les sept magasins BHV hors d’Île-de-France du groupe SGM, dont celui d’Angers, changeront de nom dans les prochaines semaines.
-- [17/12 10:34] Le Figaro — Trois blessés, dont deux graves, par des tirs policiers après un refus d’obtempérer près de Toulon
+- [17/12 11:27] Ouest-France — « Une détection très préoccupante » : des tortillas rappelées en urgence partout en France à cause d’un risque de botulisme
+  https://www.ouest-france.fr/economie/consommation/rappel-produit/une-detection-tres-preoccupante-des-tortillas-rappelees-en-urgence-partout-en-france-a-cause-dun-risque-de-botulisme-abb35934-fa02-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Deux références de tortillas vendues dans les magasins Aldi et Lidl de la France entière ont été retirées de la vente en urgence car elles sont suspectées de contenir la bactérie responsable du botulisme. Le ministère d…
+- [17/12 11:22] Le Figaro — La fin du rêve américain pour Patrick Drahi, obligé de céder son opérateur à ses créanciers
+  https://www.lefigaro.fr/flash-eco/optimum-communications-ex-altice-usa-trouve-un-accord-pour-reduire-sa-dette-de-pres-de-18-milliards-de-dollars-20261217
+  L’homme d’affaires vient de céder son opérateur Optimum, ex-Altice USA, à ses créanciers en échange d’une réduction de dette de 17,9 milliards de dollars. Après SFR en France, un autre gros morceau de son empire des tél…
+- [17/12 11:13] Le Figaro — Trois blessés, dont deux graves, par des tirs policiers après un refus d’obtempérer près de Toulon
   https://www.lefigaro.fr/marseille/refus-d-obtemperer-trois-blesses-dont-deux-graves-par-des-tirs-policiers-pres-de-toulon-20261217
   Parmi les trois blessés, deux présentent « un pronostic vital engagé », tandis que le troisième « a pris un projectile », selon une source proche de l’enquête interrogée par l’AFP sur les faits survenus à La Garde.
-- [17/12 10:30] Ouest-France — Affaire des assistants d’eurodéputés du Modem : François Bayrou fixé sur son sort judiciaire ce jeudi
-  https://www.ouest-france.fr/politique/francois-bayrou/affaire-des-assistants-deurodeputes-du-modem-francois-bayrou-fixe-sur-son-sort-judiciaire-ce-jeudi-eabb808a-f8ad-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le leader du MoDem et onze autres prévenus étaient rejugés en appel en septembre dernier, soupçonnés d’avoir utilisé des fonds européens pour employer des assistants d’eurodéputés qui auraient travaillé en réalité pour…
-- [17/12 10:30] Ouest-France — VIDÉO. Qu’y a-t-il derrière un lancement de fusée ? On vous explique les étapes qui permettent à Ariane 6 de mettre un satellite sur orbite
-  https://www.ouest-france.fr/sciences/espace/video-quy-a-t-il-derriere-un-lancement-de-fusee-on-vous-explique-les-etapes-qui-permettent-a-ariane-6-de-mettre-un-satellite-sur-orbite-28e39992-f7aa-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le lanceur européen va s’envoler pour la onzième fois dans la nuit de jeudi à vendredi, depuis le centre spatial guyanais. Quels sont les rouages minutieux qui permettent de mettre en orbite des satellites ? On vous exp…
-- [17/12 10:30] franceinfo — Jean-Luc Mélenchon est "passionnément antisémite", accuse l'ancien ministre Éric Dupond-Moretti
-  https://www.franceinfo.fr/societe/antisemitisme/jean-luc-melenchon-est-passionnement-antisemite-accuse-l-ancien-ministre-eric-dupond-moretti_8333142.html#xtor=RSS-3-[lestitres]
-  L'ex garde des Sceaux accuse jeudi sur franceinfo le "dénié de la gauche sur le sujet, suite aux révélations de Mediapart de publications aux messages antisémites et complotistes sur deux comptes Facebook du candidat in…
-- [17/12 10:27] franceinfo — La guerre au Moyen-Orient porte la consommation de charbon à un nouveau sommet en 2026
-  https://www.franceinfo.fr/environnement/energie/energies-fossiles/la-guerre-au-moyen-orient-porte-la-consommation-de-charbon-a-un-nouveau-sommet-en-2026_8333100.html#xtor=RSS-3-[lestitres]
-  "Le conflit au Moyen-Orient a entraîné une hausse de la demande mondiale de charbon" qui, sinon, "aurait légèrement diminué en 2026", a résumé le directeur des marchés de l'énergie à l'AIE.
+- [17/12 11:12] Ouest-France — À Mayotte, où la surpopulation carcérale atteint 250 %, le projet de deuxième prison avance, mais suscite des réserves
+  https://www.ouest-france.fr/societe/prison/a-mayotte-ou-la-surpopulation-carcerale-atteint-250-pourcent-le-projet-de-deuxieme-prison-avance-mais-suscite-des-reserves-59e13c04-f9f6-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’acquisition du terrain destiné au futur centre pénitentiaire de Tsingoni a été officiellement actée le 11 décembre. Une étape attendue depuis près de cinq ans, alors que le centre pénitentiaire de Majicavo approche de…
+- [17/12 11:12] franceinfo — Pour interdire les réseaux sociaux aux moins de 15 ans, le gouvernement compte sur le dispositif européen
+  https://www.franceinfo.fr/internet/reseaux-sociaux/pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-compte-sur-la-procedure-mise-en-place-par-l-ue_8332602.html#xtor=RSS-3-[lestitres]
+  Le gouvernement présente jeudi une mise à jour de sa loi pour interdire les réseaux sociaux aux moins de 15 ans, à partir d'avril 2027. L'âge sera vérifié dès l'inscription grâce à un système européen anonyme.
+- [17/12 11:05] franceinfo — Avec la Côte d'Opale et les pavés au programme, le Tour de France femmes 2028 débutera dans les Hauts-de-France
+  https://www.franceinfo.fr/tour-de-france/femmes/avec-la-cote-d-opale-et-les-paves-au-programme-le-tour-de-france-femmes-2028-debutera-dans-les-hauts-de-france_8332248.html#xtor=RSS-3-[lestitres]
+  Marion Rousse, directrice du Tour de France femmes, a dévoilé, jeudi, le tracé des deux premières étapes de l'édition 2028.
+- [17/12 11:02] Ouest-France — « Je suis très fière de monter deux fois sur le podium » : cette Bretonne remporte deux médailles aux Championnats du monde de line dance
+  https://www.ouest-france.fr/bretagne/kervignac-56700/je-suis-tres-fiere-de-monter-deux-fois-sur-le-podium-melanie-madec-fait-honneur-a-kervignac-aux-championnats-du-monde-de-line-dance-b52ca366-f878-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Mélanie Madec a fait forte impression aux Championnats du monde de line dance, un type de danse en ligne, en décembre 2026, aux Pays-Bas, en remportant deux médailles de bronze. La jeune femme de 35 ans se tourne déjà v…
+- [17/12 11:01] Ouest-France — « On passerait à 80 % de chances de guérison » : des pneumologues et radiologues bretons expérimentent le dépistage du cancer du poumon
+  https://sante.ouest-france.fr/cancer/on-passerait-a-80-pourcent-de-chances-de-guerison-des-praticiens-de-saint-brieuc-et-de-lannion-experimentent-le-depistage-du-cancer-du-poumon-9b734114-f2f6-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Depuis fin novembre 2026, des pneumologues et radiologues des Côtes-d’Armor ont commencé à dépister le cancer du poumon chez des patients à risque entre 50 et 74 ans. Une dizaine de médecins sur le territoire participen…
+- [17/12 10:56] Le Monde — La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat
+  https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html
+  Selon l’Autorité des marchés financiers, LCL a privilégié des fonds plus coûteux pour ses clients, malgré l’existence d’options moins onéreuses, et n’a pas reversé certaines rétrocessions.
+- [17/12 10:35] franceinfo — Hommage national à Ginette Kolinka : " Je ne suis pas sûr que LFI ait tellement plus sa place" que le RN, estime Jean-François Copé
+  https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-jeudi-17-decembre-2026_8302278.html#xtor=RSS-3-%5Bpolitique%5D
+  Le maire de Meaux et ancien ministre LR estime qu'"un hommage commande d'inviter toutes les forces politiques", mais qu'il relève de leur "responsabilité d'entendre le message des familles", concernant le refus de la pr…
 - [17/12 10:21] franceinfo — REPORTAGE. "Un discours très difficile à transformer en vote" : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré
   https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html#xtor=RSS-3-%5Bpolitique%5D
   Le candidat Horizons mise sur le décalage avec David Lisnard, et écarte les positions radicales et les grands meetings.
-- [17/12 10:18] Le Figaro — EN DIRECT - Présidentielle 2027 : David Lisnard affirme vouloir «additionner pour gagner», du RN à la gauche, en passant par Sarah Knafo
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217
-  «Je ne gouvernerai pas avec le RN, pas plus que je ne suis allé au macronisme», assure David Lisnard, au coude à coude dans les sondages avec Jean-Luc Mélenchon pour la deuxième place derrière Marine Le Pen.
 - [17/12 10:14] Le Monde — EN DIRECT, présidentielle 2027 | « Marine Le Pen a tout intérêt à ce que son pourvoi soit rejeté, mais le plus tard possible »
   https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html
   La Cour de cassation a refusé, mercredi, de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité soumises par la défense. Franck Johannès, grand reporter au « Monde », répond à vos que…
-- [17/12 10:10] franceinfo — "Même les élèves perturbateurs restaient scotchés" : avant l'hommage national à Ginette Kolinka, des professeurs se souviennent de ses interventions en classe
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/meme-les-eleves-perturbateurs-restaient-scotches-avant-l-hommage-national-a-ginette-kolinka-des-professeurs-se-souviennent-de-ses-interventions-en-classe_8330115.html#xtor=RSS-3-[lestitres]
-  Les visites dans les collèges et lycées de la passeuse de mémoire, rescapée d'Auschwitz, ont durablement marqué les esprits. Certains professeurs qui l'ont accueillie évoquent la précision et l'objectivité de ses interv…
-- [17/12 10:09] Le Figaro — Énergie, carburants, alimentation, transports… Quelles dépenses ont le plus pesé sur le budget des ménages cette année ?
-  https://www.lefigaro.fr/conjoncture/energie-carburants-alimentation-transports-quelles-depenses-ont-le-plus-pese-sur-le-budget-des-menages-cette-annee-20261217
-  INFOGRAPHIE – Si l’inflation est de 2,8% sur les douze derniers mois, l’augmentation des prix touche d’abord des produits du quotidien.
-- [17/12 10:00] Le Monde — Logement à Lyon : le maire de Lyon veut augmenter au maximum la taxe sur les logements vacants pour répondre à la crise
+- [17/12 10:00] Le Monde — Logement à Lyon : Grégory Doucet veut augmenter au maximum la taxe sur les logements vacants pour répondre à la crise
   https://www.lemonde.fr/societe/article/2026/12/17/a-lyon-le-maire-veut-augmenter-au-maximum-la-taxe-sur-les-logements-vacants_6822518_3224.html
-  Grégory Doucet souhaite faire adopter jusqu’à 60 % de hausse au conseil municipal du jeudi 17 décembre. L’élu écologiste tente d’afficher son volontarisme malgré les dissensions avec la métropole dirigée par Les Républi…
+  Le maire souhaite faire adopter jusqu’à 60 % de hausse au conseil municipal du jeudi 17 décembre. L’élu écologiste tente d’afficher son volontarisme malgré les dissensions avec la métropole dirigée par Les Républicains.
 - [17/12 10:00] Le Figaro — En entreprise ou en famille : comment les commerçants surfent sur la mode des «Secret Santa»
   https://www.lefigaro.fr/conso/en-entreprise-ou-en-famille-comment-les-commercants-surfent-sur-la-mode-des-secret-santa-20261217
   Les magasins sont de plus en plus nombreux à mettre en avant une sélection de leurs produits à petits prix pour tenter de capter ce nouveau marché. Certains proposent même une offre dédiée.
-- [17/12 09:58] franceinfo — La plateforme Parcoursup dévoile sa carte des formations, alors que le mouvement lycéen se poursuit
-  https://www.franceinfo.fr/societe/education/parcoursup/parcoursup/la-plateforme-parcoursup-devoile-sa-carte-des-formations-alors-que-le-mouvement-lyceen-se-poursuit_8333079.html#xtor=RSS-3-[lestitres]
-  Certaines organisations lycéennes appellent à maintenir la mobilisation jeudi, notamment à Paris.
 - [17/12 09:56] franceinfo — "Ça risque de peser d'une manière qui n'est pas juste sur le vote" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen
-  https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D
   De retour de La Réunion, Marine Le Pen ne s'est pas encore exprimée après la décision de la Cour de cassation mercredi. L'institution a rejeté les questions prioritaires de constitutionnalité dans l'affaire des assistan…
 - [17/12 09:55] Le Figaro — Malgré l’opposition de la famille, pourquoi le RN peut-il assister à l’hommage national à Ginette Kolinka ?
   https://www.lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216
@@ -187,9 +181,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 09:42] Le Monde — Marcelin Pleynet, écrivain aussi secret que prolifique, est mort à l’âge de 92 ans
   https://www.lemonde.fr/disparitions/article/2026/12/17/marcelin-pleynet-ecrivain-aussi-secret-que-prolifique-est-mort_6822517_3382.html
   L’auteur, qui avait publié des recueils de poésie, des romans, des essais sur la littérature et l’art, ainsi que neuf volumes de son Journal, s’est éteint mardi 15 décembre à l’âge de 92 ans.
-- [17/12 09:36] franceinfo — Hommage à Ginette Kolinka : la présence du RN malgré l'opposition de la famille est "totalement indigne", réagit Éric Dupond-Moretti
-  https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-la-presence-du-rn-malgre-l-opposition-de-la-famille-est-totalement-indigne-reagit-eric-dupond-moretti_8333112.html#xtor=RSS-3-[lestitres]
-  L'ancien ministre de la Justice, invité de franceinfo jeudi, fustige la présence du RN à l'hommage national qui se tiendra dans la cour d'honneur des Invalides.
 - [17/12 09:34] Le Monde — Présidentielle 2027 : en Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec les indépendantistes
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/17/presidentielle-2027-en-martinique-jean-luc-melenchon-assume-son-alliance-de-campagne-avec-les-independantistes_6822515_6205049.html
   Sur l’île des Antilles qui l’avait placé largement en tête du premier tour en 2022, le candidat « insoumis » bénéficie du soutien du parti Péyi-A, qui compte deux députés à l’Assemblée et prône la fin de « toutes les fo…
@@ -199,16 +190,13 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 09:18] Le Figaro — «J’ai voté pour Emmanuel Grégoire mais là ce n’est pas possible» : les Parisiens outrés par la future hausse du stationnement à 100 euros les quatre heures
   https://www.lefigaro.fr/actualite-france/j-ai-vote-pour-emmanuel-gregoire-mais-la-ce-n-est-pas-possible-les-parisiens-outres-par-la-future-hausse-du-stationnement-a-100-euros-les-quatre-heures-20261216
   Le maire PS de Paris Emmanuel Grégoire est à l’initiative d’un vaste projet de révision du prix du stationnement dans la capitale. Il devrait permettre 100 millions de recettes supplémentaires pour 2027.
-- [17/12 09:00] Le Figaro — « Noël va être compliqué » : de l’habillement à l’alimentation, les Français ont déjà commencé à consommer moins
-  https://www.lefigaro.fr/conso/noel-va-etre-complique-de-l-habillement-a-l-alimentation-les-francais-ont-deja-commence-a-consommer-moins-20261217
-  DÉCRYPTAGE - Refroidis par la flambée des dépenses contraintes et inquiets pour leur pouvoir d’achat, les ménages multiplient les arbitrages. Cette tendance va s’accentuer en 2027 avec le retour de l’inflation dans les…
 - [17/12 08:58] franceinfo — Grippe : "Pour les plus de 65 ans, on est à moins de 1 sur 2 vaccinés", alerte la ministre de la Santé
   https://www.franceinfo.fr/politique/grippe-pour-les-plus-de-65-ans-on-est-a-moins-de-1-sur-2-vaccines-alerte-la-ministre-de-la-sante_8333097.html#xtor=RSS-3-%5Bpolitique%5D
   Malgré une "augmentation de 5% de la vaccination par rapport à l'année dernière, on reste dans des chiffres trop bas", déplore Stéphanie Rist, invitée des "4 Vérités" ce jeudi 17 décembre. "On risque d'avoir une tension…
 - [17/12 08:46] Le Figaro — Licence : la réussite à l’université a-t-elle progressé en dix ans ?
   https://www.lefigaro.fr/actualite-france/licence-la-reussite-a-l-universite-a-t-elle-progresse-en-dix-ans-20261217
   INFOGRAPHIES - En droit et sciences politiques, le taux de réussite en licence est très variable d’une université à l’autre. Voici les taux de réussite en licence par université et discipline, ainsi que l’évolution au c…
-- [17/12 08:44] Le Monde — EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : les représentants du RN, Sébastien Chenu et Edwige Diaz, sont arrivés aux Invalides
+- [17/12 08:44] Le Monde — EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : la cérémonie débute à 11 h 30 aux Invalides
   https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-rescapee-de-la-shoah-les-dernieres-informations-sur-la-ceremonie-aux-invalides_6822513_3224.html
   La survivante d’Auschwitz-Birkenau, devenue passeuse de mémoire des déportés, est morte le 9 décembre à l’âge de 101 ans. Si sa famille sera aux Invalides, selon l’Elysée, un des petits-fils de Ginette Kolinka a annoncé…
 - [17/12 08:07] franceinfo — REPORTAGE. "Le RN n'a pas sa place" : l'UEJF colle des affiches au siège du parti pour dénoncer sa présence à l'hommage national rendu à Ginette Kolinka
@@ -229,21 +217,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 07:00] Le Monde — Mobilisations sociales : la Ligue des droits de l’homme tente de faire le difficile recensement des victimes de violences policières
   https://www.lemonde.fr/societe/article/2026/12/17/violences-policieres-la-ligue-des-droits-de-l-homme-tente-de-faire-le-difficile-recensement-des-blesses-des-mobilisations-sociales_6822507_3224.html
   La LDH a recueilli 431 témoignages de personnes disant avoir subi ou constaté des comportements problématiques des forces de l’ordre depuis le début du mouvement lycéen. Elle a aussi cherché à montrer des dimensions plu…
-- [17/12 06:25] Le Monde — « La France sous dépendances » : une bataille pour la souveraineté économique, de l’automobile à l’IA
+- [17/12 06:25] Le Monde — La bataille pour la souveraineté économique, un nouvel impératif pour contrer le recul du multilatéralisme
   https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html
-  « La France sous dépendances » (1/8). Médicaments, semi-conducteurs, intelligence artificielle, automobile… Malgré ses ambitions de réindustrialisation et ses efforts pour sécuriser ses approvisionnements, la France pei…
+  Médicaments, semi-conducteurs, intelligence artificielle, automobile… Malgré ses ambitions de réindustrialisation et ses efforts pour sécuriser ses approvisionnements, la France peine à s’affranchir de ses dépendances é…
 - [17/12 06:00] Le Monde — En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt
   https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html
   Des documents confidentiels, obtenus par « Le Monde » et ses partenaires de Lighthouse Reports et issues de cabinets d’audit congolais, attestent d’une pollution radioactive majeure liée à l’activité minière en RDC, com…
+- [17/12 06:00] Le Monde — Parcoursup : tout ce qui change en 2027, avant son remplacement annoncé pour 2028
+  https://www.lemonde.fr/campus/article/2026/12/17/tout-ce-qui-change-sur-parcoursup-en-2027-refus-explique-epreuve-de-maths-ajoutee-au-dossier-nouveau-parcours-sante_6822502_4401467.html
+  La plateforme d’orientation ouvre ce jeudi dans une version réformée. Les nouveautés portent essentiellement sur la transparence des critères et les informations transmises aux candidats. Le remplacement du dispositif e…
 - [17/12 05:30] Le Monde — Malgré les critiques contre le 49.3, les candidats à l’Elysée se projettent dans un exercice du pouvoir sans compromis
   https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-malgre-les-critiques-contre-le-49-3-les-candidats-se-projettent-dans-un-exercice-du-pouvoir-sans-compromis_6822496_823448.html
   Contempteurs de la faiblesse du gouvernement actuel et de son recours à l’article lui permettant de faire passer un texte sans vote en engageant sa responsabilité, les prétendants à l’Elysée n’évoquent pas la possibilit…
 - [17/12 05:00] Le Monde — A la Martinique, le « bout du monde » tourne le dos à l’élection présidentielle : « Rien ne marche ici et vous voulez qu’on vote ? »
   https://www.lemonde.fr/outre-mer/article/2026/12/17/en-martinique-le-bout-du-monde-tourne-le-dos-a-l-election-presidentielle-rien-ne-marche-ici-et-vous-voulez-qu-on-vote_6822492_1840826.html
   A Grand’Rivière, commune la plus isolée et la moins peuplée de l’île, la défaillance des services publics, le chômage et le dépeuplement nourrissent une forte abstention. A quelques mois du scrutin, les habitants ne cro…
-- [17/12 02:52] Le Monde — Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires
-  https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html
-  La France « doit payer, qu’elle le veuille ou non, et nettoyer » les sites contaminés, a déclaré Abdelmadjid Tebboune, mercredi, alors que le gouvernement français a saisi le Conseil constitutionnel après l’adoption d’u…
 - [16/12 23:02] Le Monde — La Ville de Paris héberge en urgence 300 personnes, dont une partie dans la Halle des Blancs-Manteaux
   https://www.lemonde.fr/societe/article/2026/12/16/la-ville-de-paris-heberge-en-urgence-300-personnes-dont-une-partie-dans-la-halle-des-blancs-manteaux_6822282_3224.html
   La mairie avait procédé à deux opérations similaires, lancées par des associations, au Conseil de Paris en octobre et en novembre, où elle avait mobilisé notamment l’Académie du climat pour y héberger en urgence 180 per…
@@ -256,9 +244,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 21:18] Le Monde — Mobilisation lycéenne : la région Ile-de-France suspend une aide à la ville de Saint-Denis
   https://www.lemonde.fr/politique/article/2026/12/16/mobilisation-lyceenne-la-region-ile-de-france-suspend-une-aide-a-la-ville-de-saint-denis_6822277_823448.html
   La majorité de droite de la région suspend une subvention à la commune de Saint-Denis - Pierrefitte. Elle reproche au maire La France insoumise Bally Bagayoko des propos qui auraient semblé légitimer la violence lors du…
-- [16/12 21:04] Le Monde — La loi sur le logement est adoptée en nouvelle lecture à l’Assemblée nationale
-  https://www.lemonde.fr/politique/article/2026/12/16/la-loi-sur-le-logement-est-adoptee-en-nouvelle-lecture-a-l-assemblee-nationale_6822275_823448.html
-  Ce projet de loi, dont une première version avait achoppé en commission paritaire mixte au début de décembre, vise à accélérer la construction, à remettre des biens immobiliers sur le marché et à élargir les avantages f…
 - [16/12 20:03] Le Figaro — Deux mois après le 17 octobre, la détresse des magasins des centres-villes
   https://www.lefigaro.fr/actualite-france/deux-mois-apres-le-17-octobre-la-detresse-des-magasins-des-centres-villes-20261216
   RÉCIT - Des vitrines sont toujours bardées de panneaux en bois, les indemnités tardent à venir… La magie de Noël est loin d’être au rendez-vous.
@@ -279,8 +264,14 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - Alors que des appels promettent «les ténèbres avant Noël», policiers et gendarmes prévoient de déployer un dispositif XXL et les commerçants vont une fois encore devoir se barricader.
 
 ## Gendarmerie-police-justice
-- [17/12 10:48] franceinfo — Deux des quatre policiers impliqués dans l'affaire de la vidéo raciste à Carcassonne radiés
-  https://www.franceinfo.fr/faits-divers/police/deux-des-quatre-policiers-impliques-dans-l-affaire-de-la-video-raciste-a-carcassonne-radies_8333226.html#xtor=RSS-3-%5Bfaits-divers%5D
+- [17/12 11:39] franceinfo — Le plongeur de la Marine nationale recherché après un accident lors d'un entraînement a été retrouvé mort au large de Bonifacio
+  https://www.franceinfo.fr/faits-divers/le-plongeur-de-la-marine-nationale-recherche-apres-un-accident-lors-d-un-entrainement-retrouve-mort-au-large-de-bonifacio_8333394.html#xtor=RSS-3-[lestitres]
+  L'homme avait disparu dans la matinée de mercredi. Un important dispositif, comprenant notamment deux hélicoptères, a permis de retrouver son corps, rapportent jeudi ICI Provence et ICI RCFM.
+- [17/12 11:20] Le Figaro — Hauts-de-Seine : une adolescente de 13 ans souffrant d’un état grippal retrouvée sans vie dans son lit, une enquête ouverte
+  https://www.lefigaro.fr/faits-divers/hauts-de-seine-une-adolescente-de-13-ans-souffrant-d-un-etat-grippal-retrouvee-sans-vie-dans-son-lit-une-enquete-ouverte-20261217
+  Une collégienne de 13 ans est morte mardi matin au domicile familial, dans la commune de Châtillon. La justice cherche à établir les circonstances de son décès, survenu en pleine épidémie de grippe saisonnière.
+- [17/12 10:48] franceinfo — Deux des quatre policiers municipaux impliqués dans l'affaire de la vidéo raciste à Carcassonne ont été radiés
+  https://www.franceinfo.fr/faits-divers/police/deux-des-quatre-policiers-impliques-dans-l-affaire-de-la-video-raciste-a-carcassonne-radies_8333226.html#xtor=RSS-3-[lestitres]
   Les quatre policiers avaient déjà été suspendus de leurs fonctions début septembre par le parquet, après la diffusion d'une vidéo montrant les agents tenir des propos racistes et misogynes. Deux d'entre eux ont été radi…
 - [17/12 10:35] franceinfo — Contresens mortel sur l'autoroute A9 : ces automobilistes adeptes de la prise de risque, un phénomène qui inquiète
   https://www.franceinfo.fr/faits-divers/accident/contresens-mortel-sur-l-autoroute-a9-ces-automobilistes-adeptes-de-la-prise-de-risque-un-phenomene-qui-inquiete_8333217.html#xtor=RSS-3-%5Bfaits-divers%5D
@@ -327,9 +318,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [16/12 18:28] Zone Militaire — General Atomics a relancé la production de drones MQ-9A Reaper Block 5
   https://www.opex360.com/2026/12/16/general-atomics-a-relance-la-production-de-drones-mq-9a-reaper-block-5/
   Pour tenir ses contrats opérationnels, l’US Air Force doit disposer d’au moins 189 drones MALE [Moyenne Altitude Longue Endurance], comme le MQ-9A Reaper de General Atomics. Seulement, à cause notamment des pertes subie…
-- [16/12 17:53] franceinfo — Un plongeur de la Marine nationale recherché après un accident lors d'un entraînement en Corse, d'importants moyens déployés
-  https://www.franceinfo.fr/faits-divers/un-plongeur-de-la-marine-nationale-recherche-apres-un-accident-lors-d-un-entrainement-en-corse-d-importants-moyens-deployes_8332287.html#xtor=RSS-3-%5Bfaits-divers%5D
-  La préfecture maritime de Méditerranée précise dans un communiqué que les circonstances de l'accident "ne sont pas encore clairement établies".
 - [16/12 17:00] Le Monde — Après les violences du 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme
   https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html
   Pour éviter de nouveaux débordements, les demandes « en urgence » de placement sous surveillance administrative par les services secrets ont atteint « un niveau inhabituellement élevé ». Le « gendarme » du renseignement…
@@ -353,4 +341,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le quinquagénaire, soupçonné d’être lié à la mafia insulaire, sans que la justice n’ait pu l’attester, a été blessé par balle, ainsi que sa compagne, lundi 14 décembre. Depuis 2010, il a réchappé à huit tentatives d’ass…
 
 ## Diagnostic
-- Tri : 17 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
+- Tri : 19 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
