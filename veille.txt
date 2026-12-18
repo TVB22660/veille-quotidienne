@@ -1,7 +1,19 @@
-VEILLE — généré le 2026-12-18 09:59 (heure de Paris)
+VEILLE — généré le 2026-12-18 10:43 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [18/12 10:39] Le Figaro — Italie : au moins 14 migrants retrouvés morts dans un naufrage à Lampedusa
+  https://www.lefigaro.fr/international/italie-au-moins-14-migrants-retrouves-morts-dans-un-naufrage-a-lampedusa-20261218
+  Trente-deux personnes ont été secourues et les garde-côtes italiens continuent de ratisser la zone à la recherche d’autres possibles survivants, a déclaré à l’AFP Alessia Lai, attachée de presse de la Croix-Rouge italie…
+- [18/12 10:15] franceinfo — L'Egypte va former la nouvelle police de Gaza, annonce le "Conseil de paix"
+  https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-egypte-va-former-la-nouvelle-police-de-gaza-annonce-le-conseil-de-paix_8334411.html#xtor=RSS-3-[lestitres]
+  Selon l'émissaire américain Jared Kushner, près de 300 000 Palestiniens ont postulé pour faire partie de cette police, dont la création est prévue dans le plan de paix de Donald Trump.
+- [18/12 10:00] Le Figaro — Chez les masculinistes d’Austin, porte-voix de l’Amérique Maga, le trumpisme n’est plus à la mode
+  https://www.lefigaro.fr/international/chez-les-masculinistes-d-austin-porte-voix-de-l-amerique-maga-le-trumpisme-n-est-plus-a-la-mode-20261218
+  REPORTAGE - Le podcaster star Joe Rogan, très écouté par l’électorat jeune et masculin, cœur de cible du mouvement Maga, avait soutenu Trump en 2024. Il a acté après les midterms son divorce avec la politique.
+- [18/12 09:54] franceinfo — "Une trentaine de personnes ces derniers jours" : à Gaza, le froid et la pluie favorisent le développement des maladies respiratoires
+  https://www.franceinfo.fr/monde/palestine/gaza/temoignages-une-trentaine-de-personnes-ces-derniers-jours-a-gaza-le-froid-et-la-pluie-favorisent-le-developpement-des-maladies-respiratoires_8334693.html#xtor=RSS-3-[lestitres]
+  Alors que 1,4 million de Palestiniens vivent sous des tentes dans la bande de Gaza, les conditions météorologiques favorisent la propagation des maladies. À l'hôpital de campagne d'Al-Mawasi, les médecins constatent une…
 - [18/12 09:48] Le Monde — Le sénat philippin destitue et rend inéligible la vice-présidente Sara Duterte
   https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html
   La destitution de l’ex-alliée devenue l’ennemie jurée du président Bongbong Marcos rebat les cartes de la présidentielle de 2028.
@@ -18,10 +30,10 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html#xtor=RSS-3-[lestitres]
   Le pont reliant la Crimée annexée à la Russie a par ailleurs de nouveau été pris pour cible par une attaque ukrainienne, vendredi.
 - [18/12 08:37] franceinfo — Le cacique Raoni a été inhumé par son peuple au cœur de l'Amazonie, qu'il avait défendue toute sa vie
-  https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-a-ete-inhume-par-son-peuple-au-c-ur-de-l-amazonie-qu-il-avait-defendue-toute-sa-vie_8331279.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-a-ete-inhume-par-son-peuple-au-c-ur-de-l-amazonie-qu-il-avait-defendue-toute-sa-vie_8331279.html#xtor=RSS-3-%5Bmonde%5D
   Raoni a été enterré à Piaraçu, village de sa famille en bordure du Xingu, un affluent de l'Amazone, dans l'Etat brésilien du Mato Grosso, en présence de dizaines de familles venus le veiller.
 - [18/12 08:28] franceinfo — Le rapport sur l'attentat de Sydney évoque une menace antisémite "durable" en Australie
-  https://www.franceinfo.fr/monde/asie/attaque-antisemite-pres-d-une-plage-en-australie/le-rapport-sur-l-attentat-de-sydney-evoque-une-menace-antisemite-durable-en-australie_8334465.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/asie/attaque-antisemite-pres-d-une-plage-en-australie/le-rapport-sur-l-attentat-de-sydney-evoque-une-menace-antisemite-durable-en-australie_8334465.html#xtor=RSS-3-%5Bmonde%5D
   La commission d'enquête sur l'attentat antisémite, qui avait fait 16 morts sur la plage de Bondi, a en revanche écarté une défaillance des services de renseignement.
 - [18/12 08:24] Le Monde — EN DIRECT, guerre en Ukraine : l’armée ukrainienne a de nouveau attaqué le pont de Crimée
   https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html
@@ -38,12 +50,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [18/12 07:28] franceinfo — Affaire Epstein : camouflet pour Trump, le Congrès contourne son veto pour obtenir de nouveaux dossiers
   https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/affaire-epstein-camouflet-pour-trump-le-congres-contourne-son-veto-pour-obtenir-de-nouveaux-dossiers_8334594.html#xtor=RSS-3-%5Bmonde%5D
   Le Congrès contourne le veto de Donald Trump à la publication de nouveaux documents dans l’affaire Epstein. Depuis quelques jours, un bras de fer s’est engagé avec des élus de deux camps qui s’opposaient à la décision d…
-- [18/12 07:16] franceinfo — À suivre Jean-Christophe Galeazzi : Donald Trump humilié par le Congrès après son veto dans l'affaire Epstein ?
-  https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-jean-christophe-galeazzi-donald-trump-humilie-par-le-congres-apres-son-veto-dans-l-affaire-epstein_8334591.html#xtor=RSS-3-%5Bmonde%5D
-  Dans cette deuxième partie, Jean-Christophe Galeazzi et ses invités reviennent sur le revers de Donald Trump, dont le veto sur la publication de nouveaux documents des dossiers Epstein a été contourné par le Congrès amé…
-- [18/12 07:00] franceinfo — Une influenceuse chasse fait polémique en Ukraine
-  https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/une-influenceuse-chasse-fait-polemique-en-ukraine_8333859.html#xtor=RSS-3-%5Bmonde%5D
-  De nombreux Ukrainiens ont été offusqués par la publication de “l’influenceuse chasse” française Johanna Clermont, posant fièrement devant un cerf abattu, dans une région où la chasse est strictement interdite. Une enqu…
 - [18/12 06:00] Le Monde — Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce, face aux questions pressantes des sénateurs américains
   https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html
   Ce proche de Donald Trump est sur la sellette depuis que son administration a tardé à placer Megaspeed sur la liste rouge des entreprises étrangères. La société est soupçonnée d’avoir été au cœur d’une vaste contrebande…
@@ -65,18 +71,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 23:50] Le Monde — Etats-Unis : les importations de voitures chinoises officiellement interdites
   https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html
   Les voitures importées de Chine sont déjà, dans les faits, exclues du marché américain en raison des droits de douane prohibitifs imposés par les Etats-Unis.
-- [17/12 23:01] Le Monde — Les Etats-Unis enregistrent un solde migratoire négatif pour la première fois depuis « des décennies »
-  https://www.lemonde.fr/international/article/2026/12/17/les-etats-unis-enregistrent-un-solde-migratoire-negatif-pour-la-premiere-fois-depuis-des-decennies_6822624_3210.html
-  Dans son rapport, le bureau du recensement américain relève que 17 Etats, ainsi que la capitale, Washington, ont perdu en population entre 2025 et 2026, notamment en raison de la baisse de la migration internationale so…
 - [17/12 22:39] Le Figaro — Face au Sénat américain, le ministre du Commerce Howard Lutnick de plus en plus isolé
   https://www.lefigaro.fr/international/face-au-senat-americain-le-ministre-du-commerce-howard-lutnick-de-plus-en-plus-isole-20261217
   RÉCIT - Accusé d’avoir laissé des puces électroniques Nvidia parvenir jusqu’en Chine, Howard Lutnick s’est déchargé sur le ministre des Finances, Scott Bessent, dans les derniers soubresauts de l’affaire Nvidia.
 - [17/12 21:45] Le Figaro — En Israël, les violences anti-arabes se multiplient sur fond d’hostilité au nouveau gouvernement
   https://www.lefigaro.fr/international/en-israel-les-violences-anti-arabes-se-multiplient-sur-fond-d-hostilite-au-nouveau-gouvernement-20261217
   DÉCRYPTAGE - Depuis l’arrivée au pouvoir la semaine dernière de Gadi Eisenkot, de petits groupes d’extrémistes se livrent à des exactions.
-- [17/12 21:34] franceinfo — Qu'est-ce que "le répertoire de l'influence étrangère", cette liste qui vaut à la Russe Xenia Fedorova d'être visée par une enquête pour ne pas s'y être inscrite ?
-  https://www.franceinfo.fr/monde/russie/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-cette-liste-qui-vaut-a-la-russe-xenia-fedorova-d-etre-visee-par-une-enquete-pour-ne-pas-s-y-etre-inscrite_8334042.html#xtor=RSS-3-%5Bpolitique%5D
-  Créé en 2024, il ne compte que 15 noms pour l'instant. Publié sur Internet, il peut être consulté par tout le monde et rassemble des personnes ou des entreprises qui essaient d'influencer la vie publique en France dans…
 - [17/12 21:30] Le Figaro — Shaylyn Romney Garrett : « L’Amérique de la fin du XIXe ressemblait à la nôtre par ses divisions et son narcissisme, mais elle a rebondi »
   https://www.lefigaro.fr/international/shaylyn-romney-garrett-l-amerique-de-la-fin-du-xixe-ressemblait-a-la-notre-par-ses-divisions-et-son-narcissisme-mais-elle-a-rebondi-20261217
   ENTRETIEN - Coauteur du « Rebond », avec le célèbre historien Robert Putnam, l’écrivain évoque, à l’occasion des Conversations Tocqueville en Amérique, les extraordinaires similitudes entre les ébranlements de « l’âge d…
@@ -98,86 +98,118 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 16:46] Le Monde — Affaire Epstein : Donald Trump affirme qu’il opposera son veto « encore et encore » à une loi visant à plus de transparence
   https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-affirme-qu-il-opposera-son-veto-encore-et-encore-a-une-loi-visant-a-plus-de-transparence_6822250_3211.html
   Le président américain a refusé, mercredi soir, de promulguer une loi adoptée à la quasi-unanimité par le Congrès, qui visait à contraindre le ministère de la justice à divulguer davantage de documents.
-- [17/12 16:15] Le Figaro — Laure Mandeville : « La démocratie américaine, brisée ou convalescente ? »
-  https://www.lefigaro.fr/international/laure-mandeville-la-democratie-americaine-brisee-ou-convalescente-20261217
-  ANALYSE - La question a été largement discutée par la centaine d’intellectuels, de politiques et de dirigeants d’ONG réunis pour les premières Conversations Tocqueville en Amérique. Leur diagnostic : la démocratie est e…
-- [17/12 12:06] Le Figaro — Qu’est-ce que le répertoire de l’influence étrangère, auquel l’ex-chroniqueuse russe Xenia Fedorova ne s’est pas inscrite ?
-  https://www.lefigaro.fr/actualite-france/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-auquel-l-ex-chroniqueuse-russe-xenia-fedorova-ne-s-est-pas-inscrite-20261217
-  Le parquet de Paris a indiqué ce jeudi mener une enquête préliminaire contre l’ancienne patronne de la chaîne d’État Russia Today France pour «non-communication par une personne agissant pour le compte d’un mandant étra…
 
 ## France
-- [18/12 09:54] Le Figaro — Le chanteur William Sheller, interprète d’Un homme heureux, est mort à l’âge de 80 ans
+- [18/12 10:39] Le Figaro — « Nous sommes ce matin des gens malheureux » : Emmanuel Macron rend hommage à William Sheller
+  https://www.lefigaro.fr/musique/nous-sommes-ce-matin-des-gens-malheureux-emmanuel-macron-rend-hommage-a-william-sheller-20261218
+  Artiste emblématique des années 1970 et 1980, l’auteur de Rock’n’Dollars et Un homme heureux est décédé jeudi à 80 ans. Le chef de l’État évoque un « monument de la chanson ».
+- [18/12 10:38] Ouest-France — INFO OUEST-FRANCE. Chantier de la RN164 en Centre-Bretagne : le militant contre la 2x2 voies est descendu de l’arbre
+  https://www.ouest-france.fr/environnement/amenagement-du-territoire/info-ouest-france-chantier-de-la-rn164-en-centre-bretagne-le-militant-contre-la-2x2-voies-est-descendu-de-larbre-6a22be12-fa3c-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Peu avant 17 h, le jeune homme qui était perché dans un arbre, à Caurel (Côtes-d’Armor), sur le chantier de la 2x2 voies de la RN164, est descendu. Un militant de la Ligue des droits de l’homme et un membre du collectif…
+- [18/12 10:37] Le Figaro — EN DIRECT - Manifestations du 19 décembre : un samedi classé à «haut risque» par les autorités, qui craignent un 17 octobre bis
+  https://www.lefigaro.fr/actualite-france/en-direct-manifestations-19-decembre-mobilisation-gilets-jaunes-emmanuel-macron-policiers-gendarmes-20261218
+  La coordination des gilets jaunes veut faire de samedi un «acte X» de la mobilisation contre «la vie chère», sous le mot d’ordre «Le Noël du peuple !», aux côtés d’organisations de jeunesse, de Solidaires et de la CGT P…
+- [18/12 10:36] Le Figaro — «Je ne suis plus un homme, mais je ne serai jamais vraiment une femme» : à l’âge de 31 ans, Karlee «Monster» a mis fin à ses jours
+  https://www.lefigaro.fr/actualite-france/je-ne-suis-plus-un-homme-mais-je-ne-serai-jamais-vraiment-une-femme-a-l-age-de-31-ans-karlee-monster-a-mis-fin-a-ses-jours-20261218
+  Opérée à plusieurs reprises pour devenir la femme qu’elle se sentait être, Karlee souffrait du résultat de cette transition. Perdue entre deux identités, elle avait témoigné dans de nombreux médias.
+- [18/12 10:34] Le Figaro — Le chanteur William Sheller, interprète d’Un homme heureux, est mort à l’âge de 80 ans
   https://www.lefigaro.fr/musique/le-chanteur-william-sheller-interprete-d-un-homme-heureux-est-mort-a-l-age-de-80-ans-20261218
   «Il est mort subitement dans son sommeil, il était très bien la veille», a précisé Johanna Hand, la fille de l’artiste qui s’était retiré de la vie médiatique et résidait dans le Loiret.
+- [18/12 10:33] Le Monde — William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans
+  https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html
+  L’auteur d’« Un homme heureux » et du « Carnet à spirale » avait une culture classique très poussée, même s’il s’est, assez tôt, tourné vers la variété. Un « monument de la chanson française s’en est allé », a réagi Emm…
+- [18/12 10:30] Le Monde — Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique
+  https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html
+  Les sites français de Sochaux et Mulhouse ferment vendredi pour trois semaines. Les salariés seront placés au chômage technique. Les usines italiennes de Fiat sont aussi durement touchées.
+- [18/12 10:29] Le Figaro — Emmanuel Macron doit-il accueillir Hamza la Douane en stage à l'Élysée ?
+  https://www.lefigaro.fr/politique/emmanuel-macron-doit-il-accueillir-hamza-la-douane-en-stage-a-l-elysee-20261218
+- [18/12 10:29] Le Figaro — Budget 2027 : la cible de déficit à 5% est atteignable mais elle soulève «des risques», prévient le Haut Conseil des finances publiques
+  https://www.lefigaro.fr/conjoncture/budget-2027-le-haut-conseil-des-finances-publiques-estime-que-la-cible-de-deficit-a-5-pourrait-etre-atteinte-mais-souleve-des-risques-20261218
+  DÉCRYPTAGE - Pour l’instance chargée d’apprécier le réalisme du texte budgétaire, la réduction du solde visée par le gouvernement reste soumise à des aléas.
+- [18/12 10:28] Le Figaro — « Pardon pour le bruit » : l’hommage émouvant de Jean-Louis Aubert à Ginette Kolinka
+  https://www.lefigaro.fr/musique/pardon-pour-le-bruit-l-hommage-emouvant-de-jean-louis-aubert-a-ginette-kolinka-20261218
+  L’ancien leader de Téléphone a salué la mémoire de la mère du batteur Richard Kolinka, disparue à 101 ans le 9 décembre. Le musicien a évoqué celle qui a accompagné les premiers pas du groupe de rock, il y a cinquante a…
+- [18/12 10:28] franceinfo — "Cent euros pour quatre heures, c'est énorme" : le Conseil de Paris vote de nouveaux tarifs de stationnement pour les visiteurs ce vendredi
+  https://www.franceinfo.fr/economie/transports/cent-euros-pour-quatre-heures-c-est-enorme-le-conseil-de-paris-vote-de-nouveaux-tarifs-de-stationnement-pour-les-visiteurs-ce-vendredi_8334744.html#xtor=RSS-3-%5Bpolitique%5D
+  Se garer à Paris va-t-il bientôt devenir un luxe ? Le Conseil de Paris doit adopter une refonte des tarifs de stationnement pour les visiteurs, ce vendredi 18 décembre. Une hausse spectaculaire est prévue dès le mois d'…
+- [18/12 10:24] franceinfo — En meeting en Guadeloupe, Jean-Luc Mélenchon s'inquiète de l'organisation de la présidentielle : "Quand est-ce qu'on vote ? On ne sait pas"
+  https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]
+  Le candidat de La France insoumise a évoqué jeudi les conséquences du possible avancement des dates du scrutin et du calendrier de la décision de la Cour de cassation sur le pourvoi de Marine Le Pen.
+- [18/12 10:22] Ouest-France — La caméra de la ville qui filme à l’intérieur des maisons ? C’est dans les règles pour la préfecture, sollicitée par deux familles bretonnes
+  https://www.ouest-france.fr/bretagne/saint-gregoire-35760/la-camera-de-la-ville-qui-filmera-linterieur-des-maisons-cest-dans-les-regles-pour-la-prefecture-sollicitee-par-deux-familles-bretonnes-e6119276-f9f8-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  À Saint-Grégoire, près de Rennes, l’arrêté va être modifié pour légaliser la caméra municipale qui plonge dans l’intimité de deux habitations. Les images seront floutées. Les habitants sont écœurés et ne comprennent déc…
+- [18/12 10:21] Le Figaro — À 3631 milliards d’euros, la dette française continue d'exploser tandis que le gouvernement peine à réduire le déficit
+  https://www.lefigaro.fr/conjoncture/a-3631-milliards-d-euros-la-dette-francaise-continue-d-exploser-tandis-que-le-gouvernement-peine-a-reduire-le-deficit-20261218
+  La dette publique, à la fin du troisième trimestre, représente désormais 119,6% du PIB. Un record. La France doit de toute urgence reprendre en main ses finances.
+- [18/12 10:15] franceinfo — William Sheller et "les filles de l'aurore" : un titre phare inspiré par une nuit de tournée à Lyon
+  https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/william-sheller-et-les-filles-de-l-aurore-un-titre-phare-inspire-par-une-nuit-de-tournee-a-lyon-3468299.html#xtor=RSS-3-[lestitres]
+  Le chanteur et compositeur William Sheller, artiste des années 1970 et 1980 avec des titres comme "Un homme heureux" ou "les filles de l'aurore", est décédé jeudi 17 décembre à 80 ans, a annoncé vendredi sa fille. Une d…
+- [18/12 10:15] Le Figaro — « Nos enfants vont encore nous pousser à bout avec leurs idées wokistes » : comment LFI s’invite sous le sapin de Noël
+  https://www.lefigaro.fr/elections/presidentielles/nos-enfants-vont-encore-nous-pousser-a-bout-avec-leurs-idees-wokistes-comment-lfi-s-invite-sous-le-sapin-de-noel-20261217
+  TÉMOIGNAGES - Pour les fêtes de fin d’année, Mathilde Panot a appelé les jeunes militants à « convaincre leurs parents et leurs grands-parents ». Des aînés et des petits-enfants qui ne partagent pas les mêmes conviction…
+- [18/12 10:15] Le Figaro — «Prime à l’irrespect», «délinquant notoire» : le potentiel stage d’Hamza la Douane à l’Élysée suscite un tollé
+  https://www.lefigaro.fr/elections/presidentielles/en-finir-avec-la-prime-a-l-irrespect-des-regles-david-lisnard-tacle-la-rencontre-entre-le-couple-macron-et-hamza-la-douane-20261218
+  Le Figaro avait révélé jeudi l’histoire de la rencontre entre ce collégien défavorablement connu des services de police, et le chef de l’État, auquel il a demandé un stage à l’Élysée. De quoi susciter l’ire d’une partie…
+- [18/12 10:09] Le Figaro — EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée
+  https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218
+  Le premier ministre s’apprête à sortir du tunnel budgétaire avec l’adoption définitive des budgets de l’État et de la Sécurité sociale pour 2027, à la faveur de la non-censure du RN, mais au prix de tensions avec la dro…
+- [18/12 10:08] Le Monde — EN DIRECT, présidentielle 2027 : « Les plus de 65 ans rejettent l’offre partisane du RN, mais ils participent de la demande autoritaire qui porte le parti »
+  https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html
+  A quatre mois de l’élection présidentielle, « Le Monde », en collaboration avec Verian, publie un baromètre sur l’image du Rassemblement national dans l’opinion publique. Nicolas Lebourg, historien, spécialiste des extr…
+- [18/12 10:07] Ouest-France — « C’était déjà acté » : après les surprises de Pierre Garnier et Marine, pourquoi « Stars à domicile » a-t-elle mis plus d’un an à revenir ?
+  https://programmetv.ouest-france.fr/chaines/programme-tv-tf1-192/cetait-deja-acte-apres-les-surprises-de-pierre-garnier-et-marine-pourquoi-stars-a-domicile-a-t-elle-mis-plus-dun-an-a-revenir-9275bfae-f9f6-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Relancée le 28 novembre 2025, « Stars à domicile » fait son retour ce vendredi 18 décembre 2026, soit plus d’un an après le dernier épisode. Avec Isabelle Ithurburu aux commandes qui se réjouit de présenter « une émissi…
+- [18/12 10:00] Le Monde — Présidentielle 2027 : En Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »
+  https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html
+  Le candidat de LFI, en campagne dans l’archipel, a tenu un meeting devant près de 3 000 personnes jeudi 17 décembre. Il a promis un plan d’ampleur sur l’eau et a fait part de ses craintes sur les dates de l’élection pré…
+- [18/12 10:00] Le Monde — Budget 2027 : l’avis en demi-teinte du Haut Conseil des finances publiques sur la crédibilité de la copie du gouvernement
+  https://www.lemonde.fr/politique/article/2026/12/18/budget-2027-l-avis-en-demi-teinte-du-haut-conseil-des-finances-publiques-sur-la-credibilite-de-la-copie-du-gouvernement_6822790_823448.html
+  L’instance rattachée à la Cour des comptes a publié, vendredi 18 décembre, son avis : la cible de 5 % de déficit en 2027 « pourrait être atteinte mais est affectée de risques qui sont surtout défavorables », écrivent se…
+- [18/12 09:59] Le Figaro — EN DIRECT - Présidentielle 2027 : «Quand est-ce qu’on vote ? On ne sait pas», depuis la Guadeloupe, Mélenchon s’inquiète de la bonne tenue de l’élection
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-david-lisnard-sondage-edouard-philippe-raphael-glucksmann-20261218
+  «Nous sommes menacés de chaos et ce n’est pas du tout le bon moment. Il faut que cette élection ait lieu. Nous avons besoin de cette élection présidentielle», s’est inquiété le quadruple candidat à l’Élysée.
+- [18/12 09:58] Le Figaro — «C’est l’unité du futur» : en immersion avec les policiers dronistes qui surveillent les manifestations
+  https://www.lefigaro.fr/actualite-france/c-est-l-unite-du-futur-en-immersion-avec-les-policiers-dronistes-qui-surveillent-les-manifestations-20261218
+  REPORTAGE - Depuis la manifestation du 17 octobre et les scènes de chaos qui ont suivi, la police recourt largement aux drones pour surveiller les manifestations depuis les airs, en appui aux équipes déployées sur le te…
+- [18/12 09:55] Ouest-France — « Je déteste Cyril Hanouna » : l’arrivée de Cyril Hanouna sur M6 a-t-elle fait décoller l’audience de la chaîne ?
+  https://programmetv.ouest-france.fr/audiences/je-detest-cyril-hanouna-larrivee-de-cyril-hanouna-sur-m6-a-t-elle-fait-decoller-laudience-de-la-chaine-198491bc-fabc-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’animateur était aux commandes d’une émission en direct, où il a diffusé les magnétos des caméras cachées orchestrées par ses soins, sur la Six. Arrivé il y a près d’un an et demi sur W9, il s’agissait de la première s…
 - [18/12 09:52] franceinfo — Audience de Le Pen devant la Cour de cassation : "C'est une ingérence sur la vie démocratique", dénonce le député RN Thomas Ménagé
   https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html#xtor=RSS-3-%5Bpolitique%5D
   Le porte-parole du groupe RN à l'Assemblée nationale regrette vendredi sur France Inter que l'audience de Marine Le Pen, prévue le 4 mars 2027, se tienne "quelques jours" avant le premier tour de la présidentielle.
-- [18/12 09:46] Le Figaro — EN DIRECT - Présidentielle 2027 : «Quand est-ce qu’on vote ? On ne sait pas», depuis la Guadeloupe, Mélenchon s’inquiète de la bonne tenue de l’élection
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-david-lisnard-sondage-edouard-philippe-raphael-glucksmann-20261218
-  «Nous sommes menacés de chaos et ce n’est pas du tout le bon moment. Il faut que cette élection ait lieu. Nous avons besoin de cette élection présidentielle», s’est inquiété le quadruple candidat à l’Élysée.
 - [18/12 09:39] franceinfo — David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza "La Douane" pour sa demande de stage
   https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-[lestitres]
   L'adolescent, qui s'est fait connaître durant l'été pour avoir arrosé des passants pendant les canicules à Paris, affirme avoir obtenu un rendez-vous à l'Elysée en vue d'un stage dans ses cuisines.
 - [18/12 09:30] Le Figaro — Frédéric Rouvillois : «La nation mérite mieux que des approximations de cour de récréation»
   https://www.lefigaro.fr/actualite-france/frederic-rouvillois-la-nation-merite-mieux-que-des-approximations-de-cour-de-recreation-20261218
   GRAND ENTRETIEN - Dans Le Dictionnaire de la nation (Cerf), qu’il a codirigé avec l’historien Olivier Dard et le politologue Christophe Boutin, l’essayiste et professeur de droit public tente d’éclairer un concept que c…
-- [18/12 09:09] Le Figaro — EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée
-  https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218
-  Le premier ministre s’apprête à sortir du tunnel budgétaire avec l’adoption définitive des budgets de l’État et de la Sécurité sociale pour 2027, à la faveur de la non-censure du RN, mais au prix de tensions avec la dro…
-- [18/12 09:07] Le Figaro — L’explosion de la dette publique française expliquée en quatre infographies
-  https://www.lefigaro.fr/conjoncture/l-explosion-de-la-dette-publique-francaise-expliquee-en-quatre-infographies-20260929
-  INFOGRAPHIE – La dette publique française s’établit à 3631,2 milliards d’euros, soit 119,6% du PIB, au troisième trimestre 2026.
 - [18/12 09:07] franceinfo — Taxe sur les indemnités de licenciement au-delà de 48 060 euros : "Beaucoup de gens se sentent concernés, en réalité, 95% ne le sont pas", assure David Amiel, ministre des Comptes publics
   https://www.franceinfo.fr/politique/taxe-sur-les-indemnites-de-licenciement-au-dela-de-48-060-euros-beaucoup-de-gens-se-sentent-concernes-en-realite-95-ne-le-sont-pas-assure-david-amiel-ministre-des-comptes-publics_8334678.html#xtor=RSS-3-%5Bpolitique%5D
   Dans les "4V" du 18 décembre, le ministre, en première ligne des débats sur le budget 2027, revient sur une mesure critiquée du texte : l'imposition des indemnités de licenciement supérieures à 48 060 euros, rétroactive…
 - [18/12 08:57] Le Monde — La dette française frôle 120 % du PIB, un nouveau record historique
   https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html
   La dette publique est montée à 3 631 milliards d’euros fin septembre, soit 119,6 % du produit intérieur brut, du jamais-vu depuis 1946. Avec la baisse des taux auxquels l’Etat emprunte et l’adoption d’un budget, la mena…
-- [18/12 08:51] Le Figaro — À 3631 milliards d’euros, la dette française continue d'exploser tandis que le gouvernement peine à réduire le déficit
-  https://www.lefigaro.fr/conjoncture/a-3631-milliards-d-euros-la-dette-francaise-continue-d-exploser-tandis-que-le-gouvernement-peine-a-reduire-le-deficit-20261218
-  La dette publique, à la fin du troisième trimestre, représente désormais 119,6% du PIB. Un record. La France doit de toute urgence reprendre en main ses finances.
-- [18/12 08:44] Le Figaro — «En finir avec la prime à l’irrespect des règles» : David Lisnard tacle la rencontre entre le couple Macron et «Hamza la Douane»
-  https://www.lefigaro.fr/elections/presidentielles/en-finir-avec-la-prime-a-l-irrespect-des-regles-david-lisnard-tacle-la-rencontre-entre-le-couple-macron-et-hamza-la-douane-20261218
-  Le Figaro avait révélé jeudi l’histoire de la rencontre entre ce collégien défavorablement connu des services de police, et le chef de l’État, qui a trouvé un stage à l’adolescent. De quoi susciter l’ire du candidat Nou…
-- [18/12 08:34] Le Figaro — La Banque de France révise à la baisse sa prévision de croissance pour 2027 et estime que le déficit dérapera encore
-  https://www.lefigaro.fr/conjoncture/la-banque-de-france-revise-sa-prevision-de-croissance-2027-fortement-a-la-baisse-20261218
-  L’institution s’attend à « un coup d’arrêt en 2026, à 0,2 % », et à une croissance « modeste en 2027, autour de 0,5 %. » Le solde budgétaire resterait élevé l’année prochaine, à 5,4 %.
 - [18/12 08:34] franceinfo — La route vers Chamonix et le tunnel du Mont-Blanc coupée après une chute de pierres
   https://www.franceinfo.fr/economie/transports/trafic/la-route-vers-chamonix-et-le-tunnel-du-mont-blanc-coupee-apres-une-chute-de-pierres_8334669.html#xtor=RSS-3-[lestitres]
   Alors que les premiers départs pour les vacances de Noël sont attendus vendredi, des itinéraires de substitution ont été mis en place, annonce le concessionnaire Autoroutes et tunnel du Mont-Blanc.
 - [18/12 08:30] Le Monde — Après la France, Patrick Drahi en passe de quitter les Etats-Unis en lâchant les rênes d’Optimum, son câblo-opérateur lourdement endetté
   https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html
   Le milliardaire franco-israélien a conclu un accord avec ses créanciers pour réduire la dette colossale de cet important fournisseur d’Internet et de télévision outre-Atlantique. Mais il est contraint, en contrepartie,…
-- [18/12 08:29] Le Figaro — Emmanuel Moulin au Figaro : « L’ajustement budgétaire passe très largement par des hausses d’impôts, il faut rééquilibrer »
-  https://www.lefigaro.fr/conjoncture/emmanuel-moulin-au-figaro-l-ajustement-budgetaire-passe-tres-largement-par-des-hausses-d-impots-il-faut-reequilibrer-20261218
-  ENTRETIEN EXCLUSIF - Le gouverneur de la Banque de France dévoile ses dernières prévisions économiques, en baisse.
 - [18/12 08:26] franceinfo — Le syndicat des chercheurs scientifiques dénonce "une situation critique", face à la baisse du budget du CNRS
   https://www.franceinfo.fr/economie/budget/le-syndicat-des-chercheurs-scientifiques-denonce-une-situation-critique-face-a-la-baisse-du-budget-du-cnrs_8334657.html#xtor=RSS-3-[lestitres]
   Maud Leriche dénonce vendredi sur France Inter la baisse de 76 millions d'euros du budget initial du CNRS pour 2027.
-- [18/12 08:20] franceinfo — En meeting en Guadeloupe, Jean-Luc Mélenchon s'inquiète de l'organisation de la présidentielle : "Quand est-ce qu'on vote ? On ne sait pas"
-  https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]
-  Le candidat de La France insoumise a évoqué jeudi les conséquences du possible avancement des dates du scrutin et du calendrier de la décision de la Cour de cassation sur le pourvoi de Marine Le Pen.
-- [18/12 08:12] franceinfo — Une nouvelle espèce de musaraigne "minuscule" découverte aux Etats-Unis
-  https://www.franceinfo.fr/environnement/biodiversite/animaux/une-nouvelle-espece-de-musaraigne-minuscule-decouverte-aux-etats-unis_8334474.html#xtor=RSS-3-[lestitres]
-  D'un poids de 1 à 3 grammes pour 7 à 9 centimètres de longueur, la musaraigne miipuvuchi tire son nom de la traduction de "minuscule" en langue ute, une tribu amérindienne de la région.
-- [18/12 08:00] Le Monde — Que faire en famille à Paris et alentours pendant les vacances de Noël ?
-  https://www.lemonde.fr/intimites/article/2026/12/18/que-faire-en-famille-a-paris-et-alentours-pendant-les-vacances-de-noel_6822780_6190330.html
-  Balade contée dans le château de Champs-sur-Marne, atelier de fabrication de médailles à la Monnaie de Paris, jeu de piste à la bibliothèque Richelieu… Pendant les fêtes de fin d’année, les musées et monuments d’Ile-de-…
+- [18/12 08:07] Le Monde — Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »
+  https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html
+  Le PDG du groupe français, reconnu comme un des leaders européens de l’hébergement pour entreprises, lance ses propres modèles et services d’IA. Il y voit, explique-t-il dans un entretien au « Monde », un enjeu « d’indé…
 - [18/12 07:52] Le Figaro — «Saccage de l’Élysée» et recettes de cocktails Molotov : plongée dans les conversations chiffrées des manifestants qui préparent le 19 décembre
   https://www.lefigaro.fr/actualite-france/saccage-de-l-elysee-et-recettes-de-cocktails-molotov-plongee-dans-les-conversations-cryptees-des-manifestants-qui-preparent-le-19-decembre-20261217
   ENQUÊTE - Alors que Beauvau redoute un samedi «à haut risque», de nombreuses boucles ont été créées sur la messagerie chiffrée Signal ; militants et black blocks s’y échangent les meilleures techniques pour «en découdre…
 - [18/12 07:50] Le Monde — « Jordan Bardella n’est plus un atout » : l’image du président du RN chute et contamine Marine Le Pen après ses propos antisémites
   https://www.lemonde.fr/politique/article/2026/12/18/jordan-bardella-n-est-plus-un-atout-l-image-du-president-du-rn-chute-et-contamine-marine-le-pen-apres-ses-propos-antisemites_6822779_823448.html
   Le baromètre annuel du cabinet d’études et de conseil Verian pour « Le Monde » sur l’image du parti d’extrême droite, publié vendredi 18 décembre, révèle que très peu de Français croient les dénégations de Jordan Bardel…
-- [18/12 07:45] Le Figaro — «Je ne suis plus un homme, mais je ne serai jamais vraiment une femme» : à l’âge de 31 ans, Karlee «Monster» a mis fin à ses jours
-  https://www.lefigaro.fr/actualite-france/je-ne-suis-plus-un-homme-mais-je-ne-serai-jamais-vraiment-une-femme-a-l-age-de-31-ans-karlee-monster-a-mis-fin-a-ses-jours-20261218
-  Opérée à plusieurs reprises pour devenir la femme qu’elle se sentait être, Karlee souffrait du résultat de cette transition. Perdue entre deux identités, elle avait témoigné dans de nombreux médias.
 - [18/12 07:03] franceinfo — REPORTAGE. "À la fin ça se jouera entre eux et nous" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe
   https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bpolitique%5D
   Dans une salle bondée, jeudi à Capesterre-Belle-Eau, le candidat insoumis a multiplié les attaques contre Marine Le Pen. Il a présenté l'élection présidentielle de 2027 comme un affrontement entre deux visions opposées…
-- [18/12 07:00] Le Figaro — Calendrier de l’Avent, carnet de Noël, jeux… Comment les candidats à la présidentielle comptent s’immiscer dans les dîners des Fêtes
-  https://www.lefigaro.fr/elections/presidentielles/calendrier-de-l-avent-carnet-de-noel-jeux-comment-les-candidats-a-la-presidentielle-comptent-s-immiscer-dans-les-diners-des-fetes-20261218
-  DÉCRYPTAGE - Les équipes des candidats à l’élection présidentielle redoublent d’imagination afin d’être au cœur des discussions des fêtes de fin d’année. Elles espèrent ainsi profiter de la théorie de « la dinde de Noël…
 - [18/12 06:55] Le Monde — Crédibilité en baisse, regain de diabolisation du parti : l’image du RN marque le pas dans l’opinion à l’approche des scrutins électoraux
   https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-avec-une-credibilite-en-baisse-l-image-du-rn-marque-le-pas-dans-l-opinion-a-l-approche-des-scrutins-electoraux_6822774_823448.html
   Le baromètre annuel du cabinet d’études et de conseil Verian pour « Le Monde » sur l’image du Rassemblement national publié vendredi 18 décembre dénote, pour la première fois depuis 2022, un retournement de tendance, mê…
@@ -187,27 +219,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [18/12 06:30] Le Monde — Manifestation du 19 décembre : un dispositif policier massif déployé pour un samedi à « haut risque »
   https://www.lemonde.fr/societe/article/2026/12/18/mobilisation-du-19-decembre-laurent-nunez-deploie-un-dispositif-policier-massif-pour-un-samedi-a-haut-risque_6822770_3224.html
   Le ministre de l’intérieur a annoncé, jeudi, le déploiement de 70 000 forces de l’ordre et l’interdiction de manifester dans les centres-villes. De leur côté, les syndicats de policiers alertent sur l’état de fatigue, e…
-- [18/12 06:30] Le Figaro — «C’est l’unité du futur» : en immersion avec les policiers dronistes qui surveillent les manifestations
-  https://www.lefigaro.fr/actualite-france/c-est-l-unite-du-futur-en-immersion-avec-les-policiers-dronistes-qui-surveillent-les-manifestations-20261218
-  REPORTAGE - Depuis la manifestation du 17 octobre et les scènes de chaos qui ont suivi, la police recourt largement aux drones pour surveiller les manifestations depuis les airs, en appui aux équipes déployées sur le te…
 - [18/12 06:05] Le Figaro — Pillages du 17 octobre à Marseille : accusée d’avoir « confiné » sa police municipale, la mairie va porter plainte pour diffamation
   https://www.lefigaro.fr/marseille/pillages-du-17-octobre-a-marseille-accusee-d-avoir-confine-sa-police-municipale-la-mairie-va-porter-plainte-pour-diffamation-20261218
   La plainte vise Valeurs Actuelles et un syndicaliste policier qui ont déclaré que la Ville avait demandé aux agents municipaux de rester « stationnés » dans leur base.
 - [18/12 06:00] Le Monde — Et si l’on assumait la maternité joyeuse ?
   https://www.lemonde.fr/intimites/article/2026/12/18/et-si-l-on-assumait-la-maternite-joyeuse_6822767_6190330.html
   Dans son dernier essai, la philosophe Audrey Jougla invite à réenchanter les récits de maternité, et rappelle à Clara Georges, dans la newsletter « Darons daronnes », que « les enfants ont en eux une “pétillance” qui no…
-- [18/12 05:51] Le Monde — EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Posez vos questions à Nicolas Lebourg, historien
-  https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-comment-le-rn-est-il-percu-a-quatre-mois-de-l-election-decouvrez-les-resultats-de-l-etude-du-monde-et-posez-vos-questions_6822762_823448.html
-  A quatre mois de l’élection présidentielle, « Le Monde », en collaboration avec Verian, publie un baromètre sur l’image du Rassemblement national dans l’opinion publique. Posez vos questions à Nicolas Lebourg, historien…
 - [18/12 05:49] franceinfo — A quoi servent les Agences régionales de santé, que David Lisnard veut supprimer ?
   https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html#xtor=RSS-3-%5Bpolitique%5D
   Le candidat Nouvelle Energie propose de mettre fin à ces administrations chargées de déployer la politique de santé dans les territoires pour transférer leurs missions aux préfets et aux élus locaux.
 - [18/12 05:39] Le Monde — Amazon lance la livraison de produits frais en Ile-de-France et met fin à son partenariat avec Monoprix
   https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html
   Le géant de l’e-commerce prévoit d’étendre la livraison de produits frais à d’autres grandes villes françaises dès 2027.
-- [18/12 05:30] Le Monde — Pourquoi le marché immobilier s’effondre aux Etats-Unis
-  https://www.lemonde.fr/economie/article/2026/12/18/aux-etats-unis-le-marche-immobilier-s-effondre-lourdement-penalise-par-le-cout-eleve-des-credits_6822754_3234.html
-  Les ventes de logements anciens ont chuté de 15 % en un an en novembre, et la construction de logements neufs est au plus bas, alors que le taux d’emprunt sur trente ans a dépassé 7 % en décembre, pour le troisième mois…
 - [18/12 05:30] Le Monde — « Nous sommes devenus votre voix » : lors de l’hommage à Ginette Kolinka, l’émotion des élèves et la gravité d’Emmanuel Macron contre « cet odieux antisémitisme »
   https://www.lemonde.fr/societe/article/2026/12/18/nous-sommes-devenus-votre-voix-lors-de-l-hommage-a-ginette-kolinka-l-emotion-des-eleves-et-la-gravite-d-emmanuel-macron-contre-cet-odieux-antisemitisme_6822756_3224.html
   Une cérémonie aux Invalides avec 200 jeunes a salué la survivante de la Shoah au sourire lumineux, morte le 9 décembre, après un inlassable travail de mémoire.
@@ -235,18 +258,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 20:51] Le Monde — Paris-Toulouse : des « dégâts très importants » sur 200 kilomètres de voies sur la ligne Intercités, selon la SNCF
   https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html
   Trois enquêtes ont été ordonnées, selon le ministère des transports, pour connaître les raisons du déraillement d’une rame d’essai sur la ligne Paris-Toulouse, le 10 décembre. « Je ne dispose pas à ce jour des conclusio…
-- [17/12 20:42] Le Monde — Présidentielle 2027 : retrouvez l’actualité politique du 13 au 17 décembre
-  https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html
-  Lors d’un meeting à la Guadeloupe, jeudi soir, le candidat de La France insoumise, Jean-Luc Mélenchon, s’est inquiété de la bonne tenue de l’élection présidentielle, menacée de « chaos » selon lui par le possible avance…
 - [17/12 20:15] Le Figaro — « Trop de femmes à la direction générale » : une amende de 90.000 euros pour le Département de l’Eure
   https://www.lefigaro.fr/actualite-france/trop-de-femmes-a-la-direction-generale-une-amende-de-90-000-euros-pour-le-departement-de-l-eure-20261217
   RÉCIT - Pour « trop respecter l’esprit de la loi » sur la parité, le président du conseil départemental est sanctionné. Face à une situation kafkaïenne, il espère faire évoluer les règles.
-- [17/12 20:11] Le Monde — Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »
-  https://www.lemonde.fr/politique/article/2026/12/17/proces-en-appel-des-assistants-parlementaires-europeens-du-modem-francois-bayrou-relaxe-en-l-absence-de-preuve-suffisante_6822614_823448.html
-  Dans un arrêt de 210 pages, la cour d’appel de Paris a estimé, jeudi, que le parti centriste, présidé par l’ancien premier ministre d’Emmanuel Macron, n’avait pas mis en place un « système » de détournement de fonds.
-- [17/12 19:45] Le Figaro — « Nos enfants vont encore nous pousser à bout avec leurs idées wokistes » : comment LFI s’invite sous le sapin de Noël
-  https://www.lefigaro.fr/elections/presidentielles/nos-enfants-vont-encore-nous-pousser-a-bout-avec-leurs-idees-wokistes-comment-lfi-s-invite-sous-le-sapin-de-noel-20261217
-  TÉMOIGNAGES - Pour les fêtes de fin d’année, Mathilde Panot a appelé les jeunes militants à « convaincre leurs parents et leurs grands-parents ». Des aînés et des petits-enfants qui ne partagent pas les mêmes conviction…
 - [17/12 18:32] Le Figaro — Le Conseil constitutionnel valide la loi instaurant une présomption de légitime défense pour les forces de l’ordre
   https://www.lefigaro.fr/actualite-france/le-conseil-constitutionnel-valide-la-loi-instaurant-une-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-20261217
   DÉCRYPTAGE - Les Sages ont estimé que ce texte, adopté peu après le 17 octobre, poursuit un « objectif d’intérêt général ».
@@ -265,11 +279,17 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 14:19] Le Figaro — Malgré l’opposition de la famille, pourquoi le RN peut-il assister à l’hommage national à Ginette Kolinka ?
   https://www.lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216
   DÉCRYPTAGE - Traditionnellement, le président de la République n’a pas à faire le tri des élus invités et le cadre juridique reste souple, mais les familles jouent un rôle prégnant dans l’organisation des hommages pensé…
+- [17/12 12:06] Le Figaro — Qu’est-ce que le répertoire de l’influence étrangère, auquel l’ex-chroniqueuse russe Xenia Fedorova ne s’est pas inscrite ?
+  https://www.lefigaro.fr/actualite-france/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-auquel-l-ex-chroniqueuse-russe-xenia-fedorova-ne-s-est-pas-inscrite-20261217
+  Le parquet de Paris a indiqué ce jeudi mener une enquête préliminaire contre l’ancienne patronne de la chaîne d’État Russia Today France pour «non-communication par une personne agissant pour le compte d’un mandant étra…
 - [17/12 09:45] Le Figaro — Manifestations du 17 octobre : les directeurs de la police et de la gendarmerie défendent leurs institutions face à des violences «totalement inédites»
   https://www.lefigaro.fr/actualite-france/manifestations-du-17-octobre-les-directeurs-de-la-police-et-de-la-gendarmerie-defendent-leurs-institutions-face-a-des-violences-totalement-inedites-20261216
   Auditionnés mardi 15 décembre par la commission d’enquête de l’Assemblée nationale, Louis Laugier, DGPN, et le Général d’armée Hubert Bonneau, DGGN, ont contesté l’idée d’une défaillance générale, soulignant le caractèr…
 
 ## Gendarmerie-police-justice
+- [18/12 10:03] Ouest-France — Accident mortel sur la RN165 à hauteur de Quéven, dans le Morbihan : le conducteur décédé roulait à contresens
+  https://www.ouest-france.fr/faits-divers/accidents/accident-mortel-sur-la-rn165-a-hauteur-de-queven-le-conducteur-decede-un-membre-de-la-communaute-des-gens-du-voyage-roulait-a-contresens-ce2252c2-fabb-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Que s’est-il passé précisément dans la nuit du jeudi 17 au vendredi 18 décembre 2026, au cours de laquelle un homme de 30 ans est décédé dans un accident de voiture ? Selon nos informations, le trentenaire roulait à con…
 - [18/12 09:32] franceinfo — En Seine-et-Marne, un homme tué après la chute d'un arbre sur son véhicule
   https://www.franceinfo.fr/faits-divers/en-seine-et-marne-un-homme-tue-apres-la-chute-d-un-arbre-sur-son-vehicule_8334711.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'accident a eu lieu jeudi soir au niveau de Châtres, sur une route départementale. Le conducteur, âgé de 52 ans, a été retrouvé mort dans son véhicule.
@@ -300,6 +320,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [17/12 20:17] franceinfo — Procès Bolloré : le délibéré sera rendu le 25 mars 2027 à 10h, annonce le tribunal correctionnel de Paris
   https://www.franceinfo.fr/economie/vincent-bollore/proces-bollore-le-delibere-sera-rendu-le-25-mars-2027-a-10h-annonce-le-tribunal-correctionnel-de-paris_8334084.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le délibéré du procès pour corruption au Togo de Vincent Bolloré sera rendu le 25 mars 2027 à 10h, a appris ce jeudi franceinfo auprès du tribunal correctionnel de Paris.
+- [17/12 20:11] Le Monde — Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »
+  https://www.lemonde.fr/politique/article/2026/12/17/proces-en-appel-des-assistants-parlementaires-europeens-du-modem-francois-bayrou-relaxe-en-l-absence-de-preuve-suffisante_6822614_823448.html
+  Dans un arrêt de 210 pages, la cour d’appel de Paris a estimé, jeudi, que le parti centriste, présidé par l’ancien premier ministre d’Emmanuel Macron, n’avait pas mis en place un « système » de détournement de fonds.
 - [17/12 19:51] franceinfo — Sept blessés dans un accident à Alençon, après un refus d'obtempérer
   https://www.franceinfo.fr/faits-divers/sept-blesses-dans-un-accident-a-alencon-apres-un-refus-d-obtemperer_8334063.html#xtor=RSS-3-%5Bfaits-divers%5D
   Sept personnes ont été blessées à Alençon (Orne), jeudi 17 décembre, après une course-poursuite avec la police. Des armes ont été retrouvées dans le véhicule des fuyards.
@@ -341,6 +364,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le 16 décembre au matin, deux plongeurs du Bâtiment de soutien et d’assistance métropolitain [BSAM] Loire ont été victimes d’un accident de plongée lors d’un entraînement mené à l’ouest des bouches de Bonifacio [Corse d…
 
 ## Diagnostic
-- Tri : 9 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
-## Flux en erreur
-- Ouest-France https://www.ouest-france.fr/rss/une : HTTPError HTTP Error 502: Bad Gateway
+- Tri : 14 article(s) écartés (sport, culture…), 0 renvoyé(s) vers International
