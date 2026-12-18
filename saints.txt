@@ -1,22 +1,21 @@
-SAINTS — généré le 2026-12-17 15:36 (heure de Paris)
-Date : jeudi 17 décembre 2026 (2026-12-17)
+SAINTS — généré le 2026-12-18 06:05 (heure de Paris)
+Date : vendredi 18 décembre 2026 (2026-12-18)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 17 décembre
+- Jour liturgique : 18 décembre
 - Fête / saint : de la férie
 - Rang : Férie de l'Avent
-- Ligne 1 : 17 décembre
+- Ligne 1 : 18 décembre
 - Ligne 2 : de la férie
 - Couleur liturgique : violet
-- Saint du jour (Nominis) : Saint Judicaël - Roi de Bretagne puis moine (+ 658)
+- Saint du jour (Nominis) : Saint Gatien de Tours - évêque de Tours (IV e siècle)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Feria V infra Hebdomadam III Adventus II. classis
-- Martyrologe : À Rome, l’anniversaire de saint Jean de Matha, Prêtre et Confesseur, fondateur de l’Ordre de la Très Sainte Trinité pour le rachat des captifs. Sa fête, par décision du Pape Innocent XI, se célèbre le 6 des ides de février (8 f…
-- Martyrologe : À Marseille, en Gaule, le bienheureux Lazare, Évêque, frère des saintes Marie-Madeleine et Marthe. L’Évangile nous apprend que le Seigneur l’appelait son ami et qu’il le ressuscita d’entre les morts.
-- Martyrologe : À Éleuthéropolis, en Palestine (aujourd’hui Beit Jibrin en Israël), les saints Martyrs Florien, Calanique et leurs compagnons au nombre de cinquante-huit. Ils furent massacrés par les Sarrasins pour la Foi du Christ au temps de…
-- Martyrologe : Au monastère de Fulda, saint Sturme, Abbé et apôtre de la Saxe. Il a été inscrit au nombre des saints par le Pape Innocent II, lors du second concile de Latran.
-- Martyrologe : À Grand-Bigard, près de Bruxelles, en Brabant, sainte Vivine, Vierge. Ses nombreux miracles témoignent de son éminente sainteté.
-- Martyrologe : À Constantinople, sainte Olympiade, Veuve.
-- Martyrologe : À Andenne, aux Sept églises, en Belgique, la bienheureuse Béggue, Veuve, sœur de sainte Gertrude.
-- Martyrologe : Le même jour, la translation de saint Ignace, Évêque et Martyr, qui, le troisième après le bienheureux Apôtre Pierre, gouverna l’Église d’Antioche. De Rome, où, sous Trajan, il avait consommé son glorieux martyre le 13 des cale…
+- Jour : Feria VI Quattuor Temporum in Adventu II. classis
+- Martyrologe : À Philippes, en Macédoine, l’anniversaire des saints Martyrs Ruf et Zosime. Ils étaient du nombre de ces disciples du Sauveur qui fondèrent la primitive Église parmi les Juifs et les Grecs, et dont saint Polycarpe a décrit l’he…
+- Martyrologe : À Laodicée, en Syrie, la passion des saints Théotime et Basilien.
+- Martyrologe : En Afrique, les saints Quincte, Simplice et d’autres Martyrs, qui souffrirent durant la persécution de Dèce et de Valérien.
+- Martyrologe : De plus, en Afrique, saint Moysète, Martyr.
+- Martyrologe : Encore en Afrique, les saints Victur, Victor, Victorin, Adjuteur, Quart et trente autres Martyrs.
+- Martyrologe : À Mopsueste, en Cilicie (aujourd’hui Yakapınar en Turquie), saint Auxence, Évêque. Autrefois soldat sous Licinius, il aima mieux déposer la livrée militaire que d’offrir des raisins à Bacchus. Devenu Évêque, il se rendit digne…
+- Martyrologe : À Tours, en Gaule, saint Gatien, qui fut ordonné premier Évêque de cette ville par le Pape saint Fabien. Devenu célèbre par ses nombreux miracles, il s’endormit dans le Seigneur.
