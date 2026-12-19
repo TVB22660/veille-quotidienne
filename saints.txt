@@ -1,21 +1,22 @@
-SAINTS — généré le 2026-12-18 15:22 (heure de Paris)
-Date : vendredi 18 décembre 2026 (2026-12-18)
+SAINTS — généré le 2026-12-19 06:05 (heure de Paris)
+Date : samedi 19 décembre 2026 (2026-12-19)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 18 décembre
+- Jour liturgique : 19 décembre
 - Fête / saint : de la férie
 - Rang : Férie de l'Avent
-- Ligne 1 : 18 décembre
+- Ligne 1 : (samedi) 19 décembre
 - Ligne 2 : de la férie
 - Couleur liturgique : violet
-- Saint du jour (Nominis) : Saint Gatien de Tours - évêque de Tours (IV e siècle)
+- Saint du jour (Nominis) : Bienheureux Urbain V - Pape (200 e ) de 1362 à 1370 (+ 1370)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Feria VI Quattuor Temporum in Adventu II. classis
-- Martyrologe : À Philippes, en Macédoine, l’anniversaire des saints Martyrs Ruf et Zosime. Ils étaient du nombre de ces disciples du Sauveur qui fondèrent la primitive Église parmi les Juifs et les Grecs, et dont saint Polycarpe a décrit l’he…
-- Martyrologe : À Laodicée, en Syrie, la passion des saints Théotime et Basilien.
-- Martyrologe : En Afrique, les saints Quincte, Simplice et d’autres Martyrs, qui souffrirent durant la persécution de Dèce et de Valérien.
-- Martyrologe : De plus, en Afrique, saint Moysète, Martyr.
-- Martyrologe : Encore en Afrique, les saints Victur, Victor, Victorin, Adjuteur, Quart et trente autres Martyrs.
-- Martyrologe : À Mopsueste, en Cilicie (aujourd’hui Yakapınar en Turquie), saint Auxence, Évêque. Autrefois soldat sous Licinius, il aima mieux déposer la livrée militaire que d’offrir des raisins à Bacchus. Devenu Évêque, il se rendit digne…
-- Martyrologe : À Tours, en Gaule, saint Gatien, qui fut ordonné premier Évêque de cette ville par le Pape saint Fabien. Devenu célèbre par ses nombreux miracles, il s’endormit dans le Seigneur.
+- Jour : Sabbato Quattuor Temporum in Adventu II. classis
+- Martyrologe : En Mauritanie, saint Timothée, Diacre. Après un long emprisonnement enduré pour la Foi du Christ, il fut jeté dans le feu, où il consomma son martyre.
+- Martyrologe : À Alexandrie, le bienheureux Némèse, Martyr. D’abord accusé par calomnie d’avoir volé, il fut déféré au juge qui le renvoya absous. Peu après, durant la persécution de Dèce, il fut dénoncé comme chrétien devant le juge Émilien.…
+- Martyrologe : À Nicée, en Bithynie, les saints Martyrs Darius, Zosime, Paul et Second.
+- Martyrologe : À Nicomédie, les saints Cyriaque, Paulille, Second, Anastase, Syndime et leurs compagnons, Martyrs.
+- Martyrologe : À Gaza, en Palestine, la passion des saintes Meuris et Thée.
+- Martyrologe : À Rome, la mise au tombeau du Pape saint Anastase Ier, homme d’une très riche pauvreté et d’une sollicitude toute apostolique. Rome, dit saint Jérôme, ne méritait pas de le posséder longtemps, car il ne convenait pas que la cap…
+- Martyrologe : À Auxerre, saint Grégoire, Évêque et Confesseur.
+- Martyrologe : À Orléans, en Gaule, saint Adjut, Abbé, illustre par le don de prophétie.
