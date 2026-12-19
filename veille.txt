@@ -1,4 +1,4 @@
-VEILLE — généré le 2026-12-19 10:19 (heure de Paris)
+VEILLE — généré le 2026-12-19 10:57 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
@@ -26,8 +26,11 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [19/12 08:00] Le Monde — Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine
   https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html
   Originaire d’Odessa, la photographe Daria Svertilova, 30 ans, documente depuis 2024 les stigmates de la guerre sur le parc national des limans de Touzly, dans le sud-ouest de l’Ukraine. Ses images donnent à voir les dég…
+- [19/12 07:36] franceinfo — Des pluies liées au phénomène El Niño font 11 morts et 12 disparus en Equateur
+  https://www.franceinfo.fr/environnement/crise-climatique/el-nino/des-pluies-liees-au-phenomene-el-nino-font-11-morts-et-12-disparus-en-equateur_8336202.html#xtor=RSS-3-%5Bmonde%5D
+  Le pays sud-américain a déclaré l'état d'urgence pour renforcer ses moyens face à ces intempéries.
 - [19/12 07:03] franceinfo — "Une réelle faiblesse" : le contournement du veto de Donald Trump par le Congrès, signe de la perte d'influence du président américain sur les républicains
-  https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/une-reelle-faiblesse-le-contournement-du-veto-de-donald-trump-par-le-congres-signe-de-la-perte-d-influence-du-president-americain-sur-les-republicains_8334828.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/une-reelle-faiblesse-le-contournement-du-veto-de-donald-trump-par-le-congres-signe-de-la-perte-d-influence-du-president-americain-sur-les-republicains_8334828.html#xtor=RSS-3-%5Bmonde%5D
   Les élus républicains et démocrates ont décidé de faire fi du veto présidentiel pour faire passer une loi liée à l'affaire Epstein. Un événement rare dans la vie politique des Etats-Unis.
 - [19/12 06:41] Le Monde — EN DIRECT, guerre en Ukraine : les attaques russes menées sur Zaporijia vendredi soir font un mort
   https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html
@@ -100,18 +103,42 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   EXCLUSIF - Entre loyauté et indifférence envers le seul président qu’ils aient jamais connu, les jeunes Russes se disent « patriotes » même s’ils se détournent de la politique. Ils se disent opposés à la guerre par prin…
 
 ## France
+- [19/12 10:56] Le Figaro — Un incendie est en cours sur un site industriel de Safran en Alsace, classé Seveso
+  https://www.lefigaro.fr/societes/un-incendie-en-cours-sur-un-site-industriel-de-safran-en-alsace-classe-seveso-20261219
+  Les personnes à proximité de l’usine, classée Seveso «seuil haut», sont appelées à «se confiner immédiatement», à maintenir fermés et calfeutrés «portes, fenêtres, volets et stores», ainsi qu’à éviter de toucher les ret…
+- [19/12 10:51] Le Figaro — Avec la dépression Diane, des rafales à plus de 100 km/h sont attendues pour ce premier week-end de Noël
+  https://www.lefigaro.fr/meteo/avec-la-depression-diane-des-rafales-a-plus-de-100-km-h-sont-attendues-pour-ce-premier-week-end-de-noel-20261219
+  Tout l’ouest de la France sera touché par une importante perturbation, qui durera au moins jusqu’à dimanche.
+- [19/12 10:43] Ouest-France — Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande après le déclenchement d’une alarme
+  https://www.ouest-france.fr/economie/aeronautique/un-avion-dair-france-entre-paris-et-miami-deroute-pour-raisons-techniques-atterrit-en-urgence-en-islande-ce-vendredi-soir-093a05bc-fb2a-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Après avoir déclaré une situation d’urgence au-dessus de l’Atlantique, dans la nuit du vendredi 18 au samedi 19 décembre, le vol AF92 d’Air France reliant Paris à Miami aux États-Unis a atterri à Keflavík, en Islande. U…
+- [19/12 10:39] Le Figaro — Maison à 2,3 millions d’euros, assurances-vie… Comment le patrimoine d’Emmanuel Macron a évolué depuis 2022
+  https://www.lefigaro.fr/politique/maison-a-2-3-millions-d-euros-assurances-vie-comment-le-patrimoine-d-emmanuel-macron-a-evolue-depuis-2022-20261219
+  La déclaration de patrimoine du président de la République a été publiée au Journal officiel. Le montant de ses revenus annuels, ainsi que ses placements financiers sont rendus publics.
+- [19/12 10:34] franceinfo — Mobilisation du 19 décembre : la CGT "n'appelle pas" à rejoindre le rassemblement parisien
+  https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]
+  Les appels à manifester samedi contre la vie chère dans de nombreuses villes de France se sont multipliés ces dernières semaines.
+- [19/12 10:31] franceinfo — "Un gâchis abominable" : après 170 ans, le BHV se dirige vers une liquidation judiciaire, les salariés désabusés
+  https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-[lestitres]
+  Après une audience à huis clos au tribunal des activités économiques de Paris, la décision a été mise en délibéré au 11 janvier. Les syndicats dénoncent un immense gâchis, alors que 650 salariés s'apprêtent à perdre leu…
+- [19/12 10:30] Le Monde — Handicap : le cumul entre les allocations AAH et ASS autorisé pour un an de plus par le gouvernement
+  https://www.lemonde.fr/societe/article/2026/12/19/handicap-le-cumul-entre-les-allocations-aah-et-ass-autorise-pour-un-an-de-plus-par-le-gouvernement_6823403_3224.html
+  Plus de 8 000 personnes en situation de handicap s’apprêtaient à perdre 600 euros par mois car un dispositif dérogatoire devait s’arrêter à la fin de l’année. Il vient d’être prolongé.
+- [19/12 10:24] Le Figaro — Face à Lisnard, François Hollande veut afficher sur la déclaration d’impôts ce que les Français reçoivent de la Sécurité sociale
+  https://www.lefigaro.fr/conjoncture/face-a-lisnard-francois-hollande-veut-afficher-sur-la-declaration-d-impots-ce-que-les-francais-recoivent-de-la-securite-sociale-20261218
+  Toujours pas officiellement candidat dans la course à l’Élysée, François Hollande continue d’égrener des idées pour préparer les esprits à une nouvelle candidature.
+- [19/12 10:24] Le Figaro — EN DIRECT - Manifestations du 19 décembre : 70.000 policiers et gendarmes mobilisés, les centres-villes interdits aux manifestants pour éviter un nouveau 17 octobre
+  https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219
+  Deux mois après les émeutes qui ont embrasé la France, les «gilets jaunes» et plusieurs organisations lycéennes et étudiantes appellent à manifester contre la vie chère. En ce premier samedi des vacances de Noël, les au…
 - [19/12 10:17] Le Figaro — Orange, Free et Bouygues Telecom s’engagent à racheter SFR pour 20,35 milliards d’euros
   https://www.lefigaro.fr/secteur/high-tech/orange-free-et-bouygues-telecom-s-engagent-a-racheter-sfr-pour-20-35-milliards-d-euros-20261219
   La signature de cet accord, après celle d’un protocole en juin, marque une nouvelle étape dans la vente de SFR à ses concurrents Bouygues Telecom, Free et Orange.
 - [19/12 10:15] Ouest-France — Réduction de l’abattement fiscal des retraités : des bénévoles menacent de quitter leur association… ou de faire grève
   https://www.ouest-france.fr/associations/benevole/reduction-de-labattement-fiscal-des-retraites-des-benevoles-menacent-de-quitter-leur-association-ou-de-faire-greve-35061e36-fa3c-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   BILLET. Le gouvernement, qui prévoit de ramener le plafond de l’abattement fiscal des retraités à 1 000 € dans le budget 2027, a déclenché une lever de boucliers chez nos lectrices et lecteurs qui s’investissent dans le…
-- [19/12 10:15] Le Figaro — EN DIRECT - Manifestations du 19 décembre : 70.000 policiers et gendarmes mobilisés, les centres-villes interdits aux manifestants pour éviter un nouveau 17 octobre
-  https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219
-  Deux mois après les émeutes qui ont embrasé la France, les «gilets jaunes» et plusieurs organisations lycéennes et étudiantes appellent à manifester contre la vie chère. En ce premier samedi des vacances de Noël, les au…
 - [19/12 10:14] franceinfo — Bouygues Telecom, Iliad, Orange et Altice signent un "accord engageant" en vue de la vente de SFR, toujours soumise à autorisation
   https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-[lestitres]
-  Après des mois de négociations, il concrétise un peu plus l'accord conclu pour une cession à hauteur de 20,35 milliards d'euros.
+  Après des mois de négociations, l'accord conclu pour une cession à hauteur de 20,35 milliards d'euros se concrétise un peu plus.
 - [19/12 10:14] Ouest-France — Tempête Diane : pluie, vent, neige, fortes vagues… Les prévisions météo d’un week-end agité en France
   https://www.ouest-france.fr/meteo/tempete/tempete-diane-pluie-vent-neige-fortes-vagues-a-quoi-faut-il-sattendre-en-france-ce-week-end-3f22e85c-faf2-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Le premier week-end des vacances de Noël s’annonce particulièrement agité. La tempête Diane va traverser la majorité du pays samedi 19 et dimanche 20 décembre, avec des pluies parfois abondantes, de fortes rafales de ve…
@@ -124,21 +151,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [19/12 10:03] Le Figaro — « Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027
   https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218
   DÉCRYPTAGE - La loi de finances de l’État et celle de la Sécurité sociale se traduiront par des prélèvements obligatoires en progression dès le 1er janvier.
-- [19/12 10:03] Le Figaro — Avec la dépression Diane, des rafales à plus de 100 km/h sont attendues pour ce premier week-end de Noël
-  https://www.lefigaro.fr/meteo/avec-la-depression-diane-des-rafales-a-plus-de-100-km-h-sont-attendues-pour-ce-premier-week-end-de-noel-20261219
-  Tout l’ouest de la France sera touché par une importante perturbation, qui durera au moins jusqu’à dimanche.
 - [19/12 10:01] Le Figaro — «Il nous reste quatre mois» : dans les entrailles de L’Hermione, la frégate de légende menacée de disparaître
   https://www.lefigaro.fr/actualite-france/il-nous-reste-quatre-mois-dans-les-entrailles-de-l-hermione-la-fregate-de-legende-menacee-de-disparaitre-20261218
   REPORTAGE LE FIGARO TV - Nous avons visité le chantier de la «frégate de la Liberté» L’Hermione, qui avait majestueusement traversé l’Atlantique en 2015 de Rochefort à New York. Il ne reste aujourd’hui qu’une immense co…
-- [19/12 10:00] Ouest-France — Manifestations contre la vie chère : voici pourquoi « il est plus difficile de se mobiliser qu’auparavant », selon cette historienne
-  https://www.ouest-france.fr/leditiondusoir/2026-12-18/manifestations-contre-la-vie-chere-voici-pourquoi-il-est-plus-difficile-de-se-mobiliser-qu-auparavant-selon-cette-historienne-b835b114-7f34-499c-be49-5f470fc0f2bd?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Depuis le mois d’octobre, la France traverse un nouvel épisode de mobilisations contre la vie chère. Si les revendications sont largement partagées par l’opinion publique, les manifestants sont de moins en moins nombreu…
-- [19/12 10:00] Le Figaro — En Gironde, l’enchanteur voyage d’un train à vapeur qui sillonne la forêt à la recherche du Père Noël
-  https://www.lefigaro.fr/bordeaux/en-gironde-l-enchanteur-voyage-d-un-train-a-vapeur-qui-sillonne-la-foret-a-la-recherche-du-pere-noel-20261219
-  Nul besoin de voyager jusqu’en Laponie pour avoir la chance de rencontrer le Père Noël. Les dimanches précédant Noël, du côté de Guîtres, en Gironde, ce dernier délaisse son traîneau pour emprunter un authentique train…
-- [19/12 09:55] Ouest-France — Ingénieur de l’armement, il met à l’épreuve les véhicules de combat pour « déceler les potentielles défaillances »
-  https://www.ouest-france.fr/education/orientation/ingenieur-de-larmement-il-met-a-lepreuve-les-vehicules-de-combat-pour-deceler-les-potentielles-defaillances-5ad3dc92-f7c2-11f1-aaa2-a0a3a7f8bdc8?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Chaque samedi, Ouest-France présente un métier. Ce samedi 19 décembre 2026, Alexis nous accueille au centre d’expertise et d’essais de la Direction générale de l’armement. Cet ancien élève de l’École polytechnique pilot…
 - [19/12 09:54] Le Monde — Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR
   https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html
   Juste après avoir trouvé, au terme de six mois de bras de fer, un terrain d’entente avec les syndicats de SFR sur le volet social de la vente de l’opérateur, le trio d’acheteurs, composé de Bouygues, Orange et Free, a s…
@@ -151,9 +166,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [19/12 09:36] franceinfo — "David Lisnard est un candidat extrêmement ambigu", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal
   https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Bpolitique%5D
   Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, candidat à l'élection présidentielle de 2027, était l'invitée politique de franceinfo ce samedi 19 décembre 2026 à 7h40. Interrogée sur les ambitions…
-- [19/12 09:30] Le Figaro — Maison à 2,3 millions d’euros, assurances-vie… Comment le patrimoine d’Emmanuel Macron a évolué depuis 2022
-  https://www.lefigaro.fr/politique/maison-a-2-3-millions-d-euros-assurances-vie-comment-le-patrimoine-d-emmanuel-macron-a-evolue-depuis-2022-20261219
-  La déclaration de patrimoine du président de la République a été publiée au Journal officiel. Le montant de ses revenus annuels, ainsi que ses placements financiers sont rendus publics.
 - [19/12 09:27] franceinfo — Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure "qu'on a rassuré les marchés et répondu aux crises"
   https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-[lestitres]
   Le ministre de l'Economie qualifie le budget adopté "d'ambitieux" et "équilibré", et affirme que "tout le monde contribue à l'effort".
@@ -175,33 +187,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [19/12 08:04] Le Monde — Manifestations du 19 décembre : à quoi s’attendre pour cette nouvelle journée de mobilisation ?
   https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html
   De nombreux messages publiés sur les réseaux sociaux appellent à un « acte X » de la mobilisation contre la vie chère. Le ministère de l’intérieur, qui juge cette journée « à haut risque », a déployé un important dispos…
+- [19/12 08:00] Le Monde — Dans le vestiaire des maisons closes du XIXᵉ siècle et du XXᵉ siècle, les dessous d’une économie de la prostitution
+  https://www.lemonde.fr/m-styles/article/2026/12/19/dans-le-vestiaire-des-maisons-closes-du-xix-siecle-et-du-xx-siecle-les-dessous-d-une-economie-de-la-prostitution_6823388_4497319.html
+  Dans un essai très documenté et richement illustré, Marie Baret pointe le rôle central joué par le vêtement dans l’histoire des prostituées, entre 1850 et 1946, à la fois outil de séduction et d’oppression.
 - [19/12 08:00] Le Figaro — David Lisnard et Bruno Retailleau : après la trêve de Noël, les enjeux d’un rapprochement attendu à droite
   https://www.lefigaro.fr/elections/presidentielles/david-lisnard-et-bruno-retailleau-apres-la-treve-de-noel-les-enjeux-d-un-rapprochement-attendu-a-droite-20261219
   RÉCIT - La dynamique du candidat de Nouvelle Énergie a mis progressivement celui des Républicains sous la pression d’une entente. Dans les deux camps, les militants de droite la réclament depuis longtemps. Un chantier «…
 - [19/12 07:53] franceinfo — Lors de la mobilisation du 19 décembre, les forces de l'ordre misent sur un dispositif "massif" et "mobile" pour éviter les violences, indique la porte-parole de la police nationale
   https://www.franceinfo.fr/societe/manifestations/video-lors-de-la-mobilisation-du-19-decembre-les-forces-de-l-ordre-misent-sur-un-dispositif-massif-et-mobile-pour-eviter-les-violences-indique-la-porte-parole-de-la-police-nationale_8336229.html#xtor=RSS-3-[lestitres]
   De nombreux contrôles sont prévus, notamment dans les gares et sur les axes routiers en amont des manifestations. 70 000 policiers et gendarmes sont mobilisés samedi.
-- [19/12 07:36] franceinfo — Des pluies liées au phénomène El Niño font 11 morts et 12 disparus en Equateur
-  https://www.franceinfo.fr/environnement/crise-climatique/el-nino/des-pluies-liees-au-phenomene-el-nino-font-11-morts-et-12-disparus-en-equateur_8336202.html#xtor=RSS-3-[lestitres]
-  L'Equateur a déclaré l'état d'urgence pour renforcer ses moyens face à ces intempéries.
 - [19/12 07:35] Le Figaro — Après deux mois de blocage parlementaire, les budgets de l’État et de la Sécu définitivement adoptés
   https://www.lefigaro.fr/elections/presidentielles/apres-deux-mois-de-blocage-parlementaire-les-budgets-de-l-etat-et-de-la-secu-definitivement-adoptes-20261218
   DÉCRYPTAGE - Les quatre dernières motions de censure contre le premier ministre n’ont pas abouti. La France aura donc officiellement un budget avant la fin de l’année.
 - [19/12 07:35] Le Figaro — L’éditorial de Gaëtan de Capèle : « La France a un budget, mais à quel prix ? »
   https://www.lefigaro.fr/vox/economie/l-editorial-de-gaetan-de-capele-la-france-a-un-budget-mais-a-quel-prix-20261218
   La France verra ses comptes publics s’enfoncer dans le rouge de 160 milliards d’euros en 2027. Pour parvenir à ce résultat calamiteux, il aura fallu tondre tous les contribuables. Pas un fonds de tiroir n’a échappé à la…
-- [19/12 07:27] franceinfo — Un séisme de magnitude 4 ressenti dans la nuit près de Pau
-  https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-4-ressenti-dans-la-nuit-pres-de-pau_8336208.html#xtor=RSS-3-[lestitres]
-  Après l'arrêt de l'extraction de gaz dans le gisement de Lacq, l'injection d'eaux usées industrielles dans le sous-sol est responsable des séismes réguliers dans ce bassin.
-- [19/12 07:15] Le Figaro — Fréquentation en baisse, créateurs désabusés, tensions sociales : à l’aube de leurs 20 ans, les Machines de Nantes grincent de toutes parts
-  https://www.lefigaro.fr/nantes/frequentation-en-baisse-createurs-desabuses-tensions-sociales-a-l-aube-de-leurs-20-ans-les-machines-de-nantes-grincent-de-toutes-parts-20261219
-  ENQUÊTE - La métropole nantaise va consacrer 5,3 millions d’euros à la rénovation de son emblématique équipement culturel. Un investissement qui peine à dissiper l’amertume de la compagnie La Machine, nostalgique d’une…
-- [19/12 07:10] franceinfo — "Ils sont en train de tuer tout le commerce": des commerçants parisiens résignés, à l'aube d'une nouvelle journée de mobilisation
-  https://www.franceinfo.fr/societe/manifestations/reportage-ils-sont-en-train-de-tuer-tout-le-commerce-des-commercants-parisiens-resignes-a-l-aube-d-une-nouvelle-journee-de-mobilisation_8335761.html#xtor=RSS-3-[lestitres]
-  Dans le quartier de Nation, le chiffre d'affaires des commerçants a chuté au fil des manifestations successives. Dépités, ils abordent le rassemblement du 19 décembre sans illusion.
-- [19/12 07:00] Le Monde — « De la mémoire à l’écrit », de Michael Clanchy : histoire d’une grande rupture
-  https://www.lemonde.fr/livres/article/2026/12/19/de-la-memoire-a-l-ecrit-de-michael-clanchy-histoire-d-une-grande-rupture_6823385_3260.html
-  Paru en 1979, le classique de l’historien britannique est enfin traduit en français, au moment où l’intelligence artificielle promet une autre révolution.
 - [19/12 06:30] Le Monde — Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat
   https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html
   Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres…
@@ -229,15 +229,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [19/12 05:00] Le Monde — Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN
   https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html
   Les dernières motions de censure déposées sur le projet de loi de finances et le projet de loi de financement de la Sécurité sociale ont été rejetées vendredi soir. L’Assemblée nationale a ainsi adopté définitivement le…
-- [19/12 05:00] Le Monde — « Dès le début du mouvement social, il y a eu des policiers en garde à vue, des défèrements » : le patron de l’IGPN défend la « police des polices »
-  https://www.lemonde.fr/societe/article/2026/12/19/des-le-debut-du-mouvement-social-il-y-a-eu-des-policiers-en-garde-a-vue-des-deferements-le-patron-de-l-igpn-defend-la-police-des-polices_6823250_3224.html
-  Le magistrat Stéphane Hardouin, qui se dit favorable à une généralisation des caméras-piétons, dresse le bilan inédit des procédures en cours dans un entretien au « Monde ». Depuis le début du mouvement lycéen, 457 enqu…
 - [19/12 00:04] franceinfo — Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi
   https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Bpolitique%5D
   Les budgets de l'Etat et de la Sécurité sociale pour 2027, adoptés vendredi soir, comportent près de 60 milliards d'euros d'économies pour ramener le déficit à 5% en 2027.
 - [18/12 23:27] franceinfo — "Le fait de rencontrer le président ne donne aucun passe-droit", affirme l'Elysée au sujet d'un éventuel stage d'Hamza "La Douane" dans les cuisines présidentielles
   https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-%5Bpolitique%5D
-  Jeudi soir, le collégien a raconté avoir obtenu un rendez-vous à l'Élysée le 22 décembre après avoir croisé Emmanuel et Brigitte Macron sur les Champs-Elysées, aux abords du marché de Noël. Il a affirmé que le président…
+  Le collégien a raconté avoir obtenu un rendez-vous à l'Elysée le 22 décembre après avoir croisé Emmanuel et Brigitte Macron sur les Champs-Elysées. Il a affirmé que le président lui avait proposé un stage dans les cuisi…
 - [18/12 21:42] franceinfo — Le Rassemblement national déclenche une deuxième polémique après une chanson de Noël d'Aldebert diffusée dans une école en Sarthe
   https://www.franceinfo.fr/decouverte/noel/le-rassemblement-national-declenche-une-deuxieme-polemique-apres-une-chanson-de-noel-d-aldebert-diffusee-dans-une-ecole-en-sarthe_8335788.html#xtor=RSS-3-%5Bpolitique%5D
   Ce sont les paroles de la musique qui posent problème à Romain Lemoigne, maire RN de La Flèche. Il a écrit au ministre de l'Éducation nationale pour "faire la lumière sur les circonstances dans lesquelles cette chanson…
@@ -300,12 +297,24 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   ANALYSE - Les électeurs qui redoutent un duel Le Pen-Mélenchon au second tour se comportent comme s’ils faisaient défiler les candidatures sur une application de rencontres. Logique, dans une campagne où les algorithmes…
 
 ## Gendarmerie-police-justice
+- [19/12 10:53] Ouest-France — Un incendie en cours sur un site industriel de Safran classé Seveso en Alsace, au moins trois blessés légers
+  https://www.ouest-france.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-de-safran-classe-seveso-en-alsace-b091e23e-fb8f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La préfecture signale un incendie dans un site industriel de Safran à Molsheim, en Alsace, classé Seveso, ce samedi 19 décembre. Au moins trois blessés légers sont à déplorer, et d’importants moyens sont mobilisés.
+- [19/12 10:33] franceinfo — Colère après la disparition d'un jeune Alsacien
+  https://www.franceinfo.fr/faits-divers/colere-apres-la-disparition-d-un-jeune-alsacien_8336313.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Depuis six jours, les parents de Lucas, un jeune Alsacien de 21 ans, sont sans nouvelles de leur fils. Le jeune homme a disparu après une sortie en boîte de nuit en Allemagne, de l’autre côté de la frontière française.…
+- [19/12 10:21] franceinfo — Un incendie en cours sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, trois personnes légèrement blessées
+  https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-[lestitres]
+  Un périmètre de sécurité a été mis en place par la gendarmerie autour du site.
 - [19/12 07:00] franceinfo — Mobilisation du 19 décembre : comment les autorités comptent-elles sécuriser les centres-villes, les centres commerciaux et les gares ?
   https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le gouvernement a prévu un dispositif sécuritaire massif, avec 70 000 policiers et gendarmes mobilisés. Il veut éviter que les scènes de violences survenues le 17 octobre ne se reproduisent en ce dernier week-end avant…
 - [19/12 05:45] Le Monde — A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion
   https://www.lemonde.fr/societe/article/2026/12/19/a-creteil-un-troisieme-proces-en-un-an-et-la-fin-d-un-calvaire-pour-milly-victime-d-un-viol-en-reunion_6823316_3224.html
   Vendredi, deux hommes ont été condamnés par la cour d’assises des mineurs du Val-de-Marne à dix ans et trois ans de prison ferme pour les violences commises sur la jeune femme en 2020. En tout, cinq hommes ont désormais…
+- [19/12 05:00] Le Monde — « Dès le début du mouvement social, il y a eu des policiers en garde à vue, des défèrements » : le patron de l’IGPN défend la « police des polices »
+  https://www.lemonde.fr/societe/article/2026/12/19/des-le-debut-du-mouvement-social-il-y-a-eu-des-policiers-en-garde-a-vue-des-deferements-le-patron-de-l-igpn-defend-la-police-des-polices_6823250_3224.html
+  Le magistrat Stéphane Hardouin, qui se dit favorable à une généralisation des caméras-piétons, dresse le bilan inédit des procédures en cours dans un entretien au « Monde ». Depuis le début du mouvement lycéen, 457 enqu…
 - [19/12 01:06] Le Monde — Un homme condamné à perpétuité pour les viols et le meurtre de Vanesa, 14 ans, en 2022 dans le Lot-et-Garonne
   https://www.lemonde.fr/societe/article/2026/12/19/un-homme-condamne-a-perpetuite-pour-les-viols-et-le-meurtre-de-vanesa-14-ans-en-2022-dans-le-lot-et-garonne_6822952_3224.html
   L’adolescente, enlevée à la sortie de son collège à Tonneins, avait été violée puis étranglée avec une ceinture de sécurité. La défense a pointé des dysfonctionnements dans la prise en charge de son meurtrier trentenair…
@@ -354,12 +363,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [18/12 18:23] Zone Militaire — La France et la Belgique ont établi un «cadre de coopération bilatérale» pour la dissuasion nucléaire avancée
   https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee/
   Récemment validé par la commission des achats militaires de la Chambre des représentants, le projet visant à commander onze chasseurs-bombardiers F-35A supplémentaires au profit de la force aérienne belge risque de ne p…
-- [18/12 17:28] franceinfo — Ce que l'on sait de la disparition du Français Luka Gaugein à la sortie d'une boîte de nuit en Allemagne
-  https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Le jeune homme de 21 ans a disparu après une soirée à Kehl, ville allemande frontalière avec Strasbourg. Une information judiciaire contre X pour "enlèvement et séquestration" a été ouverte jeudi.
-- [18/12 17:11] franceinfo — Les pompiers venaient pour leur calendrier, ils sauvent la retraitée
-  https://www.franceinfo.fr/faits-divers/les-pompiers-venaient-pour-leur-calendrier-ils-sauvent-la-retraitee_8335461.html#xtor=RSS-3-%5Bfaits-divers%5D
-  À Denain, une retraitée victime d'un arrêt cardiaque a été réanimée par des pompiers qui venaient proposer leur traditionnel calendrier.
 - [18/12 16:33] Zone Militaire — Défense aérienne : Le Danemark commande des systèmes SAMP/T NG supplémentaires et va produire des missiles ASTER 30
   https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/
   En avril, lors de la présentation de ses résultats trimestriels, Thales fit savoir que le contrat relatif à l’acquisition de systèmes de défense aérienne SAMP/T NG [Sol-Air Moyenne Portée / Terrestre de Nouvelle Générat…
@@ -374,4 +377,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   « Ils ont raison d’être en colère. Notre travail à nous, c’est de mettre en place toutes les mesures préventives (…), elles le sont quasiment partout », s’est défendu vendredi matin le maire de Paris, Emmanuel Grégoire,…
 
 ## Diagnostic
-- Tri : 12 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 13 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
