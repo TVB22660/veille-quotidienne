@@ -1,17 +1,20 @@
-VEILLE — généré le 2026-12-20 10:28 (heure de Paris)
+VEILLE — généré le 2026-12-20 11:01 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [20/12 10:44] franceinfo — Le vice-président américain, J.D. Vance, interrompu et hué lors d'un discours en Arizona
+  https://www.franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html#xtor=RSS-3-[lestitres]
+  Le vice-président est pressenti pour être candidat à la présidentielle de 2028.
+- [20/12 10:34] Le Monde — Israël : Gadi Eisenkot appelle l’opposition à se montrer « responsable » après une mobilisation violente contre son gouvernement lancée par Benyamin Nétanyahou
+  https://www.lemonde.fr/international/article/2026/12/20/israel-gadi-eisenkot-appelle-l-opposition-a-se-montrer-responsable-apres-une-mobilisation-violente-contre-son-gouvernement-lancee-par-benyamin-netanyahou_6823728_3210.html
+  « Les mots ont un sens, et nous l’avons vu hier au nombre de blessés lors des manifestations », a déclaré le premier ministre. Selon la police israélienne, 45 ont été interpellées et 43 policiers blessés à Tel-Aviv same…
 - [20/12 10:03] franceinfo — Une frappe israélienne fait deux morts dans le sud du Liban
   https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-une-frappe-israelienne-fait-deux-morts-dans-le-sud-du-pays_8336805.html#xtor=RSS-3-%5Bmonde%5D
   L'armée israélienne a affirmé samedi qu'elle avait visé deux membres du mouvement pro-iranien Hezbollah.
-- [20/12 09:58] Ouest-France — Israël : le nouveau Premier ministre appelle à « ne pas céder à la violence » après les heurts ayant suivi une manifestation pro-Netanyahou
-  https://www.ouest-france.fr/monde/israel/israel-le-nouveau-premier-ministre-appelle-a-ne-pas-ceder-a-la-violence-apres-les-heurts-ayant-suivi-une-manifestation-pro-netanyahou-417d44ce-fc4d-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’ancien Premier ministre israélien Benjamin Netanyahu multiplie les appels à la mobilisation pour renverser le nouveau gouvernement de son rival, Gadi Eisenkot, dont il conteste la légitimité. Ce dernier appelle à ne p…
 - [20/12 09:36] franceinfo — Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés
   https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html#xtor=RSS-3-[lestitres]
-  Le Premier ministre Gadi Eisenkot a condamné les violences et appelé l'opposition à se montrer "responsable".
-- [20/12 09:19] franceinfo — Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque d'une église
+  Le Premier ministre, Gadi Eisenkot, a condamné les violences et appelé l'opposition à se montrer "responsable".
+- [20/12 09:19] franceinfo — Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque contre une église
   https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-[lestitres]
   Cette nouvelle série constitue la plus importante vague d'exécutions en Jordanie depuis mars 2017, date à laquelle quinze personnes qualifiées de "terroristes et criminels" avaient été exécutées.
 - [20/12 09:05] franceinfo — Andy Burnham a un plan révolutionnaire pour le Royaume-Uni
@@ -28,22 +31,19 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Les effets du phénomène climatique El Niño continuent de se faire sentir, notamment en Amérique du Sud. En Équateur, au moins onze personnes sont mortes après des fortes pluies. Une vingtaine d'autres ont été emportées…
 - [20/12 08:08] franceinfo — Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html#xtor=RSS-3-[lestitres]
-  Vendredi, les autorités russes avaient déjà fait état d'une attaque ukrainienne visant l'ouvrage, entraînant une suspension du trafic ferroviaire pendant plusieurs heures.
+  Les autorités russes avaient déjà fait état vendredi d'une attaque ukrainienne visant l'ouvrage, entraînant une suspension du trafic ferroviaire pendant plusieurs heures.
 - [20/12 07:49] franceinfo — REPORTAGE. "On s'accroche à nos traditions pour tenir bon tous ensemble" : au marché de Noël de Kiev, les familles s'offrent un moment de répit
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-s-accroche-a-nos-traditions-pour-tenir-bon-tous-ensemble-au-marche-de-noel-de-kiev-les-familles-s-offrent-un-moment-de-repit_8336892.html#xtor=RSS-3-%5Bmonde%5D
   Malgré la menace des frappes russes, les familles se rendent au marché de Noël de la capitale pour offrir à leurs enfants une parenthèse festive et oublier, le temps d'un instant, la réalité de la guerre.
 - [20/12 07:45] franceinfo — Une frappe russe endommage une Alliance française dans le centre de l'Ukraine
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-endommage-une-alliance-francaise-dans-le-centre-de-l-ukraine_8337213.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-endommage-une-alliance-francaise-dans-le-centre-de-l-ukraine_8337213.html#xtor=RSS-3-%5Bmonde%5D
   "Heureusement, personne ne s'y trouvait au moment de l'attaque", a précisé le ministre des Affaires étrangères ukrainien.
 - [20/12 07:36] franceinfo — Explosion dans une usine en Serbie : le renseignement américain pointe la Russie, selon le "New York Times"
-  https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html#xtor=RSS-3-%5Bmonde%5D
   La Serbie entretient historiquement de bonnes relations avec la Russie, qui l'a toutefois accusée l'an dernier de vendre des munitions à l'Ukraine.
 - [20/12 07:02] franceinfo — VIDEO. "Cela nous a fait énormément de tort" : en Slovénie, l'ombre d'une opération d'ingérence étrangère sur les dernières élections législatives
   https://www.franceinfo.fr/politique/ingerence/video-cela-nous-a-fait-enormement-de-tort-en-slovenie-l-ombre-d-une-operation-d-ingerence-etrangere-sur-les-dernieres-elections-legislatives_8315157.html#xtor=RSS-3-%5Bmonde%5D
   Dans le nouveau numéro de "La Fabrique du mensonge", diffusé dimanche à 21 heures sur France 5, le documentaire "Elections sous influence" s'intéresse notamment à un scandale politique qui a éclaté en pleine campagne él…
-- [20/12 07:01] franceinfo — Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html#xtor=RSS-3-%5Bmonde%5D
-  Kiev et Moscou procèdent à d'importants échanges de prisonniers, à l'approche des trêves prévues pendant les fêtes. La plupart de ces soldats souffrent de lourds traumatismes et leurs cas nécessitent un accompagnement d…
 - [20/12 06:32] Le Monde — La Jordanie exécute neuf condamnés à mort pour terrorisme
   https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html
   Parmi les personnes mises à mort par pendaison figurent trois hommes condamnés pour l’attaque d’une église grecque orthodoxe, en octobre, dans le sud du pays. Il s’agit de la plus importante vague d’exécutions dans le r…
@@ -77,9 +77,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [19/12 19:48] Le Monde — Guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence ». Retrouvez les informations du 13 au 19 décembre.
   https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html
   « Nous élaborons actuellement un protocole d’urgence de l’UE visant à coordonner les interventions afin d’apporter un soutien rapide aux Etats membres confrontés à des actes hostiles ne constituant pas pour autant une a…
-- [19/12 18:07] Le Monde — Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant
-  https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html
-  L’incident, survenu à la mine de cuivre de Los Bronces, à quelque 65 kilomètres à l’est de Santiago, a contraint à arrêter six usines de traitement de l’eau potable en raison d’un excès de manganèse.
 - [19/12 15:00] Le Figaro — Yasmine Murat, la princesse du rayonnement français dans le monde
   https://www.lefigaro.fr/international/yasmine-murat-la-princesse-du-rayonnement-francais-dans-le-monde-20261219
   PORTRAIT - Elle est née sur l’autre rive de la Méditerranée à Annaba, en Algérie. Devenue princesse par son mariage avec le descendant du maréchal d’Empire et roi de Naples Joachim Murat, elle préside le prix qui célèbr…
@@ -100,15 +97,36 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Depuis leur victoire aux élections législatives en octobre, les députés de la Liste étudiante n’ont toujours pas formé de gouvernement en Serbie. Une situation inédite et troublante.
 
 ## France
+- [20/12 11:00] Ouest-France — Maisons à pans de bois, basilique, vignoble d’exception : ce département de Bourgogne abrite trois des plus beaux villages de France
+  https://www.ouest-france.fr/tourisme/maisons-a-pans-de-bois-basilique-vignoble-dexception-ce-departement-de-bourgogne-abrite-trois-des-plus-beaux-villages-de-france-b891489a-f869-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Trois des « Plus beaux villages de France » se trouvent dans l’Yonne. Ces cités typiquement bourguignonnes ont gardé de nombreux vestiges de leur glorieux passé médiéval, dont une basilique classée au patrimoine mondial…
+- [20/12 11:00] Ouest-France — Présidentielle 2027 : à quelle retraite aura droit Emmanuel Macron, à sa sortie de l’Élysée, à 49 ans seulement ? Ouest-France vous répond
+  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-quelle-retraite-aura-droit-emmanuel-macron-a-sa-sortie-de-lelysee-a-49-ans-seulement-ouest-france-vous-repond-1e854070-e96f-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  En mai 2027, Emmanuel Macron quittera le pouvoir après dix années à l’Élysée, à 49 ans seulement. En décembre 2019, en pleine réforme des retraites, il avait annoncé renoncer à la pension à vie des anciens présidents, v…
+- [20/12 11:00] Ouest-France — « L’amour est dans le pré » : agricultrice bisexuelle, maire… Pourquoi le casting de la prochaine saison sera inédit ?
+  https://programmetv.ouest-france.fr/divers/telerealite/l-amour-est-dans-le-pre-m96227566/lamour-est-dans-le-pre-agricultrice-bisexuelle-maire-pourquoi-le-casting-de-la-prochaine-saison-sera-inedit-f186d502-faf8-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Pour sa prochaine saison, « L’amour est dans le pré » mise sur des agriculteurs aux parcours de vie et aux personnalités inédits. Les nouveaux portraits seront présentés de la saison 22 seront présentés par Karine Le Ma…
+- [20/12 10:56] franceinfo — "Tout appareil connecté à internet peut servir de porte d'entrée à une attaque", alerte l'Agence européenne de cybersécurité avant Noël
+  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html#xtor=RSS-3-[lestitres]
+  Quelques semaines après la cyberattaque qui a frappé les réfrigérateurs de supermarchés dans plusieurs pays européens, Dimitra Liveri, cheffe du département "Résilience des systèmes critiques" à l'Agence européenne de c…
+- [20/12 10:54] Ouest-France — « Les centres-villes ont été désertés » : la Confédération des commerçants de France demande de reculer les soldes de trois semaines
+  https://www.ouest-france.fr/economie/commerce/les-centres-villes-ont-ete-desertes-la-confederation-des-commercants-de-france-demande-de-reculer-les-soldes-de-trois-semaines-244cadee-fc53-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Invité de « Franceinfo » ce dimanche 20 décembre, le président de la Confédération des commerçants de France, Pierre Bosche, a une nouvelle fois demandé au gouvernement de reculer les soldes de trois semaines. Pour fair…
+- [20/12 10:35] Ouest-France — La meilleure façon de marcher ? Celle qui est adaptée à votre santé
+  https://sante.ouest-france.fr/bien-etre/la-meilleure-facon-de-marcher-celle-qui-est-adaptee-a-votre-sante-bf2fe762-f894-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Entre objectifs chiffrés et nouvelles pratiques, l’essence même de la marche serait-elle en train d’échapper au marcheur ? Un sociologue remet nos podomètres à l’heure.
+- [20/12 10:30] Le Figaro — Incendie de Crans-Montana : qui va payer le coût « vertigineux » du drame ?
+  https://www.lefigaro.fr/actualite-france/incendie-de-crans-montana-qui-va-payer-le-cout-vertigineux-du-drame-20261220
+  ENQUÊTE - Près d’un an après l’incendie du Constellation, l’indemnisation des victimes s’annonce longue et incertaine. Des avocats évaluent la facture entre 500 millions et 1 milliard de francs suisses (540 millions et…
+- [20/12 10:30] Ouest-France — « Une prise en charge inadaptée » : à 9 ans, Warren est mort aux urgences de Troyes, sans que personne ne remarque son cœur épuisé
+  https://www.ouest-france.fr/sante/une-prise-en-charge-inadaptee-a-9-ans-warren-est-mort-aux-urgences-de-troyes-le-cur-epuise-sans-que-personne-ne-le-remarque-64bac5ba-f57c-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Dans la nuit du 14 au 15 mai 2022, Warren s’éteint au centre hospitalier de Troyes (Aube) dans d’importantes souffrances. Il aurait eu 10 ans cinq jours plus tard. Une myocardite virale l’a emporté, restée invisible pou…
+- [20/12 10:30] Le Figaro — À Nantes, les femmes surréalistes passent de l’ombre à la lumière
+  https://www.lefigaro.fr/nantes/a-nantes-les-femmes-surrealistes-passent-de-l-ombre-a-la-lumiere-20261220
+  RÉCIT - Au Musée d’arts, l’exposition « Surréelles » réhabilite les créatrices et les médiatrices associées, de près ou de loin, au mouvement d’André Breton.
 - [20/12 10:20] Ouest-France — « Il y a brouillage des âges » : Quand devient-on vraiment adulte ?
   https://sante.ouest-france.fr/bien-etre/il-y-a-brouillage-des-ages-quand-devient-on-vraiment-adulte-b1fafed6-cbff-11f1-af3e-be5615cfd679?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Aujourd’hui, la frontière entre les âges est floue. La notion de maturité s’est réinventée et varie selon l’évolution, le contexte culturel et social de chacun.
-- [20/12 10:16] Ouest-France — Présidentielle 2027. En campagne, Edouard Philippe promet de « monter le son », notamment face à la montée de David Lisnard
-  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-en-campagne-edouard-philippe-promet-de-monter-le-son-notamment-face-a-la-montee-de-david-lisnard-77c722f2-fc52-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Édouard Philippe effectue une tournée dans le Nord pour dynamiser sa campagne présidentielle 2027 face à une baisse de ses intentions de vote. Le candidat du parti Horizons subit une montée en puissance de David Lisnard…
-- [20/12 10:12] Le Figaro — Incendie de Crans-Montana : qui va payer le coût « vertigineux » du drame ?
-  https://www.lefigaro.fr/actualite-france/incendie-de-crans-montana-qui-va-payer-le-cout-vertigineux-du-drame-20261220
-  ENQUÊTE - Près d’un an après l’incendie du Constellation, l’indemnisation des victimes s’annonce longue et incertaine. Des avocats évaluent la facture entre 500 millions et 1 milliard de francs suisses (540 millions et…
 - [20/12 10:09] Le Monde — Lycéen éborgné à Tours : « Libération » révèle les images de l’intervention des policiers devant le lycée Balzac et du tir de LBD en cause
   https://www.lemonde.fr/societe/article/2026/12/20/lyceen-eborgne-a-tours-liberation-revele-les-images-de-l-intervention-des-policiers-devant-le-lycee-balzac-et-du-tir-de-lbd-en-cause_6823727_3224.html
   Les vidéos révélées par le quotidien, prises par les caméras-piétons des policiers lors du blocage du lycée Balzac en septembre, montrent que les lycéens étaient calmes avant le tir, tandis que les policiers se félicite…
@@ -118,18 +136,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [20/12 10:00] Le Monde — La « chaise gaming » fête ses 20 ans : comment cet objet est passé de la course automobile à Twitch
   https://www.lemonde.fr/pixels/article/2026/12/20/la-chaise-gaming-fete-ses-20-ans-comment-cet-objet-est-passe-de-la-course-automobile-a-twitch_6823726_4408996.html
   La première « chaise gaming » a été commercialisée en 2006. Cet accessoire indissociable de l’e-sport et du streaming a été, à l’origine, conçu par un fabricant de fauteuils de voitures de course.
-- [20/12 10:00] Ouest-France — QUIZ. Que savez-vous de la variole du singe, cette maladie due au virus Mpox ? Faites notre quiz pour vérifier vos connaissances
-  https://sante.ouest-france.fr/maladies/quiz-que-savez-vous-de-la-variole-du-singe-cette-maladie-due-au-virus-mpox-faites-notre-quiz-pour-verifier-vos-connaissances-c7ba8e28-f7ae-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Face à la propagation mondiale du virus Mpox ces dernières années, l’information reste la meilleure arme. Entre idées reçues et réalités médicales, que savez-vous réellement de la variole du singe ? Ouest-France et The…
-- [20/12 10:00] Le Figaro — «Il y aura certainement des dommages» : des pieuvres minuscules vivent dans les bouteilles abandonnées sur les plages au Brésil
-  https://www.lefigaro.fr/animaux/il-y-aura-certainement-des-dommages-des-pieuvres-minuscules-vivent-dans-les-bouteilles-abandonnees-sur-les-plages-au-bresil-20261220
-  Dans les eaux polluées au large des côtes brésiliennes, des individus d’une espèce de minuscule pieuvre élisent domicile dans des bouteilles et des boîtes de conserve abandonnées ; un phénomène qui surprend les scientif…
-- [20/12 09:48] Ouest-France — L’industrie musicale a subi le raz-de-marée de l’intelligence artificielle en 2026 : voici les questions que pose cette révolution
-  https://www.ouest-france.fr/leditiondusoir/2026-12-18/l-industrie-musicale-a-subi-le-ras-de-maree-de-l-intelligence-artificielle-en-2026-voici-les-questions-que-pose-cette-revolution-5089e070-14a4-41a2-9c41-f240d6b1d2da?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  En termes d’influence de l’intelligence artificielle sur le droit d’auteur et la création musicale, cette année a été le théâtre de bouleversements majeurs. Retour sur les points récemment soulevés par l’omniprésence de…
-- [20/12 09:45] Ouest-France — Animaux sauvages, chiens, chats... À l’approche de Noël, voici notre sélection de quatre beaux livres pour les amoureux des animaux
-  https://www.ouest-france.fr/societe/animaux/animaux-sauvages-chiens-chats-a-lapproche-de-noel-voici-notre-selection-de-quatre-beaux-livres-pour-les-amoureux-des-animaux-79a86486-f893-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  En tête de nos recommandations, le recueil du photographe Mathieu Latour, « Regards d’extinction », nous éblouit autant qu’il nous interpelle. Mais plusieurs autres ouvrages sur les animaux ont retenu notre attention. V…
 - [20/12 09:41] franceinfo — "Les violences policières, un terme de l'extrême gauche", lance Matthieu Valet, député européen et porte-parole du Rassemblement national, au lendemain de la manifestation du 19 décembre contre la vi…
   https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/les-violences-policieres-un-terme-de-l-extreme-gauche-lance-matthieu-valet-depute-europeen-et-porte-parole-du-rassemblement-national-au-lendemain-de-la-manifestation-du-19-decembre-contre-la-vie-chere_8307837.html#xtor=RSS-3-%5Bpolitique%5D
   Matthieu Valet, député européen et porte-parole du Rassemblement national, était l'invité politique de franceinfo ce dimanche 20 décembre 2026 à 7h40. Au lendemain de la mobilisation du 19 décembre contre la vie chère,…
@@ -169,9 +175,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [20/12 08:32] franceinfo — Le projet de loi "casseurs-payeurs" examiné en février à l'Assemblée, annonce Sébastien Lecornu
   https://www.franceinfo.fr/societe/loi-anti-casseurs/le-projet-de-loi-casseurs-payeurs-examine-en-fevrier-a-l-assemblee-annonce-sebastien-lecornu_8337210.html#xtor=RSS-3-[lestitres]
   Le texte a été adopté fin octobre au Sénat, qui l'a nettement élargi et durci.
-- [20/12 07:59] franceinfo — Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, affirme le ministre des Comptes publics
-  https://www.franceinfo.fr/economie/budget/le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027-si-la-situation-economique-se-degrade-affirme-le-ministre-des-comptes-publics_8337216.html#xtor=RSS-3-[lestitres]
-  Pour autant, a souligné David Amiel, "grâce à une gestion quotidienne, la dépense des ministères en 2026, malgré les crises, sera inférieure d'un milliard d'euros à ce qui avait été autorisé en loi de finances initiale".
 - [20/12 07:03] franceinfo — "On a merdé sur la com" : la campagne présidentielle d'Edouard Philippe dans le creux de la vague ?
   https://www.franceinfo.fr/elections/on-a-merde-sur-la-com-la-campagne-presidentielle-d-edouard-philippe-dans-le-creux-de-la-vague_8334696.html#xtor=RSS-3-%5Bpolitique%5D
   Les intentions de vote en faveur de l'ancien Premier ministre d'Emmanuel Macron affichent un net recul dans les sondages. Même dans le camp du maire du Havre, on ne cache pas une certaine préoccupation.
@@ -291,12 +294,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [19/12 05:45] Le Monde — A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion
   https://www.lemonde.fr/societe/article/2026/12/19/a-creteil-un-troisieme-proces-en-un-an-et-la-fin-d-un-calvaire-pour-milly-victime-d-un-viol-en-reunion_6823316_3224.html
   Vendredi, deux hommes ont été condamnés par la cour d’assises des mineurs du Val-de-Marne à dix ans et trois ans de prison ferme pour les violences commises sur la jeune femme en 2020. En tout, cinq hommes ont désormais…
-- [19/12 05:00] Le Monde — Présidentielle 2027 : y aura-t-il de la haine à Noël ?
-  https://www.lemonde.fr/m-le-mag/article/2026/12/19/y-aura-t-il-de-la-haine-a-noel-quand-la-presidentielle-met-en-peril-nos-relations-familiales-et-amicales_6823251_4500055.html
-  A quatre mois de la présidentielle, la polarisation des débats s’immisce comme jamais dans nos sphères intimes. Entre amis, en famille ou entre collègues, l’ambiance s’échauffe, les échanges tournent parfois au clash. P…
-- [19/12 05:00] Le Monde — « Dès le début du mouvement social, il y a eu des policiers en garde à vue, des défèrements » : le patron de l’IGPN défend la « police des polices »
-  https://www.lemonde.fr/societe/article/2026/12/19/des-le-debut-du-mouvement-social-il-y-a-eu-des-policiers-en-garde-a-vue-des-deferements-le-patron-de-l-igpn-defend-la-police-des-polices_6823250_3224.html
-  Le magistrat Stéphane Hardouin, qui se dit favorable à une généralisation des caméras-piétons, dresse le bilan inédit des procédures en cours dans un entretien au « Monde ». Depuis le début du mouvement lycéen, 457 enqu…
 
 ## Diagnostic
 - Tri : 16 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
