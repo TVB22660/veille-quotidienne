@@ -1,4 +1,4 @@
-SAINTS — généré le 2026-12-21 12:42 (heure de Paris)
+SAINTS — généré le 2026-12-21 14:31 (heure de Paris)
 Date : lundi 21 décembre 2026 (2026-12-21)
 
 ## Calendrier romain actuel (AELF, France)
@@ -9,7 +9,7 @@ Date : lundi 21 décembre 2026 (2026-12-21)
 - Ligne 2 : S. Pierre Canisius, prêtre, docteur de l'Église
 - Ligne 3 : Mémoire facultative
 - Couleur liturgique : violet
-- Saint du jour (Nominis) : Saint Pierre Canisius - Docteur de l'Église (+ 1597)
+- Saint du jour (Nominis) : INDISPONIBLE : URLError <urlopen error timed out>
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
 - Jour : S. Thomæ Apostoli II. classis
