@@ -1,25 +1,43 @@
-VEILLE — généré le 2026-12-21 11:43 (heure de Paris)
+VEILLE — généré le 2026-12-21 12:41 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [21/12 11:39] Ouest-France — Accusé de meurtre, il s’évade d’un hôpital et déclenche une importante opération de recherche : il revient de lui-même le lendemain
-  https://www.ouest-france.fr/monde/etats-unis/accuse-de-meurtre-il-sevade-dun-hopital-et-declenche-une-importante-operation-de-recherche-il-revient-de-lui-meme-le-lendemain-b3421cbc-fd27-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un jeune homme de 20 ans, accusé de meurtre, a réussi à s’évader d’un hôpital d’Atlanta (États-Unis), où il était placé sous surveillance policière, vendredi 18 décembre. Il a finalement été retrouvé dans le même établi…
+- [21/12 12:33] Le Monde — L’Arabie saoudite annonce un mort dans une frappe contre le port de Jazan
+  https://www.lemonde.fr/international/article/2026/12/21/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_6824075_3210.html
+  Les houthistes multiplient les attaques contre des infrastructures stratégiques saoudiennes, accentuant l’escalade militaire autour de la mer Rouge et du Yémen.
+- [21/12 12:30] Le Monde — Au Royaume-Uni, l’extrême droite s’ancre dans le paysage politique, malgré scandales et controverses
+  https://www.lemonde.fr/international/article/2026/12/21/au-royaume-uni-l-extreme-droite-s-ancre-dans-le-paysage-politique-malgre-scandales-et-controverses_6824073_3210.html
+  Après un pic historique à 29 % lors d’élections régionales aux printemps 2025 et 2026, Reform UK se situe autour de 21 % des intentions de vote. Ce score le place en deuxième ou troisième force du pays. Plus radical, le…
+- [21/12 12:17] franceinfo — Une frappe des houthis contre le port de Jazan, en Arabie saoudite, a fait un mort
+  https://www.franceinfo.fr/monde/proche-orient/tensions-entre-l-arabie-saoudite-et-l-iran/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_8338490.html#xtor=RSS-3-[lestitres]
+  Les houthis avaient revendiqué dimanche une attaque contre ce port industriel sur la mer Rouge, proche de la frontière yéménite. Elle a tué un travailleur philippin, et blessé deux autres personnes, selon les autorités…
+- [21/12 12:09] franceinfo — L'Indonésie tente de déclencher des pluies artificielles en mer pour tenter de limiter les inondations en cours dans le pays
+  https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-[lestitres]
+  Les experts sont partagés sur l'efficacité réelle de l'ensemencement des nuages, et se demandent si le coût de ces opérations est justifié.
+- [21/12 12:03] Le Monde — L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations
+  https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html
+  Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les perturbations dues aux pluies extrêmes.
+- [21/12 11:56] Le Monde — VIDEO Jean-Noël Barrot s’exprimé après être entré « symboliquement » à Gaza
+  https://www.lemonde.fr/international/video/2026/12/21/gaza-la-declaration-de-jean-noel-barrot-entre-symboliquement-dans-le-territoire-palestinien_6824069_3210.html
+  Le chef de la diplomatie française a qualifié d’« insupportable » la poursuite des bombardements israéliens dans l’enclave palestinienne, dénonçant la persistance « des entraves à l’aide humanitaire ».
+- [21/12 11:54] Le Figaro — «Cela ne me dérangerait pas qu’ils viennent me chercher» : le premier ministre du Groenland s’est préparé à être enlevé par les États-Unis
+  https://www.lefigaro.fr/international/cela-ne-me-derangerait-pas-qu-ils-viennent-me-chercher-le-premier-ministre-du-groenland-s-est-prepare-a-etre-enleve-par-les-etats-unis-20261221
+  Dans un contexte tendu autour des ambitions territoriales de Donald Trump, Jens-Frederik Nielsen avait pris plusieurs précautions pour anticiper une éventuelle intervention américaine.
+- [21/12 11:47] franceinfo — Jean-Noël Barrot : “Je viens d’entrer à Gaza, en territoire palestinien”
+  https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D
+  “Aujourd’hui, la porte de Gaza s’est entrouverte et elle ne doit plus jamais se refermer, ni a l’aide humanitaire, ni aux journalistes, ni aux diplomates”, a déclaré le ministre des Affaires étrangères français, Jean-No…
 - [21/12 11:32] franceinfo — TEMOIGNAGES. "Je te repasse le flambeau" : Gisèle Pelicot rencontre Joanne Young, victime de soumission chimique au Royaume-Uni
   https://www.franceinfo.fr/societe/violences-faites-aux-femmes/temoignages-je-te-repasse-le-flambeau-gisele-pelicot-rencontre-joanne-young-victime-de-soumission-chimique-au-royaume-uni_8338269.html#xtor=RSS-3-%5Bmonde%5D
   Gisèle Pelicot a rencontré à Paris mi-décembre Joanne Young, une Britannique de 49 ans victime de viols et de soumission chimique pendant treize ans. Comme la Française, elle a choisi de renoncer à son anonymat pour tém…
 - [21/12 11:30] franceinfo — Le courage d'une jeune iranienne bouleverse le pays
   https://www.franceinfo.fr/monde/iran/le-courage-d-une-jeune-iranienne-bouleverse-le-pays_8338386.html#xtor=RSS-3-%5Bmonde%5D
   En quelques foulées, Arefeh Azimi, une iranienne de 13 ans, est devenue un symbole de courage et de liberté. Près de Téhéran, l'adolescente s'est élancée sur un terrain de football pour étreindre son joueur préféré, dan…
-- [21/12 11:12] Le Figaro — L'Arabie saoudite annonce un mort et deux blessés dans une frappe contre le port de Jazan
-  https://www.lefigaro.fr/international/l-arabie-saoudite-annonce-un-mort-et-deux-blesses-dans-une-frappe-contre-le-port-de-jazan-20261221
-  Un «projectile hostile» a touché un quai, provoquant un incendie de faible ampleur rapidement maîtrisé, sans perturber les activités portuaires, a annoncé le ministère saoudien de l’Énergie.
 - [21/12 11:10] franceinfo — Explosions en Serbie : la Russie pointée du doigt
   https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html#xtor=RSS-3-%5Bmonde%5D
   La Russie est-elle responsable de l’importante explosion survenue dans un site d’armement en Serbie, qui a fait 16 morts la semaine dernière ? C'est ce qu'avance le renseignement américain, selon le "New York Times".
-- [21/12 10:59] franceinfo — La circulation ferroviaire sur le pont de Crimée a été rétablie, au lendemain d'une attaque ukrainienne
+- [21/12 10:59] franceinfo — La circulation ferroviaire sur le pont de Crimée a été rétablie, au lendemain d'une nouvelle attaque ukrainienne
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/la-circulation-ferroviaire-sur-le-pont-de-crimee-a-ete-retablie-au-lendemain-d-une-attaque-ukrainienne_8338395.html#xtor=RSS-3-[lestitres]
-  L'ouvrage, reliant cette péninsule annexée à la Russie, a été attaqué par l'Ukraine à plusieurs reprises depuis le début de l'offensive militaire russe en 2022.
+  L'ouvrage, reliant à la Russie cette péninsule ukrainienne annexée, a été attaqué par l'Ukraine à plusieurs reprises depuis le début de l'offensive militaire russe en 2022.
 - [21/12 10:56] franceinfo — "C'est formidable d'avoir montré une autre facette de cet homme" : en Russie, une série présente Staline comme "un héros bienveillant"
   https://www.franceinfo.fr/monde/russie/reportage-c-est-formidable-d-avoir-montre-une-autre-facette-de-cet-homme-en-russie-une-serie-presente-staline-comme-un-heros-bienveillant_8338311.html#xtor=RSS-3-[lestitres]
   Une série télévisée consacrée à Joseph Staline, le présentant sous un jour favorable, suscite de nombreux commentaires en Russie. Si certains téléspectateurs disent l'avoir apprécié, d'autres sont plus dubitatifs.
@@ -28,7 +46,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Hrant Dink, rédacteur en chef du journal bilingue en turc et en arménien « Agos », avait été tué en 2007 de deux balles dans la tête devant le siège de sa publication, à Istanbul.
 - [21/12 10:41] Le Monde — EN DIRECT, guerre en Ukraine : la circulation ferroviaire sur le pont de Crimée rétablie au lendemain d’une attaque ukrainienne
   https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-la-circulation-ferroviaire-sur-le-pont-de-crimee-retablie-au-lendemain-d-une-attaque-ukrainienne_6823647_3210.html
-  L’Ukraine a ciblé ce pont dimanche avec plus de 200 drones et missiles, revendiquant avoir endommagé les voies ferrées. Les autorités russes avaient annoncé avoir suspendu le trafic le temps des réparations.
+  L’Ukraine a ciblé ce pont dimanche avec plus de 200 drones et missiles, affirmant avoir endommagé les voies ferrées. Les autorités russes avaient annoncé avoir suspendu le trafic le temps des réparations.
 - [21/12 10:36] Le Figaro — Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre
   https://www.lefigaro.fr/international/jean-noel-barrot-entre-brievement-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre-20261221
   Le chef de la diplomatie française s’est brièvement rendu lundi dans le territoire palestinien. Une visite inédite depuis le début de la guerre, alors que la France dénonce depuis plusieurs années le blocus imposé par l…
@@ -41,30 +59,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 09:55] Le Monde — Jean-Noël Barrot entre « symboliquement » dans la bande de Gaza, une première pour un ministre des affaires étrangères depuis le début de la guerre
   https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html
   Le chef de la diplomatie française a qualifié d’« insupportable » la poursuite des bombardements israéliens dans l’enclave palestinienne et dénoncé la persistance « des entraves à l’aide humanitaire ». Son homologue isr…
-- [21/12 09:22] Le Monde — VIDEO Equateur : les images d’un cimetière détruit par les inondations
-  https://www.lemonde.fr/planete/video/2026/12/21/equateur-les-images-d-un-cimetiere-detruit-par-les-inondations_6824053_3244.html
-  Le village de San Vicente a été dévasté par des inondations meurtrières, dont le bilan est monté à 19 morts et un disparu le 20 décembre 2026, selon les autorités.
 - [21/12 09:19] franceinfo — Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre
-  https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-%5Bmonde%5D
   "C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Nétanyahou", a salué le chef de la diplomatie française, qui a annoncé l'entrée d'aide humanitaire dans l'enclave palestinie…
 - [21/12 09:12] Le Monde — Royaume-Uni : Philip Young, ex-mari de Joanne Young, connaîtra sa peine dans une affaire de viols sous soumission chimique qui rappelle celle de Mazan
   https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-philip-young-ex-mari-de-joanne-young-connaitra-sa-peine-dans-une-affaire-de-viols-sous-soumission-chimique-qui-rappelle-celle-de-mazan_6824050_3210.html
   Philip Young a plaidé coupable en janvier pour avoir drogué et violé son ancienne épouse pendant treize ans, entre 2010 et 2023. Il lui administrait de fortes doses de médicaments et recrutait des inconnus pour l’agress…
 - [21/12 08:54] franceinfo — Le bilan des inondations en Equateur monte à 19 morts à San Vicente, un cimetière emporté par les coulée de boue
-  https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-bilan-des-inondations-en-equateur-monte-a-19-morts-a-san-vicente-un-cimetiere-emporte-par-les-coulee-de-boue_8338089.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-bilan-des-inondations-en-equateur-monte-a-19-morts-a-san-vicente-un-cimetiere-emporte-par-les-coulee-de-boue_8338089.html#xtor=RSS-3-%5Bmonde%5D
   Quatre cours d'eau ont débordé vendredi à San Vicente, déjà endeuillé par une coulée de boue quinze jours auparavant.
-- [21/12 08:44] franceinfo — "Tout ce qui est autour de nous a été détruit" : au Sud Liban, au cœur d'une zone dévastée, avec les soldats français de la Finul
-  https://www.franceinfo.fr/monde/proche-orient/liban/reportage-tout-ce-qui-est-autour-de-nous-a-ete-detruit-au-sud-liban-au-c-ur-d-une-zone-devastee-avec-les-soldats-francais-de-la-finul_8338221.html#xtor=RSS-3-[lestitres]
-  Dans le Sud Liban, occupé en partie par les forces armées israéliennes, le paysage témoigne de l'ampleur des destructions. Franceinfo a pu embarquer dans un véhicule blindé avec les soldats de la Force intérimaire des N…
 - [21/12 08:36] Le Monde — En Equateur, 19 personnes sont mortes à San Vicente, victimes d’inondations liées au phénomène El Niño
   https://www.lemonde.fr/planete/article/2026/12/21/en-equateur-19-personnes-sont-mortes-a-san-vicente-victimes-d-inondations-liees-au-phenomene-el-nino_6824046_3244.html
   Ce bilan porte à 85 le nombre de morts en Equateur depuis que les autorités ont déclaré l’alerte dans le pays, à la fin d’août, en raison de l’épisode d’El Niño le plus intense jamais observé.
-- [21/12 08:30] franceinfo — "Dune 3" : la première du film annulée en Chine
-  https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/dune-3-la-premiere-du-film-annulee-en-chine_8338248.html#xtor=RSS-3-%5Bmonde%5D
-  En Chine, la sortie du blockbuster Dune 3 est compromise. En cause : un costume du Dalaï-lama. Ce n'est pas la première fois que des films sont censurés dans le pays.
-- [21/12 06:00] Le Monde — Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »
-  https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html
-  L’ancien ministre a créé une entreprise de défense financée par la société américaine Palantir, et demande à l’Europe de le rejoindre « dans cette aventure ». Il explique que « se déroulent de concert, au cœur du Vieux…
 - [21/12 06:00] Le Figaro — Au cœur du Texas, la fronde des ranchers contre les autoroutes de l’électricité
   https://www.lefigaro.fr/international/au-coeur-du-texas-la-fronde-des-ranchers-contre-les-autoroutes-de-l-electricite-20261221
   LA BASCULE DU TEXAS (2/4) - L’explosion de la demande d’électricité au Texas, alimentée par les industries gazières et pétrolières ainsi que le surgissement des data centers, a suscité un vent de révolte parmi les grand…
@@ -94,51 +100,78 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   EXCLUSIF - Dans ce pays en proie à la guerre civile, des combattants gouvernementaux aux unités disparates affrontent des rebelles armés de drones, et dont les cellules dormantes commettent de plus en plus d’attentats e…
 
 ## France
-- [21/12 11:33] franceinfo — La mise en garde cyclonique activée en Polynésie pour l'archipel des Tuamotu
+- [21/12 12:40] Ouest-France — Harcelée pendant plusieurs mois, elle met au point une « grenade pacifique » capable de donner l’alerte en un seul geste
+  https://www.ouest-france.fr/europe/espagne/harcelee-pendant-plusieurs-mois-elle-met-au-point-une-grenade-pacifique-capable-de-donner-lalerte-en-un-seul-geste-1604c1a8-fd30-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Harcelée plusieurs mois par un homme durant ses études, une jeune femme de 25 ans a imaginé une « grenade pacifique » permettant de donner rapidement l’alerte en cas d’agression. Son invention a déjà été vendue à 90 000…
+- [21/12 12:37] Le Figaro — Transports en Île-de-France : vers une «nouvelle journée de grève massive» sur la ligne L le 4 janvier
+  https://www.lefigaro.fr/social/transports-en-ile-de-france-vers-une-nouvelle-journee-de-greve-massive-sur-la-ligne-l-le-4-janvier-20261221
+  Le mouvement en cours depuis plusieurs jours sur cet axe de l’Ouest parisien «se poursuivra aussi longtemps qu’il le faudra», mettent en garde les syndicats.
+- [21/12 12:35] Le Figaro — Dette : après l’adoption du budget, les marchés accordent un répit à la France mais restent sur leurs gardes
+  https://www.lefigaro.fr/conjoncture/dette-apres-l-adoption-du-budget-les-marches-accordent-un-repit-a-la-france-mais-restent-sur-leurs-gardes-20261221
+  Les taux à dix ans ont reflué depuis leur pic d’octobre, mais le coût de l’endettement reste élevé et les investisseurs attendent des garanties sur la réduction du déficit.
+- [21/12 12:32] franceinfo — "David Lisnard, c’est bizarre qu’il ait pas été élu Miss France" s'interroge Julien Odoul
+  https://www.franceinfo.fr/elections/david-lisnard-c-est-bizarre-qu-il-ait-pas-ete-elu-miss-france-s-interroge-julien-odoul_8338559.html#xtor=RSS-3-%5Bpolitique%5D
+  Le RN, par la voix de son porte-parole Julien Odoul dénonce le double-jeu de David Lisnard. Qui, selon lui, pour être élu, ne pourra pas se passer des voix macronistes.
+- [21/12 12:26] franceinfo — La compagnie ferroviaire Eurostar a été ciblée par une cyberattaque via l'application d'un fournisseur
+  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-[lestitres]
+  "Aucune donnée de paiement, information de passeport ou mot de passe de nos client.es n'a été compromis", précise la compagnie.
+- [21/12 12:18] Le Figaro — EN DIRECT - Présidentielle 2027 : «Il y a une certaine forme de rupture qui plaît», le président de l’UDI n’exclut pas de soutenir David Lisnard
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-raphael-glucksmann-laurent-nunez-bernard-cazeneuve-20261221
+  Un sondage publié dimanche continue de donner Jean-Luc Mélenchon et David Lisnard au coude-à-coude pour accéder au second tour de l’élection présidentielle, le candidat Nouvelle Énergie faisant jeu égal contre Marine Le…
+- [21/12 12:16] franceinfo — Prix de l'énergie : "Je pense qu'on a atteint le pic, mais le gouvernement doit regarder comment faire baisser la facture des Français", estime Thierry Bros, spécialiste des questions énergétiques
+  https://www.franceinfo.fr/environnement/energie/prix-de-l-energie-je-pense-qu-on-a-atteint-le-pic-mais-le-gouvernement-doit-regarder-comment-faire-baisser-la-facture-des-francais-estime-thierry-bros-specialiste-des-questions-energetiques_8338475.html#xtor=RSS-3-%5Bpolitique%5D
+  Alors que Sébastien Lecornu réunit ses ministres à Matignon ce lundi 21 décembre pour discuter des perspectives énergétiques pour l'hiver 2026-2027, Thierry Bros, professeur à Sciences Po Paris, apporte son éclairage su…
+- [21/12 12:15] Ouest-France — « Des prédateurs féroces et imprévisibles » : deux ours polaires abattus à l’issue d’une vaste opération en Islande
+  https://www.ouest-france.fr/europe/islande/des-predateurs-feroces-et-imprevisibles-deux-ours-polaires-abattus-a-lissue-dune-vaste-operation-en-islande-ded27dfc-fd29-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les deux animaux avaient été aperçus près d’une ferme, déclenchant des recherches qui ont mobilisé une centaine de personnes. Ils ont été abattus ce lundi 21 décembre 2026. On ignore quand et comment ils étaient arrivés.
+- [21/12 12:10] Le Monde — Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans
+  https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html
+  Devenu une légende bien au-delà de l’Egypte, « El-King » a su marier modernité et héritage nubien pour toucher plusieurs générations à travers le monde arabe.
+- [21/12 12:07] Ouest-France — VIDÉO. « S’il faut bloquer le dépôt pétrolier jusqu’à Noël ou plus, nous sommes prêts » : à Rennes, les forestiers mobilisés
+  https://www.ouest-france.fr/economie/entreprises/sil-faut-bloquer-le-depot-petrolier-jusqua-noel-ou-plus-nous-sommes-prets-a-rennes-les-forestiers-mobilises-pour-leur-filiere-fe87a7a8-fd24-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Des engins et des troncs d’arbres bloquent totalement l’accès au dépôt pétrolier de Vern-sur-Seiche (Ille-et-Vilaine), près de Rennes. L’une des principales demandes des professionnels de la filière forestière mobilisés…
+- [21/12 12:03] franceinfo — L'option pour "exclure totalement la musique générée par IA" est désormais disponible sur l'application Deezer
+  https://www.franceinfo.fr/internet/intelligence-artificielle/l-option-pour-exclure-totalement-la-musique-generee-par-ia-est-desormais-disponible-sur-l-application-deezer_8338505.html#xtor=RSS-3-[lestitres]
+  Depuis lundi, les utilisateurs de Deezer peuvent retirer la musique générée par intelligence artificielle de la plateforme de streaming. Le site reçoit chaque jour près de 90 000 titres entièrement réalisés grâce à l'IA.
+- [21/12 12:03] Le Figaro — «Dans la famille “qui se fait du souci pour les plus riches”, je voudrais…» : Le Figaro a testé le jeu de LFI pour convaincre vos parents à Noël de voter Mélenchon
+  https://www.lefigaro.fr/elections/presidentielles/dans-la-famille-qui-se-fait-du-souci-pour-les-plus-riches-je-voudrais-le-figaro-a-teste-le-jeu-de-lfi-pour-convaincre-vos-parents-a-noel-de-voter-melenchon-20261219
+  Après avoir suggéré aux jeunes de gauche d’esquiver grand-tante Jacqueline, La France Insoumise leur propose d’essayer de convaincre par les idées plus que par le chantage affectif. À l’aide d’un jeu des 7 familles.
+- [21/12 12:03] Ouest-France — « Plein de gens qui ne se connaissaient pas se sont mis à chanter » : un calendrier de l’Avent vivant fait revivre le village
+  https://www.ouest-france.fr/pays-de-la-loire/saint-jean-de-boiseau-44640/plein-de-gens-qui-ne-se-connaissaient-pas-se-sont-mis-a-chanter-un-calendrier-de-lavent-vivant-fait-revivre-le-village-f8457796-fc78-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Du 1er au 18 décembre, chaque soir, dans la commune de Saint-Jean-de-Boiseau, au sud de Nantes, une maison du village de Boiseau a ouvert sa porte. À l’initiative de l’association Big Boiseau, ce calendrier de l’Avent v…
+- [21/12 12:02] Le Monde — Noël aux urgences : des médecins passent au crible quatre-vingts ans de mésaventures festives
+  https://www.lemonde.fr/realites-biomedicales/article/2026/12/21/noel-aux-urgences-des-medecins-passent-au-crible-quatre-vingts-ans-de-mesaventures-festives_6824070_6579630.html
+  Des chirurgiens d’Édimbourg ont analysé une série d’études parues entre 1946 et 2025 sur les problèmes de santé directement liés à Noël. Ces accidents et troubles médicaux, parfois graves, souvent insolites, font désorm…
+- [21/12 12:00] Ouest-France — CARTE. Cette balade sur une côte sauvage offre des panoramas d’exception sur la baie de Douarnenez
+  https://www.ouest-france.fr/tourisme/carte-cette-balade-sur-une-cote-sauvage-offre-des-panoramas-dexception-sur-la-baie-de-douarnenez-75047dd4-e4ed-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Pour profiter des embruns cet hiver, nous vous proposons une excursion de 12 km sur le littoral de Goulien. Au programme : des superbes points de vue sur la côte du cap Sizun, la baie de Douarnenez et la réserve naturel…
+- [21/12 11:58] Ouest-France — Près de 8 000 personnes en situation de handicap sont concernées : le cumul des allocations AAH et ASS maintenu jusqu’à fin 2027
+  https://www.ouest-france.fr/economie/social/aides-sociales/pres-de-8-000-personnes-en-situation-de-handicap-sont-concernees-le-cumul-des-allocations-aah-et-ass-maintenu-jusqua-fin-2027-88893e80-fd20-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Cumuler les allocations AAH (Allocation aux adultes handicapés) et ASS (Allocation de solidarité spécifique) sera possible pour un an de plus. Le cumul de ces aides, destinées aux personnes en situation de handicap et c…
+- [21/12 11:57] franceinfo — ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?
+  https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html#xtor=RSS-3-%5Bpolitique%5D
+  Après le rejet de ses questions prioritaires de constitutionnalité la semaine dernière, la candidate du RN veut maintenant que la Cour de cassation dévoile son jeu.
+- [21/12 11:56] Ouest-France — Eurostar a été victime d’une cyberattaque via l’application d’un fournisseur : les données personnelles de passagers compromises
+  https://www.ouest-france.fr/societe/cyberattaque/eurostar-a-ete-victime-dune-cyberattaque-via-lapplication-dun-fournisseur-les-donnees-personnelles-de-passagers-compromises-7981d114-fd29-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les données personnelles de clients d’Eurostar ont été compromises par une cyberattaque, a annoncé la compagnie ferroviaire dimanche 20 décembre. Elle appelle les passagers à la vigilance face aux risques d’arnaques.
+- [21/12 11:33] franceinfo — La mise en garde cyclonique activée en Polynésie face à l'intensification d'une dépression tropicale qui approche de l'archipel des Tuamotu
   https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/cyclones-et-ouragans/la-mise-en-garde-cyclonique-activee-en-polynesie-pour-l-archipel-des-tuamotu_8338445.html#xtor=RSS-3-[lestitres]
   La mesure de sécurité vise neuf îles du nord-ouest de l'archipel, situées entre 220 et 500 kilomètres environ au nord-est de Tahiti.
-- [21/12 11:30] Ouest-France — « Pas la peine de déranger Gabriel Zucman » : le gagnant de l’Euromillions perdra de l’argent s’il mise tout sur l’immobilier en France
-  https://www.ouest-france.fr/economie/impots-fiscalite/sil-mise-tout-sur-limmobilier-en-france-le-gagnant-des-157-millions-d-euros-de-leuromillions-perdra-de-largent-estime-un-specialiste-b5fd61de-f7d0-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  À l’appui des simulateurs disponibles sur les sites du Gouvernement français (www.impots.gouv.fr/simulateurs), Patrick Daveau, vice-président de la Chambre des Propriétaires des Deux-Sèvres, a simulé un investissement d…
-- [21/12 11:30] Ouest-France — « Un si grand soleil » : les résumés en avance des épisodes du feuilleton de France 3 du 21 au 25 décembre 2026
-  https://programmetv.ouest-france.fr/feuilleton/policier/un-si-grand-soleil-m136353979/un-si-grand-soleil-les-resumes-en-avance-des-episodes-du-feuilleton-de-france-3-du-21-au-25-decembre-2026-20071d86-fafb-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Que va-t-il se passer cette semaine à Montpellier ? Voici les résumés des prochains épisodes inédits d’« Un si grand soleil » diffusés du lundi 21 au vendredi 25 décembre 2026 sur France 3.
-- [21/12 11:29] Le Monde — Projet d’attentat ciblant notamment le siège de LFI : le parti accuse le ministre de l’intérieur, Laurent Nuñez, de « minimiser » les menaces la visant
+- [21/12 11:29] Le Monde — Projet d’attentat ciblant notamment le siège de LFI : le parti accuse le ministre de l’intérieur de « minimiser » les menaces la visant
   https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-ciblant-notamment-le-siege-de-lfi-le-parti-accuse-le-ministre-de-l-interieur-laurent-nunez-de-minimiser-les-menaces-la-visant_6824066_823448.html
   Des membres de La France insoumise, dont le député Eric Coquerel, regrettent de ne pas avoir été prévenus par les autorités et d’avoir découvert le projet d’attentat dans la presse. « Si les personnes sont expressément…
-- [21/12 11:27] Ouest-France — Fondue de fruits d’hiver, mini-bûches au chocolat, couronne à la vanille et au caramel… Six recettes de desserts originaux pour les fêtes
-  https://www.ouest-france.fr/societe/gastronomie/recettes-de-cuisine/fondue-de-fruits-dhiver-mini-buches-au-chocolat-couronne-a-la-vanille-et-au-caramel-six-recettes-de-desserts-originaux-pour-les-fetes-faf7fa40-fd22-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Cette année, pourquoi ne pas sortir des sentiers battus et changer de la traditionnelle bûche de Noël ? Nous avons sélectionné pour vous six recettes de desserts festifs, originaux et de saison, bien entendu !
-- [21/12 11:26] Ouest-France — Projet d’attentat déjoué : qu’est-ce que la mouvance du nihilisme violent, à laquelle appartiennent les deux jeunes écroués ?
-  https://www.ouest-france.fr/societe/faits-divers/projet-dattentat-quest-ce-que-la-mouvance-du-nihilisme-violent-a-laquelle-appartiennent-les-deux-jeunes-ecroues-960cd784-fd10-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Deux jeunes de 17 et 18 ans ont été arrêtés et écroués pour un projet d’attentat contre plusieurs cibles, a-t-on appris dimanche 20 décembre. Selon le ministre de l’Intérieur, les deux hommes appartiennent à la mouvance…
-- [21/12 11:24] Ouest-France — JO 2030. « Il faut cicatriser » : Edgar Grospiron encaisse, trois mois après son départ du comité d’organisation
-  https://www.ouest-france.fr/jeux-olympiques/jo-2030-il-faut-cicatriser-edgar-grospiron-encaisse-trois-mois-apres-son-depart-du-comite-dorganisation-e41e6626-fd25-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le 10 septembre 2026, le comité d’organisation des Jeux olympiques et paralympiques d’hiver 2030 annonçait la démission de son président Edgar Grospiron. Un peu plus de trois mois plus tard, le champion olympique 1992 d…
-- [21/12 11:21] Le Figaro — Polynésie : le plan Orsec cyclone déclenché pour l'archipel des Tuamotu, chaque foyer invité à stocker un kit d’urgence
-  https://www.lefigaro.fr/meteo/polynesie-le-plan-orsec-cyclone-declenche-pour-l-archipel-des-tuamotu-chaque-foyer-invite-a-stocker-un-kit-d-urgence-20261221
-  La mesure de sécurité vise neuf îles du nord-ouest de l’archipel des Tuamotu, situées entre 220 et 500 kilomètres environ au nord-est de Tahiti, où siège le chef-lieu Papeete.
 - [21/12 11:11] Le Figaro — Projet d’attaque visant élus et médias : «Il y a eu un manque», LFI accuse Laurent Nuñez de «minimiser» les menaces la visant
   https://www.lefigaro.fr/politique/projet-d-attaque-visant-elus-et-medias-il-y-a-eu-un-manque-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-la-visant-20261221
   «On aurait dû être prévenus par un juge d’instruction pour se porter partie civile», après la mise en examen pour «association de malfaiteurs terroriste en vue de la préparation d’un ou plusieurs crimes», le 21 novembre…
-- [21/12 11:09] Ouest-France — « Je n’avais jamais mis de talons » : élue Miss France 1977, qu’est devenue la Deux-Sévrienne Véronique Fagot ? 50 ans après, elle se confie
-  https://www.ouest-france.fr/nouvelle-aquitaine/thouars-79100/elue-miss-france-en-decembre-1976-quest-devenue-la-deux-sevrienne-veronique-fagot-50-ans-apres-elle-se-confie-d638f236-fa02-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Quand elle a reçu la couronne et l’écharpe de Miss France en décembre 1976, Véronique Fagot-Malapert n’avait que 17 ans. Elle était alors lycéenne à Niort. Aujourd’hui âgée de 67 ans et retraitée, elle revient sur son p…
 - [21/12 11:00] Le Monde — Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre
   https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html
   Les dizaines de milliers de tonnes de métal récupérées du démantèlement du réseau téléphonique historique de l’opérateur télécoms seront valorisées, pendant cinq ans, principalement par le groupe Suez.
 - [21/12 11:00] franceinfo — Un attentat déjoué, des politiques visés
   https://www.franceinfo.fr/politique/un-attentat-dejoue-des-politiques-vises_8338353.html#xtor=RSS-3-%5Bpolitique%5D
   Que sait-on du projet d'attentat de 2 jeunes hommes qui visaient des politiques et des médias ? Les deux suspects, des adolescents de 17 et 18 ans, ont été mis en examen pour "association de malfaiteurs terroriste crimi…
-- [21/12 10:58] Le Figaro — EN DIRECT - Présidentielle 2027 : «Il y a une certaine forme de rupture qui plaît», le président de l’UDI n’exclut pas de soutenir David Lisnard
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-raphael-glucksmann-laurent-nunez-bernard-cazeneuve-20261221
-  Un sondage publié dimanche continue de donner Jean-Luc Mélenchon et David Lisnard au coude-à-coude pour accéder au second tour de l’élection présidentielle, le candidat Nouvelle Énergie faisant jeu égal contre Marine Le…
 - [21/12 10:54] Le Figaro — Présidentielle 2027 : Mélenchon et Lisnard au coude-à-coude pour la deuxième place derrière Le Pen, selon un nouveau sondage
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-et-lisnard-au-coude-a-coude-pour-la-deuxieme-place-derriere-le-pen-selon-un-nouveau-sondage-20261220
   Les candidats de La France insoumise et de Nouvelle Énergie affichent une dynamique favorable quand la leader nationaliste se tasse légèrement, révèle une enquête Toluna Harris Interactive pour M6, RTL et L’Express.
-- [21/12 10:44] franceinfo — La compagnie ferroviaire Eurostar a été ciblée par une cyberattaque via l'application d'un fournisseurs
-  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-[lestitres]
-  "Aucune donnée de paiement, information de passeport ou mot de passe de nos client·es n'a été compromis", précise la compagnie.
 - [21/12 10:42] franceinfo — Projet d'attaque terroriste déjoué : "Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne", affirme le député RN Julien Odoul
   https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-les-larmes-de-crocodile-de-m-melenchon-ne-vont-emouvoir-personne-affirme-le-depute-rn-julien-odoul_8338293.html#xtor=RSS-3-%5Bpolitique%5D
   Selon le député du parti d'extrême droite, invité sur franceinfo lundi, la France insoumise "fait de la violence son carburant", alors que le parti de Jean-Luc Mélenchon a été la cible d'un projet d'attaque terroriste.
@@ -147,45 +180,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 10:22] franceinfo — Projet d'attentat déjoué : "Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé", estime la ministre Éléonore Caroit
   https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html#xtor=RSS-3-%5Bpolitique%5D
   Interrogée ce lundi 21 décembre sur les révélations concernant un attentat déjoué contre des cibles politiques, dont le siège de LFI, la ministre déléguée auprès du ministre de l'Europe et des Affaires étrangères déplor…
-- [21/12 09:41] franceinfo — Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026
-  https://www.franceinfo.fr/economie/emploi/le-secteur-du-batiment-a-perdu-20-000-postes-salaries-et-interimaires-en-2026_8338314.html#xtor=RSS-3-[lestitres]
-  La Fédération française du bâtiment tire la sonnette d'alarme dans un bilan consulté par France Inter lundi. Le secteur évoque une chute de près de 110 000 postes depuis 2022.
 - [21/12 09:08] franceinfo — Projet d'attentat contre des cibles politiques : "Je demande l'accès au dossier judiciaire", réagit l'eurodéputée LFI Manon Aubry
   https://www.franceinfo.fr/politique/projet-d-attentat-contre-des-cibles-politiques-je-demande-l-acces-au-dossier-judiciaire-reagit-l-eurodeputee-lfi-manon-aubry_8338278.html#xtor=RSS-3-%5Bpolitique%5D
   Invitée des "4 Vérités" ce lundi 21 décembre, Manon Aubry souhaite accéder aux informations du dossier sur le projet d'attentat déjoué de deux adolescents, qui comptaient viser des cibles politiques, dont le siège de La…
 - [21/12 09:07] Le Figaro — Colis de Noël des seniors : cette nouvelle querelle entre «boomers» et jeunes actifs qui embrase les réseaux sociaux
   https://www.lefigaro.fr/social/colis-de-noel-des-seniors-cette-nouvelle-querelle-entre-boomers-et-jeunes-actifs-qui-embrase-les-reseaux-sociaux-20261220
   Des retraités furieux, des jeunes exaspérés, et des communes sous contrainte : une simple boîte de gourmandises suffit à rouvrir la question qui fâche, celle de la répartition de l’effort entre les âges.
-- [21/12 09:00] Le Monde — Un jour, une visite pour préparer le bac : le « jardin » virtuel et mathématique de la Maison Poincaré
-  https://www.lemonde.fr/intimites/article/2026/12/21/un-jour-une-visite-special-bac-le-jardin-virtuel-et-mathematique-de-la-maison-poincare_6824048_6190330.html
-  « L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites…
-- [21/12 08:33] franceinfo — VIDEO. Projet d'attaque terroriste déjoué visant notamment LFI : le passage à l'acte n'était pas "imminent" mais "était envisageable à relativement court terme", dit le procureur national antiterrori…
-  https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html#xtor=RSS-3-%5Bpolitique%5D
-  Olivier Christen précise sur franceinfo lundi que le projet d'attaque terroriste déjoué visant LFI, et des personnalités d'autres bords politiques, était envisageable à court terme, avec des "éléments de préparation qui…
 - [21/12 08:30] Le Figaro — Pourquoi de plus en plus de jeunes Français partent à l’étranger après leur bac
   https://www.lefigaro.fr/actualite-france/pourquoi-de-plus-en-plus-de-jeunes-francais-partent-a-l-etranger-apres-leur-bac-20261221
   TÉMOIGNAGES - Depuis près de dix ans, les bacheliers français s’exportent plus que jamais. Mais pas tous pour les mêmes raisons.
-- [21/12 08:28] Le Figaro — Un lundi pluvieux avec d’importantes chutes de neige attendues sur les Pyrénées : découvrez la météo du 21 décembre
-  https://www.lefigaro.fr/meteo/un-lundi-pluvieux-avec-d-importantes-chutes-de-neige-attendues-sur-les-pyrenees-decouvrez-la-meteo-du-21-decembre-20261221
-  L’instabilité reste au rendez-vous sur une grande partie du pays, avec de fortes chutes de neige dans les Pyrénées et un risque d’avalanche marqué. Le temps devrait devenir plus calme dès mercredi.
-- [21/12 08:17] franceinfo — Projet d'attaque terroriste déjoué visant notamment LFI : "Il y a eu un manque dans cette affaire", estime l'insoumis Eric Coquerel
-  https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-il-y-a-eu-un-manque-dans-cette-affaire-estime-l-insoumis-eric-coquerel_8338251.html#xtor=RSS-3-%5Bpolitique%5D
-  Le député insoumis dit sur France Inter lundi "avoir été prévenu par la presse", du projet d'attaque terroriste déjoué ayant notamment visé la France insoumise.
-- [21/12 07:00] Le Figaro — « David Lisnard est-il un nouveau Zemmour ou un nouveau Macron ? » : la cacophonie du RN face au candidat Nouvelle Énergie
-  https://www.lefigaro.fr/elections/presidentielles/david-lisnard-est-il-un-nouveau-zemmour-ou-un-nouveau-macron-la-cacophonie-du-rn-face-au-candidat-nouvelle-energie-20261221
-  Marine Le Pen et ses troupes tentent de trouver le meilleur angle d’attaque contre la candidature du maire de Cannes, parfois dépeint en « Macron 2 » ou en un homme encore plus radical qu’Éric Zemmour.
-- [21/12 06:41] Le Monde — KNDS : la France et l’Allemagne visent une entrée en Bourse en 2027 au moment où la « bulle de la défense » se dégonfle
-  https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html
-  L’arrivée officielle de l’Etat allemand, vendredi, à hauteur de 50 % du capital du fabricant de canons et de chars, soit au même niveau que la France, relance le projet d’introduction en Bourse. Mais les conditions sur…
-- [21/12 06:21] Le Monde — Frankie Valli, voix emblématique des Four Seasons, interprète du tube « Can’t Take My Eyes Off You », est mort à l’âge de 92 ans
-  https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html
-  L’artiste américain, membre du célèbre quatuor créé en 1960, avait prêté sa voix de tête à plusieurs chansons populaires, comme « December 1963 (Oh What a Night) ». Il s’est éteint dimanche 20 décembre, à l’âge de 92 an…
-- [21/12 06:00] Le Monde — Le chèque est-il un moyen de paiement en voie de disparition ?
-  https://www.lemonde.fr/argent/article/2026/12/21/le-cheque-est-il-un-moyen-de-paiement-en-voie-de-disparition_6823984_1657007.html
-  Longtemps incontournable dans le quotidien des Français, le chéquier est aujourd’hui concurrencé par la carte bancaire et délaissé par les banques. Entre coûts de gestion, fraudes et recul des usages, sa disparition sem…
-- [21/12 06:00] Le Monde — Tunnel Lyon-Turin : une étude alerte sur l’impact du chantier concernant les eaux souterraines en Maurienne
-  https://www.lemonde.fr/planete/article/2026/12/21/tunnel-lyon-turin-une-etude-alerte-sur-l-impact-du-chantier-concernant-les-eaux-souterraines-en-maurienne_6823982_3244.html
-  Une hydrogéologue mandatée par les opposants au chantier ferroviaire a évalué les effets du creusement de la montagne sur les aquifères souterrains. Récemment versée au dossier, son expertise met notamment l’accent sur…
+- [21/12 06:00] Le Monde — Le raffinage de pétrole, une industrie en sursis en France
+  https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html
+  « La France sous dépendances » (5/8). Les tumultes géopolitiques ont remis en lumière la dépendance du pays aux importations pour ses approvisionnements en carburant.
 - [21/12 06:00] Le Monde — « Mettre à poil » les syndicats et « virer le Planning familial » : lorsque le député RN Roger Chudeau parlait sans filtre de ce qu’il ferait s’il était ministre de l’éducation
   https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html
   Dans une rencontre privée avec des spécialistes de l’éducation, le 11 juin 2024, que dévoile « Le Monde », l’ex-référent dans ce domaine pour le Rassemblement national déroulait le programme qu’il entendait mener une fo…
@@ -230,9 +236,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 10:51] franceinfo — "Je suis en colère, ils l'ont laissé mourir" : la mère du jeune Swann, décédé à 15 ans à l'hôpital de Mont-de-Marsan, porte plainte
   https://www.franceinfo.fr/societe/justice/je-suis-en-colere-ils-l-ont-laisse-mourir-la-mere-du-jeune-swann-decede-a-15-ans-a-l-hopital-de-mont-de-marsan-porte-plainte_8338389.html#xtor=RSS-3-%5Bfaits-divers%5D
   La mère du jeune Swann, décédé à 15 ans aux urgences de l'hôpital de Mont-de-Marsan (Landes), livre un témoignage poignant. L'adolescent avait été admis pour un simple mal de gorge. Une enquête a été ouverte.
-- [21/12 10:49] franceinfo — Le nihilisme violent est une "mouvance transnationale" et "essentiellement numérique", explique une spécialiste après qu'un attentat a été déjoué
+- [21/12 10:49] franceinfo — Projet d'attentat déjoué : le nihilisme violent est une "mouvance transnationale" et "essentiellement numérique", explique une spécialiste
   https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]
-  Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont soupçonnés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition…
+  Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition d…
 - [21/12 09:59] franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir "à la mouvance du nihilisme violent" et qui voulaient s'en prendre à des politiques et des médias
   https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]
   Les deux suspects, des adolescents de 17 et 18 ans, ont été mis en examen pour "association de malfaiteurs terroriste criminelle".
@@ -266,9 +272,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [20/12 10:08] Le Monde — Lycéen éborgné à Tours : « Libération » révèle les images de l’intervention des policiers devant le lycée Balzac et du tir de LBD en cause
   https://www.lemonde.fr/societe/article/2026/12/20/lyceen-eborgne-a-tours-liberation-revele-les-images-de-l-intervention-des-policiers-devant-le-lycee-balzac-et-du-tir-de-lbd-en-cause_6823727_3224.html
   Les vidéos révélées par le quotidien, prises par les caméras-piétons des policiers lors du blocage du lycée Balzac en septembre, montrent que les lycéens étaient calmes avant le tir, tandis que les policiers se félicite…
-- [20/12 06:00] Le Monde — Près de Nantes, un dîner pour sensibiliser des patrons à la réinsertion d’anciens détenus : « Les entreprises sont le dernier lieu qui fait société »
-  https://www.lemonde.fr/m-le-mag/article/2026/12/20/pres-de-nantes-un-diner-pour-sensibiliser-des-patrons-a-la-reinsertion-d-anciens-detenus-les-entreprises-sont-le-dernier-lieu-qui-fait-societe_6823680_4500055.html
-  L’association Permis de construire 44 accompagne la réinsertion d’anciens condamnés. Son gala annuel est l’occasion de sensibiliser des patrons et de les confronter à leurs a priori.
 
 ## Diagnostic
-- Tri : 14 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
+- Tri : 16 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
