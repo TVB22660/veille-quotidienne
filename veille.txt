@@ -1,79 +1,40 @@
-VEILLE — généré le 2026-12-21 17:09 (heure de Paris)
+VEILLE — généré le 2026-12-21 18:10 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [21/12 17:07] Le Figaro — « Ceux qui s’attendent à un premier ministre d’affaires courantes vont être déçus » : à Matignon, la dernière ligne droite de Sébastien Lecornu
-  https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221
-  DÉCRYPTAGE - Bien parti pour rester en poste jusqu’à la fin du mandat, le chef du gouvernement devrait devenir le plus pérenne du second quinquennat d’Emmanuel Macron. Avant de s’envoler pour la Guyane, il a défini son…
-- [21/12 17:01] Le Figaro — Allemagne : plusieurs blessés lors d’une attaque dans une école de Thuringe
-  https://www.lefigaro.fr/international/allemagne-plusieurs-blesses-lors-d-une-attaque-dans-une-ecole-de-thuringe-20261221
-  Un adolescent de 17 ans a blessé trois personnes à l’école Forstberg de Mühlhausen lundi après-midi.
-- [21/12 17:00] franceinfo — Les Casques bleus français se préparent à quitter le sud du Liban
-  https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html#xtor=RSS-3-%5Bmonde%5D
-  Emmanuel Macron se rend une dernière fois aux côtés des Casques Bleus au Liban, ce lundi 21 décembre, pour célébrer les fêtes de fin d'année. Environ 700 militaires français sont déployés dans le sud du pays et seront a…
-- [21/12 16:58] franceinfo — "Ce qui va se passer demain, on n'en sait rien" : au Sud-Liban, le départ des Casques bleus en 2027 inquiète la population
-  https://www.franceinfo.fr/societe/armee-securite-defense/ce-qui-va-se-passer-demain-on-n-en-sait-rien-au-sud-liban-le-depart-des-casques-bleus-en-2027-inquiete-la-population_8338712.html#xtor=RSS-3-[lestitres]
-  Emmanuel Macron se rend une dernière fois aux côtés des Casques Bleus au Liban, ce lundi 21 décembre, pour célébrer les fêtes de fin d'année. Environ 700 militaires français sont déployés dans le sud du pays et seront a…
-- [21/12 16:53] franceinfo — Le Premier ministre du Groenland s'était préparé à un possible enlèvement par les Etats-Unis
-  https://www.franceinfo.fr/monde/groenland/le-groenland-au-c-ur-d-un-bras-de-fer-geopolitique/le-premier-ministre-du-groenland-s-etait-prepare-a-un-possible-enlevement-par-les-etats-unis_8338754.html#xtor=RSS-3-[lestitres]
-  Ces craintes ont émergé début janvier, alors que le président américain martelait qu'il allait s'emparer du territoire autonome danois et n'excluait alors pas l'usage de la force.
-- [21/12 16:44] franceinfo — Chocolate Hills, tarsiers, fonds marins… Une île des Philippines abrite des trésors naturels exceptionnels
-  https://www.franceinfo.fr/monde/chocolate-hills-tarsiers-fonds-marins-une-ile-des-philippines-abrite-des-tresors-naturels-exceptionnels_8338793.html#xtor=RSS-3-%5Bmonde%5D
-  Sur l'île de Bohol, aux Philippines, plus d'un millier de collines arrondies composent un paysage spectaculaire surnommé les Chocolate Hills. Le territoire attire les visiteurs en quête de nature préservée, venus aussi…
+- [21/12 18:04] Le Monde — Royaume-Uni : au-delà de la condamnation de Philip Young, le « Pélicot » britannique, une série d’affaires comparables
+  https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-au-dela-de-la-condamnation-de-philip-young-le-pelicot-britannique-une-serie-d-affaires-comparables_6824115_3210.html
+  Philip Young a été condamné, lundi 21 décembre, à au moins 24 ans de prison, pour avoir drogué et violé son ex-femme, Joanne, et invité des inconnus à abuser sexuellement d’elle. L’agence nationale de lutte contre la cr…
+- [21/12 18:02] Le Monde — VIDEO L’histoire d’Arefeh Azimi, une Iranienne de 13 ans qui a fait irruption sur un terrain de football
+  https://www.lemonde.fr/international/video/2026/12/21/iran-l-histoire-d-arefeh-azimi-une-adolescente-de-13-ans-qui-a-fait-irruption-sur-un-terrain-de-football_6824114_3210.html
+  La vidéo de la jeune fille accourant vers l’international albanais Jasir Asani, de l’Esteghlal FC, est devenue virale sur les réseaux sociaux.
+- [21/12 17:30] Le Monde — En Libye, Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l’armée
+  https://www.lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html
+  Khalifa Haftar, qui règne en maître sur l’est et le sud de la Libye depuis une dizaine d’années, avait fait monter ces dernières années son fils Saddam. Récemment, il avait fait plusieurs déplacements diplomatiques pour…
+- [21/12 17:24] Le Figaro — États-Unis : 4 membres de Palestine Action interdits d’entrée sur le territoire
+  https://www.lefigaro.fr/international/etats-unis-4-membres-de-palestine-action-interdits-d-entree-sur-le-territoire-20261221
+  Cette décision s’inscrit dans la politique de l’administration Trump visant à lutter contre les groupes qu’elle qualifie de «terroristes».
+- [21/12 17:15] Le Monde — EN DIRECT, guerre en Ukraine : la Russie souhaite couper en deux Zaporijia, selon l’administration militaire régionale
+  https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-la-russie-souhaite-couper-en-deux-zaporijia-selon-l-administration-militaire-regionale_6823647_3210.html
+  Le chef de l’administration militaire de l’oblast de Zaporijia, Mykhaïlo Semikine, a annoncé, alors que les frappes russes se multiplient sur la ville, que l’armée russe souhaite « couper les deux rives » de leurs liens.
 - [21/12 16:43] Le Monde — En Espagne, accord entre la droite, arrivée en tête des législatives, et l’extrême droite pour diriger le Parlement
   https://www.lemonde.fr/international/article/2026/12/21/en-espagne-accord-entre-la-droite-arrivee-en-tete-des-legislatives-et-l-extreme-droite-pour-diriger-le-parlement_6824098_3210.html
-  Les discussions se poursuivent entre le Parti populaire et Vox autour d’un accord de gouvernement pour que les deux partis puissent prendre la place de la précédente coalition socialiste menée par Pedro Sanchez.
-- [21/12 16:38] franceinfo — Emmanuel Macron visite la base militaire de Deir Kifa, au Liban, pour fêter Noël avec les Casques bleus français de la Finul
-  https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-[lestitres]
-  Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027.
-- [21/12 16:33] Ouest-France — Explosion au port de Beyrouth : président, ministres, haut gradés… La justice libanaise rattrape d’ex-responsables politiques et militaires
-  https://www.ouest-france.fr/monde/liban/explosions-a-beyrouth/explosion-au-port-de-beyrouth-president-ministres-haut-grades-la-justice-libanaise-rattrape-dex-responsables-politiques-et-militaires-ea59b276-fd33-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  À l’été 2020, une explosion avait ravagé le port de Beyrouth et une partie de la ville. Ce lundi 21 décembre 2026, la justice libanaise a arrêté ou émis des mandats à l’encontre de plusieurs hauts gradés de l’armée et d…
+  Les discussions se poursuivent entre le Parti populaire et Vox autour d’un accord de gouvernement pour que les deux partis puissent prendre la place de la précédente coalition, menée par le socialiste Pedro Sanchez.
 - [21/12 16:30] Le Monde — Syrie : sur la côte, le sentiment d’abandon de la population alaouite après le départ des soldats russes, alliés de l’ancien régime de Damas
   https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html
   Après la chute de Bachar Al-Assad, le 8 décembre 2024, Moscou a perdu une partie de son ancrage militaire en Syrie. Sur le littoral, où les Russes étaient installés, leur retrait bouleverse l’économie syrienne et ravive…
-- [21/12 16:17] franceinfo — La police espagnole demande à la population de l'aider à interpeller les dix fugitifs les plus recherchés du pays
-  https://www.franceinfo.fr/monde/espagne/la-police-espagnole-demande-a-la-population-de-l-aider-a-interpeller-les-dix-fugitifs-les-plus-recherches-du-pays_8338742.html#xtor=RSS-3-%5Bmonde%5D
-  Les personnes recherchées sont accusées de crimes graves, dont des meurtres, des agressions sexuelles, du trafic de drogue et de la traite d'êtres humains, explique la RTVE.
 - [21/12 16:13] Le Monde — Explosion dans le port de Beyrouth : la justice entame une procédure contre l’ancien président Michel Aoun ; plusieurs ex-responsables sous mandats d’arrêt
   https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-la-justice-entame-une-procedure-contre-l-ancien-president-michel-aoun-plusieurs-ex-responsables-sous-mandats-d-arret_6824057_3211.html
   Le juge chargé de l’enquête a demandé au Parlement de décider si l’ex-président est responsable de la catastrophe et s’il doit être jugé devant une juridiction spéciale. Le juge a déjà délivré des mandats d’arrêt par co…
-- [21/12 16:13] franceinfo — Le chef de mission de Médecins sans frontières pour la Palestine "espère" que la visite de Jean-Noël Barrot à Gaza "va dépasser le stade du symbole"
-  https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-chef-de-mission-de-medecins-sans-frontieres-pour-la-palestine-espere-que-la-visite-de-jean-noel-barrot-a-gaza-va-depasser-le-stade-du-symbole_8338766.html#xtor=RSS-3-%5Bmonde%5D
-  Tandis qu'1,4 millions de Palestiniens survivent "sous tente" et que 600 000 autres vivent "dans des bâtiments qui tiennent à peine debout", délivrer l'aide humanitaire dans la bande de Gaza reste "l'absolue priorité",…
-- [21/12 16:00] franceinfo — Allemagne : en Saxe-Anhalt, l’AfD veut soutenir un art "patriote"
-  https://www.franceinfo.fr/monde/europe/allemagne/allemagne-en-saxe-anhalt-l-afd-veut-soutenir-un-art-patriote_8338709.html#xtor=RSS-3-%5Bmonde%5D
-  🇩🇪En Saxe-Anhalt, ce Land d’Allemagne de l'Est désormais dirigé par l'extrême-droite, l'AfD entend faire signer aux institutions culturelles un engagement à produire des œuvres qui renforcent l'identité nationale allema…
-- [21/12 15:56] franceinfo — Explosion meurtrière dans une usine en Serbie : l'Union européenne se dit "profondément préoccupée" par les informations évoquant l'implication de la Russie
-  https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-meurtriere-dans-une-usine-en-serbie-l-union-europeenne-se-dit-profondement-preoccupee-par-les-informations-evoquant-l-implication-de-la-russie_8338667.html#xtor=RSS-3-[lestitres]
-  De son côté, la Russie a dit souhaiter être associé à l'enquête, tout en dénonçant des "insinuations" de "certains médias occidentaux".
-- [21/12 15:48] franceinfo — Plus d'une semaine après l'explosion d'une mine en Inde ayant fait au moins 42 morts, les chances de retrouver les derniers survivants s'amenuisent
-  https://www.franceinfo.fr/monde/inde/plus-d-une-semaine-apres-l-explosion-d-une-mine-en-inde-ayant-fait-au-moins-42-morts-les-chances-de-retrouver-les-derniers-survivants-s-amenuisent_8338427.html#xtor=RSS-3-[lestitres]
-  L'explosion a eu lieu le 13 décembre, dans la mine de Chinakuri. Causé par une accumulation de méthane, l'accident a piégé dans la mine au moins 58 travailleurs enregistrés ce jour-là.
+- [21/12 16:00] Le Figaro — Le «Pelicot anglais» condamné à la prison à vie pour avoir drogué et violé son épouse pendant 13 ans
+  https://www.lefigaro.fr/international/viols-de-sa-femme-sous-soumission-chimique-le-pelicot-anglais-bientot-fixe-sur-son-sort-20261221
+  Ancien élu conservateur, le Britannique de 50 ans recrutait sur Internet des inconnus pour agresser sexuellement son épouse à leur domicile.
 - [21/12 15:45] Le Monde — Benyamin Nétanyahou assure que Gadi Eisenkot a annulé une frappe contre l’Iran, lui dément
   https://www.lemonde.fr/international/article/2026/12/21/benyamin-netanyahou-assure-que-gadi-eisenkot-a-annule-une-frappe-contre-l-iran-lui-dement_6824092_3210.html
   L’ancien premier ministre israélien « répand des mensonges et des contrevérités aussi naturellement qu’il respire », a répondu Yashar, le parti de son successeur.
-- [21/12 15:32] franceinfo — Au moins huit morts et 20 blessés dans des frappes israéliennes sur la bande de Gaza, selon les secours
-  https://www.franceinfo.fr/monde/proche-orient/israel-palestine/au-moins-huit-morts-et-vingt-blesses-dans-des-frappes-israeliennes-sur-la-bande-de-gaza-selon-les-secours_8338691.html#xtor=RSS-3-[lestitres]
-  L'armée israélienne poursuit ses frappes dans la bande de Gaza, malgré le cessez-le-feu conclu avec le Hamas en octobre 2025 et la récente entrée en fonction du gouvernement de Gadi Eisenkot.
-- [21/12 15:00] Le Monde — Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie
-  https://www.lemonde.fr/international/article/2026/12/21/staline-modele-de-vertu-et-de-clairvoyance-d-une-serie-televisee-a-succes-en-russie_6824085_3210.html
-  « Poutine et Staline sont équivalents », selon Vladimir Bortko, le réalisateur d’un récent biopic à la gloire de l’ancien dictateur soviétique, dont près d’une centaine de bustes et de statues ont été érigés en Russie s…
-- [21/12 14:18] Le Monde — En Azerbaïdjan, mort en prison d’un journaliste incarcéré depuis deux ans dans le cadre d’une campagne de répression
-  https://www.lemonde.fr/international/article/2026/12/21/en-azerbaidjan-mort-en-prison-d-un-journaliste-incarcere-depuis-deux-ans-dans-le-cadre-d-une-campagne-de-repression_6824081_3210.html
-  La mort de Natig Javadli relance les appels d’ONG à enquêter sur les conditions de détention des journalistes en Azerbaïdjan, où la répression contre la presse indépendante s’intensifie.
 - [21/12 13:43] Le Monde — En Thaïlande, une enquête ouverte pour traite d’êtres humains après la découverte de 240 migrants sur des îles au large de la province de Krabi
   https://www.lemonde.fr/international/article/2026/12/21/en-thailande-une-enquete-ouverte-pour-traite-d-etres-humains-apres-la-decouverte-de-240-migrants-sur-des-iles-au-large-de-la-province-de-krabi_6824078_3210.html
   Des migrants retenus contre rançon sur des îles isolées de Krabi témoignent de violences et de privations, révélant l’ampleur du trafic humain dans la région.
-- [21/12 13:43] franceinfo — Pourquoi Emmanuel Macron se rend-il au Liban à la rencontre des soldats français de la Finul ?
-  https://www.franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html#xtor=RSS-3-%5Bpolitique%5D
-  Le président de la République est attendu lundi pour célébrer les fêtes de fin d'année auprès des Casques bleus français déployés dans le sud du Liban, près de la frontière avec Israël, alors qu'ils préparent leur dépar…
-- [21/12 13:35] Le Monde — EN DIRECT, guerre en Ukraine : Volodymyr Zelensky ordonne de renforcer la défense aérienne de Zaporijia
-  https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-volodymyr-zelensky-ordonne-de-renforcer-la-defense-aerienne-de-zaporijia_6823647_3210.html
-  Le président ukrainien a affirmé que la situation dans cette ville du sud du pays était « actuellement extrêmement difficile » en raison de l’augmentation du nombre d’attaques de drones et de bombardements russes.
-- [21/12 12:30] Le Monde — Au Royaume-Uni, l’extrême droite s’ancre dans le paysage politique, malgré scandales et controverses
-  https://www.lemonde.fr/international/article/2026/12/21/au-royaume-uni-l-extreme-droite-s-ancre-dans-le-paysage-politique-malgre-scandales-et-controverses_6824073_3210.html
-  Après un pic historique à 29 % lors d’élections régionales aux printemps 2025 et 2026, Reform UK se situe autour de 21 % des intentions de vote. Ce score le place en deuxième ou troisième force du pays. Plus radical, le…
 - [21/12 10:48] Le Monde — La justice turque rouvre l’enquête sur l’assassinat du journaliste Hrant Dink, de nouveaux éléments ayant été présentés par la famille
   https://www.lemonde.fr/international/article/2026/12/21/la-justice-turque-rouvre-l-enquete-sur-l-assassinat-du-journaliste-hrant-dink-de-nouveaux-elements-ayant-ete-presentes-par-la-famille_6824060_3210.html
   Hrant Dink, rédacteur en chef du journal bilingue en turc et en arménien « Agos », avait été tué en 2007 de deux balles dans la tête devant le siège de sa publication, à Istanbul.
@@ -101,11 +62,35 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [20/12 13:39] Le Figaro — Slogans anti-Arabes, policiers blessés : à Tel Aviv, les manifestations des partisans de Benyamin Netanyahou dégénèrent
   https://www.lefigaro.fr/international/slogans-anti-arabes-policiers-blesses-a-tel-aviv-les-manifestations-des-partisans-de-benyamin-netanyahou-degenerent-20261220
   Un rassemblement organisé par l’opposition de droite contre le nouveau gouvernement de Gadi Eisenkot, à l’appel de l’ex-premier ministre, a été émaillé de violences samedi soir.
-- [20/12 12:05] Le Figaro — Au Yémen, au cœur des derniers bastions qui résistent à la puissante armée des rebelles houthis
-  https://www.lefigaro.fr/international/au-yemen-au-coeur-des-derniers-bastions-qui-resistent-a-la-puissante-armee-des-rebelles-houthis-le-recit-des-envoyees-speciales-du-figaro-magazine-20261218
-  EXCLUSIF - Dans ce pays en proie à la guerre civile, des combattants gouvernementaux aux unités disparates affrontent des rebelles armés de drones, et dont les cellules dormantes commettent de plus en plus d’attentats e…
 
 ## France
+- [21/12 18:07] Le Monde — Cuisine, politique et déconnade… Les « occupations » étudiantes, fragile laboratoire d’une jeunesse qui ne veut pas plier
+  https://www.lemonde.fr/campus/article/2026/12/21/cuisine-politique-et-deconnade-les-occupations-etudiantes-fragile-laboratoire-d-une-jeunesse-qui-ne-veut-pas-plier_6824116_4401467.html
+  « A l’intérieur des facs occupées » (2/2). « Le Monde » s’est rendu sur plusieurs campus universitaires comme Jussieu ou Paris-VIII, où se tenaient des mobilisations créatives, blagueuses et autogérées. Malgré cet élan,…
+- [21/12 18:01] Le Figaro — « Un problème de luxe » : les stations de ski croulent sous la neige pour les fêtes, mais le soleil manque à l’appel
+  https://www.lefigaro.fr/voyages/un-probleme-de-luxe-les-stations-de-ski-croulent-sous-la-neige-pour-les-fetes-mais-le-soleil-manque-a-l-appel-20261221
+  Les vacanciers arrivent, la neige aussi. En montagne, ce Noël a tout pour plaire, à condition de ne pas trop compter sur le ciel bleu.
+- [21/12 18:00] Le Figaro — Pourquoi Amine Kessaci quitte ses fonctions de porte-parole des Écologistes
+  https://www.lefigaro.fr/politique/amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-conclu-avec-lfi-20261221
+  Le militant marseillais explique ne pas pouvoir «partager» ni «incarner» le rapprochement avec le mouvement de Jean-Luc Mélenchon. Il entend rester fidèle à ses convictions, a-t-il indiqué sur X.
+- [21/12 18:00] Le Monde — IA et politique : une étude de Sciences Po lève le voile sur les affinités politiques des principaux chatbots
+  https://www.lemonde.fr/pixels/article/2026/12/21/ia-et-politique-une-etude-de-sciences-po-leve-le-voile-sur-les-affinites-politiques-des-principaux-chatbots_6824112_4408996.html
+  En moyenne, les intelligences artificielles tendent à pencher vers le centre gauche dans leurs réponses, révèle une étude du médialab rendue publique lundi. Les chercheurs relèvent toutefois des évolutions dans le temps…
+- [21/12 17:58] Le Figaro — Lyon : un pitbull mord les passants et attaque la police, qui réplique en lui tirant dessus
+  https://www.lefigaro.fr/lyon/lyon-un-pitbull-mord-les-passants-et-attaque-la-police-qui-replique-en-lui-tirant-dessus-20261221
+  Un chien de type American Staffordshire s’en est pris à plusieurs passants, dimanche matin, dans le quartier de la Guillotière à Lyon.
+- [21/12 17:39] Le Monde — La justice ordonne la communication des dépenses de la région Auvergne-Rhône-Alpes sous la présidence de Laurent Wauquiez
+  https://www.lemonde.fr/politique/article/2026/12/21/la-justice-ordonne-la-communication-des-depenses-de-la-region-auvergne-rhone-alpes-sous-la-presidence-de-laurent-wauquiez_6824107_823448.html
+  Président de la région de 2016 à 2024, Laurent Wauquiez avait été épinglé dans un rapport de la chambre régionale des comptes, qui dénonçait globalement un manque de transparence et des frais de communication autour de…
+- [21/12 17:30] Le Monde — En Savoie, la route des gorges de l’Arly, l’une des plus coûteuses de France, de nouveau fermée pour l’hiver
+  https://www.lemonde.fr/planete/article/2026/12/21/en-savoie-la-route-des-gorges-de-l-arly-l-une-des-plus-couteuses-de-france-de-nouveau-fermee-pour-l-hiver_6824104_3244.html
+  Un éboulement de 3 000 m³ s’est produit sur ce tronçon de la RD 1212, le 30 novembre. Le conseil départemental a dépensé plus de 40 millions d’euros en travaux depuis 2016 pour cette voie, sujette à des fermetures à rép…
+- [21/12 17:30] Le Monde — En Algérie, Kamel Chikhi, dit « le Boucher », condamné à la perpétuité dans l’affaire des « 701 kilos de cocaïne »
+  https://www.lemonde.fr/afrique/article/2026/12/21/en-algerie-kamel-chikhi-dit-le-boucher-condamne-a-la-perpetuite-dans-l-affaire-des-701-kilos-de-cocaine_6824103_3212.html
+  Huit ans après la saisie record opérée dans le port d’Oran, le principal accusé a échappé à la peine de mort, pourtant réclamée par l’exécutif dans les affaires de trafic de stupéfiants. En 2018, l’affaire était devenue…
+- [21/12 17:07] Le Figaro — « Ceux qui s’attendent à un premier ministre d’affaires courantes vont être déçus » : à Matignon, la dernière ligne droite de Sébastien Lecornu
+  https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221
+  DÉCRYPTAGE - Bien parti pour rester en poste jusqu’à la fin du mandat, le chef du gouvernement devrait devenir le plus pérenne du second quinquennat d’Emmanuel Macron. Avant de s’envoler pour la Guyane, il a défini son…
 - [21/12 17:06] Le Figaro — « Une vraie accélération » : Nice attire de nouveaux habitants, mais continue de vieillir
   https://www.lefigaro.fr/nice/une-vraie-acceleration-nice-attire-de-nouveaux-habitants-mais-continue-de-vieillir-20261221
   La cinquième ville de France confirme son statut de métropole avec environ 18 000 résidents supplémentaires dans un contexte de forte croissance pour les Alpes-Maritimes.
@@ -115,111 +100,36 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 17:00] Le Figaro — Courses, mails, voyages… Le Figaro a testé Muse, l’assistant IA de Meta qui promet de tout faire à notre place
   https://www.lefigaro.fr/secteur/high-tech/courses-mails-voyages-le-figaro-a-teste-muse-l-assistant-ia-de-meta-qui-promet-de-tout-faire-a-notre-place-20261221
   Jusqu’ici, les assistants d’intelligence artificielle répondaient à nos questions. Le nouvel agent IA de Meta entend aller beaucoup plus loin… à condition de lui confier nos données personnelles.
-- [21/12 16:59] Ouest-France — Déraillement d’une rame d’essai sur la ligne Intercités Paris-Toulouse : la circulation des trains va être rétablie avant Noël
-  https://www.ouest-france.fr/economie/transports/train/deraillement-dune-rame-dessai-sur-la-ligne-intercites-paris-toulouse-la-circulation-des-trains-va-etre-retablie-avant-noel-28006fe8-fd52-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La circulation des trains entre Cahors et Montauban va être rétablie jeudi 24 décembre, a annoncé la SNCF. Elle avait été interrompue après le déraillement d’une rame d’essai le 10 décembre.
 - [21/12 16:59] Le Figaro — EN DIRECT - Présidentielle 2027 : «Il y a une certaine forme de rupture qui plaît», le président de l’UDI n’exclut pas de soutenir David Lisnard
   https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-raphael-glucksmann-laurent-nunez-bernard-cazeneuve-20261221
   Un sondage publié dimanche continue de donner Jean-Luc Mélenchon et David Lisnard au coude-à-coude pour accéder au second tour de l’élection présidentielle, le candidat Nouvelle Énergie faisant jeu égal contre Marine Le…
 - [21/12 16:57] Le Monde — Geneviève Bujold, légende du cinéma canadien, est morte à l’âge de 84 ans
   https://www.lemonde.fr/disparitions/article/2026/12/21/genevieve-bujold-legende-du-cinema-canadien-est-morte-a-l-age-de-84-ans_6824100_3382.html
   Elle est devenue une vedette internationale pour son interprétation d’Anne Boleyn dans « Anne des mille jours », de Charles Jarrott (1969), rôle qui lui vaut le Golden Globe de la meilleure actrice. Elle s’est éteinte v…
-- [21/12 16:45] Le Figaro — Sébastien Proto, président du groupe Elsan : « Les établissements de santé sont moins bien protégés de l’inflation que les sociétés d’autoroutes »
-  https://www.lefigaro.fr/conjoncture/sebastien-proto-president-du-groupe-elsan-les-etablissements-de-sante-sont-moins-bien-proteges-de-l-inflation-que-les-societes-d-autoroutes-20261221
-  ENTRETIEN - Le patron du leader de l’hospitalisation privée s’est confié au Figaro sur le budget 2027, qui accroît selon lui les faiblesses du système de santé français, menacé de déclassement.
-- [21/12 16:43] Le Figaro — Lyon : un pitbull mord les passants et attaque la police, qui réplique en lui tirant dessus
-  https://www.lefigaro.fr/lyon/lyon-un-pitbull-mord-les-passants-et-attaque-la-police-qui-replique-en-lui-tirant-dessus-20261221
-  Un chien de type American Staffordshire s’en est pris à plusieurs passants, dimanche matin, dans le quartier de la Guillotière à Lyon.
-- [21/12 16:43] Ouest-France — Deux jours après la manifestation contre la vie chère, trois participants condamnés pour violences contre la police
-  https://www.ouest-france.fr/societe/justice/deux-jours-apres-la-manifestation-contre-la-vie-chere-trois-participants-condamnes-pour-violences-contre-la-police-4130ef8c-fd17-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Trois hommes âgés de 20, 30 et 32 ans ont été condamnés ce lundi 21 décembre 2026 à de la prison avec sursis pour des violences en marge de la manifestation contre la vie chère du samedi 19 décembre 2026 au Mans.
-- [21/12 16:43] Ouest-France — Ikea, Fnac-Darty, « L’Express », « Charlie Hebdo »… Plusieurs entreprises et sites victimes de cyberattaques à quelques jours de Noël
-  https://www.ouest-france.fr/societe/cyberattaque/ikea-fnac-darty-lexpress-charlie-hebdo-plusieurs-entreprises-et-sites-victimes-de-cyberattaques-a-quelques-jours-de-noel-095f52e2-fd49-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les cyberattaques se multiplient des derniers jours. Après Leclerc et Eurostar, Ikea et Fnac-Darty ont révélé lundi 21 décembre avoir été ciblés. Dans un courriel adressé à ses abonnés, « Charlie Hebdo » explique que «…
-- [21/12 16:39] Ouest-France — Elle trouve une bouteille à la mer dans la Somme à 18 ans et va rencontrer l’auteur du message près de 40 ans plus tard
-  https://www.ouest-france.fr/societe/elle-trouve-une-bouteille-a-la-mer-dans-la-somme-a-18-ans-et-va-rencontrer-lauteur-du-message-pres-de-40-ans-plus-tard-c14f8b74-fd53-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Une bouteille jetée à la mer a donné naissance à une amitié de près de 40 ans entre une Française et un Indien installé aux États-Unis. Depuis la découverte du message sur une plage de Fort-Mahon (Somme), les deux corre…
 - [21/12 16:30] Le Monde — Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html
   L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes.
-- [21/12 16:28] Ouest-France — Enfant placé, rassemblement de gens du voyage, dispositif de sécurité XXL : confusion autour d’une prétendue audience au tribunal de Lorient
-  https://www.ouest-france.fr/societe/faits-divers/enfant-place-rassemblement-de-gens-du-voyage-dispositif-de-securite-xxl-confusion-autour-dune-pretendue-audience-au-tribunal-de-lorient-ce06bd82-fd31-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un dispositif de sécurité XXL a été déployé ce lundi 21 décembre 2026 devant le tribunal de Lorient (Morbihan) après l’écho propagé sur différents canaux d’une prétendue audience devant le tribunal des enfants et d’un r…
 - [21/12 16:27] Le Monde — Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen
   https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html
   Des membres de La France insoumise, dont le député Eric Coquerel, regrettent de ne pas avoir été prévenus par les autorités et d’avoir découvert le projet d’attentat dans la presse.
-- [21/12 16:25] Ouest-France — Deux strip-teaseuses pour un show dans la cour de l’École royale militaire de Bruxelles : la polémique enfle en Belgique
-  https://www.ouest-france.fr/europe/belgique/deux-strip-teaseuses-pour-un-show-dans-la-cour-de-lecole-royale-militaire-de-bruxelles-la-polemique-enfle-en-belgique-e3991ccc-fd4e-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le 7 décembre dernier, un spectacle de strip-tease a été organisé au sein de l’École royale militaire (ERM) de Bruxelles (Belgique) pour la Saint-Nicolas. La hiérarchie, qui affirme ne pas avoir été informée du contenu…
-- [21/12 16:21] Ouest-France — Adolescent de 15 ans mort après trois passages aux urgences de Mont-de-Marsan : une enquête ouverte, notamment sur sa prise en charge
-  https://www.ouest-france.fr/societe/faits-divers/adolescent-de-15-ans-mort-apres-trois-passages-aux-urgences-de-mont-de-marsan-une-enquete-ouverte-notamment-sur-sa-prise-en-charge-42a48c40-fd42-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La mère de Swann, 15 ans, a déposé plainte après la mort de celui-ci aux urgences de Mont-de-Marsan (Landes), dimanche 13 décembre. Il s’était rendu à l’hôpital à trois reprises entre le jeudi et le dimanche. Une enquêt…
-- [21/12 16:19] franceinfo — Comment retenir un proche qui a trop bu ? Une intelligence artificielle vous aide à trouver les bons mots
-  https://www.franceinfo.fr/internet/intelligence-artificielle/comment-retenir-un-proche-qui-a-trop-bu-une-intelligence-artificielle-vous-aide-a-trouver-les-bons-mots_8338649.html#xtor=RSS-3-[lestitres]
-  Trouver les bons arguments face à un proche alcoolisé qui insiste pour prendre le volant n'est pas toujours facile. Une start-up française a imaginé un outil permettant de s'exercer à cette conversation délicate. France…
-- [21/12 16:12] Le Figaro — Le Japon ou la Corée du Sud dans le «Made in Europe» : tout comprendre à cette proposition qui fait débat à Bruxelles
-  https://www.lefigaro.fr/conjoncture/le-japon-ou-la-coree-du-sud-dans-le-made-in-europe-tout-comprendre-a-cette-proposition-qui-fait-debat-a-bruxelles-20261204
-  Lundi, les Vingt-Sept ont échoué à s’entendre sur la définition du «Made in Europe» dans l’automobile. Ces discussions ont eu lieu dans le cadre d’une proposition de règlement de la Commission européenne, censé défendre…
 - [21/12 15:54] Le Monde — Automobile : les pays de l’UE échouent à se mettre d’accord sur une définition du « made in Europe »
   https://www.lemonde.fr/economie/article/2026/12/21/automobile-les-pays-de-l-ue-echouent-a-se-mettre-d-accord-sur-une-definition-du-made-in-europe_6824093_3234.html
   Les discussions sur l’avenir de l’industrie automobile européenne se heurtent à des désaccords persistants, repoussant toute décision majeure à 2027.
 - [21/12 15:53] Le Figaro — Ikea : une cyberattaque expose les données personnelles de clients de plusieurs pays
   https://www.lefigaro.fr/secteur/high-tech/ikea-une-cyberattaque-expose-les-donnees-personnelles-de-clients-de-plusieurs-pays-20261221
   Parmi les informations compromises se trouvent les noms ou pseudonymes, ainsi que les adresses e-mail des clients ayant publié des avis en ligne en 2024 ou avant.
-- [21/12 15:50] franceinfo — Le groupe Fnac Darty visé par une cyberattaque, des coordonnées susceptibles d'être compromises
-  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-groupe-fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises_8338748.html#xtor=RSS-3-[lestitres]
-  "Aucune donnée bancaire ni aucun mot de passe n'est concerné" par l'attaque, précise le groupe dans un mail envoyé à ses clients.
-- [21/12 15:49] Le Figaro — «Je pensais qu’en arrêt, je n’avais plus de comptes à leur rendre» : elles racontent ce que leur a coûté un voyage pendant un arrêt maladie
-  https://www.lefigaro.fr/voyages/conseils/je-pensais-qu-en-arret-je-n-avais-plus-de-comptes-a-leur-rendre-elles-racontent-ce-que-leur-a-coute-un-voyage-pendant-un-arret-maladie-20261221
-  TÉMOIGNAGES - L’une a été licenciée après des vacances en Espagne, l’autre a perdu une partie de ses indemnités. Que risque-t-on vraiment à voyager pendant un arrêt maladie ? Deux spécialistes du droit du travail nous r…
-- [21/12 15:46] Le Figaro — Automobile : l’UE échoue à trouver un compromis pour soutenir l’industrie face à la concurrence chinoise
-  https://www.lefigaro.fr/societes/automobile-l-ue-echoue-a-trouver-un-compromis-pour-soutenir-l-industrie-face-a-la-concurrence-chinoise-20261221
-  Malgré six mois de travail, les discussions continuent d’achopper sur la définition du «Made in Europe» qui ouvre le droit à des subventions, ainsi que sur une réduction des émissions de CO2.
 - [21/12 15:37] Le Figaro — «Dans la famille “qui se fait du souci pour les plus riches”, je voudrais…» : Le Figaro a testé le jeu de LFI pour convaincre vos parents à Noël de voter Mélenchon
   https://www.lefigaro.fr/elections/presidentielles/dans-la-famille-qui-se-fait-du-souci-pour-les-plus-riches-je-voudrais-le-figaro-a-teste-le-jeu-de-lfi-pour-convaincre-vos-parents-a-noel-de-voter-melenchon-20261219
   Après avoir suggéré aux jeunes de gauche d’esquiver grand-tante Jacqueline, La France Insoumise leur propose d’essayer de convaincre par les idées plus que par le chantage affectif. À l’aide d’un jeu des 7 familles.
-- [21/12 15:36] franceinfo — Les données personnelles de clients d'Ikea exposées après une cyberattaque
-  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-donnees-personnelles-de-clients-d-ikea-exposees-apres-une-cyberattaque_8338727.html#xtor=RSS-3-[lestitres]
-  L'attaque en ligne a visé un prestataire du géant de l'ameublement, Yotpo, compromettant les données de plusieurs clients de plusieurs pays.
-- [21/12 15:35] franceinfo — Un réseau de stupéfiants fournissant les stations de ski en Savoie a été démantelé par la gendarmerie
-  https://www.franceinfo.fr/societe/drogue/un-reseau-de-stupefiants-fournissant-les-stations-de-ski-en-savoie-a-ete-demantele-par-la-gendarmerie_8338736.html#xtor=RSS-3-[lestitres]
-  Le réseau, dirigé par des ressortissants albanais installés à Lyon, acheminait les substances illicites vers la vallée de Tarentaise.
 - [21/12 15:32] Le Monde — En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île
   https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html
   Classé vulnérable par l’Union internationale pour la conservation de la nature, l’ours polaire est protégé en Islande, où la loi permet toutefois de l’abattre s’il représente un danger pour les personnes ou le bétail.
 - [21/12 15:01] Le Monde — Israël nomme son premier ambassadeur au Maroc, après une mesure similaire de Rabat
   https://www.lemonde.fr/afrique/article/2026/12/21/israel-nomme-son-premier-ambassadeur-au-maroc-apres-une-mesure-similaire-de-rabat_6824086_3212.html
   Meir Cohen, ancien ministre et natif du Maroc, prendra ses fonctions à Rabat mi-2027, a annoncé le chef de la diplomatie israélienne, Yaïr Lapid.
-- [21/12 15:00] Le Monde — Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin
-  https://www.lemonde.fr/argent/article/2026/12/21/derriere-les-investissements-en-cryptomonnaies-de-jeunes-hommes-toujours-aussi-convaincus-par-la-performance-du-bitcoin_6824084_1657007.html
-  L’Autorité des marchés financiers a publié une enquête à grande échelle pour mieux comprendre les rapports qu’entretiennent les Français avec les cryptoactifs.
 - [21/12 14:43] Le Figaro — «On ne va pas s’arrêter de chercher, il faut le retrouver» : l’inquiétude et la détresse des proches de Luka, disparu à la sortie d’une discothèque allemande
   https://www.lefigaro.fr/actualite-france/on-ne-va-pas-s-arreter-de-chercher-il-faut-le-retrouver-l-inquietude-et-la-detresse-des-proches-de-luka-disparu-a-la-sortie-d-une-discotheque-allemande-20261221
   RÉCIT - Dix jours après sa disparition à Kehl (Allemagne), ville séparée de Strasbourg par le Rhin, le jeune homme de 21 ans reste introuvable. Alors que la police allemande poursuit son enquête, son père réclame une me…
-- [21/12 14:34] franceinfo — VIDEO. Projet d'attaque terroriste déjoué visant notamment LFI : le passage à l'acte n'était pas "imminent" mais "était envisageable à relativement court terme", dit le procureur national antiterrori…
-  https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html#xtor=RSS-3-%5Bpolitique%5D
-  Olivier Christen précise sur franceinfo lundi que le projet d'attaque terroriste déjoué visant LFI, et des personnalités d'autres bords politiques, était envisageable à court terme, avec des "éléments de préparation qui…
-- [21/12 14:13] Le Monde — Appel à témoignages : vous êtes prof stagiaire depuis la rentrée ? Racontez-nous
-  https://www.lemonde.fr/campus/appel-temoignages/2026/12/21/appel-a-temoignages-vous-etes-prof-stagiaire-depuis-la-rentree-racontez-nous_6824080_4401467.html
-  Vous avez été admis au nouveau concours des enseignants ou vous êtes actuellement en master M2E ? Racontez-nous vos débuts de formation ou de carrière.
-- [21/12 12:32] franceinfo — "David Lisnard, c’est bizarre qu’il ait pas été élu Miss France" s'interroge Julien Odoul
-  https://www.franceinfo.fr/elections/david-lisnard-c-est-bizarre-qu-il-ait-pas-ete-elu-miss-france-s-interroge-julien-odoul_8338559.html#xtor=RSS-3-%5Bpolitique%5D
-  Le RN, par la voix de son porte-parole Julien Odoul dénonce le double-jeu de David Lisnard. Qui, selon lui, pour être élu, ne pourra pas se passer des voix macronistes.
-- [21/12 12:16] franceinfo — Prix de l'énergie : "Je pense qu'on a atteint le pic, mais le gouvernement doit regarder comment faire baisser la facture des Français", estime Thierry Bros, spécialiste des questions énergétiques
-  https://www.franceinfo.fr/environnement/energie/prix-de-l-energie-je-pense-qu-on-a-atteint-le-pic-mais-le-gouvernement-doit-regarder-comment-faire-baisser-la-facture-des-francais-estime-thierry-bros-specialiste-des-questions-energetiques_8338475.html#xtor=RSS-3-%5Bpolitique%5D
-  Alors que Sébastien Lecornu réunit ses ministres à Matignon ce lundi 21 décembre pour discuter des perspectives énergétiques pour l'hiver 2026-2027, Thierry Bros, professeur à Sciences Po Paris, apporte son éclairage su…
-- [21/12 11:57] franceinfo — ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?
-  https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html#xtor=RSS-3-%5Bpolitique%5D
-  Après le rejet de ses questions prioritaires de constitutionnalité la semaine dernière, la candidate du RN veut maintenant que la Cour de cassation dévoile son jeu.
-- [21/12 11:00] franceinfo — Un attentat déjoué, des politiques visés
-  https://www.franceinfo.fr/politique/un-attentat-dejoue-des-politiques-vises_8338353.html#xtor=RSS-3-%5Bpolitique%5D
-  Que sait-on du projet d'attentat de 2 jeunes hommes qui visaient des politiques et des médias ? Les deux suspects, des adolescents de 17 et 18 ans, ont été mis en examen pour "association de malfaiteurs terroriste crimi…
-- [21/12 10:42] franceinfo — Projet d'attaque terroriste déjoué : "Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne", affirme le député RN Julien Odoul
-  https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-les-larmes-de-crocodile-de-m-melenchon-ne-vont-emouvoir-personne-affirme-le-depute-rn-julien-odoul_8338293.html#xtor=RSS-3-%5Bpolitique%5D
-  Selon le député du parti d'extrême droite, invité sur franceinfo lundi, la France insoumise "fait de la violence son carburant", alors que le parti de Jean-Luc Mélenchon a été la cible d'un projet d'attaque terroriste.
-- [21/12 10:22] franceinfo — Projet d'attentat déjoué : "Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé", estime la ministre Éléonore Caroit
-  https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html#xtor=RSS-3-%5Bpolitique%5D
-  Interrogée ce lundi 21 décembre sur les révélations concernant un attentat déjoué contre des cibles politiques, dont le siège de LFI, la ministre déléguée auprès du ministre de l'Europe et des Affaires étrangères déplor…
 - [21/12 08:30] Le Figaro — Pourquoi de plus en plus de jeunes Français partent à l’étranger après leur bac
   https://www.lefigaro.fr/actualite-france/pourquoi-de-plus-en-plus-de-jeunes-francais-partent-a-l-etranger-apres-leur-bac-20261221
   TÉMOIGNAGES - Depuis près de dix ans, les bacheliers français s’exportent plus que jamais. Mais pas tous pour les mêmes raisons.
@@ -238,65 +148,20 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [20/12 18:00] Le Figaro — Incendie de Crans-Montana : qui va payer le coût « vertigineux » du drame ?
   https://www.lefigaro.fr/actualite-france/incendie-de-crans-montana-qui-va-payer-le-cout-vertigineux-du-drame-20261220
   ENQUÊTE - Près d’un an après l’incendie du Constellation, l’indemnisation des victimes s’annonce longue et incertaine. Des avocats évaluent la facture entre 500 millions et 1 milliard de francs suisses (entre 540 millio…
-- [20/12 18:00] Le Monde — Plongée dans les facs occupées, où une jeunesse se politise et s’invente un autre monde : « Je ne savais pas qu’on pouvait s’éduquer comme ça »
-  https://www.lemonde.fr/societe/article/2026/12/20/plongee-dans-les-facs-occupees-ou-une-jeunesse-se-politise-et-s-invente-un-autre-monde-je-ne-savais-pas-qu-on-pouvait-s-eduquer-comme-ca_6823770_3224.html
-  « A l’intérieur des facs occupées » (1/2). Pendant plusieurs semaines, « Le Monde » a pu se rendre sur plusieurs « occupations », lancées sur des campus universitaires, comme Jussieu, Nanterre, Paris 8 ou Paris Cité, où…
 - [20/12 17:40] Le Figaro — En Seine-Saint-Denis, l’État frappe les Frères musulmans au portefeuille
   https://www.lefigaro.fr/actualite-france/en-seine-saint-denis-l-etat-frappe-les-freres-musulmans-au-portefeuille-20261220
   INFO LE FIGARO - Trois structures de financement liées à la mouvance frériste ont été dissoutes sur décision judiciaire entre 2024 et 2026. Une quatrième procédure est en cours.
-- [20/12 16:00] Le Monde — A La Réunion, un appel à ne plus oublier la traite négrière dans l’océan Indien
-  https://www.lemonde.fr/societe/article/2026/12/20/a-la-reunion-un-appel-a-ne-plus-oublier-la-traite-negriere-dans-l-ocean-indien_6823757_3224.html
-  A l’occasion de la journée de commémoration de l’abolition de l’esclavage dans l’île en 1848, des historiens et des professeurs d’histoire-géographie demandent à intégrer l’histoire de la traite dans les colonies frança…
 
 ## Gendarmerie-police-justice
-- [21/12 17:05] franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir "à la mouvance du nihilisme violent" et qui voulaient s'en prendre à des politiques et des médias
-  https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]
-  Les deux suspects, des adolescents de 17 et 18 ans, ont été mis en examen pour "association de malfaiteurs terroriste criminelle".
-- [21/12 17:01] franceinfo — Philip Young condamné à la prison à vie pour avoir drogué, violé et livré sa femme Joanne à des inconnus pendant treize ans
-  https://www.franceinfo.fr/faits-divers/affaire-des-viols-de-mazan/philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-viole-et-livre-sa-femme-joanne-a-des-inconnus-pendant-treize-ans_8338802.html#xtor=RSS-3-[lestitres]
-  Cet ancien élu conservateur administrait de fortes doses de médicaments à son ex-femme et recrutait en ligne des hommes pour l'agresser.
-- [21/12 16:56] franceinfo — Feux de poubelles, blocages… La tension monte dans le Morbihan après le placement d'un enfant de la communauté des gens du voyage
-  https://www.franceinfo.fr/faits-divers/feux-de-poubelles-blocages-la-tension-monte-dans-le-morbihan-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8338694.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Depuis quatre jours, la communauté des gens du voyage se mobilise dans le Morbihan après le placement d'un garçon de 9 ans, à la suite d'un signalement pour violences intrafamiliales. Ses parents contestent la décision…
-- [21/12 16:48] Ouest-France — Le Britannique Philip Young condamné à la prison à vie pour avoir drogué et violé sa femme, livrée à des inconnus
-  https://www.ouest-france.fr/faits-divers/violence-sexuelle/viol/le-britannique-philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-et-viole-sa-femme-livree-a-des-inconnus-9098d610-fd4f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Philip Young, un Britannique de 50 ans, a été condamné ce lundi à la prison à vie pour avoir drogué, violé et livré sa femme à des inconnus durant quatorze ans. La victime, Joanne Young, avait décidé de renoncer à son a…
 - [21/12 16:26] Zone Militaire — Le Brésil commande seize avions de combat Gripen E/F de plus
   https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/
   Fin 2025, la force aérienne brésilienne [Força Aérea Brasileira – FAB] alignait douze avions de combat JAS-39 Gripen E/F – ou F-39 selon l’appellation locale – sur les trente-six commandés auprès de Saab en 2014, à l’is…
 - [21/12 16:12] Le Figaro — «Voir le monde brûler» : ce que révèle le projet terroriste de deux adolescents sur la mouvance du nihilisme violent
   https://www.lefigaro.fr/faits-divers/voir-le-monde-bruler-ce-que-revele-le-projet-terroriste-de-deux-adolescents-sur-la-mouvance-du-nihilisme-violent-20261221
   ENTRETIEN - Alexandre Rodde, chercheur associé au Centre de recherche de la Gendarmerie nationale (CRGN), décrypte les ressorts du nihilisme violent, une mouvance nourrie par des communautés numériques où la fascination…
-- [21/12 15:14] franceinfo — Des adolescents arrêtés pour avoir préparé un attentat
-  https://www.franceinfo.fr/l-actu-pour-les-jeunes/des-adolescents-arretes-pour-avoir-prepare-un-attentat_8338721.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Le 18 novembre, deux adolescents de 17 et 18 ans ont été arrêtés. Ils préparaient une attaque terroriste contre des hommes politiques.
-- [21/12 14:32] franceinfo — Ce que l'on sait des violences dans le Morbihan après le placement par la justice d'un enfant de la communauté des gens du voyage
-  https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-des-violences-dans-le-morbihan-apres-le-placement-par-la-justice-d-un-enfant-de-la-communaute-des-gens-du-voyage_8338380.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Agé de 9 ans, Denzel a dénoncé des violences intrafamiliales que contestent ses proches et le collectif des voyageurs du département.
-- [21/12 14:15] franceinfo — Projet d'attentat déjoué visant notamment LFI : quel est le profil des deux jeunes arrêtés ?
-  https://www.franceinfo.fr/faits-divers/terrorisme/une-fascination-pour-l-etat-islamique-qui-bascule-dans-une-fascination-des-tueurs-de-masse-le-profil-des-jeunes-suspectes-d-avoir-projete-un-attentat_8338628.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Deux jeunes âgés de 17 et 18 ans sont soupçonnés d'avoir préparé un attentat terroriste envisageable à court terme. Dans leur viseur, notamment, des personnalités politiques. Le ministre de l'Intérieur évoque des "indiv…
-- [21/12 13:56] franceinfo — Bloqué dans un ascenseur, un enfant chute de 6 mètres
-  https://www.franceinfo.fr/faits-divers/bloque-dans-un-ascenseur-un-enfant-chute-de-6-metres_8338643.html#xtor=RSS-3-%5Bfaits-divers%5D
-  À Vienne (Isère), un enfant de 12 ans a chuté d’environ six mètres dans la cage d’ascenseur de son immeuble, dimanche 20 décembre. L’ascenseur était en panne et il tentait de sortir de la cabine avec deux autres enfants…
-- [21/12 13:37] franceinfo — Un ado meurt après trois passages aux urgences
-  https://www.franceinfo.fr/l-actu-pour-les-jeunes/un-ado-meurt-apres-trois-passages-aux-urgences_8338625.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Que s’est-il passé à Mont-de-Marsan dans les Landes ? Swann, 15 ans, est décédé le 13 décembre dernier après s’être rendu 3 fois aux urgences. Sa mère témoigne.
-- [21/12 13:33] franceinfo — "Il y avait un petit trou, il est tombé jusqu'au zéro" : un enfant chute de plusieurs mètres en voulant s'extraire d'un ascenseur bloqué
-  https://www.franceinfo.fr/faits-divers/accident/il-y-avait-un-petit-trou-il-est-tombe-jusqu-au-zero-un-enfant-fait-une-chute-de-plusieurs-metres-en-voulant-s-extraire-d-un-ascenseur-bloque_8338613.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Un accident grave d'ascenseur s'est produit dimanche, à Vienne, en Isère. Trois enfants restés bloqués ont forcé les portes de l'appareil pour tenter de sortir. L'un d'eux est toujours hospitalisé ce lundi 21 décembre a…
 - [21/12 13:12] Zone Militaire — Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power»
   https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/
   Au lendemain de la Seconde Guerre Mondiale, la Norvège, la Suède et le Danemark eurent l’intention de créer une «Union de défense scandinave» afin de faire face à la menace soviétique. Mais ce projet fut abandonné en 19…
-- [21/12 11:32] franceinfo — TEMOIGNAGES. "Je te repasse le flambeau" : Gisèle Pelicot rencontre Joanne Young, victime de soumission chimique au Royaume-Uni
-  https://www.franceinfo.fr/societe/violences-faites-aux-femmes/temoignages-je-te-repasse-le-flambeau-gisele-pelicot-rencontre-joanne-young-victime-de-soumission-chimique-au-royaume-uni_8338269.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Gisèle Pelicot a rencontré à Paris mi-décembre Joanne Young, une Britannique de 49 ans victime de viols et de soumission chimique pendant treize ans. Comme la Française, elle a choisi de renoncer à son anonymat pour tém…
-- [21/12 10:51] franceinfo — "Je suis en colère, ils l'ont laissé mourir" : la mère du jeune Swann, décédé à 15 ans à l'hôpital de Mont-de-Marsan, porte plainte
-  https://www.franceinfo.fr/societe/justice/je-suis-en-colere-ils-l-ont-laisse-mourir-la-mere-du-jeune-swann-decede-a-15-ans-a-l-hopital-de-mont-de-marsan-porte-plainte_8338389.html#xtor=RSS-3-%5Bfaits-divers%5D
-  La mère du jeune Swann, décédé à 15 ans aux urgences de l'hôpital de Mont-de-Marsan (Landes), livre un témoignage poignant. L'adolescent avait été admis pour un simple mal de gorge. Une enquête a été ouverte.
-- [21/12 10:49] franceinfo — Projet d'attentat déjoué : le nihilisme violent est une "mouvance transnationale" et "essentiellement numérique", explique une spécialiste
-  https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-%5Bpolitique%5D
-  Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition d…
 - [21/12 03:07] Le Monde — Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »
   https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html
   Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention provis…
@@ -317,4 +182,11 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ». Originaires des Yvelines et des Bouches-du-Rhône, ils sont soupçonné…
 
 ## Diagnostic
-- Tri : 4 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
+- Tri : 4 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
+## Flux en erreur
+- franceinfo https://www.francetvinfo.fr/titres.rss : HTTPError HTTP Error 403: Forbidden
+- franceinfo https://www.francetvinfo.fr/monde.rss : HTTPError HTTP Error 403: Forbidden
+- franceinfo https://www.francetvinfo.fr/politique.rss : HTTPError HTTP Error 403: Forbidden
+- franceinfo https://www.francetvinfo.fr/faits-divers.rss : HTTPError HTTP Error 403: Forbidden
+- franceinfo https://www.francetvinfo.fr/justice.rss : HTTPError HTTP Error 403: Forbidden
+- Ouest-France https://www.ouest-france.fr/rss/une : HTTPError HTTP Error 403: Forbidden
