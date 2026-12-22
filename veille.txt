@@ -1,10 +1,25 @@
-VEILLE — généré le 2026-12-22 06:04 (heure de Paris)
+VEILLE — généré le 2026-12-22 06:35 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [22/12 06:27] Le Monde — Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »
+  https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html
+  Si elle était confirmée, cette vente, qualifiée d’illégale par l’organisation humanitaire et des parlementaires, donnerait au républicain une implantation durable au cœur de la capitale américaine.
+- [22/12 06:25] franceinfo — Le nouveau Premier ministre israélien, Gadi Eisenkot, va rencontrer Donald Trump aux Etats-Unis, l'Iran "principal sujet à l'ordre du jour"
+  https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html#xtor=RSS-3-[lestitres]
+  Il effectuera une visite éclair dans la résidence du président américain à Mar-a-Lago, en Floride.
 - [22/12 06:00] Le Monde — Emmanuel Macron et la politique de l’offre, de la « grande transformation » au sentiment de gâchis
   https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html
   Le chef de l’Etat, arrivé au pouvoir en 2017 sur la promesse d’une politique pro-entreprises, n’est pas parvenu à obtenir les résultats économiques espérés.
+- [22/12 06:00] Le Monde — Cuba, exsangue économiquement, vit sous la menace d’une intervention militaire américaine
+  https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html
+  L’île affronte une pénurie alimentaire et une crise énergétique dans le cadre d’un blocus imposé par Washington. Le président américain, Donald Trump, entretient le flou sur l’avenir du pays.
+- [22/12 05:59] franceinfo — "Il ne faut pas sous-estimer le risque de vide sécuritaire" : que va-t-il se passer dans le sud du Liban avec le départ progressif de la Finul ?
+  https://www.franceinfo.fr/monde/proche-orient/guerre/il-ne-faut-pas-sous-estimer-le-risque-de-vide-securitaire-que-va-t-il-se-passer-dans-le-sud-du-liban-avec-le-depart-progressif-de-la-finul_8338634.html#xtor=RSS-3-[lestitres]
+  Après le 31 décembre, les Casques bleus doivent entamer leur désengagement du terrain, faisant craindre une intensification du conflit entre Israël et le Hezbollah.
+- [22/12 05:58] franceinfo — Comment la destruction d'une usine d'explosifs en Serbie met en lumière les vulnérabilités européennes en matière d'armement
+  https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/comment-la-destruction-d-une-usine-d-explosifs-en-serbie-met-en-lumiere-les-vulnerabilites-europeennes-en-matiere-d-armement_8338406.html#xtor=RSS-3-[lestitres]
+  L'usine Prva Iskra, localisée à Baric, avait un rôle crucial dans la fourniture de TNT au reste de l'Europe. Sa destruction risque de poser des problèmes logistiques sur le continent.
 - [22/12 05:31] Le Monde — Course à la Maison Blanche : Marco Rubio laisse planer le doute sur sa candidature à l’investiture républicaine pour 2028
   https://www.lemonde.fr/international/article/2026/12/22/course-a-la-maison-blanche-marco-rubio-laisse-planer-le-doute-sur-sa-candidature-a-l-investiture-republicaine-pour-2028_6824338_3210.html
   Le chef de la diplomatie américaine, désormais à égalité dans les sondages avec le vice-président, J. D. Vance, aurait, selon ces enquêtes, de meilleures chances face à un adversaire démocrate. Mais cet ancien faucon co…
@@ -14,21 +29,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 04:29] Ouest-France — Guerre en Ukraine : Zaporijjia sous les frappes russes, le pont de Crimée de nouveau visé… Le point sur la nuit
   https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zaporijjia-sous-les-frappes-russes-le-pont-de-crimee-de-nouveau-vise-le-point-sur-la-nuit-ca24ed8a-fdb6-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Les frappes russes s’intensifient sur Zaporijjia, dans le sud de l’Ukraine, tandis que le trafic ferroviaire reste perturbé sur le pont de Crimée après une attaque ukrainienne. En Serbie, les services secrets russes son…
-- [22/12 04:15] Le Figaro — Hongkong : l'ex-magnat de la presse prodémocratie Jimmy Lai hospitalisé
-  https://www.lefigaro.fr/international/hongkong-l-ex-magnat-de-la-presse-prodemocratie-jimmy-lai-hospitalise-20261222
-  Selon le quotidien Ming Pao, le fondateur de l’ancien quotidien Apple Daily est à l’hôpital. Pour l’heure, son état de santé n’est pas connu.
-- [22/12 04:08] Le Figaro — Le Congrès américain restreint la vente de puces électroniques à Pékin et impose une ligne dure face à la Chine
-  https://www.lefigaro.fr/flash-eco/le-congres-americain-adopte-des-restrictions-a-l-exportation-de-puces-avec-la-chine-dans-le-viseur-20261221
-  Adopté à l’unanimité par les élus républicains comme démocrates après le scandale Nvidia, le projet de loi s’oppose ainsi à la politique de conciliation avec la Chine voulue par la Maison-Blanche.
-- [22/12 03:46] Le Figaro — L’Iran revendique une nouvelle attaque contre une base militaire au Koweït
-  https://www.lefigaro.fr/international/l-iran-revendique-une-nouvelle-attaque-contre-une-base-militaire-au-koweit-20261222
-  Les Gardiens de la révolution iraniens ont affirmé avoir ciblé un système de défense américain, en représailles à une offensive des États-Unis dans le sud de l’Iran.
 - [22/12 03:30] Le Monde — Le « chèque éducation » vanté par David Lisnard, en partie responsable de la ségrégation scolaire en Suède
   https://www.lemonde.fr/international/article/2026/12/22/le-cheque-education-vante-par-david-lisnard-en-partie-responsable-de-la-segregation-scolaire-en-suede_6824239_3210.html
   Dans le royaume scandinave, s’inscrire dans le privé ou le public est gratuit. Financés par les municipalités, les établissements scolaires reçoivent une enveloppe pour chaque élève. Ce système concurrentiel, aux nombre…
 - [22/12 02:48] Ouest-France — Donald Trump veut installer son musée présidentiel sur le terrain de la Croix-Rouge à Washington
   https://www.ouest-france.fr/monde/etats-unis/donald-trump-veut-installer-son-musee-presidentiel-sur-le-terrain-de-la-croix-rouge-a-washington-0f1bef00-fda9-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Selon le Washington Post, l’administration Trump aurait conclu un accord pour vendre 25 millions de dollars le terrain abritant le siège de la Croix-Rouge américaine, à quelques centaines de mètres de la Maison Blanche.…
+- [22/12 02:47] Le Figaro — Washington : un accord trouvé pour céder le site de la Croix-Rouge au futur musée de Donald Trump
+  https://www.lefigaro.fr/international/washington-un-accord-trouve-pour-ceder-le-site-de-la-croix-rouge-au-futur-musee-de-donald-trump-20261222
+  Si une telle vente, qualifiée d’illégale par la Croix-Rouge et des parlementaires, se concrétisait, elle donnerait au président américain une implantation durable au cœur de la capitale.
 - [22/12 02:33] Ouest-France — Pérou : 25 morts dans une coulée de boue, les recherches terminées
   https://www.ouest-france.fr/monde/perou/perou-25-morts-dans-une-coulee-de-boue-les-recherches-terminees-f6e8a970-fda6-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Les secours ont retrouvé lundi 21 décembre les corps des deux dernières personnes portées disparues après un glissement de terrain survenu mercredi dans la région de Huancavelica. La catastrophe a également détruit 40 h…
@@ -53,9 +62,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 23:25] franceinfo — Le Congrès américain restreint l'exportation de puces informatiques, l'UE "regrette" cette décision et la Chine promet une réponse "vigoureuse"
   https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html#xtor=RSS-3-%5Bmonde%5D
   Le texte adopté lundi par les parlementaires des Etats-Unis doit encore être promulgué par le président Donald Trump.
-- [21/12 23:13] Ouest-France — Une administratrice « astucieuse » : qui est Catherine Pollard, la Guyanienne qui devient secrétaire générale par intérim de l’Onu ?
-  https://www.ouest-france.fr/monde/organismes-internationaux/onu/une-administratrice-astucieuse-qui-est-catherine-pollard-la-guyanienne-qui-devient-secretaire-generale-par-interim-de-lonu-f7054538-fd44-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La diplomate originaire du Guyana deviendra la première femme à diriger l’Organisation des Nations unies à partir du 1er janvier 2027, à la place du Portugais Antonio Guterres. Peu connue du grand public, elle connaît p…
 - [21/12 23:09] franceinfo — "Une découverte magnifique" : les tombes d'une épouse de Ramsès II et de son fils retrouvées au sud du Caire
   https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-[lestitres]
   Au sud du Caire, des archéologues ont découvert à Saqqarah un tombeau vieux de 3 000 ans contenant les sarcophages en granite rose de la reine Isis-Néféret et de son fils Khâemouaset, issus de la famille de Ramsès II. U…
@@ -77,12 +83,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 22:00] franceinfo — Un étudiant reconstitue des documents liés à l'affaire Epstein grâce à l'IA
   https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-reconstitue-des-documents-lies-a-l-affaire-epstein-grace-a-l-ia_8338658.html#xtor=RSS-3-%5Bmonde%5D
   Un étudiant américain a reconstitué 182 documents saisis par le FBI en 2019 sur l'île privée de Jeffrey Epstein, grâce à un nouveau modèle d'intelligence artificielle. Passés à la déchiqueteuse, les documents étaient re…
-- [21/12 21:49] franceinfo — En Irak, un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe
-  https://www.franceinfo.fr/monde/proche-orient/irak/en-irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-dans-une-frappe_8339120.html#xtor=RSS-3-[lestitres]
-  Le Premier ministre irakien Ali al-Zaïdi a dénoncé lundi une "attaque criminelle violant la souveraineté de l'Irak"et ordonné une "enquête immédiate" pour déterminer les responsables.
-- [21/12 21:41] franceinfo — Au Liban, les Casques bleus français préparent leur retrait
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/au-liban-les-casques-bleus-francais-preparent-leur-retrait_8339105.html#xtor=RSS-3-[lestitres]
-  Emmanuel Macron est ce lundi 21 décembre auprès des Casques bleus au Liban. La FINUL, la Force intérimaire des Nations unies au Liban, voit sa mission se terminer dans 10 jours, après 48 ans de présence sur place. Va-t-…
 - [21/12 21:38] Le Figaro — Veste treillis, revue militaire, réunion de mission : les images de la visite d’Emmanuel Macron auprès des Casques bleus français au Liban
   https://www.lefigaro.fr/international/veste-treillis-revue-militaire-reunion-de-mission-les-images-de-la-visite-d-emmanuel-macron-aupres-des-casques-bleus-francais-au-liban-20261221
   VIDÉO - Le président français s’est rendu sur la base militaire de la Force intérimaire des Nations Unies au Liban (Finul) à Deir Kifa ce 21 décembre. Après l’examen des troupes françaises déployées dans la région, Emma…
@@ -90,7 +90,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lefigaro.fr/international/fouette-avec-un-cable-electrique-prive-d-eau-de-soins-en-libye-un-ancien-detenu-raconte-les-geoles-d-une-milice-tripolitaine-20261221
   RÉCIT - Emprisonné pendant près de neuf mois, le Tunisien Nawfel Saidi raconte dans un livre les mauvais traitements et les tortures subies durant sa détention.
 - [21/12 21:18] franceinfo — Au Liban, Emmanuel Macron appelle au déploiement d'une "nouvelle mission multinationale" après la Finul
-  https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html#xtor=RSS-3-%5Bpolitique%5D
   Le chef de l'Etat s'est rendu lundi sur la base militaire de Deir Kifa, au Liban, pour partager un dîner de Noël avec les des Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul).
 - [21/12 21:09] franceinfo — Soumission chimique : le mari de la Britannique Joanne Young condamné à la prison à vie
   https://www.franceinfo.fr/replay-jt/france-2/20-heures/soumission-chimique-le-mari-de-la-britannique-joanne-young-condamne-a-la-prison-a-vie_8339096.html#xtor=RSS-3-%5Bfaits-divers%5D
@@ -110,21 +110,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 20:30] Le Monde — Au Rwanda, où les sacs en plastique sont interdits, une filière industrielle alternative se dessine
   https://www.lemonde.fr/afrique/article/2026/12/21/au-rwanda-ou-les-sacs-en-plastique-sont-interdits-une-filiere-industrielle-alternative-se-dessine_6824133_3212.html
   Le pays interdit depuis 2008 la fabrication et l’usage des sachets en polymères. La loi s’est progressivement étendue à tous les objets en plastique non réutilisables, permettant le développement d’usines de papier et d…
-- [21/12 20:30] Le Monde — Etats-Unis : J. D. Vance copieusement hué lors d’une convention de la jeunesse MAGA
-  https://www.lemonde.fr/international/article/2026/12/21/etats-unis-j-d-vance-copieusement-hue-lors-d-une-convention-de-la-jeunesse-maga_6824132_3210.html
-  Le vice-président américain a été chahuté samedi 19 décembre, lors de l’AmericaFest de Turning Point USA, à Phoenix, en Arizona. Une partie de la foule a semblé lui préférer, pour la présidence 2028, un outsider, John M…
 - [21/12 20:06] franceinfo — Emmanuel Macron appelle "au retrait de l'armée israélienne du territoire libanais", lors d'un discours devant les Casques bleus français déployés au Liban
   https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bpolitique%5D
   Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027.
-- [21/12 19:50] Le Monde — Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza
-  https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html
-  Lors de son premier déplacement en Israël depuis la chute de Benyamin Nétanyahou, le ministre des affaires étrangères français a été autorisé à effectuer quelques pas dans l’enclave palestinienne. La France veut croire…
-- [21/12 19:00] Le Monde — Au Danemark, la réforme du service militaire, désormais obligatoire pour les femmes, n’a pas fait ses preuves
-  https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html
-  Entrée en vigueur en 2026, la réforme de la conscription vise à accroître la capacité opérationnelle du royaume, en la rendant obligatoire pour les femmes comme les hommes et en portant sa durée à onze mois. Seulement 3…
+- [21/12 19:57] franceinfo — Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre
+  https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-%5Bpolitique%5D
+  Le gouvernement prendra avant Noël un arrêté pour que la période des promotions d'hiver, qui s'ouvre le 6 janvier, dure cinq semaines au lieu de quatre.
 - [21/12 18:19] franceinfo — "David Lisnard, c’est bizarre qu’il n'ait pas été élu Miss France" s'interroge Julien Odoul
   https://www.franceinfo.fr/elections/david-lisnard-c-est-bizarre-qu-il-ait-pas-ete-elu-miss-france-s-interroge-julien-odoul_8338559.html#xtor=RSS-3-%5Bpolitique%5D
   Le RN, par la voix de son porte-parole Julien Odoul dénonce le double-jeu de David Lisnard, potentiellement candidat à la présidentielle face à Marine Le Pen Qui, selon lui, pour être élu, ne pourra pas se passer des vo…
+- [21/12 17:07] Le Figaro — « Ceux qui s’attendent à un premier ministre d’affaires courantes vont être déçus » : à Matignon, la dernière ligne droite de Sébastien Lecornu
+  https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221
+  DÉCRYPTAGE - Bien parti pour rester en poste jusqu’à la fin du mandat, le chef du gouvernement devrait devenir le plus pérenne du second quinquennat d’Emmanuel Macron. Avant de s’envoler pour la Guyane, il a défini son…
 - [21/12 17:00] franceinfo — Les Casques bleus français se préparent à quitter le sud du Liban
   https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html#xtor=RSS-3-%5Bpolitique%5D
   Emmanuel Macron se rend une dernière fois aux côtés des Casques Bleus au Liban, ce lundi 21 décembre, pour célébrer les fêtes de fin d'année. Environ 700 militaires français sont déployés dans le sud du pays et seront a…
@@ -140,14 +137,32 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 06:00] Le Figaro — Au cœur du Texas, la fronde des ranchers contre les autoroutes de l’électricité
   https://www.lefigaro.fr/international/au-coeur-du-texas-la-fronde-des-ranchers-contre-les-autoroutes-de-l-electricite-20261221
   LA BASCULE DU TEXAS (2/4) - L’explosion de la demande d’électricité au Texas, alimentée par les industries gazières et pétrolières ainsi que le surgissement des data centers, a suscité un vent de révolte parmi les grand…
-- [21/12 00:12] Le Figaro — «Never Vance» : les ambitions présidentielles de JD Vance mises à l’épreuve après des huées lors d’un discours en Arizona
-  https://www.lefigaro.fr/international/never-vance-les-ambitions-presidentielles-de-jd-vance-mises-a-l-epreuve-apres-des-huees-lors-d-un-discours-en-arizona-20261220
-  Pressenti pour être candidat à la présidentielle de 2028, JD Vance est confronté à la colère d’une partie de la jeunesse conservatrice après la défaite des républicains aux élections de mi-mandat.
 
 ## France
+- [22/12 06:20] Le Figaro — Depuis quand n’avez-vous pas eu de neige à Noël ? Découvrez notre moteur de recherche
+  https://www.lefigaro.fr/meteo/depuis-quand-n-avez-vous-pas-eu-de-neige-a-noel-decouvrez-notre-moteur-de-recherche-20261222
+  CARTE – Loin des téléfilms et de l’imaginaire collectif, le 25 décembre rime de moins en moins avec manteau blanc… Mais à quand remonte le dernier Noël enneigé près de chez vous ?
+- [22/12 06:19] franceinfo — "Je mettrai de l'argent sous le matelas" : avec la multiplication des cyberattaques dans les banques, faut-il stocker de l'argent liquide ?
+  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html#xtor=RSS-3-[lestitres]
+  La Banque centrale européenne conseille aux clients d'avoir de la liquidité face aux attaques informatiques que subissent les banques. Une pratique dont beaucoup avaient perdu l'habitude.
+- [22/12 06:15] franceinfo — "C'est une vraie opportunité", se réjouit le Conseil du commerce de France après la prolongation des soldes d'hiver d'une semaine
+  https://www.franceinfo.fr/economie/c-est-une-vraie-opportunite-se-rejouit-le-conseil-du-commerce-de-france-apres-la-prolongation-des-soldes-d-hiver-d-une-semaine_8339537.html#xtor=RSS-3-[lestitres]
+  Alors que certains commerçants disent avoir perdu jusqu'à 30% de leur chiffre d'affaires par rapport à l'an dernier, la prolongation d'une semaine des soldes d'hiver est une bonne chose, réagit mardi le président du Con…
+- [22/12 06:15] Le Figaro — « Harcèlement » des consommateurs, patrouilles, drones : à Nice, l’étau se resserre autour des narcotrafiquants des Moulins
+  https://www.lefigaro.fr/nice/harcelement-des-consommateurs-patrouilles-drones-a-nice-l-etau-se-resserre-autour-des-narcotrafiquants-des-moulins-20261222
+  EXCLUSIF - « Priorité numéro un » de l’État et de la justice dans le département, l’épicentre du narcotrafic niçois subit une pression continue. Le nombre de points de deal y est désormais proche de zéro. Les principaux…
 - [22/12 06:00] Le Monde — LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027
   https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html
   Jean-Luc Mélenchon a haussé le ton lors de la mobilisation des lycéens, dénonçant par exemple la « sauvagerie policière », au risque de créer une rupture avec les troupes, syndicats en tête. Les « insoumis » veulent en…
+- [22/12 06:00] franceinfo — Le nombre de mineurs mis en cause dans un trafic de stupéfiants a bondi de 55% sur les dix dernières années, selon un rapport de l'Office antistupéfiants
+  https://www.franceinfo.fr/societe/drogue/info-franceinfo-le-nombre-de-mineurs-mis-en-cause-dans-un-trafic-de-stupefiants-a-bondi-de-55-sur-les-10-dernieres-annees-selon-un-rapport-de-l-office-antistupefiants_8339189.html#xtor=RSS-3-[lestitres]
+  Selon l'Ofast, il s'agit en grande majorité de garçons âgés de 16 ou 17 ans, très vulnérables face au narcotrafic qu'ils en soient victimes ou acteurs.
+- [22/12 06:00] franceinfo — ChatGPT-6.3 peut-il vraiment lire sur les lèvres ?
+  https://www.franceinfo.fr/societe/chatgpt-6-3-peut-il-vraiment-lire-sur-les-levres_8338976.html#xtor=RSS-3-[lestitres]
+  Lire sur les lèvres d'une personne filmée sans le son : c'est ce que promet la dernière version de ChatGPT, vidéos à l'appui, sur les réseaux sociaux. Nous avons voulu vérifier ce que l'IA est vraiment capable de faire,…
+- [22/12 05:56] Le Figaro — Les États-Unis approuvent une possible vente d’équipements militaires à l’Arabie saoudite
+  https://www.lefigaro.fr/conjoncture/les-etats-unis-approuvent-une-possible-vente-d-equipements-militaires-a-l-arabie-saoudite-20261222
+  Washington a donné son feu vert à une possible vente de technologies de défense à Ryad pour 12 milliards de dollars, en plein conflit avec les houthistes.
 - [22/12 05:45] Ouest-France — Le dessin de Chaunu : dans les familles, la présidentielle va-t-elle gâcher les fêtes de fin d’année ?
   https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-dans-les-familles-la-presidentielle-va-t-elle-gacher-les-fetes-de-fin-dannee-e7a9a274-fd75-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Le dessinateur et caricaturiste Chaunu croque au quotidien l’actualité française et internationale pour Ouest-France. Aujourd’hui, l’élection présidentielle de 2027 qui pourrait s’inviter lors des fêtes de fin d’année.…
@@ -157,9 +172,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 05:45] Ouest-France — « Ça a détruit ma vie » : après avoir vécu dans la rue, cet ancien militaire du 3e RIMa de Vannes a été sauvé par ses frères d’armes
   https://www.ouest-france.fr/politique/defense/ca-a-detruit-ma-vie-apres-avoir-vecu-dans-la-rue-cet-ancien-militaire-du-3e-rima-de-vannes-a-ete-sauve-par-ses-freres-darmes-c7eeca12-fa1a-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Après plusieurs années dans l’armée, Raphaël Couturiaux s’est retrouvé SDF. Cet ancien militaire du 3e régiment d’infanterie de marine de Vannes (Morbihan) a été sorti de la rue par ses frères d’armes qu’il n’avait pas…
-- [22/12 05:23] Le Figaro — Intelligence artificielle : le chinois Moonshot AI lance un modèle capable d’utiliser des puces nationales
-  https://www.lefigaro.fr/secteur/high-tech/intelligence-artificielle-le-chinois-moonshot-ai-lance-un-modele-capable-d-utiliser-des-puces-nationales-20261222
-  La start-up basée à Pékin a dévoilé mardi un modèle d’IA compatible avec les puces de Huawei et Alibaba, alors que Washington cherche à durcir les restrictions à l’exportation de semi-conducteurs avancés.
 - [22/12 05:00] Le Monde — Grand âge : les départements bénéficiaires de trois réformes, dont l’une sur le financement des Ehpad
   https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html
   Le projet de loi de financement de la Sécurité sociale (PLFSS), adopté le 18 décembre, revoit les équilibres budgétaires, au bénéfice des départements et en partie aux dépens de la Sécurité sociale.
@@ -172,9 +184,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 01:43] Le Figaro — Banques, multinationales, gouvernements : le monde submergé par une déferlante de cyberattaques à l’approche de Noël
   https://www.lefigaro.fr/secteur/high-tech/banques-multinationales-gouvernements-le-monde-submerge-par-une-deferlante-de-cyberattaques-a-l-approche-de-noel-20261221
   RÉCIT - D’Ikea à Cdiscount en passant par la poste belge, le secteur bancaire et la grande distribution française, les victimes de cyberattaques se multiplient ces derniers jours. Avec une responsable toute désignée : l…
-- [21/12 23:30] Le Figaro — La Commission de la carte de presse visée à son tour par une cyberattaque
-  https://www.lefigaro.fr/medias/la-commission-de-la-carte-de-presse-visee-a-son-tour-par-une-cyberattaque-20261221
-  Selon le site spécialisé FrenchBreaches, des noms, adresses ou encore photographies ont été dérobés au cours d’un piratage.
 - [21/12 23:29] franceinfo — Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris
   https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-l-archeveque-de-paris_8339111.html#xtor=RSS-3-[lestitres]
   Un collectif accuse Laurent Ulrich d'avoir maintenu dans l'Eglise un prêtre condamné pour viols sur mineures.
@@ -184,21 +193,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 22:29] Le Monde — Lance Henriksen, figure du cinéma fantastique et héros de la série « Millennium », est mort
   https://www.lemonde.fr/disparitions/article/2026/12/21/lance-henriksen-figure-du-cinema-fantastique-et-heros-de-la-serie-millennium-est-mort_6824137_3382.html
   L’acteur, qui avait tourné sous la direction de James Cameron, Kathryn Bigelow, Sidney Lumet ou encore Steven Spielberg, avait plus de cinquante ans de carrière et quelque 250 rôles à son actif.
-- [21/12 22:27] franceinfo — Le trafic sur la ligne Intercités Paris-Toulouse (POLT) reprendra le 24 décembre
-  https://www.franceinfo.fr/economie/transports/le-trafic-sur-la-ligne-intercites-paris-toulouse-polt-reprendra-le-24-decembre_8339174.html#xtor=RSS-3-[lestitres]
-  Les travaux avancent plus vite que prévu, a annoncé la SNCF lundi. Le tronçon Brive-Cahors sera lui bien ouvert à partir de mardi, comme programmé précédemment.
 - [21/12 22:18] Le Figaro — « Changer » sans « tout casser » : Édouard Philippe campe sur sa ligne anti-populiste pour convaincre
   https://www.lefigaro.fr/elections/presidentielles/changer-sans-tout-casser-edouard-philippe-campe-sur-sa-ligne-anti-populiste-pour-convaincre-20261221
   RÉCIT - Hostile à tout excès de langage ou proposition irréaliste, le candidat d’Horizons à la présidentielle se donne trois mois pour que son sérieux, sa défense de l’école et de l’« État de droit » l’emportent sur le…
 - [21/12 22:16] Le Monde — Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma
   https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html
   Dans une lettre datée du lundi 21 décembre, le groupe de Vincent Bolloré donne rendez-vous aux organisations professionnelles du septième art en janvier, et pourrait revenir sur ses engagements d’investir 980 millions d…
-- [21/12 22:13] franceinfo — "Suffisamment d'argent liquide pour les urgences" : face à la hausse des cyberattaques bancaires, la BCE conseille d'avoir des espèces chez soi
-  https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-[lestitres]
-  Les incidents informatiques signalés par les banques à la BCE ont doublé en 2026, passant de 45 à 90, a précisé lundi une responsable de la BCE.
-- [21/12 21:28] franceinfo — Le PSG victime d'une cyberattaque, des données d'abonnés potentiellement exposées en ligne
-  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-psg-victime-d-une-cyberattaque-des-donnees-d-abonnes-potentiellement-exposees-en-ligne_8339114.html#xtor=RSS-3-[lestitres]
-  Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée "le jour même" selon le club…
 - [21/12 21:14] Le Monde — A Lille et à Roubaix, désarroi et colère contre le trafic de drogue après la mort par balles de trois personnes en deux jours
   https://www.lemonde.fr/societe/article/2026/12/21/a-lille-et-a-roubaix-desarroi-et-colere-contre-le-trafic-de-drogue-apres-la-mort-par-balles-de-trois-personnes-en-deux-jours_6824135_3224.html
   Deux enquêtes ont été confiées à la police après les fusillades survenues vendredi 18 décembre au Cul-de-Four, à Roubaix, et le lendemain à Lille-Sud. Sur place, l’abattement domine, malgré les programmes de rénovation…
@@ -217,15 +217,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 20:00] Le Monde — L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées
   https://www.lemonde.fr/pixels/article/2026/12/21/l-ia-a-t-elle-une-influence-sur-les-campagnes-electorales-ce-que-nous-apprennent-les-elections-passees_6824129_4408996.html
   La démocratisation de l’intelligence artificielle générative laissait craindre un flot de contenus trompeurs à même de déstabiliser les élections. Les précédents scrutins, en France et à l’étranger, montrent que cette m…
-- [21/12 19:57] franceinfo — Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre
-  https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-%5Bpolitique%5D
-  Le gouvernement prendra avant Noël un arrêté pour que la période des promotions d'hiver, qui s'ouvre le 6 janvier, dure cinq semaines au lieu de quatre.
+- [21/12 19:56] Le Figaro — L’éditorial de Philippe Gélie : « Soudan, guerre du Sud, myopie du Nord »
+  https://www.lefigaro.fr/vox/monde/l-editorial-de-philippe-gelie-soudan-guerre-du-sud-myopie-du-nord-20261221
+  Les grandes puissances, de l’Occident à la Chine, regardent ailleurs, accaparées par l’invasion russe de l’Ukraine ou le blocus américain de l’Iran.
 - [21/12 19:35] Le Monde — Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne
   https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html
   Cet arrêté complétera « deux circulaires prises à l’automne (…) pour favoriser les ouvertures dominicales et mettre en œuvre un accompagnement renforcé des commerçants touchés par les troubles urbains », a annoncé Sébas…
-- [21/12 19:05] Le Monde — Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées
-  https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html
-  Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont co…
 - [21/12 19:00] Le Monde — Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole
   https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html
   Les deux budgets de l’Etat et de la Sécurité sociale font l’objet de neuf saisines, venant de l’opposition, mais aussi des macronistes et même du premier ministre, Sébastien Lecornu. Au cœur des débats, le caractère rét…
@@ -247,9 +244,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 17:39] Le Monde — La justice ordonne la communication des dépenses de la région Auvergne-Rhône-Alpes sous la présidence de Laurent Wauquiez
   https://www.lemonde.fr/politique/article/2026/12/21/la-justice-ordonne-la-communication-des-depenses-de-la-region-auvergne-rhone-alpes-sous-la-presidence-de-laurent-wauquiez_6824107_823448.html
   Président de la région de 2016 à 2024, Laurent Wauquiez avait été épinglé dans un rapport de la chambre régionale des comptes, qui dénonçait globalement un manque de transparence et des frais de communication autour de…
-- [21/12 17:07] Le Figaro — « Ceux qui s’attendent à un premier ministre d’affaires courantes vont être déçus » : à Matignon, la dernière ligne droite de Sébastien Lecornu
-  https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221
-  DÉCRYPTAGE - Bien parti pour rester en poste jusqu’à la fin du mandat, le chef du gouvernement devrait devenir le plus pérenne du second quinquennat d’Emmanuel Macron. Avant de s’envoler pour la Guyane, il a défini son…
 - [21/12 15:37] Le Figaro — «Dans la famille “qui se fait du souci pour les plus riches”, je voudrais…» : Le Figaro a testé le jeu de LFI pour convaincre vos parents à Noël de voter Mélenchon
   https://www.lefigaro.fr/elections/presidentielles/dans-la-famille-qui-se-fait-du-souci-pour-les-plus-riches-je-voudrais-le-figaro-a-teste-le-jeu-de-lfi-pour-convaincre-vos-parents-a-noel-de-voter-melenchon-20261219
   Après avoir suggéré aux jeunes de gauche d’esquiver grand-tante Jacqueline, La France Insoumise leur propose d’essayer de convaincre par les idées plus que par le chantage affectif. À l’aide d’un jeu des 7 familles.
@@ -268,23 +262,17 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## Gendarmerie-police-justice
 - [21/12 20:32] franceinfo — Denzel, l'enfant placé de la communauté des gens du voyage dans le Morbihan, pourrait être confié à des membres de sa famille avant Noël
-  https://www.franceinfo.fr/faits-divers/denzel-l-enfant-place-de-la-communaute-des-gens-du-voyage-pourrait-etre-confie-a-sa-famille-avant-noel_8339066.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/denzel-l-enfant-place-de-la-communaute-des-gens-du-voyage-pourrait-etre-confie-a-sa-famille-avant-noel_8339066.html#xtor=RSS-3-%5Bfaits-divers%5D
   Une décision est attendue mercredi, a annoncé lundi l'avocat du père du petit garçon, affirmant avoir la "certitude qu'il sera dans sa famille pour Noël".
 - [21/12 20:28] franceinfo — "Ils l'ont laissé mourir" : après le décès de Swann, 15 ans, aux urgences, sa mère dénonce une prise en charge défaillante
   https://www.franceinfo.fr/faits-divers/ils-l-ont-laisse-mourir-apres-le-deces-de-swann-15-ans-aux-urgences-sa-mere-denonce-une-prise-en-charge-defaillante_8339069.html#xtor=RSS-3-%5Bfaits-divers%5D
   Après trois passages aux urgences en quatre jours, Swann, 15 ans, est décédé des suites d'une hémorragie provoquée par une rupture de la rate, une complication rare de la mononucléose. Sa mère dénonce des défaillances m…
 - [21/12 20:24] franceinfo — Ce que l'on sait des violences dans le Morbihan après le placement par la justice d'un enfant de la communauté des gens du voyage
-  https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-des-violences-dans-le-morbihan-apres-le-placement-par-la-justice-d-un-enfant-de-la-communaute-des-gens-du-voyage_8338380.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-des-violences-dans-le-morbihan-apres-le-placement-par-la-justice-d-un-enfant-de-la-communaute-des-gens-du-voyage_8338380.html#xtor=RSS-3-%5Bfaits-divers%5D
   Agé de 9 ans, Denzel a dénoncé des violences intrafamiliales que contestent ses proches et le collectif des voyageurs du département.
-- [21/12 19:38] Zone Militaire — L’armée de l’Air & de l’Espace se dote de simulateurs de manœuvres anti-G
-  https://www.opex360.com/2026/12/21/larmee-de-lair-de-lespace-se-dote-de-simulateurs-de-manoeuvres-anti-g/
-  Lors d’un combat aérien, un pilote de chasse est soumis à de fortes accélérations susceptibles de l’exposer à un risque de voile noir, de voile gris, voire de perte de conscience [G-LOC pour G Loss Of Consciousness et A…
 - [21/12 18:42] Le Monde — Chasse : quatre accidents mortels depuis le début de la saison, selon l’Office français de la biodiversité
   https://www.lemonde.fr/planete/article/2026/12/21/chasse-quatre-accidents-mortels-depuis-le-debut-de-la-saison-selon-l-office-francais-de-la-biodiversite_6824118_3244.html
   L’an dernier à la même époque, 54 accidents de chasse, dont trois mortels, avaient été constatés par l’organisme public. La saison complète 2025-2026 s’est soldée par 92 accidents, dont quatre mortels.
-- [21/12 18:39] Zone Militaire — Un nouvel avion de combat «furtif» a fait son apparition en Chine
-  https://www.opex360.com/2026/12/21/un-nouvel-avion-de-combat-furtif-a-fait-son-apparition-en-chine/
-  Étant donné que, en Chine, les réseaux sociaux sont étroitement surveillés, si ce n’est contrôlés, chaque diffusion d’images ou de vidéos suggérant l’existence d’un nouvel équipement militaire en cours de développement…
 - [21/12 17:39] franceinfo — "Je veux la vérité pour mon fils" : ce que l'on sait de la mort de Swann, 15 ans, aux urgences de Mont-de-Marsan
   https://www.franceinfo.fr/faits-divers/je-veux-la-verite-pour-mon-fils-ce-que-l-on-sait-de-la-mort-de-swann-15-ans-aux-urgences-de-mont-de-marsan_8338374.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'adolescent est mort après s'être rendu à trois reprises à l'hôpital. Selon sa mère, les équipes médicales ont diagnostiqué une angine, puis une mononucléose, avant que le garçon décède à la suite de plusieurs arrêts c…
@@ -297,9 +285,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 16:27] Le Monde — Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen
   https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html
   Des membres de La France insoumise, dont le député Eric Coquerel, regrettent de ne pas avoir été prévenus par les autorités et d’avoir découvert le projet d’attentat dans la presse.
-- [21/12 16:26] Zone Militaire — Le Brésil commande seize avions de combat Gripen E/F de plus
-  https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/
-  Fin 2025, la force aérienne brésilienne [Força Aérea Brasileira – FAB] alignait douze avions de combat JAS-39 Gripen E/F – ou F-39 selon l’appellation locale – sur les trente-six commandés auprès de Saab en 2014, à l’is…
 - [21/12 16:12] Le Figaro — «Voir le monde brûler» : ce que révèle le projet terroriste de deux adolescents sur la mouvance du nihilisme violent
   https://www.lefigaro.fr/faits-divers/voir-le-monde-bruler-ce-que-revele-le-projet-terroriste-de-deux-adolescents-sur-la-mouvance-du-nihilisme-violent-20261221
   ENTRETIEN - Alexandre Rodde, chercheur associé au Centre de recherche de la Gendarmerie nationale (CRGN), décrypte les ressorts du nihilisme violent, une mouvance nourrie par des communautés numériques où la fascination…
@@ -315,9 +300,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 13:37] franceinfo — Un ado meurt après trois passages aux urgences
   https://www.franceinfo.fr/l-actu-pour-les-jeunes/un-ado-meurt-apres-trois-passages-aux-urgences_8338625.html#xtor=RSS-3-%5Bfaits-divers%5D
   Que s’est-il passé à Mont-de-Marsan dans les Landes ? Swann, 15 ans, est décédé le 13 décembre dernier après s’être rendu 3 fois aux urgences. Sa mère témoigne.
-- [21/12 13:12] Zone Militaire — Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power»
-  https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/
-  Au lendemain de la Seconde Guerre Mondiale, la Norvège, la Suède et le Danemark eurent l’intention de créer une «Union de défense scandinave» afin de faire face à la menace soviétique. Mais ce projet fut abandonné en 19…
 - [21/12 03:07] Le Monde — Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »
   https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html
   Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention provis…
@@ -326,4 +308,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le parquet de Lorient affirme avoir ordonné le placement provisoire du mineur, âgé de 9 ans, après des signalements de violences physiques et d’agressions sexuelles intrafamiliales. La famille, citée par le collectif Vo…
 
 ## Diagnostic
-- Tri : 4 article(s) écartés (sport, culture…), 8 renvoyé(s) vers International
+- Tri : 6 article(s) écartés (sport, culture…), 8 renvoyé(s) vers International
+## Flux en erreur
+- Zone Militaire https://www.opex360.com/feed/ : URLError <urlopen error timed out>
