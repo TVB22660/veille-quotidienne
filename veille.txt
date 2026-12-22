@@ -1,8 +1,11 @@
-VEILLE — généré le 2026-12-22 10:42 (heure de Paris)
+VEILLE — généré le 2026-12-22 11:22 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [22/12 10:37] franceinfo — Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tombés dans le pays, avant de se rendre à Beyrouth
+- [22/12 11:01] franceinfo — Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth
+  https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-[lestitres]
+  Survenue le 4 août 2020, l'explosion a tué plus de 200 personnes et fait plus de 6 500 blessés, dévastant une grande partie de la ville. L'enquête judiciaire a mis du temps à aboutir.
+- [22/12 10:37] franceinfo — Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tués dans le pays, avant une rencontre avec le président Joseph Aoun
   https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]
   Lundi, Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.
 - [22/12 10:31] Le Figaro — La Russie sonde l’opinion publique sur un éventuel recours à l’arme nucléaire en Ukraine
@@ -12,7 +15,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lemonde.fr/international/article/2026/12/22/guerre-en-ukraine-dans-les-ateliers-ou-l-armee-ukrainienne-transforme-ses-blindes-en-herissons-antidrones_6824482_3210.html
   Face aux nuées de drones kamikazes saturant le front, aucun char d’assaut ne survit sans protection de fortune. C’est la tâche des mécaniciens de la 46ᵉ brigade ukrainienne, qui, dans des ateliers de campagne, soudent à…
 - [22/12 10:17] franceinfo — Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard
-  https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D
   L'ancien ministre de l'Economie n'a pas pour autant apporté son soutien au candidat de Nouvelle Energie et lui adresse quelques critiques, estimant notamment qu'il ne peut y avoir "aucune ambiguïté par rapport à l'extrê…
 - [22/12 09:41] Le Monde — EN DIRECT, guerre en Ukraine : la Russie a lancé plus de 750 frappes sur la région de Zaporijia lundi, selon les autorités ukrainiennes
   https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-a-lance-plus-de-750-frappes-sur-la-region-de-zaporijia-lundi-selon-les-autorites-ukrainiennes_6823647_3210.html
@@ -47,42 +50,24 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 07:29] franceinfo — Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches
   https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Bmonde%5D
   Les secours ont retrouvé les deux derniers corps des personnes portées disparues, mettant ainsi fin aux recherches menées parmi les décombres et les maisons détruites.
-- [22/12 07:18] Le Figaro — Guerre en Ukraine : la ville de Zaporijjia est confrontée à une situation «extrêmement difficile», affirme Volodymyr Zelensky
-  https://www.lefigaro.fr/international/guerre-en-ukraine-la-ville-de-zaporijjia-est-confrontee-a-une-situation-extremement-difficile-affirme-volodymyr-zelensky-20261222
-  Située à une vingtaine de kilomètres des positions russes, la ville de Zaporijjia subit une intensification des bombardements. Moscou chercherait notamment à détruire ses ponts pour couper les liaisons entre les deux ri…
 - [22/12 06:27] Le Monde — Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »
   https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html
   Si elle était confirmée, cette vente, qualifiée d’illégale par l’organisation humanitaire et des parlementaires, donnerait au républicain une implantation durable au cœur de la capitale américaine.
-- [22/12 06:25] franceinfo — Le nouveau Premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump aux Etats-Unis, l'Iran "principal sujet à l'ordre du jour"
-  https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html#xtor=RSS-3-%5Bmonde%5D
-  Il effectuera une visite éclair dans la résidence du président américain à Mar-a-Lago, en Floride.
 - [22/12 06:00] Le Monde — Emmanuel Macron et la politique de l’offre, de la « grande transformation » au sentiment de gâchis
   https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html
   Le chef de l’Etat, arrivé au pouvoir en 2017 sur la promesse d’une politique pro-entreprises, n’est pas parvenu à obtenir les résultats économiques espérés.
 - [22/12 06:00] Le Monde — Cuba, exsangue économiquement, vit sous la menace d’une intervention militaire américaine
   https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html
   L’île affronte une pénurie alimentaire et une crise énergétique dans le cadre d’un blocus imposé par Washington. Le président américain, Donald Trump, entretient le flou sur l’avenir du pays.
-- [22/12 05:59] franceinfo — "Il ne faut pas sous-estimer le risque de vide sécuritaire" : que va-t-il se passer dans le sud du Liban avec le départ progressif de la Finul ?
-  https://www.franceinfo.fr/monde/proche-orient/guerre/il-ne-faut-pas-sous-estimer-le-risque-de-vide-securitaire-que-va-t-il-se-passer-dans-le-sud-du-liban-avec-le-depart-progressif-de-la-finul_8338634.html#xtor=RSS-3-%5Bmonde%5D
-  Après le 31 décembre, les Casques bleus doivent entamer leur désengagement du terrain, faisant craindre une intensification du conflit entre Israël et le Hezbollah.
-- [22/12 05:58] franceinfo — Comment la destruction d'une usine d'explosifs en Serbie met en lumière les vulnérabilités européennes en matière d'armement
-  https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/comment-la-destruction-d-une-usine-d-explosifs-en-serbie-met-en-lumiere-les-vulnerabilites-europeennes-en-matiere-d-armement_8338406.html#xtor=RSS-3-%5Bmonde%5D
-  L'usine Prva Iskra, localisée à Baric, avait un rôle crucial dans la fourniture de TNT au reste de l'Europe. Sa destruction risque de poser des problèmes logistiques sur le continent.
-- [22/12 05:31] Le Monde — Course à la Maison Blanche : Marco Rubio laisse planer le doute sur sa candidature à l’investiture républicaine pour 2028
+- [22/12 05:31] Le Monde — Course à la Maison Blanche : Marco Rubio laisse planer le doute sur sa candidature à l’investiture républicaine
   https://www.lemonde.fr/international/article/2026/12/22/course-a-la-maison-blanche-marco-rubio-laisse-planer-le-doute-sur-sa-candidature-a-l-investiture-republicaine-pour-2028_6824338_3210.html
-  Le chef de la diplomatie américaine, désormais à égalité dans les sondages avec le vice-président, J. D. Vance, aurait de meilleures chances face à un adversaire démocrate selon plusieurs sondages. Mais cet ancien fauco…
+  Le chef de la diplomatie des Etats-Unis, désormais à égalité dans les sondages avec le vice-président, J. D. Vance, aurait, selon ces enquêtes, de meilleures chances face à un adversaire démocrate. Mais cet ancien fauco…
 - [22/12 03:30] Le Monde — Le « chèque éducation », vanté par David Lisnard, en partie responsable de la ségrégation scolaire en Suède
   https://www.lemonde.fr/international/article/2026/12/22/le-cheque-education-vante-par-david-lisnard-en-partie-responsable-de-la-segregation-scolaire-en-suede_6824239_3210.html
   Dans le royaume scandinave, s’inscrire dans le privé ou le public est gratuit. Financés par les municipalités, les établissements scolaires reçoivent une enveloppe pour chaque élève. Ce système concurrentiel, aux nombre…
 - [22/12 02:00] Le Monde — Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne
   https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html
   Les autorités ont annoncé avoir retrouvé, lundi, les deux derniers corps des personnes portées disparues, un homme de 28 ans et un adolescent de 15 ans. Elles attribuent la catastrophe à de fortes pluies.
-- [22/12 00:09] Le Monde — Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »
-  https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html
-  Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit e…
-- [21/12 22:58] Le Monde — ONU : Catherine Pollard proposée pour assurer l’intérim d’Antonio Guterres
-  https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html
-  Première femme pressentie pour diriger l’ONU, Catherine Pollard devra assurer la transition dans un contexte de blocage inédit et de défis internes majeurs pour l’organisation.
 - [21/12 21:28] Le Figaro — Fouetté avec un câble électrique, privé d’eau, de soins… En Libye, un ancien détenu raconte les geôles d’une milice tripolitaine
   https://www.lefigaro.fr/international/fouette-avec-un-cable-electrique-prive-d-eau-de-soins-en-libye-un-ancien-detenu-raconte-les-geoles-d-une-milice-tripolitaine-20261221
   RÉCIT - Emprisonné pendant près de neuf mois, le Tunisien Nawfel Saidi raconte dans un livre les mauvais traitements et les tortures subies durant sa détention.
@@ -109,9 +94,39 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   LA BASCULE DU TEXAS (2/4) - L’explosion de la demande d’électricité au Texas, alimentée par les industries gazières et pétrolières ainsi que le surgissement des data centers, a suscité un vent de révolte parmi les grand…
 
 ## France
-- [22/12 10:40] Le Figaro — EN DIRECT - Présidentielle 2027 : «Jamais je ne pourrai militer pour LFI», le militant anti-narcotrafic marseillais Amine Kessaci quitte les Écologistes
+- [22/12 11:17] Le Figaro — EN DIRECT - Présidentielle 2027 : «Jamais je ne pourrai militer pour LFI», le militant anti-narcotrafic marseillais Amine Kessaci quitte les Écologistes
   https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222
   Amine Kessaci avait déjà annoncé lundi quitter ses fonctions de porte-parole du parti vert, en raison de l’accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle.
+- [22/12 11:10] Le Monde — Marta Meszaros, grande réalisatrice hongroise, est morte
+  https://www.lemonde.fr/disparitions/article/2026/12/22/marta-meszaros-grande-realisatrice-hongroise-est-morte_6824489_3382.html
+  Première femme à avoir remporté l’Ours d’or au Festival de Berlin, en 1975, Marta Meszaros a ouvert la voie de l’émancipation à de nombreuses réalisatrices hongroises. Elle s’est éteinte le 18 décembre, à 95 ans.
+- [22/12 11:08] Le Figaro — À Bordeaux, une femme suspectée d’avoir mortellement poignardé son ex-conjoint
+  https://www.lefigaro.fr/bordeaux/a-bordeaux-une-femme-suspectee-d-avoir-mortellement-poignarde-son-ex-conjoint-20261222
+  Les faits se sont produits dans les parties communes d’un immeuble de Bordeaux, lundi vers 23 h 30. La femme avait déjà agressé son ex-conjoint au mois de juin.
+- [22/12 11:03] franceinfo — Les saisies de cocaïne restent "à un niveau complètement inédit" depuis 2025, indique le chef de l'Office antistupéfiants
+  https://www.franceinfo.fr/societe/drogue/video-les-saisies-de-cocaine-restent-a-un-niveau-completement-inedit-depuis-2025-indique-le-chef-de-l-office-antistupefiants_8339792.html#xtor=RSS-3-[lestitres]
+  Dimitri Zoulas détaille sur franceinfo le rapport de l'Ofast sur le narcotrafic en 2026, qui montre que des mineurs sont de plus en plus impliqués dans ces affaires et que la cocaïne prend de plus en plus d'importance.
+- [22/12 11:02] franceinfo — "Un peu de gaieté dans ce monde difficile" : ce maire autorise le Père Noël à survoler cette commune d'Ardèche
+  https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/ardeche/un-peu-de-gaiete-dans-ce-monde-difficile-ce-maire-autorise-le-pere-noel-a-survoler-cette-commune-d-ardeche-3470039.html#xtor=RSS-3-[lestitres]
+  Un arrêté municipal original à l'approche de Noël. La commune de Chassiers, en Ardèche, autorise le Père Noël à "circuler à toute altitude jugée nécessaire par ses services". Le maire, Nicolas Charrier, explique qu'il s…
+- [22/12 10:59] Le Figaro — «Des actes sauvages qui ne tiennent aucun compte de la vie des animaux» : au Japon, 18 mois de prison pour un tueur en série de hamsters
+  https://www.lefigaro.fr/animaux/des-actes-sauvages-qui-ne-tiennent-aucun-compte-de-la-vie-des-animaux-au-japon-18-mois-de-prison-pour-un-tueur-en-serie-de-hamsters-20261222
+  Un tribunal japonais a condamné un homme à 18 mois de prison pour avoir massacré plus de 50 hamsters, a indiqué mardi un responsable du tribunal.
+- [22/12 10:58] Le Figaro — Vague de cyberattaques : «Cette année, le Père Noël est devenu une ordure numérique», lance Michel-Édouard Leclerc
+  https://www.lefigaro.fr/secteur/high-tech/vague-de-cyberattaques-cette-annee-le-pere-noel-est-devenu-une-ordure-numerique-lance-michel-edouard-leclerc-20261222
+  «Il y a depuis quinze jours une accélération» sans précédent des piratages, visant notamment les grandes enseignes, a mis en garde le patron du groupe de distribution, lui-même victime d’une cyberattaque il y a quelques…
+- [22/12 10:58] Ouest-France — TÉMOIGNAGES. « On ne réalise pas tout de suite que ça va être historique » : une année de changement climatique comme vous l’avez vécue
+  https://www.ouest-france.fr/environnement/climat/temoignages-on-ne-realise-pas-tout-de-suite-que-ca-va-etre-historique-une-annee-de-changement-climatique-comme-vous-lavez-vecue-65d61bd0-aa8f-11f1-a618-771a80631f2f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Crues, canicules, incendies, sécheresse… L’année 2026 a une nouvelle fois battu tous les records, alors que les effets du réchauffement climatique se font toujours plus sentir en France. Un sinistré du Maine-et-Loire, u…
+- [22/12 10:57] Le Monde — Présidentielle 2027 : Amine Kessaci quitte Les Ecologistes, refusant l’alliance avec La France insoumise et Jean-Luc Mélenchon
+  https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html
+  A Marseille, le médiatique militant anti-narcotrafic a justifié mardi sa décision en raison de l’alliance avec le parti de Jean-Luc Mélenchon, ajoutant qu’il ne pourra « jamais » militer pour La France insoumise.
+- [22/12 10:55] Le Monde — Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise
+  https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html
+  Déjà soutenue par des investisseurs majeurs comme Greenoaks et Nvidia, Pigment pourrait bientôt rejoindre SAP tout en conservant son équipe dirigeante actuelle.
+- [22/12 10:51] Le Figaro — Décorations, repas partagés, tâches oubliées : ce que font vraiment les salariés entre Noël et le Jour de l’An
+  https://www.lefigaro.fr/decideurs/management/decorations-repas-partages-taches-oubliees-ce-que-font-vraiment-les-salaries-entre-noel-et-le-jour-de-l-an-20261222
+  La trêve des confiseurs est souvent l’occasion d’un répit dans les open spaces. Il règne une ambiance détendue dans les bureaux, où l’on prend davantage le temps de se parler.
 - [22/12 10:34] Ouest-France — Présidentielle 2027. « Ce n’est pas possible » : Amine Kessaci quitte les Écologistes après l’accord du parti avec La France insoumise
   https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ce-nest-pas-possible-amine-kessaci-quitte-les-ecologistes-apres-laccord-du-parti-avec-la-france-insoumise-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Le militant anti-narcotrafic marseillais Amine Kessaci, qui avait annoncé abandonner ses fonctions de porte-parole du parti Les Écologistes, lundi, en raison de l’accord conclu entre Marine Tondelier et La France insoum…
@@ -138,42 +153,30 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 10:16] Ouest-France — Chantier de la 2x2 voies en Centre-Bretagne : malgré les promesses, l’arbre dans lequel s’était installé un militant écologiste a été abattu
   https://www.ouest-france.fr/environnement/amenagement-du-territoire/chantier-de-la-2x2-voies-en-centre-bretagne-malgre-les-promesses-larbre-dans-lequel-setait-installe-un-militant-ecologiste-a-ete-abattu-49ac9baa-fde1-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Pendant cinq jours, entre le 13 et le 17 décembre 2026, un militant écologiste s’était installé dans un hêtre de plus de 300 ans, pour s’opposer au chantier de la RN 164, à Guerlédan (Côtes-d’Armor). Le militant étant d…
-- [22/12 10:15] Ouest-France — « Autrefois, on plaçait une “assiette du pauvre” sur les tables à Noël, pourquoi ne pas faire pareil aujourd’hui ? »
-  https://www.ouest-france.fr/societe/fetes/noel/autrefois-on-placait-une-assiette-du-pauvre-sur-les-tables-a-noel-pourquoi-ne-pas-faire-pareil-aujourdhui-d1bf75b0-eca9-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Courrier des lectrices et des lecteurs. « Noël ne devrait pas être seulement la fête de ceux qui ont la chance de célébrer dans l’abondance, mais aussi un moment de pensée et d’action pour ceux qui manquent de l’essenti…
 - [22/12 10:08] Le Figaro — Présidentielle 2027 : Pierre Lemaître, soutien de LFI, appelle les « boomers » comme lui à ne pas voter pour le RN et « la droite qui flirte avec lui »
   https://www.lefigaro.fr/livres/pierre-lemaitre-soutien-de-lfi-appelle-les-boomers-comme-lui-a-ne-pas-voter-pour-le-rn-et-la-droite-qui-flirte-avec-lui-20261222
   Le Prix Goncourt 2013 a publié une tribune dans Le Monde dans laquelle il demande à ses pairs d’écouter la jeune génération et de « trouver le courage de voter avec ceux à qui nous léguons la catastrophe ».
-- [22/12 10:04] Ouest-France — « Nous avons préféré prendre les devants » : en redressement judiciaire, cet hôtel-restaurant réputé du Maine-et-Loire veut éviter de fermer
-  https://www.ouest-france.fr/economie/hotellerie-restauration/nous-avons-prefere-prendre-les-devants-le-domaine-de-presle-hotel-et-restaurant-aux-portes-de-saumur-place-en-redressement-judiciaire-83e36244-faea-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’hôtel-restaurant le Domaine de Presle, à Distré près de Saumur (Maine-et-Loire), a été placé en redressement judiciaire le 16 décembre 2026. Un établissement repris en 2018 par le couple Wavrant, qui compte aujourd’hu…
-- [22/12 10:03] franceinfo — Le gouvernement demande aux distributeurs de poursuivre la baisse des prix à la pompe "jusqu'à fin février"
-  https://www.franceinfo.fr/economie/transports/prix-des-carburants/le-gouvernement-demande-aux-distributeurs-de-poursuivre-la-baisse-des-prix-a-la-pompe-jusqu-a-fin-fevrier_8339762.html#xtor=RSS-3-[lestitres]
-  Le gouvernement demande aux distributeurs des efforts supplémentaires. Invité de franceinfo mardi, Mathieu Lefèvre annonce que la libération des 10 millions de barils de gazole issus des stocks stratégiques doit se pour…
-- [22/12 09:54] Ouest-France — L’usine Stellantis près de Rennes annonce une nouvelle fermeture d’un mois, les syndicats dénoncent une situation « anxiogène »
-  https://www.ouest-france.fr/economie/entreprises/lusine-stellantis-pres-de-rennes-annonce-une-nouvelle-fermeture-dun-mois-les-syndicats-denoncent-une-situation-anxiogene-e8015602-fde0-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Face à la baisse des ventes du C5 Air Cross, Stellantis annonce une suspension de la production sur l’usine de La Janais, près de Rennes (Ille-et-Vilaine) pour l’ensemble du mois de février. Cette fermeture s’ajoute à c…
 - [22/12 09:42] franceinfo — "Je préfère renoncer à une fonction qu'à mes convictions" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise
   https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D
   "Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner", explique le militant anti-narcotraf…
-- [22/12 09:40] franceinfo — La décision sur les dates de l'élection présidentielle sera rendue "dans les prochains jours", martèle le porte-parole du gouvernement
-  https://www.franceinfo.fr/elections/la-decision-sur-les-dates-de-l-election-presidentielle-sera-rendue-dans-les-prochains-jours-martele-le-porte-parole-du-gouvernement_8339735.html#xtor=RSS-3-[lestitres]
-  Mathieu Lefèvre affirme sur franceinfo mardi que le calendrier de l'élection présidentielle sera connu dans les prochains jours, alors que plusieurs partis et candidats proposent d'avancer les dates du scrutin.
 - [22/12 09:31] Le Figaro — Dominique Reynié : «Mélenchon sait qu’il ne gagnera jamais l’élection présidentielle»
   https://www.lefigaro.fr/vox/politique/dominique-reynie-melenchon-sait-qu-il-ne-gagnera-jamais-l-election-presidentielle-20261222
   GRAND ENTRETIEN LE FIGARO TV - «On voit une forme de monstruosité chez la France Insoumise qui n’hésite pas à s’en prendre à Noël et à la famille», s’inquiète Dominique Reynié, le directeur général du think tank de la F…
 - [22/12 09:28] franceinfo — Projet d'attaque terroriste déjoué : "Pas d'instrumentalisation comme a pu le faire La France insoumise", réagit Laurent Jacobelli
-  https://www.franceinfo.fr/politique/front-national/projet-d-attaque-terroriste-dejoue-pas-d-instrumentalisation-comme-a-pu-le-faire-la-france-insoumise-reagit-laurent-jacobelli_8339702.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/politique/front-national/projet-d-attaque-terroriste-dejoue-pas-d-instrumentalisation-comme-a-pu-le-faire-la-france-insoumise-reagit-laurent-jacobelli_8339702.html#xtor=RSS-3-%5Bpolitique%5D
   Le porte-parole du Rassemblement national, invité de France Inter mardi, appelle à faire de la sécurité une priorité, après le projet d'attentat terroriste visant notamment LFI et le RN.
 - [22/12 09:16] Le Figaro — «Tu vois tes amis qui décollent, et toi, tu stagnes» : la frustration des bacs+5 face à un marché du travail hostile
   https://www.lefigaro.fr/social/tu-vois-tes-amis-qui-decollent-et-toi-tu-stagnes-la-frustration-des-bacs-5-face-a-un-marche-du-travail-hostile-20261222
   ENQUÊTE - Comme à l’époque de leurs parents, la nouvelle génération voyait dans le master un passeport vers l’emploi. Beaucoup se retrouvent finalement à enchaîner petits boulots, chômage et grosses déceptions. Une frus…
-- [22/12 09:14] franceinfo — Le narcotrafic, "c'est une menace totale à laquelle il faut livrer une guerre totale", estime le porte-parole du gouvernement
-  https://www.franceinfo.fr/societe/drogue/le-narcotrafic-c-est-une-menace-totale-a-laquelle-il-faut-livrer-une-guerre-totale-estime-le-porte-parole-du-gouvernement_8339720.html#xtor=RSS-3-[lestitres]
-  Mathieu Lefèvre dit qu'il faut "taper très fort sur celles et ceux qui consomment", alors qu'un rapport de l'Ofast alerte mardi sur une hausse de 55% du nombre de mineurs mis en cause dans le trafic de stupéfiants ces d…
 - [22/12 09:12] franceinfo — Projet d'attentat contre des cibles politiques :"C'est la démonstration que le ministre de l'Intérieur et le gouvernement n'ont pas été à la hauteur", estime Edwige Diaz
   https://www.franceinfo.fr/politique/projet-d-attentat-contre-des-cibles-politiques-c-est-la-demonstration-que-le-ministre-de-l-interieur-et-le-gouvernement-n-ont-pas-ete-a-la-hauteur-estime-edwige-diaz_8339714.html#xtor=RSS-3-%5Bpolitique%5D
   Invitée des "4 Vérités" mardi 22 décembre, Edwige Diaz, présidente du groupe Rassemblement national au Sénat, a été interrogée sur le projet d'attentat déjoué qui visait notamment des élus du RN.
+- [22/12 09:00] Le Monde — Un jour, une visite pour préparer le bac : au Musée de la vie romantique, la vie de George Sand comme une série Netflix
+  https://www.lemonde.fr/intimites/article/2026/12/22/un-jour-une-visite-pour-preparer-le-bac-au-musee-de-la-vie-romantique-la-vie-de-george-sand-comme-une-serie-netflix_6824475_6190330.html
+  « L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites…
+- [22/12 09:00] Le Monde — En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement
+  https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html
+  Le transporteur gazier NaTran (ex-GRTgaz) indique avoir reçu « une dizaine de sollicitations » entre 2025 et 2026 de la part d’opérateurs de centres de données. Les raccordements sont le plus souvent envisagés comme une…
 - [22/12 08:56] franceinfo — REPORTAGE. "Je suis le lutin Clic-Clac" : pour les intermittents du spectacle, Noël est une période de travail intense et précieuse
   https://www.franceinfo.fr/politique/intermittents/reportage-je-suis-le-lutin-clic-clac-pour-les-intermittents-du-spectacle-noel-est-une-periode-de-travail-intense-et-precieuse_8339651.html#xtor=RSS-3-%5Bpolitique%5D
   En Seine-et-Marne, l'Extraordinaire Maison du Père Noël emploie 70 intermittents en novembre et décembre. Pour ces comédiens qui incarnent lutins et Père Noël, cette période de forte activité permet d'accumuler de préci…
@@ -183,9 +186,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 07:05] Le Figaro — De TikTok à Signal, comment le crime organisé profite des réseaux sociaux et des messageries chiffrées pour sévir en ligne
   https://www.lefigaro.fr/marseille/de-tiktok-a-signal-comment-le-crime-organise-profite-des-reseaux-sociaux-et-des-messageries-chiffrees-pour-sevir-en-ligne-20261222
   EXCLUSIF - Les criminels, comme les narcotrafiquants marseillais, sont friands de ces applications pour communiquer et passer à l’action. Des canaux qui vont jusqu’à remodeler leurs propres habitudes, comme l’illustre u…
-- [22/12 06:00] Le Monde — Epargne-retraite : le PER, une protection en cas d’accident de la vie
-  https://www.lemonde.fr/argent/article/2026/12/22/epargne-retraite-le-per-une-protection-en-cas-d-accident-de-la-vie_6824408_1657007.html
-  On l’oublie parfois, mais ce produit d’épargne peut également faire office d’outil de prévoyance pour le souscripteur et ses proches.
 - [22/12 06:00] Le Monde — LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027
   https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html
   Jean-Luc Mélenchon a haussé le ton lors de la mobilisation des lycéens, dénonçant par exemple la « sauvagerie policière », au risque de créer une rupture avec les troupes, syndicats en tête. Les « insoumis » veulent en…
@@ -195,12 +195,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 05:00] Le Monde — Grand âge : les départements bénéficiaires de trois réformes, dont l’une sur le financement des Ehpad
   https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html
   Le projet de loi de financement de la Sécurité sociale, adopté le 18 décembre, revoit les équilibres budgétaires, au bénéfice des départements et en partie aux dépens de la « Sécu ».
-- [22/12 05:00] Le Monde — SkinnyTok : derrière la panique autour du hashtag, « un effet de loupe médiatique » et politique
-  https://www.lemonde.fr/pixels/article/2026/12/22/skinnytok-derriere-la-panique-autour-du-hashtag-un-effet-de-loupe-mediatique-et-politique_6824307_4408996.html
-  Le gouvernement et la presse s’étaient émus de la diffusion de contenus faisant l’apologie de l’anorexie sous ce mot-clé. Seule une poignée de vidéos, n’ayant quasiment aucune audience, avaient en réalité été diffusées…
-- [22/12 05:00] Le Monde — Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie
-  https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html
-  Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. En Nouvelle-Calédonie, l’association SOS Mangroves NC met la dernière main à un c…
 - [22/12 02:52] Le Monde — La nomination de Laurent Ulrich comme cardinal contestée par des victimes de violences sexuelles qui mettent en cause sa gestion à Lille
   https://www.lemonde.fr/societe/article/2026/12/22/la-nomination-de-laurent-ulrich-comme-cardinal-contestee-par-des-victimes-de-violences-sexuelles-qui-mettent-en-cause-sa-gestion-a-lille_6824206_3224.html
   Un collectif reproche à l’archevêque de Paris, qui doit être nommé cardinal par Léon XIV en février, d’avoir maintenu dans l’Eglise, pendant son mandat à Lille, Jacques Delfosse, un prêtre condamné pour viols sur mineur…
@@ -222,18 +216,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 20:00] Le Monde — L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées
   https://www.lemonde.fr/pixels/article/2026/12/21/l-ia-a-t-elle-une-influence-sur-les-campagnes-electorales-ce-que-nous-apprennent-les-elections-passees_6824129_4408996.html
   La démocratisation de l’intelligence artificielle générative laissait craindre un flot de contenus trompeurs à même de déstabiliser les élections. Les précédents scrutins, en France et à l’étranger, montrent que cette m…
-- [21/12 19:00] Le Monde — Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole
-  https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html
-  Les deux budgets de l’Etat et de la Sécurité sociale font l’objet de saisines venant de l’opposition mais aussi des macronistes et même du premier ministre, Sébastien Lecornu. Au cœur des débats, le caractère rétroactif…
 - [21/12 19:00] Le Figaro — Guillaume Tabard : «Pour Macron, la Corse en guise de conclusion ?»
   https://www.lefigaro.fr/politique/guillaume-tabard-pour-macron-la-corse-en-guise-de-conclusion-20261221
   CONTRE-POINT - Mais avant de songer aux cinq années à venir, Emmanuel Macron se soucie des cinq mois qu’il lui reste à accomplir à l’Élysée.
 - [21/12 18:45] Le Figaro — Délinquance : ces maires qui rallument l’éclairage public « pour lever le sentiment d’insécurité »
   https://www.lefigaro.fr/actualite-france/delinquance-ces-maires-qui-rallument-l-eclairage-public-pour-lever-le-sentiment-d-insecurite-20261221
   DÉCRYPTAGE - Les communes, qui ont plongé leurs rues dans le noir depuis cinq ans pour faire des économies, veulent rassurer leurs administrés en cette période de fêtes.
-- [21/12 18:07] Le Monde — Cuisine, politique et déconnade… Les « occupations » étudiantes, fragile laboratoire d’une jeunesse qui ne veut pas plier
-  https://www.lemonde.fr/campus/article/2026/12/21/cuisine-politique-et-deconnade-les-occupations-etudiantes-fragile-laboratoire-d-une-jeunesse-qui-ne-veut-pas-plier_6824116_4401467.html
-  « A l’intérieur des facs occupées » (2/2). « Le Monde » s’est rendu sur plusieurs campus universitaires, comme Jussieu ou Paris-VIII, où se tenaient des mobilisations créatives, blagueuses et autogérées. Malgré cet élan…
 - [21/12 15:37] Le Figaro — «Dans la famille “qui se fait du souci pour les plus riches”, je voudrais…» : Le Figaro a testé le jeu de LFI pour convaincre vos parents à Noël de voter Mélenchon
   https://www.lefigaro.fr/elections/presidentielles/dans-la-famille-qui-se-fait-du-souci-pour-les-plus-riches-je-voudrais-le-figaro-a-teste-le-jeu-de-lfi-pour-convaincre-vos-parents-a-noel-de-voter-melenchon-20261219
   Après avoir suggéré aux jeunes de gauche d’esquiver grand-tante Jacqueline, La France Insoumise leur propose d’essayer de convaincre par les idées plus que par le chantage affectif. À l’aide d’un jeu des 7 familles.
@@ -245,15 +233,24 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   TÉMOIGNAGES - Depuis près de dix ans, les bacheliers français s’exportent plus que jamais. Mais pas tous pour les mêmes raisons.
 
 ## Gendarmerie-police-justice
+- [22/12 11:08] franceinfo — Une femme de 25 ans mortellement percutée par un bus à Bordeaux, une enquête ouverte
+  https://www.franceinfo.fr/faits-divers/une-femme-de-25-ans-mortellement-percutee-par-un-bus-a-bordeaux-une-enquete-ouverte_8339852.html#xtor=RSS-3-[lestitres]
+  Le drame s'est produit aux alentours de 7 heures mardi matin. À ce stade, les circonstances de cet accident mortel ne sont pas encore connues.
+- [22/12 11:05] Ouest-France — Une voiture percute trois jeunes piétons près d’une discothèque du Maine-et-Loire : une adolescente grièvement blessée, ce que l’on sait
+  https://www.ouest-france.fr/faits-divers/accidents/une-voiture-percute-trois-adolescents-qui-se-rendaient-a-pied-dans-une-discotheque-du-maine-et-loire-un-jeune-grievement-blesse-30527734-fddb-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Deux des trois jeunes ont été blessés. Une adolescente, atteinte plus gravement, a dû être transportée au centre hospitalier d’Angers pour un traumatisme crânien.
+- [22/12 11:05] Ouest-France — La police de Charente-Maritime lance un appel à témoins pour retrouver Amélie, une jeune femme de 28 ans portée disparue à La Rochelle
+  https://www.ouest-france.fr/faits-divers/disparition/la-police-de-charente-maritime-lance-un-appel-a-temoins-pour-retrouver-amelie-une-jeune-femme-de-28-ans-portee-disparue-a-la-rochelle-0e3d2942-fdee-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une jeune femme de 28 ans est activement recherchée par les forces de l’ordre. Un appel à témoins a été lancé lundi 21 décembre pour une disparition inquiétante. Elle a passé la nuit du vendredi 18 au samedi 19 décembre…
+- [22/12 11:00] Le Monde — A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges
+  https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html
+  Lancé en 2025, le projet a pour objectif de bâtir un système performant et sécurisé pour assister les magistrats dans la rédaction de leurs décisions.
+- [22/12 10:41] franceinfo — À Bordeaux, un homme de 58 ans meurt après avoir été poignardé, une femme interpellée
+  https://www.franceinfo.fr/faits-divers/a-bordeaux-un-homme-de-58-ans-meurt-apres-avoir-ete-poignarde-une-femme-interpellee_8339825.html#xtor=RSS-3-[lestitres]
+  La principale suspecte, une femme âgée de 35 ans, était alcoolisée lors de son interpellation, a appris franceinfo mardi. Cette dernière avait, selon les premiers éléments de l'enquête, interdiction d'entrer en contact…
 - [22/12 10:28] franceinfo — Projet d'attentat déjoué : qui sont les deux jeunes suspects arrêtés ?
   https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attentat-dejoue-qui-sont-les-deux-jeunes-suspects-arretes_8339813.html#xtor=RSS-3-%5Bfaits-divers%5D
   Deux adolescents de 17 et 18 ans ont été arrêtés dans le cadre d'une enquête pour un attentat déjoué. Selon le parquet national antiterroriste, ils auraient ciblé plusieurs lieux, dont le siège de La France insoumise, d…
-- [22/12 10:09] Ouest-France — « Une partie de la maison est partie en fumée » : une habitation prend feu en Deux-Sèvres, des animaux meurent, les locataires sont relogés
-  https://www.ouest-france.fr/faits-divers/incendie/une-bonne-partie-de-la-maison-est-en-fumee-une-habitation-prend-feu-pres-de-parthenay-des-animaux-morts-les-locataires-reloges-fbd30448-fd66-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un incendie s’est déclaré dans ue maison ce lundi 21 décembre 2026 en fin d’après midi à La Peyratte, près de Parthenay (Deux-Sèvres). Plusieurs animaux ont perdu la vie.
-- [22/12 10:04] Ouest-France — Il percute plusieurs fois sa femme avec une voiture devant une gendarmerie de Vendée : un homme mis en examen pour tentative de féminicide
-  https://www.ouest-france.fr/faits-divers/feminicide/il-percute-plusieurs-fois-sa-femme-avec-une-voiture-devant-une-gendarmerie-de-vendee-un-homme-mis-en-examen-pour-tentative-de-feminicide-f1103ccc-fde0-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  INFO OUEST-FRANCE. Samedi 19 décembre, aux alentours de 22 h 30, une femme âgée de 52 ans a été percutée à plusieurs reprises par une voiture en face de la gendarmerie de Saint-Jean-de-Monts (Vendée). Selon les premiers…
 - [21/12 22:00] franceinfo — Soumission chimique : un Britannique condamné à perpétuité
   https://www.franceinfo.fr/societe/justice/soumission-chimique-un-britannique-condamne-a-perpetuite_8339123.html#xtor=RSS-3-%5Bfaits-divers%5D
   Il a dr0gué et vi0lé sa femme pendant des années et l'a livrée à des inconnus recrutés en ligne : le Britannique Philip Young a été condamné lundi à la prison à vie dans une affaire au fort retentissement au Royaume-Uni.
@@ -293,9 +290,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 17:01] franceinfo — Philip Young condamné à la prison à vie pour avoir drogué, violé et livré sa femme Joanne à des inconnus pendant treize ans
   https://www.franceinfo.fr/faits-divers/affaire-des-viols-de-mazan/philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-viole-et-livre-sa-femme-joanne-a-des-inconnus-pendant-treize-ans_8338802.html#xtor=RSS-3-%5Bfaits-divers%5D
   Cet ancien élu conservateur administrait de fortes doses de médicaments à son ex-femme et recrutait en ligne des hommes pour l'agresser.
-- [21/12 16:56] franceinfo — Feux de poubelles, blocages… La tension monte dans le Morbihan après le placement d'un enfant de la communauté des gens du voyage
-  https://www.franceinfo.fr/faits-divers/feux-de-poubelles-blocages-la-tension-monte-dans-le-morbihan-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8338694.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Depuis quatre jours, la communauté des gens du voyage se mobilise dans le Morbihan après le placement d'un garçon de 9 ans, à la suite d'un signalement pour violences intrafamiliales. Ses parents contestent la décision…
 - [21/12 16:27] Le Monde — Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen
   https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html
   Des membres de La France insoumise, dont le député Eric Coquerel, regrettent de ne pas avoir été prévenus par les autorités et d’avoir découvert le projet d’attentat dans la presse.
@@ -305,15 +299,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 16:12] Le Figaro — «Voir le monde brûler» : ce que révèle le projet terroriste de deux adolescents sur la mouvance du nihilisme violent
   https://www.lefigaro.fr/faits-divers/voir-le-monde-bruler-ce-que-revele-le-projet-terroriste-de-deux-adolescents-sur-la-mouvance-du-nihilisme-violent-20261221
   ENTRETIEN - Alexandre Rodde, chercheur associé au Centre de recherche de la Gendarmerie nationale (CRGN), décrypte les ressorts du nihilisme violent, une mouvance nourrie par des communautés numériques où la fascination…
-- [21/12 15:14] franceinfo — Des adolescents arrêtés pour avoir préparé un attentat
-  https://www.franceinfo.fr/l-actu-pour-les-jeunes/des-adolescents-arretes-pour-avoir-prepare-un-attentat_8338721.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Le 18 novembre, deux adolescents de 17 et 18 ans ont été arrêtés. Ils préparaient une attaque terroriste contre des hommes politiques.
-- [21/12 14:15] franceinfo — Projet d'attentat déjoué visant notamment LFI : quel est le profil des deux jeunes arrêtés ?
-  https://www.franceinfo.fr/faits-divers/terrorisme/une-fascination-pour-l-etat-islamique-qui-bascule-dans-une-fascination-des-tueurs-de-masse-le-profil-des-jeunes-suspectes-d-avoir-projete-un-attentat_8338628.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Deux jeunes âgés de 17 et 18 ans sont soupçonnés d'avoir préparé un attentat terroriste envisageable à court terme. Dans leur viseur, notamment, des personnalités politiques. Le ministre de l'Intérieur évoque des "indiv…
 - [21/12 13:12] Zone Militaire — Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power»
   https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/
   Au lendemain de la Seconde Guerre Mondiale, la Norvège, la Suède et le Danemark eurent l’intention de créer une «Union de défense scandinave» afin de faire face à la menace soviétique. Mais ce projet fut abandonné en 19…
 
 ## Diagnostic
-- Tri : 14 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
+- Tri : 18 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
