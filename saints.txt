@@ -1,23 +1,19 @@
-SAINTS — généré le 2026-12-21 18:11 (heure de Paris)
-Date : lundi 21 décembre 2026 (2026-12-21)
+SAINTS — généré le 2026-12-22 06:08 (heure de Paris)
+Date : mardi 22 décembre 2026 (2026-12-22)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 21 décembre
-- Fête / saint : S. Pierre Canisius, prêtre, docteur de l'Église
+- Jour liturgique : 22 décembre
 - Rang : Férie de l'Avent
-- Ligne 1 : 21 décembre
-- Ligne 2 : S. Pierre Canisius, prêtre, docteur de l'Église
-- Ligne 3 : Mémoire facultative
+- Ligne 1 : 22 décembre
 - Couleur liturgique : violet
-- Saint du jour (Nominis) : INDISPONIBLE : URLError <urlopen error timed out>
+- Saint du jour (Nominis) : Sainte Françoise-Xavière Cabrini - Missionnaire italienne aux USA (+ 1917)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : S. Thomæ Apostoli II. classis
-- Commemoratio: Feria II infra Hebdomadam IV Adventus
-- Martyrologe : À Calamine, l’anniversaire du bienheureux Apôtre Thomas, qui prêcha l’Évangile aux Parthes, aux Mèdes, aux Perses et aux Hyrcaniens. Il pénétra ensuite jusque dans l’Inde, instruisit le peuple de la religion chrétienne et mouru…
-- Martyrologe : À Fribourg, en Suisse, l’anniversaire de saint Pierre Canisius, Prêtre de la Compagnie de Jésus et Confesseur. Illustre par sa doctrine et sa sainteté, il défendit vaillamment et propagea la foi catholique en Allemagne en des t…
-- Martyrologe : À Antioche, saint Anastase, Évêque et Martyr. Au temps de l’empereur Phocas, les Juifs le massacrèrent cruellement au cours d’une sédition soulevée par eux contre les chrétiens.
-- Martyrologe : À Nicomédie, saint Glycère, Prêtre. Pendant la persécution de Dioclétien, il endura de nombreux tourments, fut enfin jeté dans le feu, où il consomma son martyre.
-- Martyrologe : En Toscane, les saints Martyrs Jean et Festus.
-- Martyrologe : En Lycie, saint Thémistocle, Martyr. Sous l’empereur Dèce, il se présenta à la place de saint Dioscore que l’on cherchait pour le faire mourir. Tourmenté sur le chevalet, traîné à terre, meurtri à coups de bâton, il conquit la…
-- Martyrologe : À Trèves, saint Séverin, Évêque et Confesseur.
+- Jour : Feria III infra Hebdomadam IV Adventus II. classis
+- Martyrologe : À Rome, sur la voie Labicana, au lieu-dit “entre les Deux Lauriers”, l’anniversaire de trente bienheureux Martyrs, qui furent couronnés en un même jour, durant la persécution de Dioclétien.
+- Martyrologe : À Rome encore, saint Flavien, ancien préfet de la Ville, époux de la bienheureuse Martyre Dafrose, père des bienheureuses Vierges et Martyres Bibiane et Démétrie. Sous Julien l’Apostat, il fut, pour le Christ, condamné à être m…
+- Martyrologe : En Égypte, les saints Chérémon, Évêque de Nilopolis, et bon nombre d’autres Martyrs. Les uns, au temps où sévissait la persécution de Dèce, s’étaient enfuis et, errant dans le désert, furent dévorés par les bêtes. D’autres mour…
+- Martyrologe : À Ostie, les saints Martyrs Démétrius, Honorat et Flore.
+- Martyrologe : À Alexandrie, saint Ischyrion, Martyr. Alors qu’il méprisait les opprobres et les injures dont on le chargeait pour l’obliger à sacrifier aux idoles, il reçut dans le ventre un coup d’épieu acéré et en mourut.
+- Martyrologe : À Nicomédie, saint Zénon, soldat. S’étant moqué de Dioclétien pendant que cet empereur offrait un sacrifice à Cérès, il eut les mâchoires brisées, les dents arrachées et la tête tranchée.
+- Martyrologe : À Chicago, sainte Françoise-Xavier Cabrini, Vierge, fondatrice de l’Institut des Missionnaires du Sacré-Cœur de Jésus. Elle se signala par une grande charité, une invincible force d’âme et par son humilité. Elle a été inscrite…
