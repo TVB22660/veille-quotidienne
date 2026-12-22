@@ -1,21 +1,39 @@
-VEILLE — généré le 2026-12-22 13:57 (heure de Paris)
+VEILLE — généré le 2026-12-22 15:35 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [22/12 13:49] franceinfo — REPORTAGE. "Trois opérations de sauvetage l'une derrière l'autre" : l'Italie face à un afflux inhabituel de migrants en fin d'année
-  https://www.franceinfo.fr/societe/immigration/reportage-trois-operations-de-sauvetage-l-une-derriere-l-autre-l-italie-face-a-un-afflux-inhabituel-de-migrants-en-fin-d-annee_8339828.html#xtor=RSS-3-%5Bmonde%5D
-  En trois jours, environ 600 personnes sont arrivées sur l'île de Lampedusa, au large de l'Italie. Un chiffre inhabituellement élevé en cette période de l'année. Les ONG multiplient les opérations de sauvetage.
-- [22/12 13:46] Le Figaro — Slovénie : une nouvelle loi sur les ONG fait craindre un virage autoritaire
-  https://www.lefigaro.fr/international/slovenie-une-nouvelle-loi-sur-les-ong-fait-craindre-un-virage-autoritaire-20261222
-  Le Parlement slovène doit se prononcer ce mardi 22 décembre sur un texte excluant des campagnes électorales les ONG ayant reçu plus des financements étrangers. Les associations accusent le gouvernement nationaliste de v…
-- [22/12 13:45] franceinfo — DIRECT. Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tués dans le pays, avant une rencontre avec le président Joseph Aoun
-  https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bmonde%5D
-  Lundi, Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.
-- [22/12 13:44] Le Figaro — Espagne : la Cour suprême confirme la condamnation de Luis Rubiales pour le baiser forcé à Jenni Hermoso
-  https://www.lefigaro.fr/espagne-la-cour-supreme-confirme-la-condamnation-de-luis-rubiales-pour-le-baiser-force-a-jenni-hermoso-20261222
-  L’ancien patron du football espagnol a été définitivement condamné ce mardi 22 décembre à 10.800 euros d’amende pour agression sexuelle. Il avait embrassé de force Jenni Hermoso après la victoire de l’Espagne au Mondial…
+- [22/12 15:10] franceinfo — Au Yémen, une frappe saoudienne près de Sanaa fait au moins 17 morts et 30 blessés
+  https://www.franceinfo.fr/monde/proche-orient/yemen/au-yemen-une-frappe-saoudienne-pres-de-sanaa-fait-au-moins-17-morts-et-30-blesses_8340122.html#xtor=RSS-3-%5Bmonde%5D
+  Depuis la reprise des hostilités au Yémen cet été, l'Arabie saoudite, qui soutient le gouvernement yéménite, bombarde régulièrement les positions des Houthis.
+- [22/12 15:06] Le Monde — EN DIRECT, guerre en Ukraine : Kiev développera son missile balistique FP-9 « quoi qu’il arrive », promet Volodymyr Zelensky
+  https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-kiev-developpera-son-missile-balistique-fp-9-quoi-qu-il-arrive-promet-volodymyr-zelensky_6823647_3210.html
+  Plusieurs sites de production impliqués dans le développement de cette arme ont été visés par des frappes russes récemment, mais le président Ukrainien a confirmé, mardi, que le programme se poursuivait. La portée de ce…
+- [22/12 15:00] franceinfo — Emmanuel Macron au Liban : "La France sera aux côtés" des élus libanais "pour que les populations puissent vivre en paix", assure le chef de l'Etat
+  https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]
+  Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.
+- [22/12 15:00] Le Monde — IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise
+  https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html
+  « La France sous dépendances » (6/8). La bataille des assistants IA grand public semble déjà gagnée par les Américains et, depuis 2025, le Vieux Continent subit aussi la concurrence des entreprises chinoises. Mais l’Eur…
+- [22/12 15:00] Le Monde — Les vélos anglais Brompton ciblés par les contrefaçons asiatiques
+  https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html
+  Les bicyclettes pliables de la marque londonienne sont de plus en plus souvent copiées et mises en vente en ligne. Par le passé, le droit européen a donné raison à la société britannique dans une affaire l’opposant à un…
+- [22/12 14:53] franceinfo — Volodymyr Zelensky annonce avoir frappé une cible militaire russe à l'aide d'un missile balistique ukrainien
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-avoir-cible-une-base-militaire-russe-a-l-aide-d-un-missile-balistique_8340071.html#xtor=RSS-3-[lestitres]
+  "Il s’agit de la première frappe 100% efficace de notre missile balistique", s'est félicité le président ukrainien.
+- [22/12 14:51] Le Monde — Le bilan de l’explosion d’une usine de produits explosifs en Serbie passe à 20 morts
+  https://www.lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html
+  L’explosion de l’usine Prva Iskra à Baric, le 12 décembre, qui fabriquait des explosifs à usages militaire et civil, a fait 20 morts et plus de 1 800 blessés, selon le dernier décompte des autorités.
+- [22/12 14:46] Le Figaro — Au Liban, le drôle de panachage d'Emmanuel Macron, arborant en même temps costume de ville et veste de treillis militaire
+  https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222
+  La tenue du président, mi-civile, mi-militaire, a suscité de nombreuses moqueries sur les réseaux sociaux, voire de l’agacement. Pour les militaires, le panachage est rigoureusement prohibé.
+- [22/12 14:44] Le Figaro — Mort de Casques bleus en Syrie : Israël annonce une révision de ses règles d’engagement militaire
+  https://www.lefigaro.fr/international/mort-de-casques-bleus-en-syrie-israel-annonce-une-revision-de-ses-regles-d-engagement-militaire-20261222
+  Six jours après une frappe israélienne qui a tué quatre Casques bleus népalais et en a blessé sept autres sur le plateau du Golan, le chef de la diplomatie israélienne a évoqué ce mardi 22 décembre une «erreur humaine».
+- [22/12 14:33] Le Figaro — Gaza, Iran et aide militaire : aux États-Unis, Gadi Eisenkot va tenter d’amadouer Donald Trump
+  https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222
+  DÉCRYPTAGE - Le chef du gouvernement israélien va rencontrer pour la première fois mardi le président américain en Floride et tenter d’établir un contrat de confiance avec lui.
 - [22/12 13:13] franceinfo — Qui est Catherine Pollard, choisie par le Conseil de sécurité de l'ONU comme secrétaire générale par intérim ?
-  https://www.franceinfo.fr/monde/onu/qui-est-catherine-pollard-choisie-par-le-conseil-de-securite-de-l-onu-comme-secretaire-generale-par-interim_8339789.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/onu/qui-est-catherine-pollard-choisie-par-le-conseil-de-securite-de-l-onu-comme-secretaire-generale-par-interim_8339789.html#xtor=RSS-3-%5Bmonde%5D
   Cette haute responsable, entrée à l'ONU en 1989, ne doit rester en poste que durant deux mois, en attendant que les Etats s'entendent sur le nom du successeur d'Antonio Guterres.
 - [22/12 13:06] franceinfo — ÉDITO. Emmanuel Macron a-t-il fait ses adieux aux armées ?
   https://www.franceinfo.fr/politique/emmanuel-macron/edito-emmanuel-macron-a-t-il-fait-ses-adieux-aux-armees_8340005.html#xtor=RSS-3-%5Bpolitique%5D
@@ -32,13 +50,10 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 13:00] Le Figaro — «Un monarque non élu prenant la défense de pairs non élus» : la Chambre des lords au cœur d’une bataille entre le roi Charles III et le gouvernement
   https://www.lefigaro.fr/international/un-monarque-non-elu-prenant-la-defense-de-pairs-non-elus-la-chambre-des-lords-au-coeur-d-une-bataille-entre-le-roi-charles-iii-et-le-gouvernement-20261222
   DÉCRYPTAGE - L’annonce par le premier ministre britannique Andy Burnham d’une réforme radicale de la Haute Assemblée enflamme le royaume et promet de rudes débats à venir.
-- [22/12 12:53] Le Figaro — Cisjordanie : des dizaines de Palestiniens arrêtés lors d’un raid israélien dans le camp de réfugiés de Balata
-  https://www.lefigaro.fr/international/cisjordanie-des-dizaines-de-palestiniens-arretes-lors-d-un-raid-israelien-dans-le-camp-de-refugies-de-balata-20261222
-  Les forces israéliennes ont bouclé le camp de Balata et fouillé des dizaines de maisons dans la nuit du lundi 21 au mardi 22 décembre, selon un responsable local. L’armée évoque une «opération ciblée» contre le terroris…
 - [22/12 12:32] franceinfo — REPORTAGE. "Ça ne marchera pas" : à Londres, les associations doutent de la promesse du gouvernement de sortir les sans-abri de la rue d'ici Noël
   https://www.franceinfo.fr/societe/sdf/reportage-ca-ne-marchera-pas-a-londres-les-associations-doutent-de-la-promesse-du-gouvernement-de-sortir-les-sans-abri-de-la-rue-d-ici-noel_8339693.html#xtor=RSS-3-%5Bmonde%5D
   Le Premier ministre britannique ambitionne de mettre fin au sans-abrisme dans les rues du pays d'ici Noël. Mais à Londres, où près de 13 000 personnes ont dormi dehors cette année, les associations doutent de la capacit…
-- [22/12 12:30] Le Monde — Au Liban, six ans après les explosions au port de Beyrouth, une décision judiciaire met à nu l’incompétence du système politique et sécuritaire
+- [22/12 12:30] Le Monde — Au Liban, six ans après les explosions au port de Beyrouth, une décision judiciaire met à nu l’incompétence des responsables politiques et sécuritaires
   https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html
   Dans un pays habitué à l’impunité, l’arrestation de neuf dignitaires et la délivrance de mandats d’arrêt par contumace contre cinq autres accusés, considérés jusqu’ici comme intouchables, provoquent un coup de tonnerre.
 - [22/12 12:22] franceinfo — REPORTAGE. "Le gouvernement nous encourage à réduire notre consommation" : l'Iran face à une importante pénurie de gaz
@@ -56,27 +71,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 11:57] Le Figaro — Une collaboratrice du Figaro Magazine remporte le prix de la photo de l’année de l’Unicef pour son sujet sur les enfants en Ukraine
   https://www.lefigaro.fr/international/une-collaboratrice-du-figaro-magazine-remporte-le-prix-de-la-photo-de-l-annee-de-l-unicef-pour-son-sujet-sur-les-enfants-en-ukraine-20261222
   Ce reportage est à retrouver dès ce week-end dans le Figaro Magazine.
-- [22/12 11:01] franceinfo — Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth
-  https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-%5Bmonde%5D
-  Survenue le 4 août 2020, l'explosion a tué plus de 200 personnes et fait plus de 6 500 blessés, dévastant une grande partie de la ville. L'enquête judiciaire a mis du temps à aboutir.
-- [22/12 10:31] Le Figaro — La Russie sonde l’opinion publique sur un éventuel recours à l’arme nucléaire en Ukraine
-  https://www.lefigaro.fr/international/la-russie-sonde-l-opinion-publique-sur-un-eventuel-recours-a-l-arme-nucleaire-en-ukraine-20261222
-  Alors que la guerre en Ukraine se poursuit, l’institut de sondage russe VTsIOM a intégré une question sur le recours à l’arme nucléaire dans l’une de ses enquêtes. Une démarche qui suscite des interrogations sur les int…
 - [22/12 10:30] Le Monde — Guerre en Ukraine : dans les ateliers où l’armée ukrainienne transforme ses blindés en « hérissons » antidrones
   https://www.lemonde.fr/international/article/2026/12/22/guerre-en-ukraine-dans-les-ateliers-ou-l-armee-ukrainienne-transforme-ses-blindes-en-herissons-antidrones_6824482_3210.html
   Face aux nuées de drones kamikazes saturant le front, aucun char d’assaut ne survit sans protection de fortune. C’est la tâche des mécaniciens de la 46ᵉ brigade ukrainienne, qui, dans des ateliers de campagne, soudent à…
-- [22/12 09:41] Le Monde — EN DIRECT, guerre en Ukraine : la Russie a lancé plus de 750 frappes sur la région de Zaporijia lundi, selon les autorités ukrainiennes
-  https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-a-lance-plus-de-750-frappes-sur-la-region-de-zaporijia-lundi-selon-les-autorites-ukrainiennes_6823647_3210.html
-  L’Ukraine va renforcer les moyens de défense accordée à la ville de Zaporijia et ses environs, « notamment contre les drones Shahed et les assauts russes sur la ligne de front dans la région », a assuré Volodymyr Zelens…
 - [22/12 09:28] Le Figaro — Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus
   https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221
   RÉCIT - Alors que le mandat de la Finul expire à la fin du mois, le président a appelé lundi au déploiement d’une «nouvelle mission multinationale» pour accompagner l’armée libanaise.
 - [22/12 09:10] Le Figaro — Divisé sur la succession d’Antonio Guterres, le Conseil de sécurité de l’ONU recommande de nommer Catherine Pollard secrétaire générale par intérim
   https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221
   La nomination du dixième secrétaire général de l’Organisation des Nations unies est bloquée par les dissensions du Conseil de sécurité, qui a désigné un successeur intérimaire en attendant de s’entendre sur un candidat.
-- [22/12 09:00] Le Monde — VIDEO Liban : le dernier Noël des troupes d’Emmanuel Macron avec les soldats de la Finul
-  https://www.lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html
-  En déplacement dans le pays du Cèdre, lundi, le président français a demandé que la souveraineté du territoire libanais soit respectée, insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah pou…
 - [22/12 08:52] Le Monde — Liban : Emmanuel Macron à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah
   https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html
   Alors que le retrait de la Finul s’amorce, le président français propose une « nouvelle mission multinationale » pour éviter un « vide sécuritaire » au Liban et soutenir l’armée libanaise.
@@ -92,35 +95,71 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 21:28] Le Figaro — Fouetté avec un câble électrique, privé d’eau, de soins… En Libye, un ancien détenu raconte les geôles d’une milice tripolitaine
   https://www.lefigaro.fr/international/fouette-avec-un-cable-electrique-prive-d-eau-de-soins-en-libye-un-ancien-detenu-raconte-les-geoles-d-une-milice-tripolitaine-20261221
   RÉCIT - Emprisonné pendant près de neuf mois, le Tunisien Nawfel Saidi raconte dans un livre les mauvais traitements et les tortures subies durant sa détention.
-- [21/12 21:18] franceinfo — Au Liban, Emmanuel Macron appelle au déploiement d'une "nouvelle mission multinationale" après la Finul
-  https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html#xtor=RSS-3-%5Bpolitique%5D
-  Le chef de l'Etat s'est rendu lundi sur la base militaire de Deir Kifa, au Liban, pour partager un dîner de Noël avec les des Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul).
 - [21/12 21:00] Le Figaro — « La ville ne sera plus jamais la même » : à Khartoum, la vie reprend dans l’ombre d’une guerre qui n’en finit pas
   https://www.lefigaro.fr/international/la-ville-ne-sera-plus-jamais-la-meme-a-khartoum-la-vie-reprend-dans-l-ombre-d-une-guerre-qui-n-en-finit-pas-20261221
   REPORTAGE - Trois ans après le début des combats entre les Forces armées soudanaises et les Forces de soutien rapide du général Hemedti, qui ont fait plus de 150 000 morts, la population est de retour dans la capitale m…
 - [21/12 20:45] Le Figaro — Yaïr Golan, nouveau ministre de la Sécurité et bête noire de l’extrême droite israélienne
   https://www.lefigaro.fr/international/yair-golan-nouveau-ministre-de-la-securite-et-bete-noire-de-l-extreme-droite-israelienne-20261221
   PORTRAIT - Cet ancien chef d’état-major, favorable à la solution des deux États, a été placé sous protection renforcée alors que des partisans de Benyamin Netanyahou lui imputent l’accord conclu par Gadi Eisenkot avec d…
-- [21/12 17:07] Le Figaro — « Ceux qui s’attendent à un premier ministre d’affaires courantes vont être déçus » : à Matignon, la dernière ligne droite de Sébastien Lecornu
-  https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221
-  DÉCRYPTAGE - Bien parti pour rester en poste jusqu’à la fin du mandat, le chef du gouvernement devrait devenir le plus pérenne du second quinquennat d’Emmanuel Macron. Avant de s’envoler pour la Guyane, il a défini son…
 - [21/12 10:48] Le Monde — La justice turque rouvre l’enquête sur l’assassinat du journaliste Hrant Dink, de nouveaux éléments ayant été présentés par la famille
   https://www.lemonde.fr/international/article/2026/12/21/la-justice-turque-rouvre-l-enquete-sur-l-assassinat-du-journaliste-hrant-dink-de-nouveaux-elements-ayant-ete-presentes-par-la-famille_6824060_3210.html
   Hrant Dink, rédacteur en chef du journal bilingue en turc et en arménien « Agos », avait été tué en 2007 de deux balles dans la tête devant le siège de sa publication, à Istanbul.
 
 ## France
-- [22/12 13:54] Le Figaro — EN DIRECT - Présidentielle 2027 : «Jamais je ne pourrai militer pour LFI», le militant anti-narcotrafic marseillais Amine Kessaci quitte les Écologistes
+- [22/12 15:33] Le Figaro — Présidentielle 2027 : soutenu par Cazeneuve, Glucksmann résiste à Mélenchon et ferme l'angle à Hollande
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-decroche-le-soutien-de-bernard-cazeneuve-et-ferme-encore-un-peu-plus-l-angle-a-francois-hollande-20261218
+  DÉCRYPTAGE - En recevant vendredi le renfort de l’ex-premier ministre et ami de François Hollande, le social-démocrate marque un nouveau point face à l’ancien président, qui décidera fin janvier de présenter, ou non, sa…
+- [22/12 15:30] Ouest-France — « Il y avait une forme de lassitude » : Nagui justifie le changement des règles de « N’oubliez pas les paroles »
+  https://programmetv.ouest-france.fr/divers/jeu/n-oubliez-pas-les-paroles-m96227549/il-y-avait-une-forme-de-lassitude-nagui-justifie-le-changement-des-regles-de-noubliez-pas-les-paroles-e8285cf6-fdfa-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le jeu musical emblématique de France 2 s’offre un rafraîchissement. Depuis lundi 21 décembre, « N’oubliez pas les paroles » a inauguré une nouvelle mécanique, pensée pour relancer la dynamique du programme.
+- [22/12 15:29] Le Figaro — Une mère condamnée à verser 16 millions d’euros à son fils handicapé pour l’avoir secoué quand il était bébé
+  https://www.lefigaro.fr/lyon/une-mere-condamnee-a-verser-16-millions-d-euros-a-son-fils-handicape-pour-l-avoir-secoue-quand-il-etait-bebe-20261222
+  RÉCIT - Le tribunal judiciaire de Lyon a condamné récemment une mère de famille pour des faits commis au début des années 2000. La victime souffre d’un handicap physique et mental lourd et irréversible.
+- [22/12 15:29] Ouest-France — Allemagne. Une mère et sa fille de quatre ans bloquées à l’aéroport depuis plus d’un mois après avoir tenté de fuir la Syrie
+  https://www.ouest-france.fr/europe/allemagne/allemagne-une-mere-et-sa-fille-de-quatre-ans-bloquees-a-laeroport-depuis-plus-dun-mois-apres-avoir-tente-de-fuir-la-syrie-4b7e005c-fe10-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une mère de famille syrienne et sa fille de quatre ans sont bloquées dans une structure d’accueil de l’aéroport de Munich (Allemagne) depuis plus d’un mois. La politique migratoire actuelle du pays empêche leur entrée o…
+- [22/12 15:26] Ouest-France — Cyberattaques et piratage bancaire : gardez de l’argent liquide chez vous, conseille la Banque centrale européenne
+  https://www.ouest-france.fr/societe/cyberattaque/cyberattaques-et-piratage-bancaire-gardez-de-largent-liquide-chez-vous-conseille-la-banque-centrale-europeenne-9d0a2946-fe01-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Face au risque de cyberattaques qui pèse sur les établissements bancaires, Anneli Tuomine, membre du conseil de surveillance de la Banque centrale européenne, a conseillé, lundi 21 décembre, de garder une réserve d’arge…
+- [22/12 15:13] Le Figaro — EN DIRECT - Présidentielle 2027 : Amine Kessaci rejoint Raphaël Glucksmann
   https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222
-  Amine Kessaci avait déjà annoncé lundi quitter ses fonctions de porte-parole du parti vert, en raison de l’accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle.
-- [22/12 13:53] Ouest-France — Accident mortel en Maine-et-Loire : ce que l’on sait du piéton percuté par un camion et de l’avancée de l’enquête
-  https://www.ouest-france.fr/societe/faits-divers/accident-mortel-en-maine-et-loire-ce-que-lon-sait-du-pieton-percute-par-un-camion-et-de-lavancee-de-lenquete-6c88fd06-fe01-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Mortellement percuté par un poids lourd le 14 décembre dernier à Chemillé-en-Anjou, Richard Aubron, 51 ans, était le dirigeant de RLC Diffusion, une entreprise d’équipements pour véhicules tout-terrain et de loisirs. Hu…
-- [22/12 13:47] Ouest-France — Cyberattaques : adresse e-mail, mots de passe… Quels réflexes adopter pour savoir si vous êtes concerné et mieux vous protéger ?
-  https://www.ouest-france.fr/societe/cyberattaque/cyberattaques-adresse-e-mail-mots-de-passe-quels-reflexes-adopter-pour-savoir-si-vous-etes-concerne-et-mieux-vous-proteger-1c6860f0-fdd9-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  En raison de la multiplication des cyberattaques, nos informations personnelles sont plus que jamais exposées. Adresse postale, e-mail, identité… Vos données sont-elles concernées ? Que faire si tel est le cas ? On fait…
-- [22/12 13:46] Ouest-France — Vitres brisées, rétroviseurs arrachés : une série d’actes de vandalisme plombe les fêtes de fin d’année dans cette commune près d’Angers
-  https://www.ouest-france.fr/societe/faits-divers/vitres-brisees-retroviseurs-arraches-une-serie-dactes-de-vandalisme-plombe-les-fetes-de-fin-dannee-dans-cette-commune-pres-dangers-b59832c0-fdf5-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Depuis quelques jours, des véhicules sont ciblés par des actes de vandalisme à Beaucouzé (Maine-et-Loire). Face à la colère qui monte chez les riverains, la municipalité assure mettre tout en œuvre avec la gendarmerie p…
+  Le militant anti-narcotrafic a annoncé son départ des Écologistes, en raison de l’accord conclu entre Marine Tondelier et Jean-Luc Mélenchon pour la présidentielle.
+- [22/12 15:12] Ouest-France — Profil de la victime, présence de la police… Ce que l’on sait de la mort d’un jeune homme après sa chute de dix étages à Limoges
+  https://www.ouest-france.fr/societe/faits-divers/profil-de-la-victime-presence-de-la-police-ce-que-lon-sait-de-la-mort-dun-jeune-homme-apres-sa-chute-de-dix-etages-a-limoges-18c96912-fde3-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un ressortissant algérien de 19 ans, connu des services de justice et a priori sans domicile fixe, a subi une chute mortelle du haut de dix étages à Limoges, en Haute-Vienne, samedi 19 décembre. Des policiers étaient su…
+- [22/12 15:12] Le Monde — Sénégal : le FMI donne son approbation définitive pour débloquer une aide de 2 milliards de dollars
+  https://www.lemonde.fr/afrique/article/2026/12/22/senegal-le-fmi-donne-son-approbation-definitive-pour-debloquer-une-aide-de-2-milliards-de-dollars_6824516_3212.html
+  Le déblocage de l’aide dépendait de Dakar et du vote d’un budget pour l’année 2027, alors que le pays fait face à un fort endettement. Le Sénégal bénéficiera également de « 3 milliards de dollars d’appuis budgétaires »…
+- [22/12 15:10] franceinfo — Présidentielle 2027 : le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann
+  https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]
+  Le jeune militant anti-narcotrafic avait annoncé un peu plus tôt mardi quitter Les Ecologistes en raison de l'alliance nouée avec La France insoumise.
+- [22/12 15:09] Ouest-France — Un homme de 83 ans est décédé après avoir été écrasé par son tracteur sur sa propriété dans le pays de Saint-Malo
+  https://www.ouest-france.fr/societe/faits-divers/un-homme-de-83-ans-est-decede-apres-avoir-ete-ecrase-par-son-tracteur-sur-sa-propriete-dans-le-pays-de-saint-malo-70ad9ae0-fe06-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’accident a eu lieu à La Hublinais, à La Boussac (Ille-et-Vilaine), ce mardi 22 décembre 2026. Un homme est décédé, les causes restent à éclaircir.
+- [22/12 15:07] Le Figaro — La France contrainte d’emprunter 340 milliards d’euros en 2027, un record
+  https://www.lefigaro.fr/conjoncture/la-france-contrainte-d-emprunter-340-milliards-d-euros-en-2027-un-record-20261222
+  Alors que la dette continue sa course folle (119,6% du PIB), le pays va devoir se financer plus que jamais sur les marchés, dans un contexte de taux élevés.
+- [22/12 15:01] Ouest-France — « Ça a détruit ma vie » : après avoir vécu dans la rue, cet ancien militaire du 3e RIMa de Vannes a été sauvé par ses frères d’armes
+  https://www.ouest-france.fr/politique/defense/ca-a-detruit-ma-vie-apres-avoir-vecu-dans-la-rue-cet-ancien-militaire-du-3e-rima-de-vannes-a-ete-sauve-par-ses-freres-darmes-c7eeca12-fa1a-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Après plusieurs années dans l’armée, Raphaël Couturiaux s’est retrouvé SDF. Cet ancien militaire du 3e régiment d’infanterie de marine de Vannes (Morbihan) a été sorti de la rue par ses frères d’armes qu’il n’avait pas…
+- [22/12 15:00] Ouest-France — Cette plante très répandue est idéale pour faciliter la digestion après un repas trop lourd : voici comment la récolter et l’utiliser
+  https://sante.ouest-france.fr/bien-etre/cette-plante-tres-repandue-est-ideale-pour-faciliter-la-digestion-apres-un-repas-trop-lourd-voici-comment-la-recolter-et-lutiliser-e47bdba7-fc39-42fa-a629-7259cdd410f6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  C’est une plante connue depuis l’Antiquité pour faciliter la digestion, limiter les ballonnements et apaiser l’inconfort après le repas : le fenouil, facile à cultiver au jardin et à utiliser au quotidien. Pourquoi et c…
+- [22/12 14:21] Le Monde — Les informations personnelles de milliers de journalistes divulguées après une cyberattaque contre la Commission de la carte de presse
+  https://www.lemonde.fr/pixels/article/2026/12/22/les-informations-personnelles-de-milliers-de-journalistes-divulguees-apres-une-cyberattaque-contre-la-commission-de-la-carte-de-presse_6824125_4408997.html
+  Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont co…
+- [22/12 14:15] franceinfo — Un "passeport" pour aider des travailleurs ultramarins de l'Hexagone souhaitant se réinstaller en outre-mer pourra atteindre jusqu'à 3 700 euros
+  https://www.franceinfo.fr/france/outremer/jusqu-a-3-700-euros-d-allocation-pour-faciliter-la-mobilite-des-travailleurs-ultramarins_8340053.html#xtor=RSS-3-[lestitres]
+  Un arrêté gouvernemental publié mardi entérine plusieurs aides à la mobilité professionnelle des Ultramarins qui entreront en vigueur le 1er janvier. Il fixe notamment l'allocation d'installation du passeport pour le re…
+- [22/12 14:00] Le Figaro — « Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »
+  https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222
+  DÉCRYPTAGE - Près de dix ans après son alliance victorieuse avec Emmanuel Macron, le président du MoDem se voit toujours en « faiseur de roi » de la présidentielle malgré sa perte d’influence.
+- [22/12 13:55] Le Figaro — Un jeune Algérien sous OQTF meurt en tombant de 10 étages, alors que la police venait l’interpeller
+  https://www.lefigaro.fr/actualite-france/un-jeune-algerien-sous-oqtf-meurt-en-tombant-de-10-etages-alors-que-la-police-venait-l-interpeller-20261222
+  Le jeune homme était suspecté de vols ou d’escroqueries à la carte bancaire. Le parquet privilégie la piste accidentelle.
+- [22/12 13:49] franceinfo — "Trois opérations de sauvetage l'une derrière l'autre" : l'Italie face à un afflux inhabituel de migrants en fin d'année
+  https://www.franceinfo.fr/societe/immigration/reportage-trois-operations-de-sauvetage-l-une-derriere-l-autre-l-italie-face-a-un-afflux-inhabituel-de-migrants-en-fin-d-annee_8339828.html#xtor=RSS-3-[lestitres]
+  En trois jours, environ 600 personnes sont arrivées sur l'île de Lampedusa, au large de l'Italie. Un chiffre inhabituellement élevé en cette période de l'année. Les ONG multiplient les opérations de sauvetage.
 - [22/12 13:45] Le Monde — En Nouvelle-Calédonie, le président du gouvernement Milakulo Tukumuli réussit son premier pari en faisant adopter les réformes sociales
   https://www.lemonde.fr/politique/article/2026/12/22/en-nouvelle-caledonie-le-president-du-gouvernement-milakulo-tukumuli-reussit-son-premier-pari-en-faisant-adopter-les-reformes-sociales_6824505_823448.html
   Moins de cinq mois après son élection à la tête du gouvernement calédonien, le président de l’Eveil océanien est parvenu à faire adopter plusieurs réformes longtemps repoussées. Le prochain chantier fiscal s’annonce plu…
@@ -139,63 +178,27 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 13:18] Le Figaro — Orléans : la mairie juge «inacceptable» la diffusion dans une école d’une chanson injurieuse envers Jordan Bardella
   https://www.lefigaro.fr/actualite-france/orleans-la-mairie-juge-inacceptable-la-diffusion-dans-une-ecole-d-une-chanson-injurieuse-envers-jordan-bardella-20261222
   La chanson «On fait caca sur Bardella» a été diffusée lors d’une fête de fin d’année dans une école élémentaire, suscitant l’indignation de plusieurs familles. Face à la controverse, la mairie a annoncé avoir engagé des…
-- [22/12 13:14] Ouest-France — Son entreprise le licencie pour avoir assisté à un match de foot durant un arrêt maladie, la justice le met hors de cause
-  https://www.ouest-france.fr/europe/italie/son-entreprise-le-licencie-pour-avoir-assiste-a-un-match-de-foot-durant-un-arret-maladie-la-justice-le-met-hors-de-cause-fd94496e-fdfb-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un supporter du club italien de Lecce, licencié pour avoir supposément assisté à des matchs pendant un arrêt maladie, a obtenu gain de cause en justice. Les photos et vidéos des rencontres publiées sur ses réseaux socia…
-- [22/12 13:07] Ouest-France — En Italie, le gouvernement veut autoriser l’aspersion des manifestants violents avec des colorants pour mieux les identifier
-  https://www.ouest-france.fr/europe/italie/en-italie-le-gouvernement-veut-autoriser-laspersion-des-manifestants-violents-avec-des-colorants-pour-mieux-les-identifier-8e5a0d9a-fc98-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le gouvernement d’extrême droite de Giorgia Meloni veut permettre à la police d’asperger des colorants sur les manifestants violents afin de faciliter leur identification. Les collectifs étudiants accusent l’exécutif de…
-- [22/12 13:01] Le Figaro — Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de-france-en-cas-de-victoire-20261222
-  Le candidat insoumis poursuit son offensive contre Emmanuel Moulin, en poste depuis juin. Il accuse ce proche d’Emmanuel Macron de «sortir de son droit de réserve».
 - [22/12 12:38] Le Monde — Djihadisme : procès requis pour Margaux Dubreuil, figure des « revenantes » françaises de Syrie
   https://www.lemonde.fr/societe/article/2026/12/22/djihadisme-proces-requis-pour-margaux-dubreuil-figure-des-revenantes-francaises-de-syrie_6824500_3224.html
   Rapatriée en France en janvier 2023, cette Nantaise de 37 ans attend la décision du juge sur son éventuel procès notamment pour association de malfaiteurs terroriste criminelle et pour violences sur mineur.
 - [22/12 12:38] Le Monde — Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa souveraineté
   https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html
   Le Congrès américain a adopté, lundi, un projet de loi visant à limiter les exportations de semi-conducteurs dans l’espoir de freiner la Chine dans la course mondiale à l’intelligence artificielle. Le texte impose aux a…
-- [22/12 12:30] Le Figaro — «De gré ou de force, tout le monde va investir» : la ruée d’épargnants français vers l’IA, nouvel eldorado à risque
-  https://www.lefigaro.fr/secteur/high-tech/de-gre-ou-de-force-tout-le-monde-va-investir-la-ruee-d-epargnants-francais-vers-l-ia-nouvel-eldorado-a-risque-20261222
-  ENQUÊTE - À la recherche de gains rapides ou convaincus que les progrès de la technologie pourraient faire durablement fructifier leur épargne, les investisseurs français s’orientent de plus en plus vers les entreprises…
 - [22/12 12:24] Le Monde — Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU
   https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html
   « 2026 sera l’une des années les plus chaudes jamais enregistrées, et 2027 devrait être encore plus chaude », a d’ores et déjà assuré la secrétaire générale de l’Organisation météorologique mondiale.
 - [22/12 12:23] Le Monde — La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen
   https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html
   Paris amorce un nouveau rapprochement avec le clan du maréchal Khalifa Haftar, après des relations diplomatiques soutenues entre 2014 et 2019, dans le contexte de la lutte contre les groupes djihadistes. L’entente s’éta…
-- [22/12 12:01] franceinfo — Le Congrès de Nouvelle-Calédonie vote des réformes pour sauver les comptes sociaux
-  https://www.franceinfo.fr/france/nouvelle-caledonie-iles-loyaute/le-congres-de-nouvelle-caledonie-vote-des-reformes-pour-sauver-les-comptes-sociaux_8339891.html#xtor=RSS-3-[lestitres]
-  La réforme des retraites déplafonne les cotisations et acte le principe d'un prélèvement exceptionnel sur les pensions.
-- [22/12 11:56] franceinfo — La Fédération française du prêt-à-porter féminin "salue" la prolongation des soldes d'hiver, et propose d'en "mesurer les effets"
-  https://www.franceinfo.fr/economie/la-federation-francaise-du-pret-a-porter-feminin-salue-la-prolongation-des-soldes-d-hiver-et-propose-d-en-mesurer-les-effets_8339918.html#xtor=RSS-3-[lestitres]
-  La Fédération appelle néanmoins mardi, dans un communiqué, à réfléchir au calendrier des soldes à l'année. Cette prolongation de l'opération est la deuxième de 2026, après celle accordée cet été suite aux canicules.
 - [22/12 11:48] Le Figaro — À Pontivy, l’explosion de colère de la communauté des gens du voyage, après le placement en urgence d’un enfant
   https://www.lefigaro.fr/actualite-france/a-pontivy-l-explosion-de-colere-de-la-communaute-des-gens-du-voyage-apres-le-placement-en-urgence-d-un-enfant-20261221
   RÉCIT - Pendant quatre jours, des centaines de personnes ont participé à bloquer les routes du centre de la Bretagne, en réaction à une décision du parquet de Lorient, qui a retiré Denzel, 9 ans, à ses parents, soupçonn…
-- [22/12 11:33] franceinfo — "Un peu de gaieté dans ce monde difficile" : ce maire autorise le Père Noël à survoler cette commune d'Ardèche
-  https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/ardeche/un-peu-de-gaiete-dans-ce-monde-difficile-ce-maire-autorise-le-pere-noel-a-survoler-cette-commune-d-ardeche-3470039.html#xtor=RSS-3-[lestitres]
-  Un arrêté municipal original à l'approche de Noël. La commune de Chassiers, en Ardèche, autorise le Père Noël à "circuler à toute altitude jugée nécessaire par ses services". Le maire, Nicolas Charrier, explique qu'il s…
 - [22/12 11:28] Le Figaro — «On sait depuis longtemps que les fondations sont instables» : à Paris, la communauté orthodoxe de l’église Saint-Serge de Radonège veut sauver son patrimoine
   https://www.lefigaro.fr/actualite-france/on-sait-depuis-longtemps-que-les-fondations-sont-instables-a-paris-la-communaute-orthodoxe-de-l-eglise-saint-serge-de-radonege-veut-sauver-son-patrimoine-20261222
   Construit sur la colline artificielle Saint-Serge en 1861, l’édifice fragilisé a été contraint de fermer ses portes le 14 décembre, suite à l’aggravation de fissures le long de ses murs. La paroisse a lancé un appel aux…
-- [22/12 11:26] franceinfo — Le phénomène El Niño devrait rester "très intense" de janvier à mars, selon l'ONU
-  https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-phenomene-el-nino-devrait-rester-tres-intense-de-janvier-a-mars-selon-l-onu_8339864.html#xtor=RSS-3-[lestitres]
-  Début décembre, l'Organisation météorologique mondiale avait estimé que l'épisode en cours était le plus intense depuis le début des relevés en 1950.
-- [22/12 11:10] Le Monde — Marta Meszaros, grande réalisatrice hongroise, est morte
-  https://www.lemonde.fr/disparitions/article/2026/12/22/marta-meszaros-grande-realisatrice-hongroise-est-morte_6824489_3382.html
-  Première femme à avoir remporté l’Ours d’or au Festival de Berlin, en 1975, Marta Meszaros a ouvert la voie de l’émancipation à de nombreuses réalisatrices hongroises. Elle s’est éteinte le 18 décembre, à 95 ans.
-- [22/12 11:03] franceinfo — Les saisies de cocaïne restent "à un niveau complètement inédit" depuis 2025, indique le chef de l'Office antistupéfiants
-  https://www.franceinfo.fr/societe/drogue/video-les-saisies-de-cocaine-restent-a-un-niveau-completement-inedit-depuis-2025-indique-le-chef-de-l-office-antistupefiants_8339792.html#xtor=RSS-3-[lestitres]
-  Dimitri Zoulas détaille sur franceinfo le rapport de l'Ofast sur le narcotrafic en 2026, qui montre que des mineurs sont de plus en plus impliqués dans ces affaires et que la cocaïne prend de plus en plus d'importance.
-- [22/12 11:00] Le Monde — A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges
-  https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html
-  Lancé en 2025, le projet a pour objectif de bâtir un système performant et sécurisé pour assister les magistrats dans la rédaction de leurs décisions.
-- [22/12 10:57] Le Monde — Présidentielle 2027 : Amine Kessaci quitte Les Ecologistes, refusant l’alliance avec La France insoumise et Jean-Luc Mélenchon
+- [22/12 10:57] Le Monde — Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes
   https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html
-  A Marseille, le médiatique militant antinarcotrafic a justifié mardi sa décision en raison de l’alliance avec le parti « insoumis », ajoutant qu’il ne pourra « jamais » militer pour celui-ci.
-- [22/12 10:55] Le Monde — Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise
-  https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html
-  Déjà soutenue par des investisseurs majeurs comme Greenoaks et Nvidia, Pigment pourrait bientôt rejoindre SAP tout en conservant son équipe dirigeante actuelle.
+  A Marseille, le médiatique militant contre le narcotrafic a justifié mardi sa décision en raison de l’alliance avec La France insoumise, ajoutant qu’il ne pourra « jamais » militer pour son candidat, Jean-Luc Mélenchon.
 - [22/12 10:20] Le Monde — La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers
   https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html
   Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvr…
@@ -229,9 +232,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 23:28] franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés
   https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html#xtor=RSS-3-%5Bpolitique%5D
   Deux adolescents de 17 et 18 ans ont été arrêtés dans le cadre d'une enquête pour un attentat déjoué. Selon le parquet national antiterroriste, ils auraient ciblé plusieurs lieux, dont le siège de La France insoumise, d…
-- [21/12 22:16] Le Monde — Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma en réaction à la hausse de la TVA
-  https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html
-  Dans une lettre datée du lundi 21 décembre, le groupe de Vincent Bolloré donne rendez-vous aux organisations professionnelles du septième art en janvier 2027 et menace de revenir sur ses engagements d’investir 980 milli…
 - [21/12 20:26] Le Figaro — « On ne peut pas se réjouir des conflits mais... » : Bourges, une ville au rythme de l’économie de guerre
   https://www.lefigaro.fr/actualite-france/on-ne-peut-pas-se-rejouir-des-conflits-mais-bourges-une-ville-au-rythme-de-l-economie-de-guerre-20261221
   REPORTAGE - Une commande de 50.000 obus, des embauches en pagaille… Historiquement liée à l’industrie de la défense, la ville du Cher sait qu’une telle dépendance n’est pas sans risques, et cherche par tous les moyens à…
@@ -241,32 +241,44 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 18:45] Le Figaro — Délinquance : ces maires qui rallument l’éclairage public « pour lever le sentiment d’insécurité »
   https://www.lefigaro.fr/actualite-france/delinquance-ces-maires-qui-rallument-l-eclairage-public-pour-lever-le-sentiment-d-insecurite-20261221
   DÉCRYPTAGE - Les communes, qui ont plongé leurs rues dans le noir depuis cinq ans pour faire des économies, veulent rassurer leurs administrés en cette période de fêtes.
+- [21/12 17:07] Le Figaro — « Ceux qui s’attendent à un premier ministre d’affaires courantes vont être déçus » : à Matignon, la dernière ligne droite de Sébastien Lecornu
+  https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221
+  DÉCRYPTAGE - Bien parti pour rester en poste jusqu’à la fin du mandat, le chef du gouvernement devrait devenir le plus pérenne du second quinquennat d’Emmanuel Macron. Avant de s’envoler pour la Guyane, il a défini son…
 - [21/12 15:37] Le Figaro — «Dans la famille “qui se fait du souci pour les plus riches”, je voudrais…» : Le Figaro a testé le jeu de LFI pour convaincre vos parents à Noël de voter Mélenchon
   https://www.lefigaro.fr/elections/presidentielles/dans-la-famille-qui-se-fait-du-souci-pour-les-plus-riches-je-voudrais-le-figaro-a-teste-le-jeu-de-lfi-pour-convaincre-vos-parents-a-noel-de-voter-melenchon-20261219
   Après avoir suggéré aux jeunes de gauche d’esquiver grand-tante Jacqueline, La France Insoumise leur propose d’essayer de convaincre par les idées plus que par le chantage affectif. À l’aide d’un jeu des 7 familles.
 - [21/12 14:43] Le Figaro — «On ne va pas s’arrêter de chercher, il faut le retrouver» : l’inquiétude et la détresse des proches de Luka, disparu à la sortie d’une discothèque allemande
   https://www.lefigaro.fr/actualite-france/on-ne-va-pas-s-arreter-de-chercher-il-faut-le-retrouver-l-inquietude-et-la-detresse-des-proches-de-luka-disparu-a-la-sortie-d-une-discotheque-allemande-20261221
   RÉCIT - Dix jours après sa disparition à Kehl (Allemagne), ville séparée de Strasbourg par le Rhin, le jeune homme de 21 ans reste introuvable. Alors que la police allemande poursuit son enquête, son père réclame une me…
-- [21/12 08:30] Le Figaro — Pourquoi de plus en plus de jeunes Français partent à l’étranger après leur bac
-  https://www.lefigaro.fr/actualite-france/pourquoi-de-plus-en-plus-de-jeunes-francais-partent-a-l-etranger-apres-leur-bac-20261221
-  TÉMOIGNAGES - Depuis près de dix ans, les bacheliers français s’exportent plus que jamais. Mais pas tous pour les mêmes raisons.
 
 ## Gendarmerie-police-justice
-- [22/12 13:43] franceinfo — Le parquet antiterroriste requiert le renvoi en procès de Margaux Dubreuil, qui avait rejoint le groupe Etat islamique en Syrie
+- [22/12 15:31] Ouest-France — Fillette de 5 ans retrouvée morte à Blois : la préméditation retenue, son père mis en examen et placé en détention provisoire
+  https://www.ouest-france.fr/faits-divers/meurtres/fillette-de-5-ans-retrouvee-morte-a-blois-la-premeditation-retenue-son-pere-mis-en-examen-et-place-en-detention-provisoire-7a151fca-fe12-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La préméditation a été retenue dans l’affaire de la mort d’une fillette de 5 ans retrouvée sans vie le 21 septembre à Blois (Loir-et-Cher). Cité par « La Nouvelle République », le procureur de la République a confirmé,…
+- [22/12 15:20] Ouest-France — Un Sarthois porté disparu lors d’une randonnée en montagne, la gendarmerie de la Savoie lance un appel à témoins
+  https://www.ouest-france.fr/faits-divers/disparition/un-sarthois-porte-disparu-lors-dune-randonnee-en-montagne-la-gendarmerie-de-la-savoie-lance-un-appel-a-temoins-9ae4a71a-fe09-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Antoine Tison est introuvable depuis le vendredi 18 décembre 2026 alors qu’il était parti faire une randonnée dans le massif des Bauges en Savoie. Ce Sarthois devait retrouver sa famille pour les fêtes de fin d’année, d…
+- [22/12 15:06] Le Figaro — Prostitution de mineures : un proxénète présumé et son ex-compagne, employée de l’aide sociale à l’enfance, bientôt jugés
+  https://www.lefigaro.fr/faits-divers/prostitution-de-mineures-un-proxenete-presume-et-son-ex-compagne-employee-de-l-aide-sociale-a-l-enfance-bientot-juges-20261222
+  Déjà condamné pour proxénétisme, un sexagénaire est accusé d’avoir violé et prostitué une adolescente de 16 ans. Son ex-compagne, alors employée de l’aide sociale à l’enfance du Tarn-et-Garonne, lui aurait transmis des…
+- [22/12 15:00] Ouest-France — Deux enquêtes ouvertes dans une école maternelle du Val-de-Marne pour des soupçons d’agression sexuelle et de violences sur des enfants
+  https://www.ouest-france.fr/faits-divers/violence-sexuelle/deux-enquetes-ouvertes-dans-une-ecole-maternelle-du-val-de-marne-pour-des-soupcons-dagression-sexuelle-et-de-violences-sur-des-enfants-2f2648c6-fe0e-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un enfant autiste scolarisé dans une école de Saint-Maurice (Val-de-Marne) a été victime d’agressions sexuelles, des faits pour lesquels une plainte a été déposée fin novembre. Dans le même établissement, une autre inst…
+- [22/12 14:03] franceinfo — Le parquet antiterroriste requiert le renvoi en procès de Margaux Dubreuil, qui avait rejoint le groupe Etat islamique en Syrie
   https://www.franceinfo.fr/faits-divers/terrorisme/le-parquet-antiterroriste-requiert-le-renvoi-en-proces-de-margaux-dubreuil-l-une-des-figures-des-revenantes-de-l-etat-islamique_8339996.html#xtor=RSS-3-[lestitres]
   Détenue pendant cinq ans avec ses trois enfants dans un camp après la défaite du groupe jihadiste, cette "revenante" est emprisonnée en France depuis quatre ans.
 - [22/12 12:57] Zone Militaire — L’Allemagne confirme la commande de 75 chars Leopard 2A8 supplémentaires auprès de KNDS
   https://www.opex360.com/2026/12/22/lallemagne-confirme-la-commande-de-75-chars-leopard-2a8-supplementaires-aupres-de-knds/
   Dans leur rapport sur l’avenir de l’Arme blindée cavalerie, les députés Michel Criaud [Horizons] et Romain Tonussi [RN] ont estimé que les 200 chars Leclerc XLR prévus par la Loi de programmation militaire 2024-30 actua…
-- [22/12 12:51] Ouest-France — Une femme de 35 ans placée en garde à vue à Bordeaux, suspectée d’avoir mortellement poignardé son ex-conjoint
-  https://www.ouest-france.fr/faits-divers/meurtres/une-femme-de-35-ans-placee-en-garde-a-vue-a-bordeaux-suspectee-davoir-mortellement-poignarde-son-ex-conjoint-b88f2cfe-fdfa-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Une femme de 35 ans a été interpellée et placée en garde à vue à Bordeaux, lundi 22 décembre. Elle est suspectée d’avoir mortellement poignardé son ex-conjoint qu’elle avait déjà agressé à l’arme blanche au mois de juin.
 - [22/12 12:40] franceinfo — Incendie de Crans-Montana : le parquet promet d'agir avec "célérité", tout en respectant "le temps nécessaire" pour élucider les circonstances du drame
-  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-de-crans-montana-le-parquet-promet-d-agir-avec-celerite-tout-en-respectant-le-temps-necessaire-pour-elucider-les-circonstances-du-drame_8339957.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-de-crans-montana-le-parquet-promet-d-agir-avec-celerite-tout-en-respectant-le-temps-necessaire-pour-elucider-les-circonstances-du-drame_8339957.html#xtor=RSS-3-%5Bfaits-divers%5D
   "L'instruction se poursuit activement", a assuré le parquet chargé de l'enquête, près d'un an après le drame de la nuit de Nouvel An, qui avait fait 41 morts et 115 blessés dans un bar.
 - [22/12 11:08] franceinfo — Une femme de 25 ans mortellement percutée par un bus à Bordeaux, une enquête ouverte
   https://www.franceinfo.fr/faits-divers/une-femme-de-25-ans-mortellement-percutee-par-un-bus-a-bordeaux-une-enquete-ouverte_8339852.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le drame s'est produit aux alentours de 7 heures mardi matin. À ce stade, les circonstances de cet accident mortel ne sont pas encore connues.
+- [22/12 11:00] Le Monde — A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges
+  https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html
+  Lancé en 2025, le projet a pour objectif de bâtir un système performant et sécurisé pour assister les magistrats dans la rédaction de leurs décisions.
 - [22/12 10:41] franceinfo — À Bordeaux, un homme de 58 ans meurt après avoir été poignardé, une femme interpellée
   https://www.franceinfo.fr/faits-divers/a-bordeaux-un-homme-de-58-ans-meurt-apres-avoir-ete-poignarde-une-femme-interpellee_8339825.html#xtor=RSS-3-%5Bfaits-divers%5D
   La principale suspecte, une femme âgée de 35 ans, était alcoolisée lors de son interpellation, a appris franceinfo mardi. Cette dernière avait, selon les premiers éléments de l'enquête, interdiction d'entrer en contact…
@@ -320,4 +332,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Au lendemain de la Seconde Guerre Mondiale, la Norvège, la Suède et le Danemark eurent l’intention de créer une «Union de défense scandinave» afin de faire face à la menace soviétique. Mais ce projet fut abandonné en 19…
 
 ## Diagnostic
-- Tri : 17 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
+- Tri : 17 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
