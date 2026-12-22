@@ -1,16 +1,34 @@
-VEILLE — généré le 2026-12-22 09:08 (heure de Paris)
+VEILLE — généré le 2026-12-22 10:42 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [22/12 09:01] Ouest-France — ENTRETIEN. Coupes budgétaires dans l’humanitaire : « Les perspectives pour 2027 sont préoccupantes », alerte cette spécialiste de l’Onu
-  https://www.ouest-france.fr/monde/organismes-internationaux/onu/entretien-coupes-budgetaires-dans-lhumanitaire-les-perspectives-pour-2027-sont-preoccupantes-alerte-cette-specialiste-de-lonu-a0c88bc6-f9fc-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’arrêt du financement de l’USAID décidé par Donald Trump en 2025 a fragilisé l’action des agences des Nations unies déjà précaires. Alors que l’Onu s’apprête à désigner un nouveau secrétaire général, le mandat d’Antóni…
+- [22/12 10:37] franceinfo — Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tombés dans le pays, avant de se rendre à Beyrouth
+  https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]
+  Lundi, Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.
+- [22/12 10:31] Le Figaro — La Russie sonde l’opinion publique sur un éventuel recours à l’arme nucléaire en Ukraine
+  https://www.lefigaro.fr/international/la-russie-sonde-l-opinion-publique-sur-un-eventuel-recours-a-l-arme-nucleaire-en-ukraine-20261222
+  Alors que la guerre en Ukraine se poursuit, l’institut de sondage russe VTsIOM a intégré une question sur le recours à l’arme nucléaire dans l’une de ses enquêtes. Une démarche qui suscite des interrogations sur les int…
+- [22/12 10:30] Le Monde — Guerre en Ukraine : dans les ateliers où l’armée ukrainienne transforme ses blindés en « hérissons » antidrones
+  https://www.lemonde.fr/international/article/2026/12/22/guerre-en-ukraine-dans-les-ateliers-ou-l-armee-ukrainienne-transforme-ses-blindes-en-herissons-antidrones_6824482_3210.html
+  Face aux nuées de drones kamikazes saturant le front, aucun char d’assaut ne survit sans protection de fortune. C’est la tâche des mécaniciens de la 46ᵉ brigade ukrainienne, qui, dans des ateliers de campagne, soudent à…
+- [22/12 10:17] franceinfo — Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard
+  https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-[lestitres]
+  L'ancien ministre de l'Economie n'a pas pour autant apporté son soutien au candidat de Nouvelle Energie et lui adresse quelques critiques, estimant notamment qu'il ne peut y avoir "aucune ambiguïté par rapport à l'extrê…
+- [22/12 09:41] Le Monde — EN DIRECT, guerre en Ukraine : la Russie a lancé plus de 750 frappes sur la région de Zaporijia lundi, selon les autorités ukrainiennes
+  https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-a-lance-plus-de-750-frappes-sur-la-region-de-zaporijia-lundi-selon-les-autorites-ukrainiennes_6823647_3210.html
+  L’Ukraine va renforcer les moyens de défense accordée à la ville de Zaporijia et ses environs, « notamment contre les drones Shahed et les assauts russes sur la ligne de front dans la région », a assuré Volodymyr Zelens…
+- [22/12 09:28] Le Figaro — Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus
+  https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221
+  RÉCIT - Alors que le mandat de la Finul expire à la fin du mois, le président a appelé lundi au déploiement d’une «nouvelle mission multinationale» pour accompagner l’armée libanaise.
+- [22/12 09:10] Le Figaro — Divisé sur la succession d’Antonio Guterres, le Conseil de sécurité de l’ONU recommande de nommer Catherine Pollard secrétaire générale par intérim
+  https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221
+  La nomination du dixième secrétaire général de l’Organisation des Nations unies est bloquée par les dissensions du Conseil de sécurité, qui a désigné un successeur intérimaire en attendant de s’entendre sur un candidat.
+- [22/12 09:08] franceinfo — La Chine promet de "défendre fermement" ses intérêts devant l'OMC après la procédure engagée par l'UE contre les droits de douane sur ses produits laitiers
+  https://www.franceinfo.fr/monde/chine/la-chine-promet-de-defendre-fermement-ses-interets-devant-l-omc-apres-la-procedure-engagee-par-l-ue-contre-les-droits-de-douane-sur-ses-produits-laitiers_8339711.html#xtor=RSS-3-%5Bmonde%5D
+  L'UE a lancé cette procédure lundi en demandant l'ouverture de consultations, car elle juge ces droits de douane "injustifiés" et pris en "représailles".
 - [22/12 09:00] Le Monde — VIDEO Liban : le dernier Noël des troupes d’Emmanuel Macron avec les soldats de la Finul
   https://www.lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html
   En déplacement dans le pays du Cèdre, lundi, le président français a demandé que la souveraineté du territoire libanais soit respectée, insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah pou…
-- [22/12 08:55] Le Figaro — Iran : le chef de la sécurité promet une «douloureuse vengeance» après la mort de trois Iraniens en Irak
-  https://www.lefigaro.fr/international/iran-le-chef-de-la-securite-promet-une-douloureuse-vengeance-apres-la-mort-de-trois-iraniens-en-irak-20261222
-  L’influent responsable iranien Mohsen Rezaï a promis mardi des représailles après la mort de trois Iraniens dans une frappe en Irak visant un groupe soutenu par Téhéran. Dénonçant des «assassinats», il a averti que les…
 - [22/12 08:52] Le Monde — Liban : Emmanuel Macron attendu à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah
   https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html
   Alors que le retrait de la Finul s’amorce, le président français propose une « nouvelle mission multinationale » pour éviter un « vide sécuritaire » au Liban et soutenir l’armée libanaise.
@@ -20,9 +38,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 08:18] franceinfo — Explosion du port de Beyrouth : des arrestations en série
   https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/explosion-du-port-de-beyrouth-des-arrestations-en-serie_8339660.html#xtor=RSS-3-%5Bmonde%5D
   Les autorités libanaises ont annoncé, lundi 21 décembre, le lancement d'une procédure à l'encontre de l'ancien président, Michel Aoun, dans l'affaire de l'explosion du port de Beyrouth. Six ans après le drame qui a fait…
-- [22/12 08:08] Ouest-France — Première rencontre entre Donald Trump et le nouveau Premier ministre israélien Gadi Eisenkot ce mardi, l’Iran au cœur des discussions
-  https://www.ouest-france.fr/monde/etats-unis/donald-trump/premiere-rencontre-entre-donald-trump-et-le-nouveau-premier-ministre-israelien-gadi-eisenkot-ce-mardi-liran-au-cur-des-discussions-86b23526-fdcf-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le président américain Donald Trump reçoit ce mardi 22 décembre dans sa résidence floridienne de Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot ⁠pour leur première rencontre en personne. Les deux dirigea…
 - [22/12 07:55] franceinfo — Depuis le Liban, Emmanuel Macron lance un appel à Israël
   https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html#xtor=RSS-3-%5Bmonde%5D
   Emmanuel Macron était avec les Français de la Finul, au Liban, lundi 21 décembre. La force onusienne doit prendre fin dans les prochains jours. Le chef de l'État en a profité pour réclamer le départ d'Israël du sud du p…
@@ -30,19 +45,16 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lefigaro.fr/international/john-mcentee-le-trublion-maga-que-l-extreme-droite-americaine-reve-d-avoir-a-la-maison-blanche-20261222
   PORTRAIT - Cet ancien conseiller de Trump est devenu la star d’une frange radicale du mouvement Maga qui voudrait en faire son candidat pour l’élection présidentielle de 2028.
 - [22/12 07:29] franceinfo — Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches
-  https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Bmonde%5D
   Les secours ont retrouvé les deux derniers corps des personnes portées disparues, mettant ainsi fin aux recherches menées parmi les décombres et les maisons détruites.
-- [22/12 07:17] Le Figaro — Le nouveau premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump ce mardi aux États-Unis
-  https://www.lefigaro.fr/international/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-ce-mardi-aux-etats-unis-20261222
-  Pour sa première rencontre en personne avec Donald Trump, mardi aux États-Unis, le nouveau premier ministre israélien Gadi Eisenkot entend consolider la relation privilégiée entre Washington et Tel-Aviv.
-- [22/12 06:51] franceinfo — Emmanuel Macron au Liban : le chef de l'Etat attendu à Beyrouth pour soutenir le président Joseph Aoun, au deuxième jour de sa visite
-  https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]
-  Lundi, Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.
+- [22/12 07:18] Le Figaro — Guerre en Ukraine : la ville de Zaporijjia est confrontée à une situation «extrêmement difficile», affirme Volodymyr Zelensky
+  https://www.lefigaro.fr/international/guerre-en-ukraine-la-ville-de-zaporijjia-est-confrontee-a-une-situation-extremement-difficile-affirme-volodymyr-zelensky-20261222
+  Située à une vingtaine de kilomètres des positions russes, la ville de Zaporijjia subit une intensification des bombardements. Moscou chercherait notamment à détruire ses ponts pour couper les liaisons entre les deux ri…
 - [22/12 06:27] Le Monde — Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »
   https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html
   Si elle était confirmée, cette vente, qualifiée d’illégale par l’organisation humanitaire et des parlementaires, donnerait au républicain une implantation durable au cœur de la capitale américaine.
 - [22/12 06:25] franceinfo — Le nouveau Premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump aux Etats-Unis, l'Iran "principal sujet à l'ordre du jour"
-  https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html#xtor=RSS-3-%5Bmonde%5D
   Il effectuera une visite éclair dans la résidence du président américain à Mar-a-Lago, en Floride.
 - [22/12 06:00] Le Monde — Emmanuel Macron et la politique de l’offre, de la « grande transformation » au sentiment de gâchis
   https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html
@@ -65,24 +77,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 02:00] Le Monde — Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne
   https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html
   Les autorités ont annoncé avoir retrouvé, lundi, les deux derniers corps des personnes portées disparues, un homme de 28 ans et un adolescent de 15 ans. Elles attribuent la catastrophe à de fortes pluies.
-- [22/12 00:28] Le Monde — EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre le territoire ukrainien, selon Volodymyr Zelensky
-  https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html
-  Le président ukrainien a appelé, lundi soir, la population à ne pas négliger les alertes aériennes et a insisté sur la nécessité d’accélérer les livraisons de systèmes de défense antiaérienne à son pays.
 - [22/12 00:09] Le Monde — Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »
   https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html
   Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit e…
-- [21/12 23:53] franceinfo — Elon Musk et SpaceX dotent les "comptes Trump" pour les enfants américains de 20 milliards d'euros en actions
-  https://www.franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html#xtor=RSS-3-%5Bmonde%5D
-  Donald Trump a annoncé lundi que chaque "compte Trump", un portefeuille d'investissement destiné aux mineurs des Etats-Unis, se voit doté de deux actions de l'entreprise spatiale américaine.
-- [21/12 23:25] franceinfo — Le Congrès américain restreint l'exportation de puces informatiques, l'UE "regrette" cette décision et la Chine promet une réponse "vigoureuse"
-  https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html#xtor=RSS-3-%5Bmonde%5D
-  Le texte adopté lundi par les parlementaires des Etats-Unis doit encore être promulgué par le président Donald Trump.
 - [21/12 22:58] Le Monde — ONU : Catherine Pollard proposée pour assurer l’intérim d’Antonio Guterres
   https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html
   Première femme pressentie pour diriger l’ONU, Catherine Pollard devra assurer la transition dans un contexte de blocage inédit et de défis internes majeurs pour l’organisation.
-- [21/12 21:38] Le Figaro — Veste treillis, revue militaire, réunion de mission : les images de la visite d’Emmanuel Macron auprès des Casques bleus français au Liban
-  https://www.lefigaro.fr/international/veste-treillis-revue-militaire-reunion-de-mission-les-images-de-la-visite-d-emmanuel-macron-aupres-des-casques-bleus-francais-au-liban-20261221
-  VIDÉO - Le président français s’est rendu sur la base militaire de la Force intérimaire des Nations Unies au Liban (Finul) à Deir Kifa ce 21 décembre. Après l’examen des troupes françaises déployées dans la région, Emma…
 - [21/12 21:28] Le Figaro — Fouetté avec un câble électrique, privé d’eau, de soins… En Libye, un ancien détenu raconte les geôles d’une milice tripolitaine
   https://www.lefigaro.fr/international/fouette-avec-un-cable-electrique-prive-d-eau-de-soins-en-libye-un-ancien-detenu-raconte-les-geoles-d-une-milice-tripolitaine-20261221
   RÉCIT - Emprisonné pendant près de neuf mois, le Tunisien Nawfel Saidi raconte dans un livre les mauvais traitements et les tortures subies durant sa détention.
@@ -98,24 +98,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 20:45] Le Figaro — Yaïr Golan, nouveau ministre de la Sécurité et bête noire de l’extrême droite israélienne
   https://www.lefigaro.fr/international/yair-golan-nouveau-ministre-de-la-securite-et-bete-noire-de-l-extreme-droite-israelienne-20261221
   PORTRAIT - Cet ancien chef d’état-major, favorable à la solution des deux États, a été placé sous protection renforcée alors que des partisans de Benyamin Netanyahou lui imputent l’accord conclu par Gadi Eisenkot avec d…
-- [21/12 20:43] Le Figaro — Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus
-  https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221
-  RÉCIT - Alors que le mandat de la Finul expire à la fin du mois, le président a appelé lundi au déploiement d’une «nouvelle mission multinationale» pour accompagner l’armée libanaise.
-- [21/12 20:06] franceinfo — Emmanuel Macron appelle "au retrait de l'armée israélienne du territoire libanais", lors d'un discours devant les Casques bleus français déployés au Liban
-  https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bpolitique%5D
-  Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027.
-- [21/12 19:57] franceinfo — Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre
-  https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-%5Bpolitique%5D
-  Le gouvernement prendra avant Noël un arrêté pour que la période des promotions d'hiver, qui s'ouvre le 6 janvier, dure cinq semaines au lieu de quatre.
-- [21/12 18:19] franceinfo — "David Lisnard, c’est bizarre qu’il n'ait pas été élu Miss France" s'interroge Julien Odoul
-  https://www.franceinfo.fr/elections/david-lisnard-c-est-bizarre-qu-il-ait-pas-ete-elu-miss-france-s-interroge-julien-odoul_8338559.html#xtor=RSS-3-%5Bpolitique%5D
-  Le RN, par la voix de son porte-parole Julien Odoul dénonce le double-jeu de David Lisnard, potentiellement candidat à la présidentielle face à Marine Le Pen Qui, selon lui, pour être élu, ne pourra pas se passer des vo…
 - [21/12 17:07] Le Figaro — « Ceux qui s’attendent à un premier ministre d’affaires courantes vont être déçus » : à Matignon, la dernière ligne droite de Sébastien Lecornu
   https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221
   DÉCRYPTAGE - Bien parti pour rester en poste jusqu’à la fin du mandat, le chef du gouvernement devrait devenir le plus pérenne du second quinquennat d’Emmanuel Macron. Avant de s’envoler pour la Guyane, il a défini son…
-- [21/12 17:00] franceinfo — Les Casques bleus français se préparent à quitter le sud du Liban
-  https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html#xtor=RSS-3-%5Bpolitique%5D
-  Emmanuel Macron se rend une dernière fois aux côtés des Casques Bleus au Liban, ce lundi 21 décembre, pour célébrer les fêtes de fin d'année. Environ 700 militaires français sont déployés dans le sud du pays et seront a…
 - [21/12 10:48] Le Monde — La justice turque rouvre l’enquête sur l’assassinat du journaliste Hrant Dink, de nouveaux éléments ayant été présentés par la famille
   https://www.lemonde.fr/international/article/2026/12/21/la-justice-turque-rouvre-l-enquete-sur-l-assassinat-du-journaliste-hrant-dink-de-nouveaux-elements-ayant-ete-presentes-par-la-famille_6824060_3210.html
   Hrant Dink, rédacteur en chef du journal bilingue en turc et en arménien « Agos », avait été tué en 2007 de deux balles dans la tête devant le siège de sa publication, à Istanbul.
@@ -124,84 +109,104 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   LA BASCULE DU TEXAS (2/4) - L’explosion de la demande d’électricité au Texas, alimentée par les industries gazières et pétrolières ainsi que le surgissement des data centers, a suscité un vent de révolte parmi les grand…
 
 ## France
-- [22/12 08:59] Le Figaro — EN DIRECT - Présidentielle 2027 : des sondages décevants ne veulent pas dire que «c’est plié», estime Édouard Philippe
+- [22/12 10:40] Le Figaro — EN DIRECT - Présidentielle 2027 : «Jamais je ne pourrai militer pour LFI», le militant anti-narcotrafic marseillais Amine Kessaci quitte les Écologistes
   https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222
-  Selon un sondage publié lundi, le candidat Horizons est crédité entre 6 et 8 % des intentions de vote au premier tour selon qu’il est avec ou sans Gabriel Attal.
+  Amine Kessaci avait déjà annoncé lundi quitter ses fonctions de porte-parole du parti vert, en raison de l’accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle.
+- [22/12 10:34] Ouest-France — Présidentielle 2027. « Ce n’est pas possible » : Amine Kessaci quitte les Écologistes après l’accord du parti avec La France insoumise
+  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ce-nest-pas-possible-amine-kessaci-quitte-les-ecologistes-apres-laccord-du-parti-avec-la-france-insoumise-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le militant anti-narcotrafic marseillais Amine Kessaci, qui avait annoncé abandonner ses fonctions de porte-parole du parti Les Écologistes, lundi, en raison de l’accord conclu entre Marine Tondelier et La France insoum…
+- [22/12 10:27] Le Figaro — RER B : le trafic toujours perturbé ce mardi après un incendie à Massy-Palaiseau, une reprise espérée mercredi
+  https://www.lefigaro.fr/conjoncture/rer-b-le-trafic-toujours-perturbe-ce-mardi-apres-un-incendie-a-massy-palaiseau-une-reprise-esperee-mercredi-20261222
+  Le trafic est toujours interrompu ce mardi entre les gares d’Antony et Le Guichet. La circulation sur la ligne devrait reprendre, sans interruption, «au plus tard mercredi matin», a indiqué François Durovray, président…
+- [22/12 10:26] Ouest-France — Enfant de 9 ans issu de la communauté des gens du voyage placé dans le Morbihan : le juge des enfants a été saisi
+  https://www.ouest-france.fr/societe/faits-divers/enfant-de-9-ans-issu-de-la-communaute-des-gens-du-voyage-place-dans-le-morbihan-le-juge-des-enfants-a-ete-saisi-ad70e622-fde2-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Dans la suite du placement d’un enfant de 9 ans issu de la communauté des gens du voyage ordonné par le parquet de Lorient (Morbihan) le 17 décembre 2026, le juge des enfants de Lorient a été saisi, à qui il revient d’a…
+- [22/12 10:24] Le Figaro — Élection présidentielle : pensez-vous que Raphaël Glucksmann peut rattraper Jean-Luc Mélenchon ?
+  https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-pensez-vous-que-raphael-glucksmann-peut-rattraper-jean-luc-melenchon-20261222
+- [22/12 10:21] franceinfo — Le nombre de mineurs mis en cause dans un trafic de stupéfiants a bondi de 55% sur les dix dernières années, selon un rapport de l'Office antistupéfiants
+  https://www.franceinfo.fr/societe/drogue/info-franceinfo-le-nombre-de-mineurs-mis-en-cause-dans-un-trafic-de-stupefiants-a-bondi-de-55-sur-les-10-dernieres-annees-selon-un-rapport-de-l-office-antistupefiants_8339189.html#xtor=RSS-3-[lestitres]
+  Selon l'Ofast, il s'agit en grande majorité de garçons âgés de 16 ou 17 ans, très vulnérables face au narcotrafic qu'ils en soient victimes ou acteurs.
+- [22/12 10:20] franceinfo — Présidentielle 2027 : Amine Kessaci quitte le parti des Ecologistes après l'accord avec La France insoumise
+  https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]
+  Il doit rencontrer Raphaël Glucksmann dans la journée.
+- [22/12 10:20] Le Monde — La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers
+  https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html
+  Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvr…
+- [22/12 10:19] Ouest-France — Marie-Luce Penchard assure l’intérim à la présidence de la région Guadeloupe après la démission d’Ary Chalus, pour cause d’inéligibilité
+  https://www.ouest-france.fr/region-guadeloupe/marie-luce-penchard-assure-linterim-a-la-presidence-de-la-region-guadeloupe-apres-la-demission-dary-chalus-pour-cause-dineligibilite-98d59eea-fde4-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’ancienne ministre chargée de l’Outre-mer a pris la suite d’Ary Chalus, inéligible après une condamnation pour abus de confiance. Marie-Luce Penchard dirigera le conseil régional jusqu’à l’élection d’un nouvel exécutif…
+- [22/12 10:16] Ouest-France — Chantier de la 2x2 voies en Centre-Bretagne : malgré les promesses, l’arbre dans lequel s’était installé un militant écologiste a été abattu
+  https://www.ouest-france.fr/environnement/amenagement-du-territoire/chantier-de-la-2x2-voies-en-centre-bretagne-malgre-les-promesses-larbre-dans-lequel-setait-installe-un-militant-ecologiste-a-ete-abattu-49ac9baa-fde1-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Pendant cinq jours, entre le 13 et le 17 décembre 2026, un militant écologiste s’était installé dans un hêtre de plus de 300 ans, pour s’opposer au chantier de la RN 164, à Guerlédan (Côtes-d’Armor). Le militant étant d…
+- [22/12 10:15] Ouest-France — « Autrefois, on plaçait une “assiette du pauvre” sur les tables à Noël, pourquoi ne pas faire pareil aujourd’hui ? »
+  https://www.ouest-france.fr/societe/fetes/noel/autrefois-on-placait-une-assiette-du-pauvre-sur-les-tables-a-noel-pourquoi-ne-pas-faire-pareil-aujourdhui-d1bf75b0-eca9-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Courrier des lectrices et des lecteurs. « Noël ne devrait pas être seulement la fête de ceux qui ont la chance de célébrer dans l’abondance, mais aussi un moment de pensée et d’action pour ceux qui manquent de l’essenti…
+- [22/12 10:08] Le Figaro — Présidentielle 2027 : Pierre Lemaître, soutien de LFI, appelle les « boomers » comme lui à ne pas voter pour le RN et « la droite qui flirte avec lui »
+  https://www.lefigaro.fr/livres/pierre-lemaitre-soutien-de-lfi-appelle-les-boomers-comme-lui-a-ne-pas-voter-pour-le-rn-et-la-droite-qui-flirte-avec-lui-20261222
+  Le Prix Goncourt 2013 a publié une tribune dans Le Monde dans laquelle il demande à ses pairs d’écouter la jeune génération et de « trouver le courage de voter avec ceux à qui nous léguons la catastrophe ».
+- [22/12 10:04] Ouest-France — « Nous avons préféré prendre les devants » : en redressement judiciaire, cet hôtel-restaurant réputé du Maine-et-Loire veut éviter de fermer
+  https://www.ouest-france.fr/economie/hotellerie-restauration/nous-avons-prefere-prendre-les-devants-le-domaine-de-presle-hotel-et-restaurant-aux-portes-de-saumur-place-en-redressement-judiciaire-83e36244-faea-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’hôtel-restaurant le Domaine de Presle, à Distré près de Saumur (Maine-et-Loire), a été placé en redressement judiciaire le 16 décembre 2026. Un établissement repris en 2018 par le couple Wavrant, qui compte aujourd’hu…
+- [22/12 10:03] franceinfo — Le gouvernement demande aux distributeurs de poursuivre la baisse des prix à la pompe "jusqu'à fin février"
+  https://www.franceinfo.fr/economie/transports/prix-des-carburants/le-gouvernement-demande-aux-distributeurs-de-poursuivre-la-baisse-des-prix-a-la-pompe-jusqu-a-fin-fevrier_8339762.html#xtor=RSS-3-[lestitres]
+  Le gouvernement demande aux distributeurs des efforts supplémentaires. Invité de franceinfo mardi, Mathieu Lefèvre annonce que la libération des 10 millions de barils de gazole issus des stocks stratégiques doit se pour…
+- [22/12 09:54] Ouest-France — L’usine Stellantis près de Rennes annonce une nouvelle fermeture d’un mois, les syndicats dénoncent une situation « anxiogène »
+  https://www.ouest-france.fr/economie/entreprises/lusine-stellantis-pres-de-rennes-annonce-une-nouvelle-fermeture-dun-mois-les-syndicats-denoncent-une-situation-anxiogene-e8015602-fde0-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Face à la baisse des ventes du C5 Air Cross, Stellantis annonce une suspension de la production sur l’usine de La Janais, près de Rennes (Ille-et-Vilaine) pour l’ensemble du mois de février. Cette fermeture s’ajoute à c…
+- [22/12 09:42] franceinfo — "Je préfère renoncer à une fonction qu'à mes convictions" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise
+  https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D
+  "Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner", explique le militant anti-narcotraf…
+- [22/12 09:40] franceinfo — La décision sur les dates de l'élection présidentielle sera rendue "dans les prochains jours", martèle le porte-parole du gouvernement
+  https://www.franceinfo.fr/elections/la-decision-sur-les-dates-de-l-election-presidentielle-sera-rendue-dans-les-prochains-jours-martele-le-porte-parole-du-gouvernement_8339735.html#xtor=RSS-3-[lestitres]
+  Mathieu Lefèvre affirme sur franceinfo mardi que le calendrier de l'élection présidentielle sera connu dans les prochains jours, alors que plusieurs partis et candidats proposent d'avancer les dates du scrutin.
+- [22/12 09:31] Le Figaro — Dominique Reynié : «Mélenchon sait qu’il ne gagnera jamais l’élection présidentielle»
+  https://www.lefigaro.fr/vox/politique/dominique-reynie-melenchon-sait-qu-il-ne-gagnera-jamais-l-election-presidentielle-20261222
+  GRAND ENTRETIEN LE FIGARO TV - «On voit une forme de monstruosité chez la France Insoumise qui n’hésite pas à s’en prendre à Noël et à la famille», s’inquiète Dominique Reynié, le directeur général du think tank de la F…
+- [22/12 09:28] franceinfo — Projet d'attaque terroriste déjoué : "Pas d'instrumentalisation comme a pu le faire La France insoumise", réagit Laurent Jacobelli
+  https://www.franceinfo.fr/politique/front-national/projet-d-attaque-terroriste-dejoue-pas-d-instrumentalisation-comme-a-pu-le-faire-la-france-insoumise-reagit-laurent-jacobelli_8339702.html#xtor=RSS-3-[lestitres]
+  Le porte-parole du Rassemblement national, invité de France Inter mardi, appelle à faire de la sécurité une priorité, après le projet d'attentat terroriste visant notamment LFI et le RN.
+- [22/12 09:16] Le Figaro — «Tu vois tes amis qui décollent, et toi, tu stagnes» : la frustration des bacs+5 face à un marché du travail hostile
+  https://www.lefigaro.fr/social/tu-vois-tes-amis-qui-decollent-et-toi-tu-stagnes-la-frustration-des-bacs-5-face-a-un-marche-du-travail-hostile-20261222
+  ENQUÊTE - Comme à l’époque de leurs parents, la nouvelle génération voyait dans le master un passeport vers l’emploi. Beaucoup se retrouvent finalement à enchaîner petits boulots, chômage et grosses déceptions. Une frus…
+- [22/12 09:14] franceinfo — Le narcotrafic, "c'est une menace totale à laquelle il faut livrer une guerre totale", estime le porte-parole du gouvernement
+  https://www.franceinfo.fr/societe/drogue/le-narcotrafic-c-est-une-menace-totale-a-laquelle-il-faut-livrer-une-guerre-totale-estime-le-porte-parole-du-gouvernement_8339720.html#xtor=RSS-3-[lestitres]
+  Mathieu Lefèvre dit qu'il faut "taper très fort sur celles et ceux qui consomment", alors qu'un rapport de l'Ofast alerte mardi sur une hausse de 55% du nombre de mineurs mis en cause dans le trafic de stupéfiants ces d…
+- [22/12 09:12] franceinfo — Projet d'attentat contre des cibles politiques :"C'est la démonstration que le ministre de l'Intérieur et le gouvernement n'ont pas été à la hauteur", estime Edwige Diaz
+  https://www.franceinfo.fr/politique/projet-d-attentat-contre-des-cibles-politiques-c-est-la-demonstration-que-le-ministre-de-l-interieur-et-le-gouvernement-n-ont-pas-ete-a-la-hauteur-estime-edwige-diaz_8339714.html#xtor=RSS-3-%5Bpolitique%5D
+  Invitée des "4 Vérités" mardi 22 décembre, Edwige Diaz, présidente du groupe Rassemblement national au Sénat, a été interrogée sur le projet d'attentat déjoué qui visait notamment des élus du RN.
 - [22/12 08:56] franceinfo — REPORTAGE. "Je suis le lutin Clic-Clac" : pour les intermittents du spectacle, Noël est une période de travail intense et précieuse
   https://www.franceinfo.fr/politique/intermittents/reportage-je-suis-le-lutin-clic-clac-pour-les-intermittents-du-spectacle-noel-est-une-periode-de-travail-intense-et-precieuse_8339651.html#xtor=RSS-3-%5Bpolitique%5D
   En Seine-et-Marne, l'Extraordinaire Maison du Père Noël emploie 70 intermittents en novembre et décembre. Pour ces comédiens qui incarnent lutins et Père Noël, cette période de forte activité permet d'accumuler de préci…
-- [22/12 08:24] Ouest-France — Le poids lourd percute un terre-plein dans cette station-service en Ille-et-Vilaine : pas de blessé mais un déversement important de gasoil
-  https://www.ouest-france.fr/societe/faits-divers/le-poids-lourd-percute-un-terre-plein-dans-cette-station-service-en-ille-et-vilaine-pas-de-blesse-mais-un-deversement-important-de-gasoil-4a006f02-fdd5-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les pompiers sont intervenus, à l’aire de Mondevert, en Ille-et-Vilaine, le long de la route nationale 157, dans le sens Rennes-Paris, dans la nuit de lundi 21 à mardi 22 décembre 2026. Un poids lourd a percuté un terre…
-- [22/12 08:02] Ouest-France — DIRECT VIDÉO. Politique au repas de Noël, chaussettes à texte… On lit le journal ensemble !
-  https://www.ouest-france.fr/economie/direct-video-politique-au-repas-de-noel-chaussettes-a-texte-on-lit-le-journal-ensemble-6fdfaf6e-fd15-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Dans les familles, on marche sur les œufs au sujet de la présidentielle à quelques jours de Noël, décryptage des « chaussettes à message » Chaque matin, on découvre le journal ensemble et on fait un tour de l’actu en li…
-- [22/12 08:00] Le Figaro — Dominique Reynié : «Mélenchon sait qu’il ne gagnera jamais l’élection présidentielle»
-  https://www.lefigaro.fr/vox/politique/dominique-reynie-melenchon-sait-qu-il-ne-gagnera-jamais-l-election-presidentielle-20261222
-  GRAND ENTRETIEN LE FIGARO TV - «On voit une forme de monstruosité chez la France Insoumise qui n’hésite pas à s’en prendre à Noël et à la famille», s’inquiète Dominique Reynié, le directeur général du think tank de la F…
-- [22/12 07:55] franceinfo — "Vous pouvez sauver entre six et sept vies" : pourquoi il est important de parler du don d'organes à ses proches
-  https://www.franceinfo.fr/sante/soigner/don-d-organes/reportage-vous-pouvez-sauver-entre-six-et-sept-vies-pourquoi-il-est-important-de-parler-du-don-d-organes-a-ses-proches_8339561.html#xtor=RSS-3-[lestitres]
-  Alors que 23 000 personnes attendent une greffe, à peine un Français sur deux a fait part de son choix sur le don d'organe à son entourage. Or le manque d'information peut contribuer à limiter les prélèvements, souligne…
-- [22/12 07:45] Le Figaro — «Tu vois tes amis qui décollent, et toi, tu stagnes» : la frustration des bacs+5 face à un marché du travail hostile
-  https://www.lefigaro.fr/social/tu-vois-tes-amis-qui-decollent-et-toi-tu-stagnes-la-frustration-des-bacs-5-face-a-un-marche-du-travail-hostile-20261222
-  ENQUÊTE - Comme à l’époque de leurs parents, la nouvelle génération voyait dans le master un passeport vers l’emploi. Beaucoup se retrouvent finalement à enchaîner petits boulots, chômage et grosses déceptions. Une frus…
 - [22/12 07:06] Le Monde — SpaceX récupère le premier étage de Starship, et attend le retour du vaisseau
   https://www.lemonde.fr/sciences/article/2026/12/22/spacex-franchit-une-etape-historique-en-recuperant-le-premier-etage-de-sa-fusee-dont-elle-attend-a-present-le-retour_6824470_1650684.html
   L’entreprise américaine avait échoué, en novembre, à rattraper le propulseur de sa fusée, mais était parvenue à récupérer le deuxième étage. Elle réalisera une prouesse technique et décisive si elle remplit les deux obj…
 - [22/12 07:05] Le Figaro — De TikTok à Signal, comment le crime organisé profite des réseaux sociaux et des messageries chiffrées pour sévir en ligne
   https://www.lefigaro.fr/marseille/de-tiktok-a-signal-comment-le-crime-organise-profite-des-reseaux-sociaux-et-des-messageries-chiffrees-pour-sevir-en-ligne-20261222
   EXCLUSIF - Les criminels, comme les narcotrafiquants marseillais, sont friands de ces applications pour communiquer et passer à l’action. Des canaux qui vont jusqu’à remodeler leurs propres habitudes, comme l’illustre u…
-- [22/12 06:59] franceinfo — En Polynésie, la dépression tropicale s’intensifie, des évacuations aériennes organisées aux Tuamotu
-  https://la1ere.franceinfo.fr/polynesie/la-depression-tropicale-s-intensifie-evacuations-aeriennes-organisees-aux-tuamotu-et-mise-en-garde-pour-tahiti-et-moorea-1769597.html#xtor=RSS-3-[lestitres]
-  Quatre îles du nord-ouest de l'archipel des Tuamotu ont été placées lundi en vigilance orange "fortes pluies", "vagues-submersion" et "vent violent", selon Météo-France.
-- [22/12 06:20] Le Figaro — Depuis quand n’avez-vous pas eu de neige à Noël ? Découvrez notre moteur de recherche
-  https://www.lefigaro.fr/meteo/depuis-quand-n-avez-vous-pas-eu-de-neige-a-noel-decouvrez-notre-moteur-de-recherche-20261222
-  CARTE – Loin des téléfilms et de l’imaginaire collectif, le 25 décembre rime de moins en moins avec manteau blanc… Mais à quand remonte le dernier Noël enneigé près de chez vous ?
-- [22/12 06:19] franceinfo — "Je mettrai de l'argent sous le matelas" : avec la multiplication des cyberattaques dans les banques, faut-il stocker de l'argent liquide ?
-  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html#xtor=RSS-3-[lestitres]
-  La Banque centrale européenne conseille aux clients d'avoir de la liquidité face aux attaques informatiques que subissent les banques. Une pratique dont beaucoup avaient perdu l'habitude.
-- [22/12 06:15] franceinfo — "C'est une vraie opportunité", se réjouit le Conseil du commerce de France après la prolongation des soldes d'hiver d'une semaine
-  https://www.franceinfo.fr/economie/c-est-une-vraie-opportunite-se-rejouit-le-conseil-du-commerce-de-france-apres-la-prolongation-des-soldes-d-hiver-d-une-semaine_8339537.html#xtor=RSS-3-[lestitres]
-  Alors que certains commerçants disent avoir perdu jusqu'à 30% de leur chiffre d'affaires par rapport à l'an dernier, la prolongation d'une semaine des soldes d'hiver est une bonne chose, réagit mardi le président du Con…
-- [22/12 06:15] Le Figaro — « Harcèlement » des consommateurs, patrouilles, drones : à Nice, l’étau se resserre autour des narcotrafiquants des Moulins
-  https://www.lefigaro.fr/nice/harcelement-des-consommateurs-patrouilles-drones-a-nice-l-etau-se-resserre-autour-des-narcotrafiquants-des-moulins-20261222
-  EXCLUSIF - « Priorité numéro un » de l’État et de la justice dans le département, l’épicentre du narcotrafic niçois subit une pression continue. Le nombre de points de deal y est désormais proche de zéro. Les principaux…
 - [22/12 06:00] Le Monde — Epargne-retraite : le PER, une protection en cas d’accident de la vie
   https://www.lemonde.fr/argent/article/2026/12/22/epargne-retraite-le-per-une-protection-en-cas-d-accident-de-la-vie_6824408_1657007.html
   On l’oublie parfois, mais ce produit d’épargne peut également faire office d’outil de prévoyance pour le souscripteur et ses proches.
 - [22/12 06:00] Le Monde — LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027
   https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html
   Jean-Luc Mélenchon a haussé le ton lors de la mobilisation des lycéens, dénonçant par exemple la « sauvagerie policière », au risque de créer une rupture avec les troupes, syndicats en tête. Les « insoumis » veulent en…
-- [22/12 06:00] franceinfo — Le nombre de mineurs mis en cause dans un trafic de stupéfiants a bondi de 55% sur les dix dernières années, selon un rapport de l'Office antistupéfiants
-  https://www.franceinfo.fr/societe/drogue/info-franceinfo-le-nombre-de-mineurs-mis-en-cause-dans-un-trafic-de-stupefiants-a-bondi-de-55-sur-les-10-dernieres-annees-selon-un-rapport-de-l-office-antistupefiants_8339189.html#xtor=RSS-3-[lestitres]
-  Selon l'Ofast, il s'agit en grande majorité de garçons âgés de 16 ou 17 ans, très vulnérables face au narcotrafic qu'ils en soient victimes ou acteurs.
 - [22/12 05:45] Le Monde — Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite
   https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html
-  Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… Ces communes dirigées par des maires RN sont secouées par des polémiques parfois violentes autour des fêtes de fin d’année. Les élus d’extrême droite veulent mettre…
+  Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… Ces communes dirigées par des maires Rassemblement National sont secouées par des polémiques parfois violentes autour des fêtes de fin d’année. Les élus d’extrême dr…
 - [22/12 05:00] Le Monde — Grand âge : les départements bénéficiaires de trois réformes, dont l’une sur le financement des Ehpad
   https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html
   Le projet de loi de financement de la Sécurité sociale, adopté le 18 décembre, revoit les équilibres budgétaires, au bénéfice des départements et en partie aux dépens de la « Sécu ».
+- [22/12 05:00] Le Monde — SkinnyTok : derrière la panique autour du hashtag, « un effet de loupe médiatique » et politique
+  https://www.lemonde.fr/pixels/article/2026/12/22/skinnytok-derriere-la-panique-autour-du-hashtag-un-effet-de-loupe-mediatique-et-politique_6824307_4408996.html
+  Le gouvernement et la presse s’étaient émus de la diffusion de contenus faisant l’apologie de l’anorexie sous ce mot-clé. Seule une poignée de vidéos, n’ayant quasiment aucune audience, avaient en réalité été diffusées…
 - [22/12 05:00] Le Monde — Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie
   https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html
   Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. En Nouvelle-Calédonie, l’association SOS Mangroves NC met la dernière main à un c…
-- [22/12 05:00] Le Monde — En Indonésie, une saison d’incendies hors norme, amplifiés par El Niño, aux lourdes conséquences sanitaires
-  https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html
-  Après les feux massifs qui ont touché particulièrement l’île de Bornéo, de juillet à novembre, des villes sont maintenant frappées par des inondations facilitées par la combustion de la végétation.
 - [22/12 02:52] Le Monde — La nomination de Laurent Ulrich comme cardinal contestée par des victimes de violences sexuelles qui mettent en cause sa gestion à Lille
   https://www.lemonde.fr/societe/article/2026/12/22/la-nomination-de-laurent-ulrich-comme-cardinal-contestee-par-des-victimes-de-violences-sexuelles-qui-mettent-en-cause-sa-gestion-a-lille_6824206_3224.html
   Un collectif reproche à l’archevêque de Paris, qui doit être nommé cardinal par Léon XIV en février, d’avoir maintenu dans l’Eglise, pendant son mandat à Lille, Jacques Delfosse, un prêtre condamné pour viols sur mineur…
-- [22/12 01:43] Le Figaro — Banques, multinationales, gouvernements : le monde submergé par une déferlante de cyberattaques à l’approche de Noël
-  https://www.lefigaro.fr/secteur/high-tech/banques-multinationales-gouvernements-le-monde-submerge-par-une-deferlante-de-cyberattaques-a-l-approche-de-noel-20261221
-  RÉCIT - D’Ikea à Cdiscount en passant par la poste belge, le secteur bancaire et la grande distribution française, les victimes de cyberattaques se multiplient ces derniers jours. Avec une responsable toute désignée : l…
 - [21/12 23:28] franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés
   https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html#xtor=RSS-3-%5Bpolitique%5D
   Deux adolescents de 17 et 18 ans ont été arrêtés dans le cadre d'une enquête pour un attentat déjoué. Selon le parquet national antiterroriste, ils auraient ciblé plusieurs lieux, dont le siège de La France insoumise, d…
-- [21/12 22:29] Le Monde — Lance Henriksen, figure du cinéma fantastique et héros de la série « Millennium », est mort
-  https://www.lemonde.fr/disparitions/article/2026/12/21/lance-henriksen-figure-du-cinema-fantastique-et-heros-de-la-serie-millennium-est-mort_6824137_3382.html
-  L’acteur, qui avait tourné sous la direction de James Cameron, Kathryn Bigelow, Sidney Lumet ou encore Steven Spielberg, avait plus de cinquante ans de carrière et quelque 250 rôles à son actif.
-- [21/12 22:18] Le Figaro — « Changer » sans « tout casser » : Édouard Philippe campe sur sa ligne anti-populiste pour convaincre
-  https://www.lefigaro.fr/elections/presidentielles/changer-sans-tout-casser-edouard-philippe-campe-sur-sa-ligne-anti-populiste-pour-convaincre-20261221
-  RÉCIT - Hostile à tout excès de langage ou proposition irréaliste, le candidat d’Horizons à la présidentielle se donne trois mois pour que son sérieux, sa défense de l’école et de l’« État de droit » l’emportent sur le…
 - [21/12 22:16] Le Monde — Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma en réaction à la hausse de la TVA
   https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html
   Dans une lettre datée du lundi 21 décembre, le groupe de Vincent Bolloré donne rendez-vous aux organisations professionnelles du septième art en janvier 2027 et menace de revenir sur ses engagements d’investir 980 milli…
@@ -226,15 +231,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 18:45] Le Figaro — Délinquance : ces maires qui rallument l’éclairage public « pour lever le sentiment d’insécurité »
   https://www.lefigaro.fr/actualite-france/delinquance-ces-maires-qui-rallument-l-eclairage-public-pour-lever-le-sentiment-d-insecurite-20261221
   DÉCRYPTAGE - Les communes, qui ont plongé leurs rues dans le noir depuis cinq ans pour faire des économies, veulent rassurer leurs administrés en cette période de fêtes.
-- [21/12 18:08] franceinfo — "Je préfère renoncer à une fonction qu'à mes convictions" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise
-  https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D
-  "Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner", explique le militant anti-narcotraf…
 - [21/12 18:07] Le Monde — Cuisine, politique et déconnade… Les « occupations » étudiantes, fragile laboratoire d’une jeunesse qui ne veut pas plier
   https://www.lemonde.fr/campus/article/2026/12/21/cuisine-politique-et-deconnade-les-occupations-etudiantes-fragile-laboratoire-d-une-jeunesse-qui-ne-veut-pas-plier_6824116_4401467.html
   « A l’intérieur des facs occupées » (2/2). « Le Monde » s’est rendu sur plusieurs campus universitaires, comme Jussieu ou Paris-VIII, où se tenaient des mobilisations créatives, blagueuses et autogérées. Malgré cet élan…
-- [21/12 18:00] Le Monde — IA et politique : une étude de Sciences Po lève le voile sur les affinités politiques des principaux chatbots
-  https://www.lemonde.fr/pixels/article/2026/12/21/ia-et-politique-une-etude-de-sciences-po-leve-le-voile-sur-les-affinites-politiques-des-principaux-chatbots_6824112_4408996.html
-  En moyenne, les intelligences artificielles tendent à pencher vers le centre gauche dans leurs réponses, révèle une étude du médialab rendue publique lundi. Les chercheurs relèvent toutefois des évolutions dans le temps…
 - [21/12 15:37] Le Figaro — «Dans la famille “qui se fait du souci pour les plus riches”, je voudrais…» : Le Figaro a testé le jeu de LFI pour convaincre vos parents à Noël de voter Mélenchon
   https://www.lefigaro.fr/elections/presidentielles/dans-la-famille-qui-se-fait-du-souci-pour-les-plus-riches-je-voudrais-le-figaro-a-teste-le-jeu-de-lfi-pour-convaincre-vos-parents-a-noel-de-voter-melenchon-20261219
   Après avoir suggéré aux jeunes de gauche d’esquiver grand-tante Jacqueline, La France Insoumise leur propose d’essayer de convaincre par les idées plus que par le chantage affectif. À l’aide d’un jeu des 7 familles.
@@ -246,6 +245,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   TÉMOIGNAGES - Depuis près de dix ans, les bacheliers français s’exportent plus que jamais. Mais pas tous pour les mêmes raisons.
 
 ## Gendarmerie-police-justice
+- [22/12 10:28] franceinfo — Projet d'attentat déjoué : qui sont les deux jeunes suspects arrêtés ?
+  https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attentat-dejoue-qui-sont-les-deux-jeunes-suspects-arretes_8339813.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Deux adolescents de 17 et 18 ans ont été arrêtés dans le cadre d'une enquête pour un attentat déjoué. Selon le parquet national antiterroriste, ils auraient ciblé plusieurs lieux, dont le siège de La France insoumise, d…
+- [22/12 10:09] Ouest-France — « Une partie de la maison est partie en fumée » : une habitation prend feu en Deux-Sèvres, des animaux meurent, les locataires sont relogés
+  https://www.ouest-france.fr/faits-divers/incendie/une-bonne-partie-de-la-maison-est-en-fumee-une-habitation-prend-feu-pres-de-parthenay-des-animaux-morts-les-locataires-reloges-fbd30448-fd66-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un incendie s’est déclaré dans ue maison ce lundi 21 décembre 2026 en fin d’après midi à La Peyratte, près de Parthenay (Deux-Sèvres). Plusieurs animaux ont perdu la vie.
+- [22/12 10:04] Ouest-France — Il percute plusieurs fois sa femme avec une voiture devant une gendarmerie de Vendée : un homme mis en examen pour tentative de féminicide
+  https://www.ouest-france.fr/faits-divers/feminicide/il-percute-plusieurs-fois-sa-femme-avec-une-voiture-devant-une-gendarmerie-de-vendee-un-homme-mis-en-examen-pour-tentative-de-feminicide-f1103ccc-fde0-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  INFO OUEST-FRANCE. Samedi 19 décembre, aux alentours de 22 h 30, une femme âgée de 52 ans a été percutée à plusieurs reprises par une voiture en face de la gendarmerie de Saint-Jean-de-Monts (Vendée). Selon les premiers…
 - [21/12 22:00] franceinfo — Soumission chimique : un Britannique condamné à perpétuité
   https://www.franceinfo.fr/societe/justice/soumission-chimique-un-britannique-condamne-a-perpetuite_8339123.html#xtor=RSS-3-%5Bfaits-divers%5D
   Il a dr0gué et vi0lé sa femme pendant des années et l'a livrée à des inconnus recrutés en ligne : le Britannique Philip Young a été condamné lundi à la prison à vie dans une affaire au fort retentissement au Royaume-Uni.
@@ -303,15 +311,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [21/12 14:15] franceinfo — Projet d'attentat déjoué visant notamment LFI : quel est le profil des deux jeunes arrêtés ?
   https://www.franceinfo.fr/faits-divers/terrorisme/une-fascination-pour-l-etat-islamique-qui-bascule-dans-une-fascination-des-tueurs-de-masse-le-profil-des-jeunes-suspectes-d-avoir-projete-un-attentat_8338628.html#xtor=RSS-3-%5Bfaits-divers%5D
   Deux jeunes âgés de 17 et 18 ans sont soupçonnés d'avoir préparé un attentat terroriste envisageable à court terme. Dans leur viseur, notamment, des personnalités politiques. Le ministre de l'Intérieur évoque des "indiv…
-- [21/12 13:56] franceinfo — Bloqué dans un ascenseur, un enfant chute de 6 mètres
-  https://www.franceinfo.fr/faits-divers/bloque-dans-un-ascenseur-un-enfant-chute-de-6-metres_8338643.html#xtor=RSS-3-%5Bfaits-divers%5D
-  À Vienne (Isère), un enfant de 12 ans a chuté d’environ six mètres dans la cage d’ascenseur de son immeuble, dimanche 20 décembre. L’ascenseur était en panne et il tentait de sortir de la cabine avec deux autres enfants…
-- [21/12 13:37] franceinfo — Un ado meurt après trois passages aux urgences
-  https://www.franceinfo.fr/l-actu-pour-les-jeunes/un-ado-meurt-apres-trois-passages-aux-urgences_8338625.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Que s’est-il passé à Mont-de-Marsan dans les Landes ? Swann, 15 ans, est décédé le 13 décembre dernier après s’être rendu 3 fois aux urgences. Sa mère témoigne.
 - [21/12 13:12] Zone Militaire — Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power»
   https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/
   Au lendemain de la Seconde Guerre Mondiale, la Norvège, la Suède et le Danemark eurent l’intention de créer une «Union de défense scandinave» afin de faire face à la menace soviétique. Mais ce projet fut abandonné en 19…
 
 ## Diagnostic
-- Tri : 17 article(s) écartés (sport, culture…), 7 renvoyé(s) vers International
+- Tri : 14 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
