@@ -1,19 +1,28 @@
-VEILLE — généré le 2026-12-23 15:18 (heure de Paris)
+VEILLE — généré le 2026-12-23 16:08 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [23/12 16:03] Le Figaro — EN DIRECT - Mort de Clint Eastwood : Donald Trump rend hommage à «l’un des rares à Hollywood à avoir eu le courage d’afficher des idées conservatrices»
+  https://www.lefigaro.fr/cinema/en-direct-mort-de-clint-eastwood-le-monde-du-cinema-rend-hommage-au-geant-d-hollywood-20261223
+  L’acteur et réalisateur américain s’est éteint ce mardi à l’âge de 96 ans. Des westerns de Sergio Leone à Million Dollar Baby, en passant par L’Inspecteur Harry, il aura marqué plus de six décennies de cinéma.
+- [23/12 16:00] Le Monde — Au Nigeria, la campagne pour l’élection présidentielle prend une tournure sanglante
+  https://www.lemonde.fr/afrique/article/2026/12/23/au-nigeria-la-campagne-pour-l-election-presidentielle-prend-une-tournure-sanglante_6824885_3212.html
+  Au moins 33 personnes ont été tuées dans des violences électorales depuis le lancement de la campagne, le 19 août. A trois semaines de la présidentielle, des ONG nigérianes signalent des appels de plusieurs responsables…
+- [23/12 15:35] franceinfo — Guerre en Ukraine : une nouvelle frappe sur Kiev fait quatre morts à la veille de la trêve de Noël
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-[lestitres]
+  Les bombardements russes dans la nuit de mardi à mercredi ont fait au moins deux morts à Kiev et huit dans d'autres régions du pays.
+- [23/12 15:25] franceinfo — Nvidia fragilisé par une enquête du "New York Times" sur la présence de ses puces dans des drones iraniens
+  https://www.franceinfo.fr/internet/nvidia/nvidia-fragilise-par-une-enquete-du-new-york-times-sur-la-presence-de-ses-puces-dans-des-drones-iraniens_8341535.html#xtor=RSS-3-%5Bmonde%5D
+  Déjà soupçonnée d'avoir vendu des puces à la Chine, une enquête révélée par le "New York Times" met un peu plus Nvidia dans la tourmente. Ses composants retrouvés sur des drones iraniens ont servi à cibler des positions…
+- [23/12 15:11] franceinfo — "Quand est-ce que ça finira ?" : les Ukrainiens sous le choc après une nuit de frappes meurtrières juste avant la trêve
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/quand-est-ce-que-ca-finira-les-ukrainiens-sous-le-choc-apres-une-nuit-de-frappes-meurtrieres-juste-avant-la-treve_8341544.html#xtor=RSS-3-%5Bmonde%5D
+  Une nuit terrible de bombardements a fait rage en Ukraine, à quelques heures d'une trêve. Ce 23 décembre au soir pourtant, les armes doivent se taire pendant 48 heures. La trêve de Noël va-t-elle tenir ?
 - [23/12 15:00] franceinfo — Des bombardements russes frappent l'Ukraine à quelques heures de la trêve de Noël
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-bombardements-russes-frappent-l-ukraine-a-quelques-heures-de-la-treve-de-noel_8341565.html#xtor=RSS-3-%5Bmonde%5D
   Des bombardements russes dans la nuit du 22 au 23 décembre ont fait au moins deux m0rts à Kiev, et huit dans d'autres régions du pays, à quelques heures de la trêve de Noël.
 - [23/12 14:59] franceinfo — Une nouvelle coulée de boue meurtrière au Pérou, conséquence d'El Niño
   https://www.franceinfo.fr/monde/ameriques/une-nouvelle-coulee-de-boue-meurtriere-au-perou-consequence-d-el-nino_8341547.html#xtor=RSS-3-%5Bmonde%5D
   Le Pérou a de nouveau été touché, mardi 22 décembre, par une coulée de boue meurtrière, qui a fait au moins 31 morts et 120 blessés. Le pays est durement frappé par le phénomène climatique El Niño.
-- [23/12 14:54] Le Figaro — Serbie : le mouvement étudiant désigne l’économiste Dejan Soskic comme candidat au poste de premier ministre
-  https://www.lefigaro.fr/international/serbie-le-mouvement-etudiant-designe-l-economiste-dejan-soskic-comme-candidat-au-poste-de-premier-ministre-20261223
-  Vainqueur des législatives d’octobre après deux ans de mobilisation contre la corruption, le mouvement étudiant serbe a choisi ce mercredi 23 décembre l’économiste Dejan Soskic, ancien gouverneur de la banque centrale,…
-- [23/12 14:52] Le Figaro — Afrique du Sud : neuf corps découverts dans une zone d’exploitation minière illégale près de Johannesburg
-  https://www.lefigaro.fr/international/afrique-du-sud-neuf-corps-decouverts-dans-une-zone-d-exploitation-miniere-illegale-pres-de-johannesburg-20261223
-  Neuf corps ont été découverts ce mercredi 23 décembre à l’ouest de Johannesburg, dans une région en proie à l’exploitation minière illégale. La police sud-africaine n’exclut pas un règlement de comptes entre groupes cri…
 - [23/12 14:35] franceinfo — Les trêves ont-elles été respectées entre l'Ukraine et la Russie depuis le début de la guerre ?
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-treves-ont-elles-ete-respectees-entre-l-ukraine-et-la-russie-depuis-le-debut-de-la-guerre_8341274.html#xtor=RSS-3-[lestitres]
   Trois courtes trêves doivent avoir lieu à l'occasion des fêtes de fin d'année. Mais les précédents cessez-le-feu incitent à la prudence, tant des violations ont presque systématiquement été constatées.
@@ -23,9 +32,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 13:52] franceinfo — Trois personnes meurent dans le crash d'un hélicoptère pendant une mission de prévention des avalanches dans les Pyrénées espagnoles
   https://www.franceinfo.fr/faits-divers/trois-personnes-meurent-dans-le-crash-d-un-helicoptere-pendant-une-mission-de-prevention-des-avalanches-dans-les-pyrenees-espagnoles_8341499.html#xtor=RSS-3-%5Bmonde%5D
   Les autorités n'ont pas avancé à ce stade d'hypothèses sur les causes de l'accident.
-- [23/12 13:32] franceinfo — Guerre en Ukraine : les frappes sur Kiev à la veille de la trêve de Noël prouvent "l'absence totale de bonne foi" de la Russie, dénonce la diplomatie française
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-[lestitres]
-  Les bombardements russes dans la nuit de mardi à mercredi ont fait au moins deux morts à Kiev et huit dans d'autres régions du pays.
 - [23/12 13:31] Le Monde — Au Liban, l’armée israélienne dit avoir bombardé un site militaire du Hezbollah dans la plaine de la Bekaa
   https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/23/au-liban-l-armee-israelienne-dit-avoir-bombarde-un-site-militaire-du-hezbollah-dans-la-plaine-de-la-bekaa_6824872_6325529.html
   Le Liban et Israël ont entamé au printemps des pourparlers directs qui ont abouti à un accord-cadre prévoyant le désarmement du mouvement chiite et le retrait de l’armée de l’Etat hébreu de la bande territoriale dont el…
@@ -50,21 +56,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 11:29] franceinfo — En Russie, la méfiance avant le début de la trêve de Noël avec l'Ukraine
   https://www.franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html#xtor=RSS-3-%5Bmonde%5D
   La première des trois trêves négociées entre les armées russes et ukrainiennes doit débuter mercredi soir. Au-delà de l'enjeu militaire, l'accord sert aussi d'outil diplomatique à Vladimir Poutine.
-- [23/12 11:24] Le Monde — EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles
+- [23/12 11:24] Le Monde — EN DIRECT, guerre en Ukraine : à Kiev, les bombardements de la nuit ont fait quatre morts
   https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html
-  Des bombardements nocturnes russes ont fait au moins dix morts dans le pays, à quelques heures de la trêve de Noël.
+  Des bombardements nocturnes russes ont fait au moins dix morts dans le pays, à quelques heures de la trêve de Noël. Plusieurs vagues de drones et de missiles ont visé la capitale ukrainienne.
 - [23/12 11:00] Le Monde — Joan Chelimo, marathonienne : « En Afrique de l’Est, les athlètes féminines sont des cibles parce qu’elles remettent en cause les normes de genre »
   https://www.lemonde.fr/afrique/article/2026/12/23/joan-chelimo-marathonienne-en-afrique-de-l-est-les-athletes-feminines-sont-des-cibles-parce-qu-elles-remettent-en-cause-les-normes-de-genre_6824860_3212.html
   La championne kényano-roumaine, vainqueure du semi-marathon de Paris en 2024, revient, dans un entretien au « Monde », sur les raisons qui expliquent la surreprésentation de cas de féminicides dans la région. Début déce…
-- [23/12 10:05] Le Monde — Gadi Eisenkot met en garde l’Iran, Donald Trump écarte une reprise de la guerre
-  https://www.lemonde.fr/international/article/2026/12/23/gadi-eisenkot-a-dit-a-donald-trump-que-l-iran-paierait-un-prix-tres-lourd-s-il-utilisait-des-armes-non-conventionnelles_6824857_3210.html
-  Lors de cette visite, qui constituait la première du dirigeant israélien aux Etats-Unis, les deux hommes ont convenu de s’opposer au développement d’armes chimiques par l’Iran.
-- [23/12 09:44] franceinfo — Après l'explosion d'une usine en Serbie, Jean-Noël Barrot "souhaite que l'enquête internationale puisse faire toute la lumière sur cette attaque"
-  https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/apres-l-explosion-d-une-usine-en-serbie-jean-noel-barrot-souhaite-que-l-enquete-internationale-puisse-faire-toute-la-lumiere-sur-cette-attaque_8341160.html#xtor=RSS-3-%5Bmonde%5D
-  Alors que les renseignements américains estiment que la Russie est derrière l'explosion d'une usine d'armement en Serbie, ayant fait 20 morts et 1 800 blessés, le ministre des Affaires étrangères déclare mercredi sur Fr…
-- [23/12 09:36] franceinfo — Les Etats-Unis demandent la libération "humanitaire" de Jimmy Lai, figure du camp prodémocratie à Hong-Kong, hospitalisé alors qu'il purge une peine de 20 ans de prison
-  https://www.franceinfo.fr/monde/chine/hong-kong/les-etats-unis-demandent-la-liberation-humanitaire-de-l-ex-magnat-des-medias-jimmy-lai-hospitalise-apres-avoir-ete-condamne-a-20-ans-de-prison-a-hong-kong_8340989.html#xtor=RSS-3-%5Bmonde%5D
-  L'ancien magnat des médias avait été condamné en février par un tribunal de ce tribunal de ce territoire chinois pour collusion avec l'étranger et publication séditieuse
 - [23/12 09:00] Le Figaro — Dans la vallée du Rio Grande, le grand retour des électeurs hispaniques dans le camp démocrate
   https://www.lefigaro.fr/international/dans-la-vallee-du-rio-grande-le-grand-retour-des-electeurs-hispaniques-dans-le-camp-democrate-20261223
   LA BASCULE DU TEXAS (3/4) - À la frontière avec le Mexique, les électeurs hispaniques avaient plébiscité Trump en 2024 pour sa politique migratoire et ses positions conservatrices.
@@ -106,69 +103,75 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - L’annonce par le premier ministre britannique Andy Burnham d’une réforme radicale de la Haute Assemblée enflamme le royaume et promet de rudes débats à venir.
 
 ## France
-- [23/12 15:16] Ouest-France — Ancien chauffeur routier, Thierry réalise son rêve d’ouvrir un restaurant… routier, dans un village en Normandie
-  https://www.ouest-france.fr/societe/gastronomie/restaurants/ancien-chauffeur-routier-thierry-realise-son-reve-douvrir-un-restaurant-routier-dans-un-village-du-pays-dauge-05035268-fc93-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Depuis toujours il en rêvait, et en septembre 2026, il l’a fait. À 62 ans, Thierry Davis, a ouvert son restaurant routier : La Correspondance, dans le village de Firfol (Calvados).
-- [23/12 15:11] Ouest-France — À Mayotte, le recensement de la population une nouvelle fois attaqué par Marine Le Pen et des élus locaux
-  https://www.ouest-france.fr/elections/presidentielle/a-mayotte-le-recensement-de-la-population-une-nouvelle-fois-attaque-par-marine-le-pen-et-des-elus-locaux-6d539dc6-fa1f-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  À Mayotte, l’Insee s’est attiré de nouvelles critiques en livrant ses données détaillées sur l’évolution de la population de l’archipel fixée à 323 200 habitants au 1er janvier, dont 48 % d’étrangers. Plusieurs élus, to…
+- [23/12 16:07] Le Figaro — EN DIRECT - Présidentielle 2027 : François Bayrou, Henri Guaino, Xavier Bertrand… «Ces droites de gauche», tance David Lisnard
+  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-fustige-ceux-qui-perdent-leur-temps-a-emettre-des-reserves-sur-son-projet-20261223
+  Le candidat Nouvelle Énergie à la présidentielle continue à talonner le candidat de La France insoumise Jean-Luc Mélenchon au premier tour, selon un sondage publié lundi.
+- [23/12 16:06] Ouest-France — Un doigt robotique permet à des volontaires de ressentir différentes textures même lorsqu’il est éteint, selon une étude
+  https://www.ouest-france.fr/sciences/un-doigt-robotique-permet-a-des-volontaires-de-ressentir-differentes-textures-meme-lorsquil-est-eteint-selon-une-etude-c14f0518-fedf-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Des expériences menées par les chercheurs de Cambridge (Royaume-Uni) tendent à montrer que des personnes équipées d’une prothèse de doigt peuvent distinguer la dureté et la rugosité des surfaces. Pour cela, encore faut-…
+- [23/12 16:05] Le Figaro — Présidentielle : parrainages, candidatures, campagne, temps de parole… Tout ce qui évolue avec le changement de date
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-parrainages-candidatures-campagne-temps-de-parole-tout-ce-qui-evolue-avec-le-changement-de-date-20261223
+  FOCUS - Avec la décision d’Emmanuel Macron d’avancer le scrutin d’une semaine, c’est toute l’organisation de la campagne qui est bouleversée. Explications.
+- [23/12 16:03] Ouest-France — Présidentielle 2027 : les dates de l’élection vont changer, le scrutin avancé aux dimanches 11 et 25 avril
+  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-dates-de-lelection-vont-changer-le-scrutin-avance-aux-dimanches-11-et-25-avril-f941de54-fd0f-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Emmanuel Macron et le gouvernement ont tranché : les dates de l’élection présidentielle vont être avancées d’une semaine, a annoncé l’Elysée, ce mercredi. Plusieurs candidats, mais aussi le président du Sénat, Gérard La…
+- [23/12 16:03] Le Figaro — Présidentielle 2027 : l’élection avancée d’une semaine, aux 11 et 25 avril prochains
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-l-election-avancee-d-une-semaine-aux-11-et-25-avril-prochains-20261223
+  «Après nouvelle consultation des forces politiques», l’Élysée a annoncé dans un communiqué qu’Emmanuel Macron avait décidé d’accéder à la demande formulée par une majorité de candidats, allant de la gauche socialiste ju…
+- [23/12 16:00] franceinfo — Présidentielle 2027 : les dates de l'élection avancées d'une semaine, suivez les réactions politiques
+  https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html#xtor=RSS-3-[lestitres]
+  Les dates de l'élection présidentielle 2027 vont être finalement avancées au 11 et 25 avril, au lieu du 18 avril et du 2 mai.
+- [23/12 16:00] franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée
+  https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-[lestitres]
+  A l'exception de Jean-Luc Mélenchon, les candidats à la présidentielle plaidaient pour un changement des dates afin d'éviter que le second tour n'intervienne au lendemain du 1er-Mai et des manifestations. Après plusieur…
+- [23/12 16:00] Ouest-France — Dans ce village de Maine-et-Loire, cette roche monumentale tournerait trois fois sur elle-même la nuit de Noël
+  https://www.ouest-france.fr/pays-de-la-loire/torfou-49660/dans-ce-village-de-maine-et-loire-cette-roche-monumentale-tournerait-trois-fois-sur-elle-meme-la-nuit-de-noel-41a946b4-fd1f-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  C’est l’une des légendes qui entoure cette roche monumentale, posée à Torfou dans le Maine-et-Loire. Alors, rien de tel qu’une bonne marche pour approcher cette curiosité !
+- [23/12 15:54] Ouest-France — États-Unis. Des vétérinaires implantent avec succès un pacemaker à un chimpanzé
+  https://www.ouest-france.fr/societe/animaux/etats-unis-des-veterinaires-implantent-avec-succes-un-pacemaker-a-un-chimpanze-1159613a-fedf-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Après la dégradation de sa santé cardiaque, un chimpanzé vivant dans un zoo en Floride (États-Unis) s’est vu implanter un pacemaker, a annoncé une clinique vétérinaire, mardi 22 décembre. Grâce à l’appareil médical, le…
+- [23/12 15:51] Le Monde — La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027
+  https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html
+  Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées…
+- [23/12 15:50] Ouest-France — Les virements bancaires standards interrompus pendant les fêtes de fin d’année, des perturbations également annoncées sur Wero
+  https://www.ouest-france.fr/economie/banques-finance/les-virements-bancaires-standards-interrompus-pendant-les-fetes-de-fin-dannee-des-perturbations-egalement-annoncees-sur-wero-2bf607bc-fed2-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les virements bancaires standards seront bloqués pendant les fêtes de fin d’année. La raison ? Les systèmes de règlement des paiements, exploités par la Banque centrale européenne (BCE), sont fermés les week-ends et cer…
+- [23/12 15:45] Le Figaro — Nouvel An : certains abonnés EDF vont-ils à nouveau payer leur électricité plus cher ce 31 décembre ?
+  https://www.lefigaro.fr/conjoncture/nouvel-an-certains-abonnes-edf-vont-ils-a-nouveau-payer-leur-electricite-plus-cher-ce-31-decembre-20261223
+  Après la polémique autour du prix du kilowattheure lors du réveillon de la Saint-Sylvestre 2025, la Commission de régulation de l’énergie (CRE) a depuis changé les règles du jeu. Les tarifs ne sont pas pour autant garan…
+- [23/12 15:42] Le Figaro — « Les cow-boys meurent aussi » : l’hommage d’Éric Neuhoff, de l’Académie française, à Clint Eastwood
+  https://www.lefigaro.fr/vox/culture/les-cow-boys-meurent-aussi-l-hommage-d-eric-neuhoff-de-l-academie-francaise-a-clint-eastwood-20261223
+  La disparition de l’acteur et réalisateur américain à l’âge de 96 ans signe la fin d’une époque pour Hollywood. On ne connaît pas de successeur à ce parfait héros solitaire de l’Amérique, déplore notre critique.
+- [23/12 15:42] Le Figaro — Mort de Clint Eastwood : du jazz à la country, sa passion secrète pour la musique
+  https://www.lefigaro.fr/cinema/du-jazz-a-la-country-la-musique-passion-secrete-de-clint-eastwood-20241116
+  RÉCIT - Inséparable compagne de sa jeunesse, elle assura ses premiers succès sentimentaux, mais se refusa à lui quand il voulut lui dédier sa vie, avant d’être un des acteurs principaux de son cinéma.
+- [23/12 15:41] Le Figaro — Pourquoi Paris veut désormais rendre hommage aux travailleurs immigrés chaque 1er janvier
+  https://www.lefigaro.fr/actualite-france/pourquoi-paris-veut-desormais-rendre-hommage-aux-travailleurs-immigres-chaque-1er-janvier-20261223
+  Les élus de la capitale ont approuvé, jeudi 17 décembre, une série de mesures destinées à honorer la mémoire des immigrés ayant contribué à la reconstruction de la France après 1945, dont la création d’une commémoration…
+- [23/12 15:33] Le Figaro — Clint Eastwood : l’éternelle silhouette de cow-boy qui fait encore rêver la mode
+  https://madame.lefigaro.fr/style/clint-eastwood-l-eternelle-silhouette-de-cow-boy-qui-fait-encore-rever-la-mode-20261223
+  Acteur et réalisateur d’exception décédé à l’âge de 96 ans ce mardi 22 décembre, c’est aussi pour son style que la légende d’Hollywood restera gravée dans les mémoires.
+- [23/12 15:30] Ouest-France — France 3 bouscule sa programmation du mercredi 23 décembre pour rendre hommage à William Sheller
+  https://programmetv.ouest-france.fr/chaines/programme-tv-france-3-80/france-3-bouscule-sa-programmation-du-mercredi-23-decembre-pour-rendre-hommage-a-william-sheller-20afd74c-fec4-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  France 3 modifie sa programmation du 23 décembre, jour des obsèques de William Sheller, mort le 17 décembre à 80 ans. La chaîne rediffuse « Le Divan » que Marc-Olivier Fogiel lui avait consacré en 2018.
+- [23/12 15:27] Le Figaro — Dix ans d’amour discret : Christina Sandera, la dernière compagne de la vie de Clint Eastwood
+  https://madame.lefigaro.fr/cinema/dix-ans-d-amour-discret-christina-sandera-la-derniere-compagne-de-la-vie-de-clint-eastwood-20261223
+  Clint Eastwood est mort, mardi 22 décembre à l’âge de 96 ans. En 2024, le célèbre réalisateur perdait sa compagne, Christina Sandera, avec qui il a vécu une histoire d’amour sereine pendant dix ans, jusqu’à son décès br…
+- [23/12 15:21] Le Figaro — Jusqu’à 18°C à Perpignan, du soleil en montagne : découvrez la météo du jeudi 24 décembre, jour du réveillon de Noël
+  https://www.lefigaro.fr/meteo/jusqu-a-180c-a-perpignan-du-soleil-en-montagne-decouvrez-la-meteo-du-jeudi-24-decembre-jour-du-reveillon-de-noel-20261223
+  Après plusieurs jours de perturbation, le calme revient pour le réveillon de Noël. Si la grisaille persiste sur une grande partie du pays, le sud bénéficiera d’une douceur remarquable pour la saison, avec une ambiance p…
+- [23/12 15:21] franceinfo — "Un risque majeur de discrimination" : de nouvelles exigences pour les élèves en situation de handicap qui passent les concours des écoles d'ingénieurs
+  https://www.franceinfo.fr/sante/handicap/un-risque-majeur-de-discrimination-de-nouvelles-exigences-pour-les-eleves-en-situation-de-handicap-qui-passent-les-concours-aux-ecoles-d-ingenieurs_8341493.html#xtor=RSS-3-[lestitres]
+  "Ces nouvelles modalités représentent un risque majeur de discrimination quant à l'accès à l'enseignement supérieur", estiment La Fage, première organisation étudiante, et le bureau national des élèves ingénieurs.
+- [23/12 15:14] Le Figaro — Olivier Bonnassies : « Si Jésus est vraiment ressuscité, alors tout change, absolument tout »
+  https://www.lefigaro.fr/actualite-france/olivier-bonnassies-si-jesus-est-vraiment-ressuscite-alors-tout-change-absolument-tout-20261223
+  ENTRETIEN - Ancien élève de Polytechnique, l’essayiste vient de publier un ouvrage, 1 000 raisons de croire en Jésus, aux Éditions Guy Trédaniel, après son best-seller Dieu, la science, les preuves, écrit avec Michel-Yv…
 - [23/12 15:08] Le Monde — La Ville de Paris met à l’abri près de 200 jeunes personnes migrantes
   https://www.lemonde.fr/societe/article/2026/12/23/la-ville-de-paris-met-a-l-abri-pres-de-200-jeunes-personnes-migrantes_6824880_3224.html
   Depuis plusieurs semaines, ces personnes dormaient devant une résidence d’artistes non loin de l’Hôtel de ville.
-- [23/12 15:04] Ouest-France — Cyberattaque : le site répertoire des drones en France visé, une enquête ouverte
-  https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-repertoire-des-drones-en-france-vise-une-enquete-ouverte-62525602-fed3-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le site AlphaTango, répertoire des drones en France, a été la cible d’une cyberattaque. Une enquête a été ouverte, confiée à la section cybercriminalité du parquet de Paris.
-- [23/12 15:03] Ouest-France — Forfaits hospitaliers en hausse en 2027 : quelles conséquences pour les patients ?
-  https://www.ouest-france.fr/sante/forfaits-hospitaliers-en-hausse-en-2027-quelles-consequences-pour-les-patients-528877be-fec0-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le reste à charge est souvent pris en charge par la complémentaire santé - plus de 3% des Français n’en ont pas - mais cette protection n’est pas gratuite. Il augmente même chaque année.
-- [23/12 14:57] Le Figaro — Paris : 200 jeunes migrants, qui contestent le refus de reconnaissance de leur minorité, «mis à l’abri» par la mairie
-  https://www.lefigaro.fr/actualite-france/paris-200-jeunes-migrants-qui-contestent-le-refus-de-reconnaissance-de-leur-minorite-mis-a-l-abri-par-la-mairie-20261223
-  Ces jeunes migrants dormaient depuis plusieurs mois sous des tentes devant la Cité internationale des arts, une résidence d’artistes située près de l’Hôtel de Ville. Une partie d’entre eux dormait dans des hébergements…
-- [23/12 14:55] Le Figaro — Mort de Clint Eastwood : de la Trilogie du dollar à Impitoyable, comment il transforma le western avec Sergio Leone
-  https://www.lefigaro.fr/cinema/lonesome-cowboy-comment-sergio-leone-et-clint-eastwood-transformerent-le-western-20241116
-  RÉCIT - De la série télévisée qui lui donna son premier rôle au dernier qu'il tint à l'écran, le western fut au cœur de tout le parcours de Clint Eastwood, décédé le 22 décembre 2026 à 96 ans. Il y a si bien laissé sa m…
-- [23/12 14:55] Ouest-France — « Un géant qui appartient à tout le monde » : ce programmateur cinéma avait croisé Clint Eastwood au festival de Cannes
-  https://www.ouest-france.fr/cinema/un-geant-qui-appartient-a-tout-le-monde-ce-programmateur-cinema-avait-croise-clint-eastwood-au-festival-de-cannes-7f079328-fed0-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Malo Guislain, est le responsable et programmateur du cinéma d’art et essai Les Cinéastes au Mans (Sarthe). Le jeune homme avait croisé Clint Eastwood à Cannes en 2017. Et programmé une rétrospective de l’acteur réalisa…
-- [23/12 14:53] Le Figaro — Liaison passionnelle, rupture brutale : qui était Sondra Locke, le grand amour de la vie de Clint Eastwood?
-  https://madame.lefigaro.fr/cinema/liaison-passionnelle-rupture-brutale-qui-etait-sondra-locke-le-grand-amour-de-la-vie-de-clint-eastwood-20261223
-  La légende du cinéma hollywoodien, disparue ce mardi à 96 ans, a partagé quatorze ans de sa vie avec l’actrice Sondra Locke. Passionnelle, leur relation est peu à peu devenue toxique et s’est soldée par un long bras de…
-- [23/12 14:53] Le Figaro — David Lisnard réplique à Bruno Le Maire : «Que ceux dont je combats la politique ne perdent pas leur temps à émettre des réserves sur mon projet»
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223
-  Dans un entretien au Figaro, l’ancien ministre de l’Économie avait fait part d’«interrogations profondes» sur les priorités du maire de Cannes et candidat à l’élection présidentielle.
-- [23/12 14:43] Ouest-France — Une famille géorgienne, installée à Poitiers, menacée d’expulsion malgré la leucémie de leur plus jeune enfant
-  https://sante.ouest-france.fr/cancer/une-famille-georgienne-installee-a-poitiers-menacee-dexpulsion-malgre-la-leucemie-de-leur-plus-jeune-enfant-458970a8-fed5-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Une mère de famille géorgienne et ses trois enfants sont menacés d’expulsion à Poitiers (Vienne). La préfecture estime que le plus jeune, atteint d’une leucémie, peut être soigné dans son pays d’origine, contrairement à…
-- [23/12 14:43] Le Figaro — EN DIRECT - Mort de Clint Eastwood : pluie d’hommages pour la star de Hollywood, qui a «pris le risque de déplaire»
-  https://www.lefigaro.fr/cinema/en-direct-mort-de-clint-eastwood-le-monde-du-cinema-rend-hommage-au-geant-d-hollywood-20261223
-  L’acteur et réalisateur américain s’est éteint ce mardi à l’âge de 96 ans. Des westerns de Sergio Leone à Million Dollar Baby, en passant par L’Inspecteur Harry, il aura marqué plus de six décennies de cinéma.
-- [23/12 14:41] Le Figaro — EN DIRECT - Présidentielle 2027 : David Lisnard «ne demande rien à personne, surtout pas aux centristes», regrette Hervé Marseille
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-fustige-ceux-qui-perdent-leur-temps-a-emettre-des-reserves-sur-son-projet-20261223
-  David Lisnard, ex-LR et candidat Nouvelle Énergie à la présidentielle, continue à talonner le candidat de La France insoumise Jean-Luc Mélenchon au premier tour de la présidentielle, selon un sondage publié lundi.
-- [23/12 14:40] Ouest-France — Éco-contribution : le ministre de la Transition écologique annonce une augmentation des contrôles après notre enquête
-  https://www.ouest-france.fr/environnement/co-contribution-le-ministre-annonce-une-augmentation-des-controles-apres-notre-enquete-b483ebd4-febf-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Après notre enquête sur les failles de l’éco-contribution, cette « taxe recyclage » payée par les consommateurs, le ministre de la Transition écologique, Mathieu Lefèvre, reconnaît des dysfonctionnements. Il annonce plu…
-- [23/12 14:40] Le Figaro — «Ce n’est pas un coup monté» : David Pujadas s’explique sur la présence d’une élue de gauche face à Bruno Retailleau dans «Devine qui vient dîner»
-  https://tvmag.lefigaro.fr/programme-tv/actu-tele/ce-n-est-pas-un-coup-monte-david-pujadas-s-explique-sur-la-presence-d-une-elue-de-gauche-face-a-bruno-retailleau-dans-devine-qui-vient-diner-20261223
-  Fadela Ouidef avait participé en février 2025 à «La Grande Confrontation - Face aux Français», émission de débat animée par David Pujadas sur LCI. Elle est depuis entrée en politique dans la ville de Marseille.
-- [23/12 14:39] Le Figaro — « Les cow-boys meurent aussi » : l’hommage d’Éric Neuhoff, de l’Académie française, à Clint Eastwood
-  https://www.lefigaro.fr/vox/culture/les-cow-boys-meurent-aussi-l-hommage-d-eric-neuhoff-de-l-academie-francaise-a-clint-eastwood-20261223
-  La disparition de l’acteur et réalisateur américain à l’âge de 96 ans signe la fin d’une époque pour Hollywood. On ne connaît pas de successeur à ce parfait héros solitaire de l’Amérique, déplore notre critique.
-- [23/12 14:20] Le Figaro — Mort de Clint Eastwood : déprogrammations, rediffusions… Où voir et revoir ses films à la télévision et sur les plateformes
-  https://tvmag.lefigaro.fr/programme-tv/actu-tele/mort-de-clint-eastwood-deprogrammations-rediffusions-ou-voir-et-revoir-ses-films-a-la-television-et-sur-les-plateformes-20261223
-  L’acteur et réalisateur s’est éteint mardi en Californie à l’âge de 96 ans. Il laisse derrière lui une immense filmographie, dont de nombreux chefs-d’œuvre. Arte, TF1 et Paris Première bouleversent leur grille pour lui…
 - [23/12 14:18] franceinfo — "Qu'est-ce qui vous fait dire que le nougat est fabriqué à Montélimar ?" : sur les marchés de Noël, la répression des fraudes traque les arnaques
   https://www.franceinfo.fr/economie/fraude/reportage-qu-est-ce-qui-vous-fait-dire-que-le-nougat-est-fabrique-a-montelimar-sur-les-marches-de-noel-la-repression-des-fraudes-traque-les-arnaques_8341289.html#xtor=RSS-3-[lestitres]
   Indications trompeuses, hygiène douteuse… A quelques jours des fêtes, les agents de la répression des fraudes organisent des inspections inopinées sur les marchés de Noël.
-- [23/12 14:15] Ouest-France — « Lorsque le Père Noël est entré dans la classe, la maîtresse lui a dit “bonjour madame” et ça nous a tous surpris »
-  https://www.ouest-france.fr/societe/fetes/noel/lorsque-le-pere-noel-est-entre-dans-la-classe-la-maitresse-lui-a-dit-bonjour-madame-et-ca-nous-a-tous-surpris-da27a6b4-fa1e-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Courrier des lectrices et des lecteurs. « C’était au début des années 1950, juste avant les vacances de Noël, dans les Côtes-d’Armor. Sagement assis à nos petits pupitres, à l’école maternelle, nous attendions le Père N…
-- [23/12 14:13] Ouest-France — On vit plus longtemps partout dans le monde, mais on ne vieillit pas toujours en bonne santé
-  https://www.ouest-france.fr/sante/on-vit-plus-longtemps-partout-dans-le-monde-mais-on-ne-vieillit-pas-toujours-en-bonne-sante-f305bb3a-fece-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Selon une étude de « The Lancet » publiée mardi 22 décembre, l’espérance de vie a augmenté partout dans le monde entre 1990 et 2023. Toutefois, le vieillissement en bonne santé dépend encore du niveau de richesse des pa…
-- [23/12 14:10] franceinfo — "Un risque majeur de discrimination" : de nouvelles exigences pour les élèves en situation de handicap qui passent les concours aux écoles d'ingénieurs
-  https://www.franceinfo.fr/sante/handicap/un-risque-majeur-de-discrimination-de-nouvelles-exigences-pour-les-eleves-en-situation-de-handicap-qui-passent-les-concours-aux-ecoles-d-ingenieurs_8341493.html#xtor=RSS-3-[lestitres]
-  Les élèves en situation de handicap doivent désormais produire des certificats médicaux récents pour bénéficier d'aménagements aux concours des écoles d'ingénieurs.
 - [23/12 14:00] franceinfo — Les Français ont encore davantage retiré que déposé sur le Livret A en novembre, à cause de son taux jugé moins attractif que d'autres placements
   https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-[lestitres]
   Le placement le plus populaire est rémunéré à 1,7%, mais ce taux devrait augmenter en 2027 du fait de l'inflation. En novembre, le total des sommes placées sur des Livrets A a diminué de près de 600 millions d'euros.
@@ -178,12 +181,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 14:00] Le Monde — Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée
   https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html
   « La France sous dépendances » (7/8). Lancée dans les années 1960, la stratégie d’indépendance dans la défense a permis de créer une industrie capable de répondre aux besoins de la dissuasion nucléaire et des armées. Ma…
-- [23/12 14:00] Ouest-France — Inflation, hausse du prix du carburant, réduction de l’abattement fiscal… Pensez-vous modifier votre engagement associatif ? Racontez-nous
-  https://www.ouest-france.fr/associations/inflation-hausse-du-prix-du-carburant-reduction-de-labattement-fiscal-pensez-vous-modifier-votre-engagement-associatif-racontez-nous-17fc9c44-fe1e-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  De nombreux Françaises et Français font du bénévolat dans des associations. Mais ces derniers temps, certaines mesures ont mis à mal leur pouvoir d’achat. Cela a-t-il eu un impact sur votre engagement personnel ? Avez-v…
-- [23/12 13:59] Le Figaro — Clint Eastwood, légende du cinéma américain, est mort à l’âge de 96 ans
-  https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223
-  L’acteur et cinéaste américain Clint Eastwood, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi 22 décembre à l’âge de 96 ans.
 - [23/12 13:04] Le Monde — A Paris, deux personnes sont mortes dans l’incendie d’une chambre de bonne dans le 16ᵉ arrondissement
   https://www.lemonde.fr/societe/article/2026/12/23/a-paris-deux-personnes-sont-mortes-dans-l-incendie-d-une-chambre-de-bonne-dans-le-16-arrondissement_6824869_3224.html
   « Une personne, légèrement intoxiquée aux fumées a été transportée à l’hôpital » et « l’immeuble a été évacué », a fait savoir le parquet de Paris, qui a ouvert une enquête pour déterminer les causes de la mort.
@@ -202,12 +199,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 11:23] Le Monde — Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie
   https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html
   Les Français ont retiré 590 millions d’euros de plus qu’ils n’en ont déposé sur les Livrets A le mois dernier. Cette situation dite de « décollecte nette » frappe désormais presque chaque mois ce produit d’épargne régle…
-- [23/12 10:59] Le Monde — Les images de SpaceX qui a réussi à récupérer les deux étages de sa mégafusée
-  https://www.lemonde.fr/sciences/video/2026/12/23/les-images-de-spacex-qui-a-reussi-a-recuperer-les-deux-etages-de-sa-megafusee_6824859_1650684.html
-  L’entreprise d’Elon Musk est parvenue, mardi 22 décembre, à faire atterrir le deuxième étage de sa mégafusée Starship, une étape majeure dans la conception de fusées entièrement réutilisables.
-- [23/12 10:46] Le Monde — Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité
-  https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html
-  Le taux de participation des 5,3 millions d’agents est de 45,8 %, légèrement en hausse comparé aux chiffres de 2022.
 - [23/12 09:33] franceinfo — La cour d’appel écarte l’immunité parlementaire de Nadine Morano et relance l’instruction, dans l'affaire d'un tweet contre la Marche des fiertés
   https://www.franceinfo.fr/politique/ump/nadine-morano/la-cour-d-appel-ecarte-l-immunite-parlementaire-de-nadine-morano-et-relance-l-instruction-dans-l-affaire-d-un-tweet-contre-la-marche-des-fiertes_8341178.html#xtor=RSS-3-%5Bpolitique%5D
   L'association Stop homophobie annonce mercredi que la cour d'appel de Paris a infirmé le non-lieu en faveur l'eurodéputée, dans l'affaire liée à la publication d'un tweet après la Marche des fiertés de 2018. L'informati…
@@ -220,18 +211,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 08:45] Le Figaro — Pourquoi le gouvernement mise sur une montée en gamme de la sécurité privée
   https://www.lefigaro.fr/actualite-france/pourquoi-le-gouvernement-mise-sur-une-montee-en-gamme-de-la-securite-privee-20261223
   DÉCRYPTAGE - Dans le cadre du «Beauvau de la sécurité privée», le ministère de l’Intérieur consulte les opérateurs du secteur. Recrutement, formation, professionnalisation : tout doit être évoqué.
-- [23/12 08:32] Le Monde — Les épidémies de grippe, de Covid-19 et de bronchiolite en hausse à l’approche de Noël
-  https://www.lemonde.fr/societe/article/2026/12/23/les-epidemies-de-grippe-de-covid-et-de-bronchiolite-en-hausse-a-l-approche-de-noel_6824848_3224.html
-  La difficulté, pour des hôpitaux déjà sous forte pression, est de répondre à cette augmentation d’activité en fin d’année, alors que certains personnels sont en congés et d’autres eux-mêmes touchés par les maladies hive…
 - [23/12 08:00] Le Figaro — Christophe Guilluy : « Macronie et mélenchonie, deux bourgeoisies voisines de palier »
   https://www.lefigaro.fr/actualite-france/christophe-guilluy-macronie-et-melenchonie-deux-bourgeoisies-voisines-de-palier-20261223
   GRAND ENTRETIEN DU FIGARO TV - Le théoricien de « La France périphérique » revient sur l’année écoulée qui aura, selon lui, démontré l’autonomisation des classes moyennes et populaires du récit imposé jusqu’alors par de…
-- [23/12 06:00] Le Monde — Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agriculteurs et chasseurs
-  https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html
-  Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante son…
-- [23/12 05:45] Le Monde — « On l’a changée de lycée à contrecœur, mais les blocus ne finissaient jamais » : ces familles qui font le choix du privé pour leur enfant à la suite du mouvement lycéen
-  https://www.lemonde.fr/societe/article/2026/12/23/on-l-a-changee-de-lycee-a-contrec-ur-mais-les-blocus-ne-finissaient-jamais-ces-familles-qui-font-le-choix-du-prive-pour-leur-enfant-a-la-suite-du-mouvement-lyceen_6824836_3224.html
-  Des parents d’élèves de lycées bloqués ont pris la décision de tenter d’inscrire leur enfant dans un établissement privé pour préserver sa scolarité. Souvent d’accord avec les revendications des élèves, ils disent agir…
 - [23/12 01:02] Le Monde — Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité
   https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html
   Le dossier de l’adolescent de 14 ans, qui avait affirmé que le président lui avait proposé une possible immersion dans les cuisines du palais, sera « transmis à des structures spécialisées pour son profil et son âge »,…
@@ -253,9 +235,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 21:36] Le Monde — Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir
   https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html
   L’ancien ministre de l’économie, qui a renoncé à se présenter, estime que seul un projet « radical » peut l’emporter en 2027 et se félicite de la montée en puissance du maire de Cannes. Néanmoins, il formule un certain…
-- [22/12 21:20] franceinfo — Achat de sèche-cheveux, primes, rémunérations élevées… Près de 600 000 euros d'irrégularités pointées dans le fonctionnement du centre de gestion de la fonction publique territoriale de Corse-du-Sud
-  https://www.franceinfo.fr/politique/achat-de-seche-cheveux-primes-remunerations-elevees-pres-de-600-000-euros-d-irregularites-pointees-dans-le-fonctionnement-du-centre-de-gestion-de-la-fonction-publique-territoriale-de-corse-du-sud_8340641.html#xtor=RSS-3-%5Bpolitique%5D
-  Dans cette affaire, deux plaintes ont été déposées alors que le directeur général des services a été écarté.
 - [22/12 20:29] Le Figaro — Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue
   https://www.lefigaro.fr/actualite-france/meurtres-enlevements-incendies-menaces-les-villes-du-nord-gangrenees-par-la-violence-du-trafic-de-drogue-20261222
   RÉCIT - Après les deux fusillades qui ont eu lieu le week-end dernier, en moins de 24 heures, à Lille et Roubaix, faisant trois morts, la piste de règlements de comptes est privilégiée. Une nouvelle démonstration de la…
@@ -274,9 +253,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 17:59] Le Monde — Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor
   https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html
   Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit.
-- [22/12 17:23] Le Monde — Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle
-  https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html
-  Dans une circulaire publiée mardi, Bercy demande aux ministères de ne pas engager de dépenses majeures avant l’élection présidentielle afin de « garantir au gouvernement issu des élections les marges de manœuvre utiles…
 - [22/12 14:00] Le Figaro — « Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »
   https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222
   DÉCRYPTAGE - Près de dix ans après son alliance victorieuse avec Emmanuel Macron, le président du MoDem se voit toujours en « faiseur de roi » de la présidentielle malgré sa perte d’influence.
@@ -344,4 +320,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Lancé en 2025, le projet a pour objectif de bâtir un système performant et sécurisé pour assister les magistrats dans la rédaction de leurs décisions.
 
 ## Diagnostic
-- Tri : 17 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
+- Tri : 23 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
