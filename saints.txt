@@ -1,19 +1,20 @@
-SAINTS — généré le 2026-12-22 16:17 (heure de Paris)
-Date : mardi 22 décembre 2026 (2026-12-22)
+SAINTS — généré le 2026-12-23 06:08 (heure de Paris)
+Date : mercredi 23 décembre 2026 (2026-12-23)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 22 décembre
+- Jour liturgique : 23 décembre
+- Fête / saint : S. Jean de Kenty, prêtre
 - Rang : Férie de l'Avent
-- Ligne 1 : 22 décembre
+- Ligne 1 : 23 décembre
+- Ligne 2 : S. Jean de Kenty, prêtre
+- Ligne 3 : Mémoire facultative
 - Couleur liturgique : violet
-- Saint du jour (Nominis) : Sainte Françoise-Xavière Cabrini - Missionnaire italienne aux USA (+ 1917)
+- Saint du jour (Nominis) : Bienheureux Armand - Évêque de Brixen (Bolzano) (+ 1164)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Feria III infra Hebdomadam IV Adventus II. classis
-- Martyrologe : À Rome, sur la voie Labicana, au lieu-dit “entre les Deux Lauriers”, l’anniversaire de trente bienheureux Martyrs, qui furent couronnés en un même jour, durant la persécution de Dioclétien.
-- Martyrologe : À Rome encore, saint Flavien, ancien préfet de la Ville, époux de la bienheureuse Martyre Dafrose, père des bienheureuses Vierges et Martyres Bibiane et Démétrie. Sous Julien l’Apostat, il fut, pour le Christ, condamné à être m…
-- Martyrologe : En Égypte, les saints Chérémon, Évêque de Nilopolis, et bon nombre d’autres Martyrs. Les uns, au temps où sévissait la persécution de Dèce, s’étaient enfuis et, errant dans le désert, furent dévorés par les bêtes. D’autres mour…
-- Martyrologe : À Ostie, les saints Martyrs Démétrius, Honorat et Flore.
-- Martyrologe : À Alexandrie, saint Ischyrion, Martyr. Alors qu’il méprisait les opprobres et les injures dont on le chargeait pour l’obliger à sacrifier aux idoles, il reçut dans le ventre un coup d’épieu acéré et en mourut.
-- Martyrologe : À Nicomédie, saint Zénon, soldat. S’étant moqué de Dioclétien pendant que cet empereur offrait un sacrifice à Cérès, il eut les mâchoires brisées, les dents arrachées et la tête tranchée.
-- Martyrologe : À Chicago, sainte Françoise-Xavier Cabrini, Vierge, fondatrice de l’Institut des Missionnaires du Sacré-Cœur de Jésus. Elle se signala par une grande charité, une invincible force d’âme et par son humilité. Elle a été inscrite…
+- Jour : Feria IV infra Hebdomadam IV Adventus II. classis
+- Martyrologe : À Rome, sainte Victoire, Vierge et Martyre. Durant la persécution de l’empereur Dèce, étant fiancée à un païen nommé Eugène et ne voulant ni se marier ni sacrifier, elle eut, à la demande de son fiancé, le cœur percé d’un coup…
+- Martyrologe : À Nicomédie, la passion des saints Migdoine et Mardoine. L’un fut brûlé durant la persécution de Dioclétien, l’autre mourut dans une fosse où on l’avait jeté. En ce même temps souffrit aussi un Diacre de saint Anthime, Évêque d…
+- Martyrologe : Au même lieu, l’anniversaire de vingt bienheureux Martyrs, dont la même persécution de Dioclétien fit, par d’horribles tourments, les Martyrs du Christ.
+- Martyrologe : En Crète, les saints Martyrs Théodule, Saturnin, Eupore, Gélase, Eunicien, Zétique, Léomène, Agathope, Basilide et Évariste, qui, durant la persécution de Dèce souffrirent de cruelles tortures et furent décapités.
+- Martyrologe : À Rome, le bienheureux Servule. D’après le Pape saint Grégoire, depuis l’âge le plus tendre jusqu’à la fin de sa vie, il demeura paralytique, étendu sous un portique près de l’église de saint Clément. Enfin, invité par le chant…
