@@ -1,13 +1,31 @@
-VEILLE — généré le 2026-12-23 06:35 (heure de Paris)
+VEILLE — généré le 2026-12-23 07:05 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [23/12 07:01] franceinfo — Emmanuel Macron au Liban : "Il ne faut pas abandonner la Finul", lance le président français avant son départ
+  https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bpolitique%5D
+  Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.
+- [23/12 06:55] Ouest-France — POINT DE VUE. En Israël, l’histoire avance : Gadi Eisenkot prêt à démontrer à Washington qu’il incarne désormais le pouvoir légitime
+  https://www.ouest-france.fr/monde/israel/point-de-vue-en-israel-lhistoire-avance-gadi-eisenkot-pret-a-demontrer-a-washington-quil-incarne-desormais-le-pouvoir-legitime-1b98442a-fe23-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  C’est pour contrecarrer les efforts destructifs de Benyamin Netanyahou que le nouveau Premier ministre d’Israël Gadi Eisenkot effectue, à l’invitation de Donald Trump, un voyage éclair à Washington, ce mardi 22 décembre…
+- [23/12 06:49] franceinfo — L'Iran promet une "réponse décisive et sévère" après une attaque meurtrière attribuée aux Etats-Unis en Irak
+  https://www.franceinfo.fr/monde/proche-orient/irak/l-iran-promet-une-reponse-decisive-et-severe-apres-une-attaque-meurtriere-attribuee-aux-etats-unis-en-irak_8341031.html#xtor=RSS-3-[lestitres]
+  L'attaque s'est produite lundi en début de soirée sur une autoroute du sud de l'Irak, tuant quatre personnes dont trois Iraniens et un des dirigeants du puissant groupe pro-iranien Kataeb Hezbollah.
+- [23/12 06:45] Le Monde — EN DIRECT, guerre en Ukraine : un mort à Kiev dans une attaque de missiles ; plus de 800 drones ukrainiens abattus par la Russie avant la trêve de Noël
+  https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-un-mort-a-kiev-dans-une-attaque-de-missiles-plus-de-800-drones-ukrainiens-abattus-par-la-russie-avant-la-treve-de-noel_6823647_3210.html
+  Quatorze personnes ont aussi été blessées dans la capitale ukrainienne, a rapporté en soirée le maire, Vitali Klitschko. Zaporijia a également subi des frappes russes pendant « près de trois heures », un peu plus tôt, m…
+- [23/12 06:41] Le Figaro — Michel De Jaeghere : «Clint Eastwood, la raison du plus fort»
+  https://www.lefigaro.fr/cinema/michel-de-jaeghere-clint-eastwood-la-raison-du-plus-fort-20241029
+  L'ÉDITORIAL DU «FIGARO HORS-SÉRIE» - Le réalisateur américain a peut-être été, toute sa vie, comme on le lui reproche, en quête de la force. Passé l'ivresse qui a pu la lui faire cultiver comme le reflet de son orgueil,…
+- [23/12 06:38] Le Figaro — Clint Eastwood, légende du cinéma américain, est mort à l’âge de 96 ans
+  https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223
+  L’acteur et cinéaste américain Clint Eastwood, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi 22 décembre à l’âge de 96 ans.
+- [23/12 06:36] franceinfo — Donald Trump est le "meilleur ami d'Israël", lance le nouveau Premier ministre israélien Gadi Eisenkot à l'issue de leur première rencontre
+  https://www.franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html#xtor=RSS-3-[lestitres]
+  Le président américain a minimisé les chances d'une nouvelle offensive des États-Unis et Israël contre l'Iran : "Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer."
 - [23/12 06:26] Le Figaro — En Floride, Donald Trump mise sur Gadi Eisenkot pour relancer sa diplomatie au Moyen-Orient
   https://www.lefigaro.fr/international/en-floride-trump-mise-sur-eisenkot-pour-relancer-sa-diplomatie-au-moyen-orient-20261223
   Le président américain espère trouver dans le nouveau premier ministre israélien un partenaire susceptible de s’aligner davantage que Netanyahou sur les priorités de Washington.
-- [23/12 06:19] franceinfo — Emmanuel Macron au Liban : "Il ne faut pas abandonner la Finul", lance le président français avant son départ
-  https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bpolitique%5D
-  Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.
 - [23/12 06:02] Le Figaro — EN DIRECT - Mort de Clint Eastwood : le monde du cinéma rend hommage au géant d’Hollywood
   https://www.lefigaro.fr/cinema/en-direct-mort-de-clint-eastwood-le-monde-du-cinema-rend-hommage-au-geant-d-hollywood-20261223
   L’acteur et réalisateur américain s’est éteint ce mardi à l’âge de 96 ans. Des westerns de Sergio Leone à Million Dollar Baby, en passant par L’Inspecteur Harry, il aura marqué plus de six décennies de cinéma.
@@ -17,42 +35,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 05:47] Le Figaro — Afghanistan : des frappes pakistanaises auraient fait au moins huit morts, dont plusieurs enfants
   https://www.lefigaro.fr/international/afghanistan-des-frappes-pakistanaises-auraient-fait-au-moins-huit-morts-dont-plusieurs-enfants-20261223
   Le gouvernement taliban a quant à lui avancé un bilan plus lourd, faisant état de douze civils tués et de vingt blessés.
-- [23/12 05:45] Ouest-France — Le dessin de Chaunu : le cadeau de Noël d’Emmanuel Macron à son Premier ministre « moine-soldat », Sébastien Lecornu
-  https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-le-cadeau-de-noel-demmanuel-macron-a-son-premier-ministre-moine-soldat-sebastien-lecornu-11d64700-fe39-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le dessinateur et caricaturiste Chaunu croque au quotidien l’actualité française et internationale pour Ouest-France. Aujourd’hui, il imagine le cadeau d’Emmanuel Macron, de retour du Liban, à son Premier ministre. Main…
-- [23/12 05:38] Le Figaro — Hongkong : les États-Unis réclament la libération de Jimmy Lai «pour raisons humanitaires»
-  https://www.lefigaro.fr/international/hongkong-les-etats-unis-reclament-la-liberation-de-jimmy-lai-pour-raisons-humanitaires-20261223
-  Condamné en février à 20 ans de prison, l’ancien magnat des médias prodémocratie, âgé de 79 ans, a récemment été hospitalisé.
-- [23/12 05:36] Le Figaro — Clint Eastwood, légende du cinéma américain, est mort à l’âge de 96 ans
-  https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223
-  Acteur dans plus de quatre-vingts films, réalisateur d’immenses succès planétaires, il gardera l’image d’un cow-boy solitaire. Cet homme qui avait le talent de raconter des histoires fortes et universelles vient d’écrir…
 - [23/12 05:30] Le Monde — Entre Gadi Eisenkot, le chef du gouvernement israélien, et Donald Trump, un premier terrain d’entente
   https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html
   Le premier ministre de l’Etat hébreu a été reçu par le président américain, mardi, en Floride, alors que la relation entre les deux pays n’a jamais paru aussi fragilisée. Au menu de leur rencontre, l’Iran, la bande de G…
 - [23/12 05:15] Le Monde — A Eilat, sur les traces de Gadi Eisenkot, l’enfant des périphéries d’Israël devenu premier ministre
   https://www.lemonde.fr/international/article/2026/12/23/a-eilat-sur-les-traces-de-gadi-eisenkot-l-enfant-des-peripheries-d-israel-devenu-premier-ministre_6824806_3210.html
   Rien ne prédestinait ce fils d’immigrés juifs marocains élevé dans un quartier populaire d’Eilat, dans l’extrême sud d’Israël, à diriger le gouvernement israélien. L’ancien chef d’état-major incarne l’ascension sociale…
-- [23/12 05:04] Ouest-France — Japon : cinq blessés dans le déraillement d’un train à l’heure de pointe à Tokyo
-  https://www.ouest-france.fr/monde/japon/japon-cinq-blesses-dans-le-deraillement-dun-train-a-lheure-de-pointe-a-tokyo-fcaa4060-fe84-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un rare incident ferroviaire s’est produit mercredi matin le 23 décembre dans l’est de la capitale nippone sur le réseau Keisei Electric Railway, blessant cinq personnes et perturbant le trafic vers l’aéroport de Narita…
-- [23/12 05:00] Ouest-France — Guerre au Moyen-Orient : Trump soutient Israël face au Hamas, l’Iran promet de se venger… Les dernières infos
-  https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-trump-soutient-israel-face-au-hamas-liran-promet-de-se-venger-les-dernieres-infos-6d0f02e2-fe7a-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Donald Trump a réaffirmé son soutien à Israël face au Hamas après sa première rencontre avec le nouveau Premier ministre israélien, Gadi Eisenkot. Dans le même temps, les tensions s’intensifient dans le Golfe, où plusie…
 - [23/12 04:44] Le Figaro — Mort de Clint Eastwood : onze films pour raconter une légende du cinéma, devant et derrière la caméra
   https://www.lefigaro.fr/international/mort-de-clint-eastwood-onze-films-pour-raconter-une-legende-du-cinema-devant-et-derriere-la-camera-20261223
   Acteur et réalisateur, Clint Eastwood est passé à la postérité grâce à des films devenus des monuments du cinéma.
-- [23/12 04:33] Le Figaro — Michel De Jaeghere : «Clint Eastwood, la raison du plus fort»
-  https://www.lefigaro.fr/cinema/michel-de-jaeghere-clint-eastwood-la-raison-du-plus-fort-20241029
-  L'ÉDITORIAL DU «FIGARO HORS-SÉRIE» - Le réalisateur américain a peut-être été, toute sa vie, comme on le lui reproche, en quête de la force. Passé l'ivresse qui a pu la lui faire cultiver comme le reflet de son orgueil,…
-- [23/12 04:30] Ouest-France — Guerre en Ukraine : frappes russes meurtrières, échange entre Zelensky et Trump… Le point sur la nuit
-  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-russes-meurtrieres-echange-entre-zelensky-et-trump-le-point-sur-la-nuit-a53cca02-fe78-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  À quelques heures de l’entrée en vigueur d’une trêve de Noël, la Russie a mené de nouvelles frappes meurtrières sur plusieurs villes ukrainiennes, notamment Kiev et Zaporijjia. Volodymyr Zelensky s’est également entrete…
 - [23/12 04:13] Le Figaro — Clint Eastwood ou l’éloge de l’anti-héros
   https://www.lefigaro.fr/cinema/clint-eastwood-ou-l-eloge-de-l-anti-heros-20261223
   L’acteur et réalisateur américain mort mardi à 96 ans, n’a cessé de brouiller au cours de sa longue carrière, son image de flic facho et de justicier raciste.
-- [23/12 03:25] Ouest-France — Brésil : São Paulo bat son record annuel de chaleur avec 35,5°C
-  https://www.ouest-france.fr/monde/bresil/bresil-sao-paulo-bat-son-record-annuel-de-chaleur-avec-35-5c-9679383c-fe75-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Frappée par une intense vague de chaleur liée au phénomène El Niño, la plus grande métropole du Brésil a atteint un pic de température inédit cette année, quelques jours seulement après avoir subi des inondations meurtr…
+- [23/12 03:30] Le Figaro — Mort de Clint Eastwood : huit enfants, deux mariages et une vie de passions
+  https://madame.lefigaro.fr/celebrites/culture/mort-de-clint-eastwood-huit-enfants-deux-mariages-et-une-vie-de-passions-20261223
+  La vie de l’acteur et réalisateur, disparu ce mardi 22 décembre, à l’âge de 96 ans, a été marquée par une carrière prolifique. Côté privé, elle a connu de nombreux rebondissements.
 - [23/12 03:15] Le Monde — La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires
   https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html
   Tokyo a remanié, vendredi, sa stratégie de sécurité nationale, augmentant notamment fortement son budget de défense, dans un contexte de tensions croissantes avec d’autres Etats de la région.
@@ -65,17 +62,20 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 01:39] Le Monde — Un adolescent tué et des dizaines de Palestiniens arrêtés lors de raids israéliens en Cisjordanie occupée
   https://www.lemonde.fr/international/article/2026/12/23/un-adolescent-tue-et-des-dizaines-de-palestiniens-arretes-lors-de-raids-israeliens-en-cisjordanie-occupee_6824668_3210.html
   Les soldats israéliens ont notamment pénétré dans le camp de réfugiés de Balata, près de Naplouse, dans le nord du territoire palestinien, avant de procéder à l’arrestation de « dizaines d’habitants », selon un responsa…
-- [23/12 01:07] Le Monde — EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles
-  https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html
-  Quatorze personnes ont aussi été blessées dans la capitale ukrainienne, a rapporté en soirée le maire, Vitali Klitschko. Et selon le service d’Etat pour les situations d’urgence ukrainien, Zaporijia a subi des frappes r…
 - [23/12 00:56] Le Monde — Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times »
   https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html
   Les autorités américaines ont pu déterminer que ces produits, sous embargo, avaient été acheminés en Iran via l’Asie du Sud-Est et la Chine grâce à des intermédiaires.
+- [23/12 00:00] Le Figaro — Guerre en Ukraine : attaque de missiles balistiques russes en cours sur Kiev, frappes meurtrières sur Zaporijjia
+  https://www.lefigaro.fr/flash-actu/guerre-en-ukraine-attaque-de-missiles-balistiques-russes-en-cours-sur-kiev-20261222
+  La Russie a attaqué Kiev et Zaporijjia avec des missiles balistiques moins de 48 heures avant que les belligérants ne commencent à observer le premier des trois cessez-le-feu prévus pour les fêtes de fin d’année.
 - [22/12 23:30] franceinfo — En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-[lestitres]
   Ces attaques interviennent moins de 48 heures avant que Moscou et KIev ne commencent à observer le premier de trois cessez-le-feu prévus pour les fêtes de fin d'année.
+- [22/12 23:23] Le Figaro — Des puces Nvidia retrouvées dans des drones iraniens
+  https://www.lefigaro.fr/secteur/high-tech/des-puces-nvidia-retrouvees-dans-des-drones-iraniens-20261222
+  Selon le New York Times, le renseignement américain a découvert des puces du géant californien dans des drones iraniens, acheminés via la Chine et l’Asie du Sud-Est malgré un embargo.
 - [22/12 23:20] franceinfo — Le nouveau Premier ministre israélien Gadi Eisenkot rencontre Donald Trump pour un premier échange
-  https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html#xtor=RSS-3-%5Bmonde%5D
   Les deux hommes doivent notamment discuter mardi de l'Iran, à la résidence Mar-a-Lago du président américain, en Floride.
 - [22/12 23:14] franceinfo — Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le "New York Times"
   https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/des-drones-tires-sur-ordre-de-moscou-probablement-a-l-origine-de-l-explosion-dans-l-usine-d-armement-en-serbie-selon-le-new-york-times_8340740.html#xtor=RSS-3-[lestitres]
@@ -119,12 +119,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 20:25] franceinfo — "Tout ce que j'ai pu prendre, c'est une photo et une valise" : en Grèce, l'expulsion d'une femme de 91 ans suscite une vague d'émotion
   https://www.franceinfo.fr/monde/grece/tout-ce-que-j-ai-pu-prendre-c-est-une-photo-et-une-valise-en-grece-l-expulsion-d-une-femme-de-91-ans-suscite-une-vague-d-emotion_8340617.html#xtor=RSS-3-%5Bmonde%5D
   En Grèce, les images de l'expulsion d'une femme de 91 ans de son logement émeuvent le pays. Escortée par les forces de l'ordre, la nonagénaire a été contrainte de laisser toute sa vie derrière elle, sans savoir où aller…
-- [22/12 20:11] franceinfo — Laurent Nuñez demande aux préfets un "renforcement des mesures de vigilance" pour les fêtes de fin d'année
-  https://www.franceinfo.fr/faits-divers/police/laurent-nunez-demande-aux-prefets-un-renforcement-des-mesures-de-vigilance-pour-les-fetes-de-fin-d-annee_8340596.html#xtor=RSS-3-%5Bmonde%5D
-  Le ministre de l'Intérieur signale le "niveau particulièrement élevé de la menace terroriste" dans un télégramme adressé mardi aux préfets.
-- [22/12 19:30] franceinfo — Les Etats-Unis annoncent mener des exercices militaires près de Cuba
-  https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html#xtor=RSS-3-%5Bmonde%5D
-  Ces opérations ont lieu mardi dans les Caraïbes, à proximité de la base navale américaine de Guantanamo à Cuba, selon le commandement américain de la région.
 - [22/12 19:30] Le Monde — Le retour contrarié de Meghan et Harry en Grande-Bretagne, chronique d’une famille royale divisée
   https://www.lemonde.fr/international/article/2026/12/22/le-retour-contrarie-de-meghan-et-harry-en-grande-bretagne-chronique-d-une-famille-royale-divisee_6824557_3210.html
   Six mois après la réinstallation du couple au Royaume-Uni, au retour de six ans passés aux Etats-Unis, la presse britannique relate leurs moindres faits et gestes, soulignant les rancœurs au sein d’une famille royale to…
@@ -157,27 +151,27 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   RÉCIT - Alors que le mandat de la Finul expire à la fin du mois, le président a appelé lundi au déploiement d’une «nouvelle mission multinationale» pour accompagner l’armée libanaise.
 
 ## France
+- [23/12 07:02] Ouest-France — Grippe, Covid, bronchiolite… À l’approche des fêtes de fin d’année, les infections respiratoires aiguës sévissent toujours en France
+  https://www.ouest-france.fr/sante/grippe/grippe-covid-bronchiolite-a-lapproche-des-fetes-de-fin-dannee-les-infections-respiratoires-aigues-sevissent-toujours-en-france-c0e6d318-fe11-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’épidémie de grippe saisonnière sévit dans tout l’Hexagone et met sous tension les hôpitaux, affectés aussi par la circulation du Covid-19 et de la bronchiolite. À deux jours de Noël et avec la soirée du Nouvel an qui…
+- [23/12 07:00] Ouest-France — Ces lettres au Père Noël en disent long sur les enfants, voici ce qu’elles révèlent d’après différentes études
+  https://www.ouest-france.fr/leditiondusoir/2026-12-22/ces-lettres-au-pere-noel-en-disent-long-sur-les-enfants-voici-ce-qu-elles-revelent-d-apres-differentes-etudes-909f3707-2310-482c-8f6a-882ded2a8a13?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les lettres envoyées au Père Noël contiennent les meilleures informations pour comprendre l’enfant et son milieu social d’appartenance. Des études analysent ces lettres au regard du milieu socioéconomique, du genre, du…
+- [23/12 07:00] Ouest-France — « Faut qu’on parle » : ils ont participé à cette initiative invitant à discuter de leurs opinions différentes, et ils en sont sortis ravis
+  https://www.ouest-france.fr/partenaires/faut-qu-on-parle/faut-quon-parle-ils-ont-participe-a-cette-initiative-invitant-a-discuter-de-leurs-opinions-differentes-et-ils-en-sont-sortis-ravis-e4e52ce2-fd44-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Depuis 2024, l’opération « Faut qu’on parle » permet à des gens qui ne se connaissent pas et qui pensent différemment de se rencontrer pour un temps d’échange. Des milliers de citoyens, issus de toute la France, ont par…
+- [23/12 07:00] Ouest-France — La Fondation Brigitte Bardot assignée au tribunal par l’ex-compagnon de la star de cinéma : retour en 4 actes sur le conflit qui les oppose
+  https://www.ouest-france.fr/cinema/brigitte-bardot/la-fondation-brigitte-bardot-assignee-au-tribunal-par-lex-compagnon-de-la-star-de-cinema-retour-en-4-actes-sur-le-conflit-qui-les-oppose-8f9791f2-fe08-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Depuis des mois, l’ex-compagnon de Brigitte Bardot est en conflit avec la fondation créée par l’actrice en faveur de la protection animale. Des tensions qui arrivent au tribunal ce mercredi 23 décembre, puisque Bernard…
+- [23/12 06:42] Le Figaro — Livret A : les retraits se poursuivent en novembre, confirmant la désaffection des Français
+  https://www.lefigaro.fr/conjoncture/livret-a-les-retraits-se-poursuivent-en-novembre-confirmant-la-desaffection-des-francais-20261223
+  Les livrets d’épargne réglementés subissent la différence entre leur taux de rémunération, de 1,7 %, et celui de placements concurrents comme l’assurance vie, variant selon les compagnies mais généralement plus élevé.
 - [23/12 06:30] Le Figaro — À l’aéroport de Bordeaux, le robot autonome GR100 surveille les pistes, une première en France
   https://www.lefigaro.fr/bordeaux/a-l-aeroport-de-bordeaux-le-robot-autonome-gr100-surveille-les-pistes-une-premiere-en-france-20261223
   Conçue à moins de trois kilomètres de l’aéroport, cette sentinelle made in France est capable de repérer une anomalie à plusieurs centaines de mètres et d’alerter immédiatement les agents de sécurité.
-- [23/12 06:00] Ouest-France — Grippe, Covid, bronchiolite… À l’approche des fêtes de fin d’année, les infections respiratoires aiguës sévissent toujours en France
-  https://www.ouest-france.fr/sante/grippe/grippe-covid-bronchiolite-a-lapproche-des-fetes-de-fin-dannee-les-infections-respiratoires-aigues-sevissent-toujours-en-france-c0e6d318-fe11-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’épidémie de grippe saisonnière sévit dans tout l’Hexagone et met sous tension les hôpitaux, affectés aussi par la circulation du Covid-19 et de la bronchiolite. À deux jours de Noël et avec la soirée du Nouvel an qui…
-- [23/12 06:00] Ouest-France — PORTRAIT. « J’espère avoir laissé une trace » : Isabelle Asselin, cinquante ans d’engagement pour les femmes, leur santé et leurs droits
-  https://sante.ouest-france.fr/sante-des-femmes/portrait-jespere-avoir-laisse-une-trace-isabelle-asselin-cinquante-ans-dengagement-pour-les-femmes-leur-sante-et-leurs-droits-6c12bb3c-cdff-11f1-bb5f-3dc5c0feacca?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Gynécologue à Caen (Calvados), Isabelle Asselin a fait de l’éducation à la santé sexuelle son cheval de bataille, à une époque où ce sujet n’en était un pour personne, ou presque. Un combat mené « pour que chacun et cha…
 - [23/12 06:00] Le Monde — Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agriculteurs et chasseurs
   https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html
   Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante son…
-- [23/12 06:00] Le Figaro — Bac 2026 : les meilleurs lycées français à l’étranger, de Londres à Singapour
-  https://etudiant.lefigaro.fr/article/lycee/bac-2026-les-meilleurs-lycees-francais-a-l-etranger-de-londres-a-singapour-20261223/
-  CLASSEMENT – Répartis dans près de 138 pays, les 600 lycées français de l’étranger se distinguent cette année encore par l’excellence de leurs résultats au bac.
-- [23/12 06:00] Le Figaro — « L’année 2026 restera dans l’histoire » : Rabat business school, le fleuron de l’enseignement supérieur marocain
-  https://etudiant.lefigaro.fr/article/etudes/l-annee-2026-restera-dans-l-histoire-rabat-business-school-le-fleuron-de-l-enseignement-superieur-marocain-20261223/
-  Dirigée par le Français Nicolas Arnaud, Rabat Business School est entrée dans le top 10 du classement du Financial Times et a décroché la triple couronne. L’école marocaine veut devenir une référence en Afrique.
-- [23/12 06:00] Le Figaro — Nathalie Martial-Braz défend la réforme de la Sorbonne Abou Dhabi : «Les transformations profondes sont inconfortables»
-  https://etudiant.lefigaro.fr/article/etudes/nathalie-martial-braz-defend-la-reforme-de-la-sorbonne-abou-dhabi-les-transformations-profondes-sont-inconfortables-20261223/
-  ENTRETIEN – Arrivée à la tête de la Sorbonne Abou Dhabi, Nathalie Martial-Braz a engagé des réformes ambitieuses. La chancelière, mise en cause par une partie de ses collaborateurs, défend son bilan.
 - [23/12 05:57] franceinfo — "La dynamique est de notre côté" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?
   https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-[lestitres]
   Malgré le soutien des Ecologistes à Jean-Luc Mélenchon, le candidat de Place publique a enregistré plusieurs soutiens de poids en décembre. Dès la rentrée, l'essayiste veut réduire l'écart face aux favoris des sondages,…
@@ -197,11 +191,8 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html#xtor=RSS-3-[lestitres]
   La juridiction avait été saisie en urgence par plusieurs associations, le syndicat d'enseignants Snes-FSU et la FCPE de Seine-Saint-Denis.
 - [22/12 22:58] franceinfo — Présidentielle 2027 : "Aucun déplacement" ni "aucune réunion politique" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets
-  https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D
   Le ministre de l'Intérieur leur demande également de porter "une attention toute particulière aux permanences électorales et aux sièges de campagne, en y assurant une vigilance accrue".
-- [22/12 22:57] franceinfo — Après les incendies en Gironde et dans les Landes, que faire des milliers d'hectares de forêts calcinées ?
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-en-gironde-et-dans-les-landes-que-faire-des-milliers-d-hectares-de-forets-calcinees_8340698.html#xtor=RSS-3-[lestitres]
-  Presque six mois après les mégafeux de l'été, les conséquences des incendies en Gironde et dans les Landes restent visibles. Plus de 40 000 hectares sont partis en fumée et il y a encore énormément de bois calciné sur p…
 - [22/12 22:27] franceinfo — Hamza "La Douane" ne fera pas de stage à l'Elysée car il ne remplit pas "les conditions d'exemplarité requises"
   https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-%5Bpolitique%5D
   Le collégien de 14 ans avait annoncé qu'il avait un entretien mardi à la présidence pour une demande de stage.
@@ -220,9 +211,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 21:20] franceinfo — Achat de sèche-cheveux, primes, rémunérations élevées… Près de 600 000 euros d'irrégularités pointées dans le fonctionnement du centre de gestion de la fonction publique territoriale de Corse-du-Sud
   https://www.franceinfo.fr/politique/achat-de-seche-cheveux-primes-remunerations-elevees-pres-de-600-000-euros-d-irregularites-pointees-dans-le-fonctionnement-du-centre-de-gestion-de-la-fonction-publique-territoriale-de-corse-du-sud_8340641.html#xtor=RSS-3-%5Bpolitique%5D
   Dans cette affaire, deux plaintes ont été déposées alors que le directeur général des services a été écarté.
-- [22/12 21:00] Le Monde — « Quand les Guns N’Roses finissent “Don’t Cry”, je fonds en larmes » : le jour où Lena a pleuré de joie
-  https://www.lemonde.fr/intimites/article/2026/12/22/quand-les-guns-n-roses-finissent-don-t-cry-je-fonds-en-larmes-le-jour-ou-lena-a-pleure-de-joie_6824564_6190330.html
-  « Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Lena Brante, 18 ans, étudiante en droit à Montpellier, se souvient d’un concert de rock in…
 - [22/12 20:29] Le Figaro — Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue
   https://www.lefigaro.fr/actualite-france/meurtres-enlevements-incendies-menaces-les-villes-du-nord-gangrenees-par-la-violence-du-trafic-de-drogue-20261222
   RÉCIT - Après les deux fusillades qui ont eu lieu le week-end dernier, en moins de 24 heures, à Lille et Roubaix, faisant trois morts, la piste de règlements de comptes est privilégiée. Une nouvelle démonstration de la…
@@ -279,12 +267,24 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   EXCLUSIF - Les criminels, comme les narcotrafiquants marseillais, sont friands de ces applications pour communiquer et passer à l’action. Des canaux qui vont jusqu’à remodeler leurs propres habitudes, comme l’illustre u…
 
 ## Gendarmerie-police-justice
+- [23/12 07:00] Ouest-France — TÉMOIGNAGE. « En une nuit, j’ai pris dix ans » : le chef des urgences du CHU de Bordeaux raconte le mégafeu de Saumos
+  https://www.ouest-france.fr/faits-divers/incendie/temoignage-en-une-nuit-jai-pris-dix-ans-le-chef-des-urgences-du-chu-de-bordeaux-raconte-le-megafeu-de-saumos-227f7ec6-bb47-11f1-bf2b-20ac402d7e60?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Quatre mois après le mégafeu de Gironde, Thomas Mesnier, à la tête du pôle urgences du CHU de Bordeaux, est l’un des témoins, pour Ouest-France, de l’année climatique exceptionnelle que vient de vivre l’Hexagone. Ses se…
+- [23/12 06:45] Ouest-France — Plus de 70 000 euros de loyers impayés, cinq bailleurs floués en six ans : ce locataire est devenu le pire cauchemar des propriétaires
+  https://www.ouest-france.fr/faits-divers/arnaques/plus-de-70-000-euros-de-loyers-impayes-cinq-bailleurs-floues-en-six-ans-ce-locataire-est-devenu-le-pire-cauchemar-des-proprietaires-be7212c0-fd06-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Depuis 2020, un locataire multiplie les signatures de baux de location sans presque jamais payer de loyer. Dénonçant près de 70 000 euros d’impayés, cinq propriétaires bailleurs de Maine-et-Loire et Loire-Atlantique ale…
+- [22/12 22:57] franceinfo — Après les incendies en Gironde et dans les Landes, que faire des milliers d'hectares de forêts calcinées ?
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-en-gironde-et-dans-les-landes-que-faire-des-milliers-d-hectares-de-forets-calcinees_8340698.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Presque six mois après les mégafeux de l'été, les conséquences des incendies en Gironde et dans les Landes restent visibles. Plus de 40 000 hectares sont partis en fumée et il y a encore énormément de bois calciné sur p…
 - [22/12 21:00] franceinfo — 49 ans d'écart, 72 jours de mariage et des millions à la clé
   https://www.franceinfo.fr/faits-divers/49-ans-d-ecart-72-jours-de-mariage-et-des-millions-a-la-cle_8340197.html#xtor=RSS-3-%5Bfaits-divers%5D
   La veuve du magnat de l’immobilier autrichien devrait toucher au moins 4 millions d’euros. La justice a tranché. Simone Reiländer, 42 ans au moment des noces, qui avait épousé Richard Lugner, 91 ans, devra également qui…
 - [22/12 20:47] franceinfo — "C'est vraiment du crime organisé" : un père et ses fils soupçonnés de trafic d'armes international
   https://www.franceinfo.fr/replay-jt/france-2/20-heures/c-est-vraiment-du-crime-organise-un-pere-et-ses-fils-soupconnes-de-trafic-d-armes-international_8340620.html#xtor=RSS-3-%5Bfaits-divers%5D
   Derrière la discrète armurerie se cachait-il un trafic d'armes international ? À Strasbourg, un père et ses deux fils sont soupçonnés d'avoir armé les trafiquants de drogue de la région. 1 130 armes, deux tonnes de cart…
+- [22/12 20:11] franceinfo — Laurent Nuñez demande aux préfets un "renforcement des mesures de vigilance" pour les fêtes de fin d'année
+  https://www.franceinfo.fr/faits-divers/police/laurent-nunez-demande-aux-prefets-un-renforcement-des-mesures-de-vigilance-pour-les-fetes-de-fin-d-annee_8340596.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Le ministre de l'Intérieur signale le "niveau particulièrement élevé de la menace terroriste" dans un télégramme adressé mardi aux préfets.
 - [22/12 19:35] Zone Militaire — Pour ses nouvelles missions, la force Sentinelle troque ses Renault Kangoo contre des Dacia Bigster 4×4
   https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/
   Lancée après les attentats jihadistes commis à Paris en janvier 2015 avec 10 000 soldats, l’opération intérieure [OPINT] Sentinelle n’a cessé d’évoluer. Désormais, elle ne concerne plus seulement la lutte contre le terr…
@@ -329,4 +329,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Jean-Luc Mélenchon a haussé le ton lors de la mobilisation des lycéens, dénonçant par exemple la « sauvagerie policière », au risque de créer une rupture avec les troupes, syndicats en tête. Les « insoumis » veulent en…
 
 ## Diagnostic
-- Tri : 12 article(s) écartés (sport, culture…), 9 renvoyé(s) vers International
+- Tri : 13 article(s) écartés (sport, culture…), 10 renvoyé(s) vers International
