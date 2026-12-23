@@ -1,22 +1,37 @@
-VEILLE — généré le 2026-12-23 13:39 (heure de Paris)
+VEILLE — généré le 2026-12-23 15:18 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [23/12 15:00] franceinfo — Des bombardements russes frappent l'Ukraine à quelques heures de la trêve de Noël
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-bombardements-russes-frappent-l-ukraine-a-quelques-heures-de-la-treve-de-noel_8341565.html#xtor=RSS-3-%5Bmonde%5D
+  Des bombardements russes dans la nuit du 22 au 23 décembre ont fait au moins deux m0rts à Kiev, et huit dans d'autres régions du pays, à quelques heures de la trêve de Noël.
+- [23/12 14:59] franceinfo — Une nouvelle coulée de boue meurtrière au Pérou, conséquence d'El Niño
+  https://www.franceinfo.fr/monde/ameriques/une-nouvelle-coulee-de-boue-meurtriere-au-perou-consequence-d-el-nino_8341547.html#xtor=RSS-3-%5Bmonde%5D
+  Le Pérou a de nouveau été touché, mardi 22 décembre, par une coulée de boue meurtrière, qui a fait au moins 31 morts et 120 blessés. Le pays est durement frappé par le phénomène climatique El Niño.
+- [23/12 14:54] Le Figaro — Serbie : le mouvement étudiant désigne l’économiste Dejan Soskic comme candidat au poste de premier ministre
+  https://www.lefigaro.fr/international/serbie-le-mouvement-etudiant-designe-l-economiste-dejan-soskic-comme-candidat-au-poste-de-premier-ministre-20261223
+  Vainqueur des législatives d’octobre après deux ans de mobilisation contre la corruption, le mouvement étudiant serbe a choisi ce mercredi 23 décembre l’économiste Dejan Soskic, ancien gouverneur de la banque centrale,…
+- [23/12 14:52] Le Figaro — Afrique du Sud : neuf corps découverts dans une zone d’exploitation minière illégale près de Johannesburg
+  https://www.lefigaro.fr/international/afrique-du-sud-neuf-corps-decouverts-dans-une-zone-d-exploitation-miniere-illegale-pres-de-johannesburg-20261223
+  Neuf corps ont été découverts ce mercredi 23 décembre à l’ouest de Johannesburg, dans une région en proie à l’exploitation minière illégale. La police sud-africaine n’exclut pas un règlement de comptes entre groupes cri…
+- [23/12 14:35] franceinfo — Les trêves ont-elles été respectées entre l'Ukraine et la Russie depuis le début de la guerre ?
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-treves-ont-elles-ete-respectees-entre-l-ukraine-et-la-russie-depuis-le-debut-de-la-guerre_8341274.html#xtor=RSS-3-[lestitres]
+  Trois courtes trêves doivent avoir lieu à l'occasion des fêtes de fin d'année. Mais les précédents cessez-le-feu incitent à la prudence, tant des violations ont presque systématiquement été constatées.
+- [23/12 14:00] Le Monde — Au Guatemala, le difficile retour des migrants expulsés des Etats-Unis
+  https://www.lemonde.fr/international/article/2026/12/23/au-guatemala-le-difficile-retour-des-migrants-expulses-des-etats-unis_6824875_3210.html
+  Plus de 111 000 migrants guatémaltèques ont été renvoyés dans leur pays d’origine depuis le retour au pouvoir de Donald Trump, en janvier 2025. Une fois rentrés, ils font face au manque de travail, à la violence et, pou…
+- [23/12 13:52] franceinfo — Trois personnes meurent dans le crash d'un hélicoptère pendant une mission de prévention des avalanches dans les Pyrénées espagnoles
+  https://www.franceinfo.fr/faits-divers/trois-personnes-meurent-dans-le-crash-d-un-helicoptere-pendant-une-mission-de-prevention-des-avalanches-dans-les-pyrenees-espagnoles_8341499.html#xtor=RSS-3-%5Bmonde%5D
+  Les autorités n'ont pas avancé à ce stade d'hypothèses sur les causes de l'accident.
 - [23/12 13:32] franceinfo — Guerre en Ukraine : les frappes sur Kiev à la veille de la trêve de Noël prouvent "l'absence totale de bonne foi" de la Russie, dénonce la diplomatie française
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-[lestitres]
   Les bombardements russes dans la nuit de mardi à mercredi ont fait au moins deux morts à Kiev et huit dans d'autres régions du pays.
 - [23/12 13:31] Le Monde — Au Liban, l’armée israélienne dit avoir bombardé un site militaire du Hezbollah dans la plaine de la Bekaa
   https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/23/au-liban-l-armee-israelienne-dit-avoir-bombarde-un-site-militaire-du-hezbollah-dans-la-plaine-de-la-bekaa_6824872_6325529.html
-  Le Liban et Israël ont entamé au printemps des pourparlers directs, qui ont abouti à la conclusion d’un accord-cadre, prévoyant le désarmement du Hezbollah et le retrait de l’armée israélienne de la bande territoriale d…
+  Le Liban et Israël ont entamé au printemps des pourparlers directs qui ont abouti à un accord-cadre prévoyant le désarmement du mouvement chiite et le retrait de l’armée de l’Etat hébreu de la bande territoriale dont el…
 - [23/12 13:30] Le Monde — Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés
   https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html
   Ces dernières semaines, un nouveau type d’outil de piratage dopé à l’intelligence artificielle est arrivé dans les mains des pirates. Ultrarapide et persistant, il explique largement l’explosion du nombre d’attaques et…
-- [23/12 13:29] Le Figaro — Un réveil trop bruyant qui coûte cher : un Autrichien frappé d’une amende de 150 euros
-  https://www.lefigaro.fr/international/un-reveil-trop-bruyant-qui-coute-cher-un-autrichien-frappe-d-une-amende-de-150-euros-20261223
-  À Saalfelden, près de Salzbourg, un chauffeur de camion de 37 ans a écopé de 150 euros d’amende pour un réveil dont la sonnerie retentissait jusque dans les appartements voisins. L’Autrichien, qui commence parfois à tra…
-- [23/12 13:22] Le Figaro — Liban : des voyageurs contraints de rejoindre l’aéroport de Beyrouth à pied face aux blocages des partisans du Hezbollah
-  https://www.lefigaro.fr/international/liban-des-voyageurs-contraints-de-rejoindre-l-aeroport-de-beyrouth-a-pied-face-aux-blocages-des-partisans-du-hezbollah-20261223
-  Mobilisés depuis trois semaines contre le désarmement du mouvement pro-iranien, les partisans du Hezbollah ont multiplié les barrages ce mercredi 23 décembre à Beyrouth, contraignant des voyageurs à rejoindre l’aéroport…
 - [23/12 13:22] franceinfo — Des hommes armés tuent 25 personnes dans le nord du Nigeria
   https://www.franceinfo.fr/monde/afrique/nigeria/des-hommes-armes-tuent-25-personnes-dans-le-nord-du-nigeria_8341412.html#xtor=RSS-3-[lestitres]
   L'Etat de Zamfara, où a eu lieu la tuerie, est en proie aux enlèvements contre rançon et aux vols de bétail perpétrés par des bandes armées, qui attaquent des villages, tuent et enlèvent des habitants, pillent les maiso…
@@ -26,9 +41,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 13:03] Le Figaro — «Nous devons nous préparer à un scénario de reprise à haute intensité» : face au conflit en Iran, l’armée française se tient prête à Al-Dhafra
   https://www.lefigaro.fr/international/nous-devons-nous-preparer-a-un-scenario-de-reprise-a-haute-intensite-face-au-conflit-en-iran-l-armee-francaise-se-tient-prete-a-al-dhafra-20261223
   RÉCIT - Mis à rude épreuve au cours de la « guerre de quarante jours » entre les États-Unis et l’Iran au printemps dernier, les aviateurs français de la BA 104, aux Émirats arabes unis, se préparent à toutes les éventua…
-- [23/12 12:45] Le Figaro — Le monde du cinéma salue la mémoire de Clint Eastwood comme un seul homme, Donald Trump s’en tient au minimum
-  https://www.lefigaro.fr/cinema/steven-spielberg-arnold-schwarzenegger-morgan-freeman-acteurs-et-studios-saluent-la-memoire-de-clint-eastwood-comme-un-seul-homme-20261223
-  HOMMAGES - Les superlatifs se multiplient pour décrire la carrière de « L’homme sans nom » de la Trilogie du dollar, mort mardi à 96 ans. Un « loup solitaire » qui a marqué le cinéma devant comme derrière la caméra.
 - [23/12 12:45] Le Monde — Emmanuel Macron et les Français, dix ans d’incompréhension réciproque
   https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html
   « Macron, histoire d’une révolution manquée » (4/7). Plébiscité en 2017, le chef de l’Etat, qui prétendait nouer une relation directe avec le peuple, s’en est peu à peu détaché. Sa politique a déçu et son style « jupité…
@@ -36,7 +48,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lemonde.fr/international/article/2026/12/23/au-soudan-du-sud-115-personnes-tuees-apres-un-vol-de-betail_6824866_3210.html
   De nombreux conflits politiques et ethniques divisent le plus jeune pays du monde, indépendant de son voisin du nord depuis 2011.
 - [23/12 11:29] franceinfo — En Russie, la méfiance avant le début de la trêve de Noël avec l'Ukraine
-  https://www.franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html#xtor=RSS-3-%5Bmonde%5D
   La première des trois trêves négociées entre les armées russes et ukrainiennes doit débuter mercredi soir. Au-delà de l'enjeu militaire, l'accord sert aussi d'outil diplomatique à Vladimir Poutine.
 - [23/12 11:24] Le Monde — EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles
   https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html
@@ -47,33 +59,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 10:05] Le Monde — Gadi Eisenkot met en garde l’Iran, Donald Trump écarte une reprise de la guerre
   https://www.lemonde.fr/international/article/2026/12/23/gadi-eisenkot-a-dit-a-donald-trump-que-l-iran-paierait-un-prix-tres-lourd-s-il-utilisait-des-armes-non-conventionnelles_6824857_3210.html
   Lors de cette visite, qui constituait la première du dirigeant israélien aux Etats-Unis, les deux hommes ont convenu de s’opposer au développement d’armes chimiques par l’Iran.
-- [23/12 10:05] Le Monde — Liban : des partisans du Hezbollah bloquent des routes dans Beyrouth, notamment celle menant à l’aéroport
-  https://www.lemonde.fr/international/article/2026/12/23/liban-routes-bloquees-et-fumees-a-beyrouth-la-mobilisation-du-hezbollah-s-intensifie_6824856_3210.html
-  Le Liban s’est engagé à désarmer le mouvement chiite. Le Hezbollah est mobilisé contre la décision du gouvernement de saisir une juridiction pénale spéciale après la saisie d’une demi-tonne d’explosifs lui appartenant.
 - [23/12 09:44] franceinfo — Après l'explosion d'une usine en Serbie, Jean-Noël Barrot "souhaite que l'enquête internationale puisse faire toute la lumière sur cette attaque"
   https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/apres-l-explosion-d-une-usine-en-serbie-jean-noel-barrot-souhaite-que-l-enquete-internationale-puisse-faire-toute-la-lumiere-sur-cette-attaque_8341160.html#xtor=RSS-3-%5Bmonde%5D
   Alors que les renseignements américains estiment que la Russie est derrière l'explosion d'une usine d'armement en Serbie, ayant fait 20 morts et 1 800 blessés, le ministre des Affaires étrangères déclare mercredi sur Fr…
-- [23/12 09:36] franceinfo — Les États-Unis demandent la libération "humanitaire" de l'ex-magnat des médias Jimmy Lai, hospitalisé après avoir été condamné à 20 ans de prison à Hong Kong
+- [23/12 09:36] franceinfo — Les Etats-Unis demandent la libération "humanitaire" de Jimmy Lai, figure du camp prodémocratie à Hong-Kong, hospitalisé alors qu'il purge une peine de 20 ans de prison
   https://www.franceinfo.fr/monde/chine/hong-kong/les-etats-unis-demandent-la-liberation-humanitaire-de-l-ex-magnat-des-medias-jimmy-lai-hospitalise-apres-avoir-ete-condamne-a-20-ans-de-prison-a-hong-kong_8340989.html#xtor=RSS-3-%5Bmonde%5D
-  En février, un tribunal de Hong Kong a condamné Jimmy Lai à 20 ans d'emprisonnement pour collusion avec l'étranger et publication séditieuse
-- [23/12 09:08] Le Monde — Le Pakistan dit avoir bombardé deux sites dans l’est de l’Afghanistan en visant les talibans pakistanais, et fait état de 19 morts
-  https://www.lemonde.fr/international/article/2026/12/23/islamabad-dit-avoir-bombarde-deux-sites-dans-l-est-de-l-afghanistan-en-visant-les-talibans-pakistanais-et-fait-etat-de-19-morts_6824850_3210.html
-  Les autorités afghanes ont, de leur côté, fait état de « 12 civils » tués. « La majorité sont des femmes et des enfants », selon le porte-parole adjoint du gouvernement taliban.
+  L'ancien magnat des médias avait été condamné en février par un tribunal de ce tribunal de ce territoire chinois pour collusion avec l'étranger et publication séditieuse
 - [23/12 09:00] Le Figaro — Dans la vallée du Rio Grande, le grand retour des électeurs hispaniques dans le camp démocrate
   https://www.lefigaro.fr/international/dans-la-vallee-du-rio-grande-le-grand-retour-des-electeurs-hispaniques-dans-le-camp-democrate-20261223
   LA BASCULE DU TEXAS (3/4) - À la frontière avec le Mexique, les électeurs hispaniques avaient plébiscité Trump en 2024 pour sa politique migratoire et ses positions conservatrices.
-- [23/12 08:52] franceinfo — "La menace est toujours là", déplore la compositrice ukrainienne Kateryna Rohova, après de nouveaux bombardements russes en Ukraine avant Noël
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-menace-est-toujours-la-deplore-la-compositrice-ukrainienne-kateryna-rohova-apres-de-nouveaux-bombardements-russes-en-ukraine-avant-noel_8341136.html#xtor=RSS-3-%5Bmonde%5D
-  À quelques heures d'une trêve de Noël, de nouveaux bombardements ont eu lieu dans la nuit de mardi à mercredi, faisant sept morts à Kiev et Zaporijia. Sur franceinfo, la compositrice ukrainienne Kateryna Rohova confesse…
-- [23/12 08:26] Le Monde — En Serbie, les étudiants choisissent le pro-européen Dejan Soskic comme premier ministre sur fond de soupçon de sabotage russe
-  https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html
-  Vainqueur des législatives d’octobre, le mouvement étudiant a confié mardi les rênes de l’exécutif à ancien gouverneur de la banque centrale de Serbie, enseignant à l’université de Belgrade. Une nomination stratégique a…
-- [23/12 08:09] franceinfo — Guerre en Ukraine : les habitants dans l'espoir d'une trêve
-  https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-les-habitants-dans-l-espoir-d-une-treve_8341103.html#xtor=RSS-3-%5Bmonde%5D
-  À la veille des premières trêves, les bombardements continuent en Ukraine. La Russie pilonne quasi quotidiennement des localités. Les habitants vivent au quotidien au rythme des alertes
-- [23/12 07:52] franceinfo — La Russie a abattu 852 drones ukrainiens à quelques heures de l'entrée en vigueur de la trêve de Noël
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-a-abattu-852-drones-ukrainiens-a-quelques-heures-de-l-entree-en-vigueur-de-la-treve-de-noel_8341088.html#xtor=RSS-3-%5Bmonde%5D
-  En Ukraine, des bombardements russes meurtriers dans la nuit de mardi à mercredi ont fait au moins deux morts à Kiev et six à Zaporijjia, selon les autorités ukrainiennes.
 - [23/12 06:26] Le Figaro — En Floride, Donald Trump mise sur Gadi Eisenkot pour relancer sa diplomatie au Moyen-Orient
   https://www.lefigaro.fr/international/en-floride-trump-mise-sur-eisenkot-pour-relancer-sa-diplomatie-au-moyen-orient-20261223
   Le président américain espère trouver dans le nouveau premier ministre israélien un partenaire susceptible de s’aligner davantage que Netanyahou sur les priorités de Washington.
@@ -112,66 +106,96 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   DÉCRYPTAGE - L’annonce par le premier ministre britannique Andy Burnham d’une réforme radicale de la Haute Assemblée enflamme le royaume et promet de rudes débats à venir.
 
 ## France
-- [23/12 13:36] Le Figaro — EN DIRECT - Mort de Clint Eastwood : pluie d’hommages pour la star de Hollywood, qui a «pris le risque de déplaire»
+- [23/12 15:16] Ouest-France — Ancien chauffeur routier, Thierry réalise son rêve d’ouvrir un restaurant… routier, dans un village en Normandie
+  https://www.ouest-france.fr/societe/gastronomie/restaurants/ancien-chauffeur-routier-thierry-realise-son-reve-douvrir-un-restaurant-routier-dans-un-village-du-pays-dauge-05035268-fc93-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Depuis toujours il en rêvait, et en septembre 2026, il l’a fait. À 62 ans, Thierry Davis, a ouvert son restaurant routier : La Correspondance, dans le village de Firfol (Calvados).
+- [23/12 15:11] Ouest-France — À Mayotte, le recensement de la population une nouvelle fois attaqué par Marine Le Pen et des élus locaux
+  https://www.ouest-france.fr/elections/presidentielle/a-mayotte-le-recensement-de-la-population-une-nouvelle-fois-attaque-par-marine-le-pen-et-des-elus-locaux-6d539dc6-fa1f-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  À Mayotte, l’Insee s’est attiré de nouvelles critiques en livrant ses données détaillées sur l’évolution de la population de l’archipel fixée à 323 200 habitants au 1er janvier, dont 48 % d’étrangers. Plusieurs élus, to…
+- [23/12 15:08] Le Monde — La Ville de Paris met à l’abri près de 200 jeunes personnes migrantes
+  https://www.lemonde.fr/societe/article/2026/12/23/la-ville-de-paris-met-a-l-abri-pres-de-200-jeunes-personnes-migrantes_6824880_3224.html
+  Depuis plusieurs semaines, ces personnes dormaient devant une résidence d’artistes non loin de l’Hôtel de ville.
+- [23/12 15:04] Ouest-France — Cyberattaque : le site répertoire des drones en France visé, une enquête ouverte
+  https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-repertoire-des-drones-en-france-vise-une-enquete-ouverte-62525602-fed3-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le site AlphaTango, répertoire des drones en France, a été la cible d’une cyberattaque. Une enquête a été ouverte, confiée à la section cybercriminalité du parquet de Paris.
+- [23/12 15:03] Ouest-France — Forfaits hospitaliers en hausse en 2027 : quelles conséquences pour les patients ?
+  https://www.ouest-france.fr/sante/forfaits-hospitaliers-en-hausse-en-2027-quelles-consequences-pour-les-patients-528877be-fec0-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le reste à charge est souvent pris en charge par la complémentaire santé - plus de 3% des Français n’en ont pas - mais cette protection n’est pas gratuite. Il augmente même chaque année.
+- [23/12 14:57] Le Figaro — Paris : 200 jeunes migrants, qui contestent le refus de reconnaissance de leur minorité, «mis à l’abri» par la mairie
+  https://www.lefigaro.fr/actualite-france/paris-200-jeunes-migrants-qui-contestent-le-refus-de-reconnaissance-de-leur-minorite-mis-a-l-abri-par-la-mairie-20261223
+  Ces jeunes migrants dormaient depuis plusieurs mois sous des tentes devant la Cité internationale des arts, une résidence d’artistes située près de l’Hôtel de Ville. Une partie d’entre eux dormait dans des hébergements…
+- [23/12 14:55] Le Figaro — Mort de Clint Eastwood : de la Trilogie du dollar à Impitoyable, comment il transforma le western avec Sergio Leone
+  https://www.lefigaro.fr/cinema/lonesome-cowboy-comment-sergio-leone-et-clint-eastwood-transformerent-le-western-20241116
+  RÉCIT - De la série télévisée qui lui donna son premier rôle au dernier qu'il tint à l'écran, le western fut au cœur de tout le parcours de Clint Eastwood, décédé le 22 décembre 2026 à 96 ans. Il y a si bien laissé sa m…
+- [23/12 14:55] Ouest-France — « Un géant qui appartient à tout le monde » : ce programmateur cinéma avait croisé Clint Eastwood au festival de Cannes
+  https://www.ouest-france.fr/cinema/un-geant-qui-appartient-a-tout-le-monde-ce-programmateur-cinema-avait-croise-clint-eastwood-au-festival-de-cannes-7f079328-fed0-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Malo Guislain, est le responsable et programmateur du cinéma d’art et essai Les Cinéastes au Mans (Sarthe). Le jeune homme avait croisé Clint Eastwood à Cannes en 2017. Et programmé une rétrospective de l’acteur réalisa…
+- [23/12 14:53] Le Figaro — Liaison passionnelle, rupture brutale : qui était Sondra Locke, le grand amour de la vie de Clint Eastwood?
+  https://madame.lefigaro.fr/cinema/liaison-passionnelle-rupture-brutale-qui-etait-sondra-locke-le-grand-amour-de-la-vie-de-clint-eastwood-20261223
+  La légende du cinéma hollywoodien, disparue ce mardi à 96 ans, a partagé quatorze ans de sa vie avec l’actrice Sondra Locke. Passionnelle, leur relation est peu à peu devenue toxique et s’est soldée par un long bras de…
+- [23/12 14:53] Le Figaro — David Lisnard réplique à Bruno Le Maire : «Que ceux dont je combats la politique ne perdent pas leur temps à émettre des réserves sur mon projet»
+  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223
+  Dans un entretien au Figaro, l’ancien ministre de l’Économie avait fait part d’«interrogations profondes» sur les priorités du maire de Cannes et candidat à l’élection présidentielle.
+- [23/12 14:43] Ouest-France — Une famille géorgienne, installée à Poitiers, menacée d’expulsion malgré la leucémie de leur plus jeune enfant
+  https://sante.ouest-france.fr/cancer/une-famille-georgienne-installee-a-poitiers-menacee-dexpulsion-malgre-la-leucemie-de-leur-plus-jeune-enfant-458970a8-fed5-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une mère de famille géorgienne et ses trois enfants sont menacés d’expulsion à Poitiers (Vienne). La préfecture estime que le plus jeune, atteint d’une leucémie, peut être soigné dans son pays d’origine, contrairement à…
+- [23/12 14:43] Le Figaro — EN DIRECT - Mort de Clint Eastwood : pluie d’hommages pour la star de Hollywood, qui a «pris le risque de déplaire»
   https://www.lefigaro.fr/cinema/en-direct-mort-de-clint-eastwood-le-monde-du-cinema-rend-hommage-au-geant-d-hollywood-20261223
   L’acteur et réalisateur américain s’est éteint ce mardi à l’âge de 96 ans. Des westerns de Sergio Leone à Million Dollar Baby, en passant par L’Inspecteur Harry, il aura marqué plus de six décennies de cinéma.
-- [23/12 13:30] Ouest-France — Mort de Clint Eastwood : TF1 et Arte bousculent en urgence leur programmation pour rendre hommage à l’acteur américain
-  https://programmetv.ouest-france.fr/actualites/mort-de-clint-eastwood-tf1-et-arte-bousculent-en-urgence-leur-programmation-pour-rendre-hommage-a-lacteur-americain-65e8ec28-febe-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La légende du cinéma américain est décédée dans la nuit du 22 au 23 décembre 2026. Plusieurs chaînes de télévision ont décidé de bouleverser leurs programmes pour diffuser certains de ses films.
-- [23/12 13:26] Le Figaro — Stellantis va fermer ses sites de Rennes et Sochaux en février face à la chute de ses ventes
-  https://www.lefigaro.fr/societes/stellantis-va-fermer-ses-sites-de-rennes-et-sochaux-en-fevrier-face-a-la-chute-de-ses-ventes-20261223
-  Le constructeur automobile dit adapter «de manière proactive sa production afin de s’aligner sur la demande des clients, de gérer ses stocks, de maîtriser ses coûts et de soutenir la santé financière de son réseau de co…
-- [23/12 13:20] Ouest-France — Elle rate son avion et tente de le rattraper en courant sur la piste : une femme de 64 ans interpellée à l’aéroport
-  https://www.ouest-france.fr/europe/allemagne/elle-rate-son-avion-et-tente-de-le-rattraper-en-courant-sur-la-piste-une-femme-de-64-ans-interpellee-a-laeroport-0dd2e258-feca-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Arrivée trop tard pour embarquer à bord de son avion, une passagère de 64 ans a tenté de le rattraper en courant sur le tarmac d’un aéroport en Allemagne, dimanche 20 décembre. Elle a été arrêtée avant d’y parvenir.
-- [23/12 13:19] Ouest-France — Effondrement des gradins à Erquy blessant seize personnes : l’enquête est terminée, une décision sur les poursuites attendue en janvier 2027
-  https://www.ouest-france.fr/societe/faits-divers/effondrement-des-gradins-a-erquy-blessant-seize-personnes-lenquete-est-terminee-une-decision-sur-les-poursuites-attendue-en-janvier-2027-a4f0563a-fec4-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  En août 2026, un gradin s’était en partie effondré lors d’une représentation au château de Bienassis, à Erquy (Côtes-d’Armor). Depuis, une enquête était en cours. Celle-ci est désormais terminée. Le procureur de la Répu…
-- [23/12 13:12] Le Figaro — EN DIRECT - Présidentielle 2027 : David Lisnard «ne demande rien à personne, surtout pas aux centristes», regrette Hervé Marseille
+- [23/12 14:41] Le Figaro — EN DIRECT - Présidentielle 2027 : David Lisnard «ne demande rien à personne, surtout pas aux centristes», regrette Hervé Marseille
   https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-fustige-ceux-qui-perdent-leur-temps-a-emettre-des-reserves-sur-son-projet-20261223
   David Lisnard, ex-LR et candidat Nouvelle Énergie à la présidentielle, continue à talonner le candidat de La France insoumise Jean-Luc Mélenchon au premier tour de la présidentielle, selon un sondage publié lundi.
-- [23/12 13:07] Ouest-France — Un faux gendarme tente de dérober les bijoux d’un Italien de 86 ans : il est démasqué par la fille de la victime et se fait arrêter
-  https://www.ouest-france.fr/europe/italie/un-faux-gendarme-tente-de-derober-les-bijoux-dun-italien-de-86-ans-il-est-demasque-par-la-fille-de-la-victime-et-se-fait-arreter-f5a48080-fec7-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  En Italie, la vigilance d’une femme a récemment permis l’interpellation d’un escroc qui se faisait passer pour un gendarme. Il s’était présenté au domicile de son père de 86 ans dans l’intention de lui dérober ses bijou…
+- [23/12 14:40] Ouest-France — Éco-contribution : le ministre de la Transition écologique annonce une augmentation des contrôles après notre enquête
+  https://www.ouest-france.fr/environnement/co-contribution-le-ministre-annonce-une-augmentation-des-controles-apres-notre-enquete-b483ebd4-febf-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Après notre enquête sur les failles de l’éco-contribution, cette « taxe recyclage » payée par les consommateurs, le ministre de la Transition écologique, Mathieu Lefèvre, reconnaît des dysfonctionnements. Il annonce plu…
+- [23/12 14:40] Le Figaro — «Ce n’est pas un coup monté» : David Pujadas s’explique sur la présence d’une élue de gauche face à Bruno Retailleau dans «Devine qui vient dîner»
+  https://tvmag.lefigaro.fr/programme-tv/actu-tele/ce-n-est-pas-un-coup-monte-david-pujadas-s-explique-sur-la-presence-d-une-elue-de-gauche-face-a-bruno-retailleau-dans-devine-qui-vient-diner-20261223
+  Fadela Ouidef avait participé en février 2025 à «La Grande Confrontation - Face aux Français», émission de débat animée par David Pujadas sur LCI. Elle est depuis entrée en politique dans la ville de Marseille.
+- [23/12 14:39] Le Figaro — « Les cow-boys meurent aussi » : l’hommage d’Éric Neuhoff, de l’Académie française, à Clint Eastwood
+  https://www.lefigaro.fr/vox/culture/les-cow-boys-meurent-aussi-l-hommage-d-eric-neuhoff-de-l-academie-francaise-a-clint-eastwood-20261223
+  La disparition de l’acteur et réalisateur américain à l’âge de 96 ans signe la fin d’une époque pour Hollywood. On ne connaît pas de successeur à ce parfait héros solitaire de l’Amérique, déplore notre critique.
+- [23/12 14:20] Le Figaro — Mort de Clint Eastwood : déprogrammations, rediffusions… Où voir et revoir ses films à la télévision et sur les plateformes
+  https://tvmag.lefigaro.fr/programme-tv/actu-tele/mort-de-clint-eastwood-deprogrammations-rediffusions-ou-voir-et-revoir-ses-films-a-la-television-et-sur-les-plateformes-20261223
+  L’acteur et réalisateur s’est éteint mardi en Californie à l’âge de 96 ans. Il laisse derrière lui une immense filmographie, dont de nombreux chefs-d’œuvre. Arte, TF1 et Paris Première bouleversent leur grille pour lui…
+- [23/12 14:18] franceinfo — "Qu'est-ce qui vous fait dire que le nougat est fabriqué à Montélimar ?" : sur les marchés de Noël, la répression des fraudes traque les arnaques
+  https://www.franceinfo.fr/economie/fraude/reportage-qu-est-ce-qui-vous-fait-dire-que-le-nougat-est-fabrique-a-montelimar-sur-les-marches-de-noel-la-repression-des-fraudes-traque-les-arnaques_8341289.html#xtor=RSS-3-[lestitres]
+  Indications trompeuses, hygiène douteuse… A quelques jours des fêtes, les agents de la répression des fraudes organisent des inspections inopinées sur les marchés de Noël.
+- [23/12 14:15] Ouest-France — « Lorsque le Père Noël est entré dans la classe, la maîtresse lui a dit “bonjour madame” et ça nous a tous surpris »
+  https://www.ouest-france.fr/societe/fetes/noel/lorsque-le-pere-noel-est-entre-dans-la-classe-la-maitresse-lui-a-dit-bonjour-madame-et-ca-nous-a-tous-surpris-da27a6b4-fa1e-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Courrier des lectrices et des lecteurs. « C’était au début des années 1950, juste avant les vacances de Noël, dans les Côtes-d’Armor. Sagement assis à nos petits pupitres, à l’école maternelle, nous attendions le Père N…
+- [23/12 14:13] Ouest-France — On vit plus longtemps partout dans le monde, mais on ne vieillit pas toujours en bonne santé
+  https://www.ouest-france.fr/sante/on-vit-plus-longtemps-partout-dans-le-monde-mais-on-ne-vieillit-pas-toujours-en-bonne-sante-f305bb3a-fece-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Selon une étude de « The Lancet » publiée mardi 22 décembre, l’espérance de vie a augmenté partout dans le monde entre 1990 et 2023. Toutefois, le vieillissement en bonne santé dépend encore du niveau de richesse des pa…
+- [23/12 14:10] franceinfo — "Un risque majeur de discrimination" : de nouvelles exigences pour les élèves en situation de handicap qui passent les concours aux écoles d'ingénieurs
+  https://www.franceinfo.fr/sante/handicap/un-risque-majeur-de-discrimination-de-nouvelles-exigences-pour-les-eleves-en-situation-de-handicap-qui-passent-les-concours-aux-ecoles-d-ingenieurs_8341493.html#xtor=RSS-3-[lestitres]
+  Les élèves en situation de handicap doivent désormais produire des certificats médicaux récents pour bénéficier d'aménagements aux concours des écoles d'ingénieurs.
+- [23/12 14:00] franceinfo — Les Français ont encore davantage retiré que déposé sur le Livret A en novembre, à cause de son taux jugé moins attractif que d'autres placements
+  https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-[lestitres]
+  Le placement le plus populaire est rémunéré à 1,7%, mais ce taux devrait augmenter en 2027 du fait de l'inflation. En novembre, le total des sommes placées sur des Livrets A a diminué de près de 600 millions d'euros.
+- [23/12 14:00] Le Monde — La mort de Lance Henriksen, « bad guy » du cinéma hollywoodien et célèbre méchant dans « Aliens » et « Terminator »
+  https://www.lemonde.fr/disparitions/article/2026/12/23/la-mort-de-lance-henriksen-bad-guy-du-cinema-hollywoodien-et-celebre-mechant-dans-aliens-et-terminator_6824877_3382.html
+  S’il a rarement tenu le rôle principal des films dans lesquels il est apparu, l’acteur au visage inquiétant, mort le 17 décembre, aura joué dans de nombreux films d’action, d’horreur et de science-fiction des années 198…
+- [23/12 14:00] Le Monde — Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée
+  https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html
+  « La France sous dépendances » (7/8). Lancée dans les années 1960, la stratégie d’indépendance dans la défense a permis de créer une industrie capable de répondre aux besoins de la dissuasion nucléaire et des armées. Ma…
+- [23/12 14:00] Ouest-France — Inflation, hausse du prix du carburant, réduction de l’abattement fiscal… Pensez-vous modifier votre engagement associatif ? Racontez-nous
+  https://www.ouest-france.fr/associations/inflation-hausse-du-prix-du-carburant-reduction-de-labattement-fiscal-pensez-vous-modifier-votre-engagement-associatif-racontez-nous-17fc9c44-fe1e-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  De nombreux Françaises et Français font du bénévolat dans des associations. Mais ces derniers temps, certaines mesures ont mis à mal leur pouvoir d’achat. Cela a-t-il eu un impact sur votre engagement personnel ? Avez-v…
+- [23/12 13:59] Le Figaro — Clint Eastwood, légende du cinéma américain, est mort à l’âge de 96 ans
+  https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223
+  L’acteur et cinéaste américain Clint Eastwood, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi 22 décembre à l’âge de 96 ans.
 - [23/12 13:04] Le Monde — A Paris, deux personnes sont mortes dans l’incendie d’une chambre de bonne dans le 16ᵉ arrondissement
   https://www.lemonde.fr/societe/article/2026/12/23/a-paris-deux-personnes-sont-mortes-dans-l-incendie-d-une-chambre-de-bonne-dans-le-16-arrondissement_6824869_3224.html
   « Une personne, légèrement intoxiquée aux fumées a été transportée à l’hôpital » et « l’immeuble a été évacué », a fait savoir le parquet de Paris, qui a ouvert une enquête pour déterminer les causes de la mort.
-- [23/12 12:59] Ouest-France — « C’est une catastrophe » : pourquoi cette boulangerie artisanale de Maine-et-Loire doit définitivement fermer à trois jours de Noël
-  https://www.ouest-france.fr/pays-de-la-loire/cholet-49300/cest-une-catastrophe-faute-de-personnel-cette-boulangerie-artisanale-de-maine-et-loire-doit-fermer-a-trois-jours-de-noel-4deb34a6-feb8-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  À trois jours de Noël, la boulangerie-pâtisserie Millefeuilles d’idées, située près de la gare à Cholet (Maine-et-Loire), s’est retrouvée contrainte de baisser définitivement le rideau, après le départ soudain de leur o…
-- [23/12 12:57] Ouest-France — « Je savais que je gagnerais un jour » : il remporte 200 000 € à un jeu de tirage quelques jours avant Noël
-  https://www.ouest-france.fr/societe/jeux-loteries/je-savais-que-je-gagnerais-un-jour-il-remporte-200-000-euros-a-un-jeu-de-tirage-quelques-jours-avant-noel-453f0846-fec7-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un habitué d’un bar-tabac de Pontarlier (Doubs) a remporté 200 000 € à un jeu de la Française des Jeux, mercredi 2 décembre. Il n’a pas précisé ce qu’il comptait faire de son gain.
-- [23/12 12:52] Ouest-France — « À condition que les enfants soient endormis » : des maires du Loir-et-Cher autorisent le père Noël à survoler leurs communes
-  https://www.ouest-france.fr/insolite/a-condition-que-les-enfants-soient-endormis-des-maires-du-loir-et-cher-autorisent-le-pere-noel-a-survoler-leurs-communes-79eea2e8-fec4-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Des maires du Loir-et-Cher ont pris des arrêtés municipaux pour permettre au père Noël de travailler sereinement, durant la nuit du 24 au 25 décembre. Il peut notamment survoler les communes et stationner sur les toitur…
 - [23/12 12:50] Le Figaro — «Pendant cette période, on doit faire diversion» : à Soissons, le Noël des enfants placés, entre frères et sœurs mais loin de leurs parents
   https://www.lefigaro.fr/actualite-france/pendant-cette-periode-on-doit-faire-diversion-a-soissons-le-noel-des-enfants-places-entre-freres-et-soeurs-mais-loin-de-leurs-parents-20261223
   REPORTAGE - Au village Action Enfance de Soissons, la plupart des enfants placés n’iront pas dans leur famille pour Noël. Leurs éducateurs se donnent donc un mal de chien pour les émerveiller. Le Figaro a pu assister à…
-- [23/12 12:50] Ouest-France — En Loire-Atlantique, une personne a été heurtée par un train près de Nort-sur-Erdre ce mercredi matin : la victime est décédée
-  https://www.ouest-france.fr/pays-de-la-loire/nort-sur-erdre-44390/en-loire-atlantique-une-personne-a-ete-heurtee-par-un-train-a-nort-sur-erdre-ce-mercredi-matin-la-victime-est-decedee-67b58d88-fec1-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Au nord de la gare de Nort-sur-Erdre (Loire-Atlantique), une personne a été heurtée par un tram-train qui circulait dans le sens Châteaubriant vers Nantes, ce mercredi 23 décembre, vers 10 h. Le maire de Nort-sur-Erdre…
-- [23/12 12:45] Le Figaro — Foie gras, champagne, chocolat : avec l’inflation, le repas de Noël coûtera-t-il plus cher cette année ?
-  https://www.lefigaro.fr/conso/foie-gras-champagne-chocolat-avec-l-inflation-le-repas-de-noel-coutera-t-il-plus-cher-cette-annee-20261223
-  Sur fond de guerre au Moyen-Orient, l’inflation culmine à 2,8% en France sur un an en novembre 2026, contre 0,9% en novembre 2025. Mais cette accélération des prix atteint-elle la table du réveillon ?
-- [23/12 12:44] Le Figaro — Clint Eastwood, légende du cinéma américain, est mort à l’âge de 96 ans
-  https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223
-  L’acteur et cinéaste américain Clint Eastwood, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi 22 décembre à l’âge de 96 ans. L’hommage d’Éric Neuhoff, de l’Académi…
 - [23/12 12:42] Le Figaro — Guides de survie pour Noël : comment parler en famille des enjeux de la présidentielle sans s’étriper avant la bûche
   https://www.lefigaro.fr/actualite-france/guides-de-survie-pour-noel-comment-parler-en-famille-des-enjeux-de-la-presidentielle-sans-s-etriper-avant-la-buche-20261223
   Le Figaro a lu avec attention deux ouvrages adressés aux Français qui ont la chance de pouvoir parler d’écologie ou des origines de l’écriture inclusive quand ils se retrouvent à douze autour d’une table bruyante.
-- [23/12 12:35] Le Figaro — Mort de Clint Eastwood : du jazz à la country, sa passion secrète pour la musique
-  https://www.lefigaro.fr/cinema/du-jazz-a-la-country-la-musique-passion-secrete-de-clint-eastwood-20241116
-  RÉCIT - Inséparable compagne de sa jeunesse, elle assura ses premiers succès sentimentaux, mais se refusa à lui quand il voulut lui dédier sa vie, avant d’être un des acteurs principaux de son cinéma.
-- [23/12 12:35] Le Figaro — Mort de Clint Eastwood : comment il transforma le western, avec Sergio Leone
-  https://www.lefigaro.fr/cinema/lonesome-cowboy-comment-sergio-leone-et-clint-eastwood-transformerent-le-western-20241116
-  RÉCIT - De la série télévisée qui lui donna son premier rôle au dernier qu'il tint à l'écran, le western fut au cœur de tout le parcours de Clint Eastwood, décédé le 22 décembre 2026 à 96 ans. Il y a si bien laissé sa m…
 - [23/12 12:33] franceinfo — "La dynamique est de notre côté" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?
   https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-[lestitres]
   Malgré le soutien des Ecologistes à Jean-Luc Mélenchon, le candidat de Place publique a enregistré plusieurs soutiens de poids en décembre. Dès la rentrée, l'essayiste veut réduire l'écart face aux favoris des sondages,…
-- [23/12 11:47] franceinfo — "Ça nous permet de retrouver un rythme" : des étudiants de l'ENS proposent des cours gratuits aux lycéens
-  https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-ca-nous-permet-de-retrouver-un-rythme-des-etudiants-de-l-ens-proposent-des-cours-gratuits-aux-lyceens_8341223.html#xtor=RSS-3-[lestitres]
-  Maths, philo, physique-chimie… Des étudiants de l'École normale supérieure, qui soutiennent le mouvement lycéen, proposent de les aider avec des séances de tutorat gratuites pendant les vacances de Noël.
 - [23/12 11:46] franceinfo — ÉDITO. David Lisnard : le casting de ses soutiens
   https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D
   Entre piliers du macronisme, Sarah Knafo ou encore Patrick Sébastien... Le maire de Cannes et candidat à la présidentielle David Lisnard attire des profils pour le moins hétéroclites.
@@ -181,12 +205,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 10:59] Le Monde — Les images de SpaceX qui a réussi à récupérer les deux étages de sa mégafusée
   https://www.lemonde.fr/sciences/video/2026/12/23/les-images-de-spacex-qui-a-reussi-a-recuperer-les-deux-etages-de-sa-megafusee_6824859_1650684.html
   L’entreprise d’Elon Musk est parvenue, mardi 22 décembre, à faire atterrir le deuxième étage de sa mégafusée Starship, une étape majeure dans la conception de fusées entièrement réutilisables.
-- [23/12 10:56] franceinfo — Dans son budget 2027, le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères
-  https://www.franceinfo.fr/economie/budget/dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de-deux-milliards-d-euros-supplementaires-aux-ministeres_8341271.html#xtor=RSS-3-[lestitres]
-  Alors que la majorité des ministères ont déjà vu leur enveloppe diminuer dans le budget 2027, un nouvel effort leur sera demandé, avec ce gel de près de deux milliards d'euros imposé, annoncé lundi.
-- [23/12 10:48] franceinfo — La fuite des dépôts sur le Livret A s'est poursuivie en novembre à cause de son taux jugé moins attractif que d'autres placements
-  https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-[lestitres]
-  Ce produit d'épargne subit la différence entre leur taux de rémunération, de 1,7%, et celui de placements concurrents comme l'assurance-vie, variant selon les compagnies mais généralement plus élevé.
 - [23/12 10:46] Le Monde — Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité
   https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html
   Le taux de participation des 5,3 millions d’agents est de 45,8 %, légèrement en hausse comparé aux chiffres de 2022.
@@ -228,7 +246,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le militant de 23 ans, adjoint au maire de Marseille, a quitté Les Ecologistes pour rejoindre la campagne du candidat social-démocrate. Il devrait superviser un plan de lutte contre le narcotrafic, attendu en janvier 20…
 - [22/12 22:00] franceinfo — Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a "déclaré la guerre aux médias"
   https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-%5Bpolitique%5D
-  Le dirigeant de l'ONG de défense de la liberté de la presse s'alarme mardi des nombreux messages hostiles aux journalistes publiés par le candidat à la présidentielle de La France insoumise.
+  Le dirigeant de l'ONG de défense de la liberté de la presse s'alarme mardi des nombreux messages et déclarations hostiles aux journalistes du candidat à la présidentielle de La France insoumise.
 - [22/12 21:46] franceinfo — Ralliement d'Amine Kessaci à Raphaël Glucksmann : "Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas", assure François Kalfon, eurodéputé PS
   https://www.franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html#xtor=RSS-3-%5Bpolitique%5D
   Invité du "Duel" politique d'"Avant le 20h" face à Olivier Becht, député apparenté EPR et candidat "Sans étiquette" à la présidentielle, François Kalfon est revenu sur le soutien du militant anti-narcotrafic Amine Kessa…
@@ -259,9 +277,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 17:23] Le Monde — Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle
   https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html
   Dans une circulaire publiée mardi, Bercy demande aux ministères de ne pas engager de dépenses majeures avant l’élection présidentielle afin de « garantir au gouvernement issu des élections les marges de manœuvre utiles…
-- [22/12 16:06] Le Monde — Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes
-  https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html
-  A Marseille mardi, le médiatique militant contre le narcotrafic a justifié sa décision en raison de l’alliance de son parti avec La France insoumise, ajoutant qu’il ne pourrait « jamais » militer pour son candidat, Jean…
 - [22/12 14:00] Le Figaro — « Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »
   https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222
   DÉCRYPTAGE - Près de dix ans après son alliance victorieuse avec Emmanuel Macron, le président du MoDem se voit toujours en « faiseur de roi » de la présidentielle malgré sa perte d’influence.
@@ -273,6 +288,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Construit sur la colline artificielle Saint-Serge en 1861, l’édifice fragilisé a été contraint de fermer ses portes le 14 décembre, suite à l’aggravation de fissures le long de ses murs. La paroisse a lancé un appel aux…
 
 ## Gendarmerie-police-justice
+- [23/12 14:42] franceinfo — De nouvelles recherches onze jours après la disparition de Luka
+  https://www.franceinfo.fr/faits-divers/de-nouvelles-recherches-onze-jours-apres-la-disparition-de-luka_8341529.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Sans nouvelles de leur fils depuis onze jours, les parents de Luka Gaugein le cherchent inlassablement. Le jeune homme de 21 ans a disparu en sortant de boîte de nuit à Kehl, en Allemagne.
+- [23/12 14:30] franceinfo — Après l'attentat raciste dans les Yvelines, la marche Marseille-Trappes "est un moment formidable avec beaucoup de fraternité", décrit l'organisateur
+  https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/apres-l-attentat-raciste-dans-les-yvelines-la-marche-marseille-trappes-est-un-moment-formidable-avec-beaucoup-de-fraternite-decrit-l-organisateur_8341523.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Cette marche lancée le 23 novembre à Marseille afin de rejoindre la ville de Trappes le 27 décembre où Pengo Bossio Wangi a été tué lors de l'attentat terroriste raciste du 23 octobre, s'inspire de celle de 1983 au cour…
+- [23/12 13:59] franceinfo — Une enquête ouverte après un mail menaçant Brest d'un attentat le jour de Noël
+  https://www.franceinfo.fr/faits-divers/une-enquete-ouverte-apres-un-mail-menacant-brest-d-un-attentat-le-jour-de-noel_8341502.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Plusieurs mairies et institutions du Finistère ont reçu un mail de menace d'attentat à Brest le jour de Noël, apprend mercredi ICI Breizh Izel. Une enquête est en cours.
+- [23/12 13:44] franceinfo — Dix ans après la mort d'Adama Traoré, la Cour européenne des droits de l'homme va réexaminer le dossier
+  https://www.franceinfo.fr/faits-divers/adama-traore/dix-ans-apres-la-mort-d-adama-traore-la-cour-europeenne-des-droits-de-l-homme-va-reexaminer-le-dossier_8341478.html#xtor=RSS-3-%5Bfaits-divers%5D
+  La Cour européenne des droits de l'homme va se pencher sur la régularité de l'enquête qui a conduit à la mise hors de cause des forces de l'ordre, apprend France Inter mercredi. Adama Traoré est mort en juillet 2016 dan…
 - [23/12 12:52] Zone Militaire — L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine
   https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/
   Aligner plusieurs modèles d’avions de combat n’est sans doute pas pertinent au regard des contraintes en matière de logistique, de maintien en condition opérationnelle et de formation. Pourtant, ayant reçu l’assurance q…
@@ -280,7 +307,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/faits-divers/deux-morts-dans-l-incendie-d-un-immeuble-du-16e-arrondissement-a-paris_8341397.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le drame a eu lieu dans la nuit de lundi à mardi. Le feu s'est déclaré dans une chambre de bonne. Une cinquantaine de résidents ont dû évacuer lors de l'intervention des pompiers.
 - [23/12 11:44] franceinfo — Sur le marché de Noël des Champs-Élysées, une employée grièvement blessée aux mains par une machine à beignets
-  https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html#xtor=RSS-3-%5Bfaits-divers%5D
   Ses huit doigts ont été sectionnés après un accident avec un robot pâtissier. L'employée a été transportée à l'hôpital en urgence absolue mardi.
 - [23/12 10:37] franceinfo — "On espère qu'il va passer Noël avec sa famille" : les recherches se poursuivent pour retrouver Luka Gaugein
   https://www.franceinfo.fr/faits-divers/on-espere-qu-il-va-passer-noel-avec-sa-famille-les-recherches-se-poursuivent-pour-retrouver-luka-gaugein_8341244.html#xtor=RSS-3-%5Bfaits-divers%5D
@@ -294,27 +321,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 23:05] franceinfo — "S'ils ne payent pas, ils peuvent y rester des mois" : des centaines de migrants découverts prisonniers sur des îles thaïlandaises
   https://www.franceinfo.fr/faits-divers/s-ils-ne-payent-pas-ils-peuvent-y-rester-des-mois-des-centaines-de-migrants-decouverts-prisonniers-sur-des-iles-thailandaises_8340722.html#xtor=RSS-3-%5Bfaits-divers%5D
   En Thaïlande, un trafic d’êtres humains a été mis au jour sur des îles inhabitées du sud du pays : 240 migrants, originaires du Bangladesh et de Birmanie, étaient retenus prisonniers par des trafiquants. Deux d’entre eu…
-- [22/12 22:57] franceinfo — Après les incendies en Gironde et dans les Landes, que faire des milliers d'hectares de forêts calcinées ?
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-en-gironde-et-dans-les-landes-que-faire-des-milliers-d-hectares-de-forets-calcinees_8340698.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Presque six mois après les mégafeux de l'été, les conséquences des incendies en Gironde et dans les Landes restent visibles. Plus de 40 000 hectares sont partis en fumée et il y a encore énormément de bois calciné sur p…
-- [22/12 21:00] franceinfo — 49 ans d'écart, 72 jours de mariage et des millions à la clé
-  https://www.franceinfo.fr/faits-divers/49-ans-d-ecart-72-jours-de-mariage-et-des-millions-a-la-cle_8340197.html#xtor=RSS-3-%5Bfaits-divers%5D
-  La veuve du magnat de l’immobilier autrichien devrait toucher au moins 4 millions d’euros. La justice a tranché. Simone Reiländer, 42 ans au moment des noces, qui avait épousé Richard Lugner, 91 ans, devra également qui…
-- [22/12 20:47] franceinfo — "C'est vraiment du crime organisé" : un père et ses fils soupçonnés de trafic d'armes international
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/c-est-vraiment-du-crime-organise-un-pere-et-ses-fils-soupconnes-de-trafic-d-armes-international_8340620.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Derrière la discrète armurerie se cachait-il un trafic d'armes international ? À Strasbourg, un père et ses deux fils sont soupçonnés d'avoir armé les trafiquants de drogue de la région. 1 130 armes, deux tonnes de cart…
-- [22/12 20:11] franceinfo — Laurent Nuñez demande aux préfets un "renforcement des mesures de vigilance" pour les fêtes de fin d'année
-  https://www.franceinfo.fr/faits-divers/police/laurent-nunez-demande-aux-prefets-un-renforcement-des-mesures-de-vigilance-pour-les-fetes-de-fin-d-annee_8340596.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Le ministre de l'Intérieur signale le "niveau particulièrement élevé de la menace terroriste" dans un télégramme adressé mardi aux préfets.
 - [22/12 19:35] Zone Militaire — Pour ses nouvelles missions, la force Sentinelle troque ses Renault Kangoo contre des Dacia Bigster 4×4
   https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/
   Lancée après les attentats jihadistes commis à Paris en janvier 2015 avec 10 000 soldats, l’opération intérieure [OPINT] Sentinelle n’a cessé d’évoluer. Désormais, elle ne concerne plus seulement la lutte contre le terr…
 - [22/12 18:25] Zone Militaire — Le Canada est sur le point de commander seize hélicoptères UH-160 Black Hawk américains pour 1,3 milliard de dollars
   https://www.opex360.com/2026/12/22/le-canada-est-sur-le-point-de-commander-seize-helicopteres-uh-160-black-hawk-americains-pour-13-milliard-de-dollars/
   Entre provocations diplomatiques et bras de fer commercial, les relations entre Washington et Ottawa sont mises à rude épreuve depuis le retour du président Trump à la Maison Blanche. Cette situation a conduit le Canada…
-- [22/12 17:27] franceinfo — La famille de Maël, lycéen éborgné à Tours, dénonce l'attitude "inhumaine" des policiers présents lors des faits
-  https://www.franceinfo.fr/faits-divers/police/violences-policieres/la-famille-de-mael-lyceen-eborgne-a-tours-denonce-l-attitude-inhumaine-des-policiers-presents-lors-des-faits_8340413.html#xtor=RSS-3-%5Bfaits-divers%5D
-  La famille du garçon s'interroge sur le comportement "des représentants des forces de l'ordre", notamment de "se vanter d'avoir blessé des innocents" et "appelle" à des "excuses sincères".
 - [22/12 17:01] Le Monde — Après la disparition en Allemagne de Luka, un étudiant français de 21 ans, sa famille tente de mobiliser
   https://www.lemonde.fr/societe/article/2026/12/22/apres-la-disparition-en-allemagne-de-luka-francais-de-21-ans-sa-famille-tente-de-mobiliser_6824535_3224.html
   Parallèlement à l’enquête ouverte des deux côtés de la frontière, famille et bénévoles participent aux recherches pour retrouver l’étudiant, disparu le 12 décembre, après avoir été expulsé d’une boîte de nuit de Kehl, p…
@@ -332,4 +344,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Lancé en 2025, le projet a pour objectif de bâtir un système performant et sécurisé pour assister les magistrats dans la rédaction de leurs décisions.
 
 ## Diagnostic
-- Tri : 21 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
+- Tri : 17 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
