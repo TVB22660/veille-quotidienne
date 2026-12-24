@@ -1,67 +1,124 @@
-VEILLE — généré le 2026-12-23 16:08 (heure de Paris)
+VEILLE — généré le 2026-12-24 05:04 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [23/12 16:03] Le Figaro — EN DIRECT - Mort de Clint Eastwood : Donald Trump rend hommage à «l’un des rares à Hollywood à avoir eu le courage d’afficher des idées conservatrices»
-  https://www.lefigaro.fr/cinema/en-direct-mort-de-clint-eastwood-le-monde-du-cinema-rend-hommage-au-geant-d-hollywood-20261223
-  L’acteur et réalisateur américain s’est éteint ce mardi à l’âge de 96 ans. Des westerns de Sergio Leone à Million Dollar Baby, en passant par L’Inspecteur Harry, il aura marqué plus de six décennies de cinéma.
-- [23/12 16:00] Le Monde — Au Nigeria, la campagne pour l’élection présidentielle prend une tournure sanglante
-  https://www.lemonde.fr/afrique/article/2026/12/23/au-nigeria-la-campagne-pour-l-election-presidentielle-prend-une-tournure-sanglante_6824885_3212.html
-  Au moins 33 personnes ont été tuées dans des violences électorales depuis le lancement de la campagne, le 19 août. A trois semaines de la présidentielle, des ONG nigérianes signalent des appels de plusieurs responsables…
-- [23/12 15:35] franceinfo — Guerre en Ukraine : une nouvelle frappe sur Kiev fait quatre morts à la veille de la trêve de Noël
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-[lestitres]
-  Les bombardements russes dans la nuit de mardi à mercredi ont fait au moins deux morts à Kiev et huit dans d'autres régions du pays.
-- [23/12 15:25] franceinfo — Nvidia fragilisé par une enquête du "New York Times" sur la présence de ses puces dans des drones iraniens
-  https://www.franceinfo.fr/internet/nvidia/nvidia-fragilise-par-une-enquete-du-new-york-times-sur-la-presence-de-ses-puces-dans-des-drones-iraniens_8341535.html#xtor=RSS-3-%5Bmonde%5D
-  Déjà soupçonnée d'avoir vendu des puces à la Chine, une enquête révélée par le "New York Times" met un peu plus Nvidia dans la tourmente. Ses composants retrouvés sur des drones iraniens ont servi à cibler des positions…
-- [23/12 15:11] franceinfo — "Quand est-ce que ça finira ?" : les Ukrainiens sous le choc après une nuit de frappes meurtrières juste avant la trêve
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/quand-est-ce-que-ca-finira-les-ukrainiens-sous-le-choc-apres-une-nuit-de-frappes-meurtrieres-juste-avant-la-treve_8341544.html#xtor=RSS-3-%5Bmonde%5D
-  Une nuit terrible de bombardements a fait rage en Ukraine, à quelques heures d'une trêve. Ce 23 décembre au soir pourtant, les armes doivent se taire pendant 48 heures. La trêve de Noël va-t-elle tenir ?
-- [23/12 15:00] franceinfo — Des bombardements russes frappent l'Ukraine à quelques heures de la trêve de Noël
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-bombardements-russes-frappent-l-ukraine-a-quelques-heures-de-la-treve-de-noel_8341565.html#xtor=RSS-3-%5Bmonde%5D
-  Des bombardements russes dans la nuit du 22 au 23 décembre ont fait au moins deux m0rts à Kiev, et huit dans d'autres régions du pays, à quelques heures de la trêve de Noël.
-- [23/12 14:59] franceinfo — Une nouvelle coulée de boue meurtrière au Pérou, conséquence d'El Niño
-  https://www.franceinfo.fr/monde/ameriques/une-nouvelle-coulee-de-boue-meurtriere-au-perou-consequence-d-el-nino_8341547.html#xtor=RSS-3-%5Bmonde%5D
-  Le Pérou a de nouveau été touché, mardi 22 décembre, par une coulée de boue meurtrière, qui a fait au moins 31 morts et 120 blessés. Le pays est durement frappé par le phénomène climatique El Niño.
-- [23/12 14:35] franceinfo — Les trêves ont-elles été respectées entre l'Ukraine et la Russie depuis le début de la guerre ?
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-treves-ont-elles-ete-respectees-entre-l-ukraine-et-la-russie-depuis-le-debut-de-la-guerre_8341274.html#xtor=RSS-3-[lestitres]
-  Trois courtes trêves doivent avoir lieu à l'occasion des fêtes de fin d'année. Mais les précédents cessez-le-feu incitent à la prudence, tant des violations ont presque systématiquement été constatées.
-- [23/12 14:00] Le Monde — Au Guatemala, le difficile retour des migrants expulsés des Etats-Unis
-  https://www.lemonde.fr/international/article/2026/12/23/au-guatemala-le-difficile-retour-des-migrants-expulses-des-etats-unis_6824875_3210.html
-  Plus de 111 000 migrants guatémaltèques ont été renvoyés dans leur pays d’origine depuis le retour au pouvoir de Donald Trump, en janvier 2025. Une fois rentrés, ils font face au manque de travail, à la violence et, pou…
-- [23/12 13:52] franceinfo — Trois personnes meurent dans le crash d'un hélicoptère pendant une mission de prévention des avalanches dans les Pyrénées espagnoles
-  https://www.franceinfo.fr/faits-divers/trois-personnes-meurent-dans-le-crash-d-un-helicoptere-pendant-une-mission-de-prevention-des-avalanches-dans-les-pyrenees-espagnoles_8341499.html#xtor=RSS-3-%5Bmonde%5D
-  Les autorités n'ont pas avancé à ce stade d'hypothèses sur les causes de l'accident.
-- [23/12 13:31] Le Monde — Au Liban, l’armée israélienne dit avoir bombardé un site militaire du Hezbollah dans la plaine de la Bekaa
-  https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/23/au-liban-l-armee-israelienne-dit-avoir-bombarde-un-site-militaire-du-hezbollah-dans-la-plaine-de-la-bekaa_6824872_6325529.html
-  Le Liban et Israël ont entamé au printemps des pourparlers directs qui ont abouti à un accord-cadre prévoyant le désarmement du mouvement chiite et le retrait de l’armée de l’Etat hébreu de la bande territoriale dont el…
-- [23/12 13:30] Le Monde — Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés
-  https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html
-  Ces dernières semaines, un nouveau type d’outil de piratage dopé à l’intelligence artificielle est arrivé dans les mains des pirates. Ultrarapide et persistant, il explique largement l’explosion du nombre d’attaques et…
-- [23/12 13:22] franceinfo — Des hommes armés tuent 25 personnes dans le nord du Nigeria
-  https://www.franceinfo.fr/monde/afrique/nigeria/des-hommes-armes-tuent-25-personnes-dans-le-nord-du-nigeria_8341412.html#xtor=RSS-3-[lestitres]
-  L'Etat de Zamfara, où a eu lieu la tuerie, est en proie aux enlèvements contre rançon et aux vols de bétail perpétrés par des bandes armées, qui attaquent des villages, tuent et enlèvent des habitants, pillent les maiso…
-- [23/12 13:05] Le Monde — Ebola : le Kenya déclare la fin de la première épidémie du virus sur son sol
-  https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html
-  Au total, neuf cas ont été confirmés dans le pays, après le retour au pays d’un Kényan qui vivait en RDC, et deux d’entre eux sont morts. Les autorités assurent maintenir une « surveillance renforcée », soulignant que «…
+- [24/12 05:00] Le Monde — Au Venezuela, six mois après les séismes, des bénévoles toujours à la recherche des corps perdus de La Guaira : « Je laisserai de la place à la douleur après ma mission »
+  https://www.lemonde.fr/international/article/2026/12/24/au-venezuela-six-mois-apres-les-seismes-des-benevoles-toujours-a-la-recherche-des-corps-perdus-de-la-guaira-je-laisserai-de-la-place-a-la-douleur-apres-ma-mission_6825035_3210.html
+  Des milliers de personnes sont portées disparues dans la zone où la terre a tremblé à deux reprises, le 24 juin, au nord de Caracas. Le bilan officiel, qui n’a pas été actualisé depuis fin août, fait état de plus de 6 5…
+- [24/12 04:13] Le Figaro — «Divorce du siècle» : en Corée du Sud, le patron de SK définitivement condamné à verser 661 millions d’euros à son ex-épouse
+  https://www.lefigaro.fr/international/divorce-du-siecle-en-coree-du-sud-le-patron-de-sk-definitivement-condamne-a-verser-661-millions-d-euros-a-son-ex-epouse-20261224
+  La Cour suprême sud-coréenne a confirmé jeudi le montant que Chey Tae-won, patron du conglomérat SK, devra verser à son ex-épouse, fille d’un ancien président du pays. Cette décision met fin à neuf ans de bataille judic…
+- [24/12 04:06] Ouest-France — Au moins une dizaine de morts en Afghanistan, parmi eux des enfants, dans des frappes pakistanaises
+  https://www.ouest-france.fr/monde/afghanistan/au-moins-une-dizaine-de-morts-en-afghanistan-parmi-eux-des-enfants-dans-des-frappes-pakistanaises-sur-fonds-de-tensions-politiques-5acaa9fe-ff44-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Des frappes pakistanaises ont fait au moins huit morts dans l’est de l’Afghanistan dans la nuit de mardi 22 à mercredi 23 décembre 2026, ont indiqué les autorités des deux pays. Islamabad précise avoir ciblé des taliban…
+- [24/12 03:36] Le Figaro — Singapour : la police abat un chauffeur de bus après une course-poursuite de deux heures
+  https://www.lefigaro.fr/international/singapour-la-police-abat-un-chauffeur-de-bus-apres-une-course-poursuite-de-deux-heures-20261224
+  Le chauffeur, un ressortissant indien de 40 ans, présentait selon la police des antécédents de troubles mentaux.
+- [24/12 03:01] Le Figaro — Bolivie : au moins 25 mineurs secourus après l’inondation d’une mine d’or
+  https://www.lefigaro.fr/international/bolivie-au-moins-25-mineurs-secourus-apres-l-inondation-d-une-mine-d-or-20261224
+  Trente-cinq ouvriers avaient été pris au piège mardi dans une mine d’or à Mapiri, à quelque 300 kilomètres de La Paz, à la suite de pluies torrentielles liées au phénomène climatique El Niño.
+- [24/12 02:26] Le Monde — Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump
+  https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html
+  Quelque 4 400 personnes n’ayant pas obtenu le statut de résident permanent devaient quitter le pays d’ici à la mi-février sous peine d’expulsion. Ils ont à présent jusqu’au 8 janvier pour présenter leurs arguments et «…
+- [24/12 01:00] Le Figaro — Guerre en Ukraine : Donald Trump dit s’attendre à ce que Kiev et Moscou «respectent pleinement» la trêve de Noël
+  https://www.lefigaro.fr/international/guerre-en-ukraine-donald-trump-dit-s-attendre-a-ce-que-kiev-et-moscou-respectent-pleinement-la-treve-de-noel-20261224
+  Le président américain a salué mercredi soir l’entrée en vigueur du cessez-le-feu de Noël, après une journée marquée par d’intenses bombardements russes.
+- [24/12 00:57] Ouest-France — « J’ai juste besoin de sauver ma peau » : en Haïti, 340 000 personnes ont besoin d’une « aide urgente » face aux gangs, alerte l’ONU
+  https://www.ouest-france.fr/monde/haiti/jai-juste-besoin-de-sauver-ma-peau-en-haiti-340-000-personnes-ont-besoin-dune-aide-urgente-face-aux-gangs-alerte-lonu-7df397f4-ff28-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Trois semaines après le début d’une vaste offensive des forces de sécurité haïtiennes contre les gangs dans la région de Carrefour, environ 340 000 personnes ont besoin d’une « aide urgente » a alerté mercredi 23 décemb…
+- [24/12 00:50] Le Monde — EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev
+  https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html
+  Le court cessez-le-feu attendu du 24 au 26 décembre est le premier à entrer en vigueur parmi les trois qui ont été convenus entre Moscou, Kiev et Washington pour les fêtes de fin d’année. « L’Ukraine est prête à assurer…
+- [24/12 00:38] Le Figaro — « Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin
+  https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223
+  REPORTAGE - Éclaboussée par un scandale de maltraitances et d’abus de commandement, cette unité d’assaut, dans son centre d’entraînement, doit composer avec les recrues d’une mobilisation qui s’essouffle.
+- [23/12 23:37] Le Figaro — Guerre en Ukraine : SpaceX reconnaît avoir limité certaines connexions militaires
+  https://www.lefigaro.fr/international/guerre-en-ukraine-spacex-reconnait-avoir-limite-certaines-connexions-militaires-20261223
+  Après les plaintes de Kiev concernant des coupures de connexion, l’entreprise américaine assure avoir rétabli certaines capacités pour les lignes militaires, tout en maintenant des limitations dans les zones contrôlées…
+- [23/12 23:29] Le Monde — Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet
+  https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html
+  Cette décision vise à « éviter des interruptions évitables à l’économie, alors que nous cherchons à rebâtir nos industries critiques », a affirmé le secrétaire au Trésor américain, Scott Bessent.
+- [23/12 23:29] franceinfo — La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]
+  Les observateurs internationaux européens restent prudents sur la capacité de la Russie à respecter le cessez-le-feu qui doit durer deux jours.
+- [23/12 23:25] Ouest-France — La Chine et les États-Unis prolongent leur trêve commerciale jusqu’à juillet 2027 malgré des tensions persistantes
+  https://www.ouest-france.fr/economie/commerce/la-chine-et-les-etats-unis-prolongent-leur-treve-commerciale-jusqua-juillet-2027-malgre-des-tensions-persistantes-06b19fc4-ff1e-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Washington et Pékin vont prolonger jusqu’au 10 juillet 2027 la trêve concernant les droits de douane entre les deux pays, a annoncé mercredi 23 décembre 2026 sur le réseau social X le secrétaire américain au Trésor, Sco…
+- [23/12 23:11] franceinfo — Samarcande, la cité ouzbèke de la Route de la soie aux mille couleurs
+  https://www.franceinfo.fr/economie/tourisme/samarcande-la-cite-ouzbeke-de-la-route-de-la-soie-aux-mille-couleurs_8342084.html#xtor=RSS-3-%5Bmonde%5D
+  Le "20 Heures" vous emmène ce soir dans une cité légendaire de la Route de la soie : Samarcande, en Ouzbékistan. Avec ses mosquées aux coupoles bleues et ses palais étincelants, la cité est l'une des plus vieilles ville…
+- [23/12 22:30] Ouest-France — Début de la trêve de Noël entre la Russie et l’Ukraine pour 48 heures
+  https://www.ouest-france.fr/europe/ukraine/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-pour-48-heures-cdb55db6-ff16-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  48 heures de répit. Une trêve est entrée en vigueur pour Noël mercredi 23 décembre 2026 à 23 heures entre la Russie et l’Ukraine. Elle s’achève vendredi 25 décembre au soir à la même heure.
+- [23/12 22:17] Le Figaro — «On a peut-être affaire à des apprentis narcos» : la banlieue de Rome confrontée à une mystérieuse série d’explosions
+  https://www.lefigaro.fr/international/on-a-peut-etre-affaire-a-des-apprentis-narcos-la-banlieue-de-rome-confrontee-a-une-mysterieuse-serie-d-explosions-20261223
+  RÉCIT - Plus de quarante engins artisanaux ont détoné cette année dans les quartiers est de la capitale italienne, sur fond de rivalité entre groupes impliqués dans le trafic de drogue.
+- [23/12 22:04] Le Monde — ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim
+  https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html
+  Ne parvenant pas à désigner un nouveau secrétaire général permanent, l’Assemblée générale a confirmé le choix par le Conseil de sécurité de cette haute responsable chargée de la gestion de l’organisation.
+- [23/12 22:00] franceinfo — La Russie frappe Kiev à quelques heures de la trêve de Noël
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-a-quelques-heures-de-la-treve-de-noel_8342033.html#xtor=RSS-3-%5Bmonde%5D
+  La Russie a lancé plusieurs vagues de missiles sur l’Ukraine, faisant plusieurs morts et des dizaines de blessés. À Kiev, les frappes ont provoqué des coupures de courant. Elles interviennent à quelques heures de l’entr…
+- [23/12 21:51] franceinfo — En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html#xtor=RSS-3-[lestitres]
+  Elle est censée apporter aux Ukrainiens une bouffée d’oxygène au milieu de l’enfer. Difficile de croire que la trêve de Noël aura lieu entre la Russie et l’Ukraine. Vladimir Poutine bombarde massivement et sans relâche…
+- [23/12 21:51] Le Monde — Afrique du Sud : six morts et 11 blessés frappés par la foudre lors d’un match de football
+  https://www.lemonde.fr/afrique/article/2026/12/23/afrique-du-sud-six-morts-et-11-blesses-frappes-par-la-foudre-lors-d-un-match-de-football_6824923_3212.html
+  La tragédie s’est produite à un moment où l’Afrique du Sud connaît un temps estival instable, avec de fortes chaleurs dans certaines régions tandis que d’autres sont touchées par des pluies intenses et des orages.
+- [23/12 21:50] franceinfo — La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim
+  https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html#xtor=RSS-3-[lestitres]
+  Les grandes puissances disposant d'un droit de véto n'arrivent pas à se mettre d'accord sur la personne qui succédera à Antonio Guterres
+- [23/12 21:50] Ouest-France — Une administratrice « astucieuse » : qui est Catherine Pollard, la Guyanienne qui devient secrétaire générale par intérim de l’Onu ?
+  https://www.ouest-france.fr/monde/organismes-internationaux/onu/une-administratrice-astucieuse-qui-est-catherine-pollard-la-guyanienne-qui-devient-secretaire-generale-par-interim-de-lonu-f7054538-fd44-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La diplomate originaire du Guyana deviendra la première femme à diriger l’Organisation des Nations unies à partir du 1er janvier 2027, à la place du Portugais Antonio Guterres. L’Assemblée générale a validé sa prise de…
+- [23/12 21:47] Le Figaro — « Inscrivez-vous en ligne pour être fusillés » : en Russie, un site parodique imitant le portail des services publics est devenu viral
+  https://www.lefigaro.fr/international/inscrivez-vous-en-ligne-pour-etre-fusilles-en-russie-un-site-parodique-imitant-le-portail-des-services-publics-est-devenu-viral-20261223
+  DÉCRYPTAGE - Le site a reçu des dizaines de milliers de visites en quelques jours ; un « flash mob » qui illustre, avec drôlerie et cynisme, le désabusement des citoyens face à une société à la fois hautement numérisée…
+- [23/12 21:47] Le Figaro — Divisé sur la succession d’Antonio Guterres, le Conseil de sécurité de l’ONU nomme Catherine Pollard secrétaire générale par intérim
+  https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221
+  La nomination du dixième secrétaire général de l’Organisation des Nations unies est bloquée par les dissensions du Conseil de sécurité, qui a désigné un successeur intérimaire en attendant de s’entendre sur un candidat.
+- [23/12 20:00] franceinfo — Le stade, espace de lutte féministe en Iran
+  https://www.franceinfo.fr/monde/iran/le-stade-espace-de-lutte-feministe-en-iran_8341637.html#xtor=RSS-3-%5Bmonde%5D
+  🇮🇷En Iran, la présence des femmes dans les stades est très récente : elle date de 2019, après la mort de la "Blue Girl", une supportrice iranienne condamnée pour avoir voulu assister à un match de football⚽. Aujourd'hui…
+- [23/12 19:58] Le Monde — En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño
+  https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html
+  Des précipitations particulièrement intenses touchent le pays d’Afrique de l’Est depuis plusieurs semaines, et avaient déjà causé la mort de sept personnes à Dar es-Salaam.
+- [23/12 19:50] Le Monde — Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño
+  https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html
+  Les opérations de recherche, de sauvetage et d’évacuation se prolongent mercredi à San Gaban, dans le sud-est du pays, particulièrement touché par les pluies torrentielles.
+- [23/12 19:44] franceinfo — "Cela nous fait rire" : des Russes hissent le drapeau soviétique à la frontière lituanienne avec Kaliningrad
+  https://www.franceinfo.fr/monde/russie/cela-nous-fait-rire-des-russes-hissent-le-drapeau-sovietique-a-la-frontiere-lituanienne-avec-kaliningrad_8341592.html#xtor=RSS-3-%5Bmonde%5D
+  Le drapeau de l'URSS est visible depuis la plupart des quartiers de Vistytis, ville frontalière avec l'exclave russe. Les habitants lituaniens y répondent avec des drapeaux ukrainiens et de leur pays, explique le média…
+- [23/12 19:26] Le Monde — Ce qu’il faut retenir de la première rencontre entre Donald Trump et Gadi Eisenkot, le nouveau premier ministre israélien
+  https://www.lemonde.fr/international/video/2026/12/23/ce-qu-il-faut-retenir-de-la-premiere-rencontre-entre-donald-trump-et-gadi-eisenkot-le-nouveau-premier-ministre-israelien_6824915_3210.html
+  Moins de deux semaines après son entrée en fonctions, Gadi Eisenkot s’est rendu brièvement en Floride pour une entrevue, qui semblait cordiale, avec le président américain. On vous explique de quoi ils ont parlé.
+- [23/12 19:23] Le Monde — En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée
+  https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html
+  Alors que les conservateurs du Parti populaire et le parti d’extrême droite Vox ont pris le contrôle des Cortes, les deux formations poursuivent dans la plus grande discrétion leurs négociations sur les conditions de le…
+- [23/12 19:09] Le Monde — Au Bangladesh, Sheikh Hasina, ex-première ministre condamnée à mort par contumace, prévoit de faire son retour samedi
+  https://www.lemonde.fr/international/article/2026/12/23/bangladesh-sheikh-hasina-ex-premiere-ministre-condamnee-a-mort-par-contumace-prevoit-de-faire-son-retour-samedi-dans-le-pays-en-proie-a-des-violentes-tensions_6824913_3210.html
+  La « bégum de fer », qui avait été jugée coupable de crimes contre l’humanité, s’était réfugiée en Inde. La perspective de son retour nourrit des violences meurtrières depuis novembre.
+- [23/12 18:16] franceinfo — VRAI OU FAUX. Le ministre des Affaires étrangères français, Jean-Noël Barrot, est-il vraiment entré dans Gaza ?
+  https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-ministre-des-affaires-etrangeres-francais-jean-noel-barrot-est-il-vraiment-entre-dans-gaza_8341232.html#xtor=RSS-3-%5Bmonde%5D
+  Le chef de la diplomatie française a annoncé lundi être entré dans ce territoire dévasté par les bombardements israéliens, "une première" depuis 2023. Si Jean-Noël Barrot a bien foulé le sol gazaoui d'un point de vue gé…
+- [23/12 18:15] Le Figaro — Attaques meurtrières, infrastructures détruites, plusieurs villes touchées… En Ukraine, pluie de missiles avant la trêve de Noël
+  https://www.lefigaro.fr/international/attaques-meurtrieres-infrastructures-detruites-plusieurs-villes-touchees-en-ukraine-pluie-de-missiles-avant-la-treve-de-noel-20261223
+  RÉCIT - La Russie a massivement bombardé Kiev et d’autres villes ukrainiennes, à la veille d’une trêve pour les fêtes de Noël, du 24 au 26 décembre, prévues par les deux pays.
+- [23/12 17:47] franceinfo — A Gaza, "ils ont besoin de tout" : le cardinal Pierbattista Pizzaballa lance un nouvel appel à la solidarité internationale
+  https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-ils-ont-besoin-de-tout-le-cardinal-pierbattista-pizzaballa-lance-un-nouvel-appel-a-la-solidarite-internationale_8341709.html#xtor=RSS-3-%5Bmonde%5D
+  Après avoir passé plusieurs jours dans l'enclave palestinienne, le cardinal a été bouleversé par les conditions de vie des Gazaouis.
+- [23/12 17:35] franceinfo — La Russie consacre 7 milliards d’euros pour des opérations de propagande et de désinformation
+  https://www.franceinfo.fr/monde/russie/la-russie-consacre-7-milliards-d-euros-pour-des-operations-de-propagande-et-de-desinformation_8341805.html#xtor=RSS-3-%5Bmonde%5D
+  La Russie a dépensé environ 7 milliards d’euros en 2026 pour des opérations de propagande et de désinformation, selon un rapport du Centre européen d’excellence pour la lutte contre les menaces hybrides.
+- [23/12 17:22] franceinfo — "La guerre fait rage à proximité de nos frontières et nous en ressentons les effets" : un "objet volant" en provenance de Russie abattu en Finlande
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-guerre-fait-rage-a-proximite-de-nos-frontieres-et-nous-en-ressentons-les-effets-un-objet-volant-en-provenance-de-russie-abattu-en-finlande_8341748.html#xtor=RSS-3-%5Bmonde%5D
+  "Je ne peux pas confirmer s'il s'agissait d'un drone ou d'un missile mais c'était un objet sans pilote", a précisé le chef de l'armée de l'air finlandais.
+- [23/12 16:59] Le Figaro — Sur fond de soupçons d’attaque russe, le pro-occidental Dejan Soskic nommé à la tête d’une Serbie en crise
+  https://www.lefigaro.fr/international/sur-fond-de-soupcons-d-attaque-russe-le-pro-occidental-dejan-soskic-nomme-a-la-tete-d-une-serbie-en-crise-20261223
+  DÉCRYPTAGE - Après des semaines de tractations, l’économiste a été désigné pour former un gouvernement, au moment où les suspicions de sabotage russe contre l’usine d’armement de Barić s’intensifient.
 - [23/12 13:03] Le Figaro — «Nous devons nous préparer à un scénario de reprise à haute intensité» : face au conflit en Iran, l’armée française se tient prête à Al-Dhafra
   https://www.lefigaro.fr/international/nous-devons-nous-preparer-a-un-scenario-de-reprise-a-haute-intensite-face-au-conflit-en-iran-l-armee-francaise-se-tient-prete-a-al-dhafra-20261223
   RÉCIT - Mis à rude épreuve au cours de la « guerre de quarante jours » entre les États-Unis et l’Iran au printemps dernier, les aviateurs français de la BA 104, aux Émirats arabes unis, se préparent à toutes les éventua…
-- [23/12 12:45] Le Monde — Emmanuel Macron et les Français, dix ans d’incompréhension réciproque
-  https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html
-  « Macron, histoire d’une révolution manquée » (4/7). Plébiscité en 2017, le chef de l’Etat, qui prétendait nouer une relation directe avec le peuple, s’en est peu à peu détaché. Sa politique a déçu et son style « jupité…
-- [23/12 12:22] Le Monde — Au Soudan du Sud, 115 personnes tuées après un vol de bétail
-  https://www.lemonde.fr/international/article/2026/12/23/au-soudan-du-sud-115-personnes-tuees-apres-un-vol-de-betail_6824866_3210.html
-  De nombreux conflits politiques et ethniques divisent le plus jeune pays du monde, indépendant de son voisin du nord depuis 2011.
-- [23/12 11:29] franceinfo — En Russie, la méfiance avant le début de la trêve de Noël avec l'Ukraine
-  https://www.franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html#xtor=RSS-3-%5Bmonde%5D
-  La première des trois trêves négociées entre les armées russes et ukrainiennes doit débuter mercredi soir. Au-delà de l'enjeu militaire, l'accord sert aussi d'outil diplomatique à Vladimir Poutine.
-- [23/12 11:24] Le Monde — EN DIRECT, guerre en Ukraine : à Kiev, les bombardements de la nuit ont fait quatre morts
-  https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html
-  Des bombardements nocturnes russes ont fait au moins dix morts dans le pays, à quelques heures de la trêve de Noël. Plusieurs vagues de drones et de missiles ont visé la capitale ukrainienne.
-- [23/12 11:00] Le Monde — Joan Chelimo, marathonienne : « En Afrique de l’Est, les athlètes féminines sont des cibles parce qu’elles remettent en cause les normes de genre »
-  https://www.lemonde.fr/afrique/article/2026/12/23/joan-chelimo-marathonienne-en-afrique-de-l-est-les-athletes-feminines-sont-des-cibles-parce-qu-elles-remettent-en-cause-les-normes-de-genre_6824860_3212.html
-  La championne kényano-roumaine, vainqueure du semi-marathon de Paris en 2024, revient, dans un entretien au « Monde », sur les raisons qui expliquent la surreprésentation de cas de féminicides dans la région. Début déce…
 - [23/12 09:00] Le Figaro — Dans la vallée du Rio Grande, le grand retour des électeurs hispaniques dans le camp démocrate
   https://www.lefigaro.fr/international/dans-la-vallee-du-rio-grande-le-grand-retour-des-electeurs-hispaniques-dans-le-camp-democrate-20261223
   LA BASCULE DU TEXAS (3/4) - À la frontière avec le Mexique, les électeurs hispaniques avaient plébiscité Trump en 2024 pour sa politique migratoire et ses positions conservatrices.
@@ -71,134 +128,89 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [22/12 23:10] Le Figaro — Corruption, jeux de pouvoir… L’ombre de la Russie derrière l’explosion meurtrière d’une usine de TNT en Serbie
   https://www.lefigaro.fr/international/corruption-jeux-de-pouvoir-l-ombre-de-la-russie-derriere-l-explosion-meurtriere-d-une-usine-de-tnt-en-serbie-20261222
   REPORTAGE - Après la catastrophe du 12 décembre, les habitants de Baric tentent de reconstruire, entre soupçon de sabotage et défiance envers le pouvoir.
-- [22/12 22:51] Le Monde — Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche
-  https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html
-  Jarrod Agen, spécialiste des questions énergétiques, devra imposer sa marque à la communication présidentielle alors que la Maison Blanche renouvelle aussi son porte-parolat début janvier.
-- [22/12 22:46] Le Figaro — Zohran Mamdani, de militant socialiste à maire de New York pragmatique
-  https://www.lefigaro.fr/international/zohran-mamdani-de-militant-socialiste-a-maire-de-new-york-pragmatique-20261222
-  Depuis sa prise de fonctions le 1er janvier 2026, l’ancien militant chez les Socialistes démocrates d’Amérique modère son discours pour tenter d’appliquer les mesures phares de sa campagne électorale.
-- [22/12 21:09] Le Figaro — Au Liban, le drôle de panachage d'Emmanuel Macron, arborant en même temps costume de ville et veste de treillis militaire
-  https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222
-  La tenue du président, mi-civile, mi-militaire, a suscité de nombreuses moqueries sur les réseaux sociaux, voire de l’agacement. Pour les militaires, le panachage est rigoureusement prohibé.
-- [22/12 21:00] Le Figaro — Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts
-  https://www.lefigaro.fr/international/ukraine-sous-un-deluge-de-bombes-russes-zaporijjia-nouvelle-cible-de-la-guerre-des-ponts-20261222
-  DÉCRYPTAGE - Les frappes ont été multipliées par cinq le mois dernier contre cette ville de 700 000 habitants située dans le sud du pays. Une situation que Volodymyr Zelensky juge « extrêmement difficile ».
-- [22/12 20:58] Le Monde — En Slovénie, l’adoption d’une loi visant les financements étrangers des ONG ravive les craintes d’une dérive autoritaire
-  https://www.lemonde.fr/international/article/2026/12/22/en-slovenie-l-adoption-d-une-loi-visant-les-financements-etrangers-des-ong-ravive-les-craintes-d-une-derive-autoritaire_6824563_3210.html
-  Le texte vise à interdire la participation des organisations de la société civile aux campagnes des élections ou des référendums en cas de financements extérieurs à la Slovénie. L’« autoritarisme » du premier ministre s…
-- [22/12 20:56] Le Figaro — Héliports, bâtiments, route : que construit la Russie sur l’île de Moshchny, aux portes de l’OTAN ?
-  https://www.lefigaro.fr/international/heliports-batiments-route-que-construit-la-russie-sur-l-ile-de-moshchny-aux-portes-de-l-otan-20261222
-  Des images satellites révèlent un vaste chantier sur cette île russe située entre la Finlande et l’Estonie. Moscou pourrait vouloir en faire un avant-poste stratégique, mais sa position la rend vulnérable.
-- [22/12 15:59] Le Monde — Explosion au port de Beyrouth : l’ex-président Michel Aoun accuse la justice libanaise d’avoir « bradé le sang des victimes »
-  https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html
-  L’ancien chef de l’Etat libanais, visé par une procédure judiciaire inédite liée à sa responsabilité présumée dans l’explosion survenue en août 2020, dénonce une décision couvrant « un arrangement » aux dépens des victi…
-- [22/12 14:33] Le Figaro — Gaza, Iran et aide militaire : aux États-Unis, Gadi Eisenkot va tenter d’amadouer Donald Trump
-  https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222
-  DÉCRYPTAGE - Le chef du gouvernement israélien va rencontrer pour la première fois mardi le président américain en Floride et tenter d’établir un contrat de confiance avec lui.
-- [22/12 13:01] Le Figaro — «Je viens d’entrer à Gaza», «levée du blocus» : les exagérations de Jean-Noël Barrot lors de sa visite au poste-frontière de Kerem Shalom
-  https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222
-  LA VÉRIF’ - Dans une singulière mise en scène relayée sur ses réseaux sociaux lundi 21 décembre, le ministre français des Affaires étrangères se félicite d’avoir «fait passer un convoi humanitaire de sept camions».
-- [22/12 13:00] Le Figaro — «Un monarque non élu prenant la défense de pairs non élus» : la Chambre des lords au cœur d’une bataille entre le roi Charles III et le gouvernement
-  https://www.lefigaro.fr/international/un-monarque-non-elu-prenant-la-defense-de-pairs-non-elus-la-chambre-des-lords-au-coeur-d-une-bataille-entre-le-roi-charles-iii-et-le-gouvernement-20261222
-  DÉCRYPTAGE - L’annonce par le premier ministre britannique Andy Burnham d’une réforme radicale de la Haute Assemblée enflamme le royaume et promet de rudes débats à venir.
 
 ## France
-- [23/12 16:07] Le Figaro — EN DIRECT - Présidentielle 2027 : François Bayrou, Henri Guaino, Xavier Bertrand… «Ces droites de gauche», tance David Lisnard
-  https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-fustige-ceux-qui-perdent-leur-temps-a-emettre-des-reserves-sur-son-projet-20261223
-  Le candidat Nouvelle Énergie à la présidentielle continue à talonner le candidat de La France insoumise Jean-Luc Mélenchon au premier tour, selon un sondage publié lundi.
-- [23/12 16:06] Ouest-France — Un doigt robotique permet à des volontaires de ressentir différentes textures même lorsqu’il est éteint, selon une étude
-  https://www.ouest-france.fr/sciences/un-doigt-robotique-permet-a-des-volontaires-de-ressentir-differentes-textures-meme-lorsquil-est-eteint-selon-une-etude-c14f0518-fedf-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Des expériences menées par les chercheurs de Cambridge (Royaume-Uni) tendent à montrer que des personnes équipées d’une prothèse de doigt peuvent distinguer la dureté et la rugosité des surfaces. Pour cela, encore faut-…
-- [23/12 16:05] Le Figaro — Présidentielle : parrainages, candidatures, campagne, temps de parole… Tout ce qui évolue avec le changement de date
+- [24/12 04:51] Le Monde — IA : un audit évoque des dérapages de plus en plus difficiles à détecter des modèles de pointe d’Anthropic
+  https://www.lemonde.fr/pixels/article/2026/12/24/ia-un-audit-evoque-des-derapages-de-plus-en-plus-difficiles-a-detecter-des-modeles-de-pointe-d-anthropic_6825032_4408996.html
+  Dans le cadre de leurs travaux, les évaluateurs ont pu, grâce aux accès donnés par le géant américain, créer des groupes d’agents pour observer leurs actions et identifier d’éventuelles sorties de route.
+- [24/12 00:33] Le Monde — RER B : le trafic restera partiellement interrompu jusqu’à la fin de la semaine après l’incendie à Massy-Palaiseau
+  https://www.lemonde.fr/economie/article/2026/12/24/rer-b-le-trafic-restera-partiellement-interrompu-jusqu-a-la-fin-de-la-semaine-apres-l-incendie-a-massy-palaiseau_6824932_3234.html
+  En raison de réparations complexes, la circulation entre les gares d’Antony et du Guichet reste suspendue. Sur le reste de la ligne, environ deux trains sur trois sont prévus sur le tronçon central, et trois trains sur…
+- [23/12 22:28] franceinfo — "C'est beaucoup trop cher" : pourquoi certains automobilistes boudent l'autoroute A69 ?
+  https://www.franceinfo.fr/environnement/crise-climatique/chantier-de-l-autoroute-a69/c-est-beaucoup-trop-cher-pourquoi-certains-automobilistes-boudent-l-autoroute-a69_8342060.html#xtor=RSS-3-[lestitres]
+  Ouverte le 6 novembre, l'autoroute A69 entre Toulouse et Castres divise toujours les automobilistes. Si certains apprécient le temps gagné sur leurs trajets quotidiens, la plupart jugent le péage trop cher et continuent…
+- [23/12 21:57] Le Figaro — Pourquoi l’identité catholique resurgit en France ?
+  https://www.lefigaro.fr/actualite-france/pourquoi-l-identite-catholique-resurgit-en-france-20261223
+  RÉCIT - Le nouvel attrait pour l’Église relance le débat sur la place du catholicisme dans la société. La foi et les valeurs chrétiennes rassurent en temps de crise.
+- [23/12 21:29] Le Monde — La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita
+  https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html
+  Quatre atolls de la collectivité d’outre-mer de l’océan Pacifique sont menacés depuis mardi par le vent, la pluie et un risque de submersion par les vagues.
+- [23/12 21:03] franceinfo — Les dates de l’élection présidentielle avancées aux 11 et 25 avril
+  https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D
+  Les dates de l'élection présidentielle 2027 vont être finalement avancées aux 11 et 25 avril. Une option choisie par le président de la République Emmanuel Macron, après avoir demandé au ministre de l'Intérieur Laurent…
+- [23/12 20:31] franceinfo — Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron
+  https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html#xtor=RSS-3-%5Bpolitique%5D
+  Les dates de l'élection présidentielle 2 027 viennent d'être avancées d'une semaine par Emmanuel Macron, ce mercredi 23 décembre. Le scrutin aura lieu les 11 et 25 avril prochains, comme le demandaient plusieurs candida…
+- [23/12 20:27] Le Monde — Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes
+  https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html
+  Alors que les épidémies de grippe, de Covid-19 et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique po…
+- [23/12 19:30] Le Figaro — « Ce n’est plus aussi rédhibitoire et disqualifiant qu’avant » : du RN à LFI, un socle électoral qui résiste aux accusations d’antisémitisme
+  https://www.lefigaro.fr/elections/presidentielles/ce-n-est-plus-aussi-redhibitoire-et-disqualifiant-qu-avant-du-rn-a-lfi-un-socle-electoral-qui-resiste-aux-accusations-d-antisemitisme-20261223
+  RÉCIT - Si Marine Le Pen et Jean-Luc Mélenchon restent solidement installés en tête des intentions de vote au premier tour de la présidentielle, les polémiques qui visent leur parti depuis la rentrée pourraient toutefoi…
+- [23/12 19:28] Le Figaro — «En cas de problème, c’est le moyen de paiement le plus fiable» : qui sont ces Français qui conservent encore de l’argent liquide ?
+  https://www.lefigaro.fr/conjoncture/en-cas-de-probleme-c-est-le-moyen-de-paiement-le-plus-fiable-qui-sont-ces-francais-qui-conservent-encore-de-l-argent-liquide-20261223
+  Face à la multiplication des cyberattaques visant notamment le secteur bancaire, une responsable de la Banque centrale européenne (BCE) a récemment incité les consommateurs à garder une petite réserve de cash chez eux p…
+- [23/12 19:00] Le Monde — Dans « Le Maillon fort », l’écrivain et résistant Nuto Revelli redonne voix au chœur des paysannes du Piémont
+  https://www.lemonde.fr/livres/article/2026/12/23/dans-le-maillon-fort-l-ecrivain-et-resistant-nuto-revelli-redonne-voix-au-ch-ur-des-paysannes-du-piemont_6824912_3260.html
+  Constatant le silence des femmes de la campagne, l’ancien soldat a recueilli leurs bouleversants témoignages dans le nord de l’Italie, au cours des années 1970.
+- [23/12 19:00] Le Monde — Elections dans la fonction publique : derrière le regain de participation, une très forte colère
+  https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html
+  Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée. La CGT conserve la première place.
+- [23/12 18:00] Le Monde — « La quatrième chimio de notre fils est annulée, un torrent de larmes nous submerge » : le jour où Vincent a pleuré de joie
+  https://www.lemonde.fr/intimites/article/2026/12/23/la-quatrieme-chimio-de-notre-fils-est-annulee-un-torrent-de-larmes-nous-submerge-le-jour-ou-vincent-a-pleure-de-joie_6824907_6190330.html
+  « Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Vincent, 44 ans, professionnel de santé à Clermont-Ferrand, revient sur le cancer de son f…
+- [23/12 17:47] franceinfo — Budget : "peut-être aurait-on pu résister au RN sur les retraites", déclare Agnès Pannier-Runacher
+  https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D
+  Agnès Pannier-Runacher, députée du Pas-de-Calais, ancienne ministre de la Transition écologique, liste trois mesures du budget 2027, qu’elle qualifie de "très mauvais" : indemnités de licenciement taxées, contrats photo…
+- [23/12 17:00] Le Monde — Une superlune sera visible cette nuit en France : nos explications sur les différents « types » de lune qui existent
+  https://www.lemonde.fr/sciences/article/2026/12/23/superlune-lune-bleue-lune-de-sang-quelles-sont-les-differences-entre-tous-ces-types-de-pleine-lune_6655920_1650685.html
+  A l’occasion de la superlune qui devrait briller dans nos ciels dans la nuit du 23 au 24 décembre, « Le Monde » fait le point sur ce que dit l’astronomie des différentes teintes ou tailles que peuvent prendre les pleine…
+- [23/12 16:19] Le Figaro — Présidentielle : parrainages, candidatures, campagne, temps de parole… Tout ce qui évolue avec le changement de date
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-parrainages-candidatures-campagne-temps-de-parole-tout-ce-qui-evolue-avec-le-changement-de-date-20261223
   FOCUS - Avec la décision d’Emmanuel Macron d’avancer le scrutin d’une semaine, c’est toute l’organisation de la campagne qui est bouleversée. Explications.
-- [23/12 16:03] Ouest-France — Présidentielle 2027 : les dates de l’élection vont changer, le scrutin avancé aux dimanches 11 et 25 avril
-  https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-dates-de-lelection-vont-changer-le-scrutin-avance-aux-dimanches-11-et-25-avril-f941de54-fd0f-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Emmanuel Macron et le gouvernement ont tranché : les dates de l’élection présidentielle vont être avancées d’une semaine, a annoncé l’Elysée, ce mercredi. Plusieurs candidats, mais aussi le président du Sénat, Gérard La…
-- [23/12 16:03] Le Figaro — Présidentielle 2027 : l’élection avancée d’une semaine, aux 11 et 25 avril prochains
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-l-election-avancee-d-une-semaine-aux-11-et-25-avril-prochains-20261223
-  «Après nouvelle consultation des forces politiques», l’Élysée a annoncé dans un communiqué qu’Emmanuel Macron avait décidé d’accéder à la demande formulée par une majorité de candidats, allant de la gauche socialiste ju…
-- [23/12 16:00] franceinfo — Présidentielle 2027 : les dates de l'élection avancées d'une semaine, suivez les réactions politiques
-  https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html#xtor=RSS-3-[lestitres]
-  Les dates de l'élection présidentielle 2027 vont être finalement avancées au 11 et 25 avril, au lieu du 18 avril et du 2 mai.
-- [23/12 16:00] franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée
-  https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-[lestitres]
+- [23/12 16:17] franceinfo — Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?
+  https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-%5Bpolitique%5D
+  La présidentielle pourrait vous donner des idées de cadeaux : mugs, tee-shirts, peluches… Tous les candidats ont leurs produits fétiches. Toutefois, le made in France n'est pas toujours d'actualité.
+- [23/12 16:11] Le Monde — Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril
+  https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html
+  Ces nouvelles dates chevauchent les vacances scolaires des trois zones, qui s’étalent du 3 avril au 2 mai. Mais une grande majorité des partis politiques avaient contesté le choix initial de convocation des électeurs le…
+- [23/12 16:10] franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée
+  https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-%5Bpolitique%5D
   A l'exception de Jean-Luc Mélenchon, les candidats à la présidentielle plaidaient pour un changement des dates afin d'éviter que le second tour n'intervienne au lendemain du 1er-Mai et des manifestations. Après plusieur…
-- [23/12 16:00] Ouest-France — Dans ce village de Maine-et-Loire, cette roche monumentale tournerait trois fois sur elle-même la nuit de Noël
-  https://www.ouest-france.fr/pays-de-la-loire/torfou-49660/dans-ce-village-de-maine-et-loire-cette-roche-monumentale-tournerait-trois-fois-sur-elle-meme-la-nuit-de-noel-41a946b4-fd1f-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  C’est l’une des légendes qui entoure cette roche monumentale, posée à Torfou dans le Maine-et-Loire. Alors, rien de tel qu’une bonne marche pour approcher cette curiosité !
-- [23/12 15:54] Ouest-France — États-Unis. Des vétérinaires implantent avec succès un pacemaker à un chimpanzé
-  https://www.ouest-france.fr/societe/animaux/etats-unis-des-veterinaires-implantent-avec-succes-un-pacemaker-a-un-chimpanze-1159613a-fedf-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Après la dégradation de sa santé cardiaque, un chimpanzé vivant dans un zoo en Floride (États-Unis) s’est vu implanter un pacemaker, a annoncé une clinique vétérinaire, mardi 22 décembre. Grâce à l’appareil médical, le…
 - [23/12 15:51] Le Monde — La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027
   https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html
   Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées…
-- [23/12 15:50] Ouest-France — Les virements bancaires standards interrompus pendant les fêtes de fin d’année, des perturbations également annoncées sur Wero
-  https://www.ouest-france.fr/economie/banques-finance/les-virements-bancaires-standards-interrompus-pendant-les-fetes-de-fin-dannee-des-perturbations-egalement-annoncees-sur-wero-2bf607bc-fed2-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les virements bancaires standards seront bloqués pendant les fêtes de fin d’année. La raison ? Les systèmes de règlement des paiements, exploités par la Banque centrale européenne (BCE), sont fermés les week-ends et cer…
-- [23/12 15:45] Le Figaro — Nouvel An : certains abonnés EDF vont-ils à nouveau payer leur électricité plus cher ce 31 décembre ?
-  https://www.lefigaro.fr/conjoncture/nouvel-an-certains-abonnes-edf-vont-ils-a-nouveau-payer-leur-electricite-plus-cher-ce-31-decembre-20261223
-  Après la polémique autour du prix du kilowattheure lors du réveillon de la Saint-Sylvestre 2025, la Commission de régulation de l’énergie (CRE) a depuis changé les règles du jeu. Les tarifs ne sont pas pour autant garan…
-- [23/12 15:42] Le Figaro — « Les cow-boys meurent aussi » : l’hommage d’Éric Neuhoff, de l’Académie française, à Clint Eastwood
-  https://www.lefigaro.fr/vox/culture/les-cow-boys-meurent-aussi-l-hommage-d-eric-neuhoff-de-l-academie-francaise-a-clint-eastwood-20261223
-  La disparition de l’acteur et réalisateur américain à l’âge de 96 ans signe la fin d’une époque pour Hollywood. On ne connaît pas de successeur à ce parfait héros solitaire de l’Amérique, déplore notre critique.
-- [23/12 15:42] Le Figaro — Mort de Clint Eastwood : du jazz à la country, sa passion secrète pour la musique
-  https://www.lefigaro.fr/cinema/du-jazz-a-la-country-la-musique-passion-secrete-de-clint-eastwood-20241116
-  RÉCIT - Inséparable compagne de sa jeunesse, elle assura ses premiers succès sentimentaux, mais se refusa à lui quand il voulut lui dédier sa vie, avant d’être un des acteurs principaux de son cinéma.
-- [23/12 15:41] Le Figaro — Pourquoi Paris veut désormais rendre hommage aux travailleurs immigrés chaque 1er janvier
-  https://www.lefigaro.fr/actualite-france/pourquoi-paris-veut-desormais-rendre-hommage-aux-travailleurs-immigres-chaque-1er-janvier-20261223
-  Les élus de la capitale ont approuvé, jeudi 17 décembre, une série de mesures destinées à honorer la mémoire des immigrés ayant contribué à la reconstruction de la France après 1945, dont la création d’une commémoration…
-- [23/12 15:33] Le Figaro — Clint Eastwood : l’éternelle silhouette de cow-boy qui fait encore rêver la mode
-  https://madame.lefigaro.fr/style/clint-eastwood-l-eternelle-silhouette-de-cow-boy-qui-fait-encore-rever-la-mode-20261223
-  Acteur et réalisateur d’exception décédé à l’âge de 96 ans ce mardi 22 décembre, c’est aussi pour son style que la légende d’Hollywood restera gravée dans les mémoires.
-- [23/12 15:30] Ouest-France — France 3 bouscule sa programmation du mercredi 23 décembre pour rendre hommage à William Sheller
-  https://programmetv.ouest-france.fr/chaines/programme-tv-france-3-80/france-3-bouscule-sa-programmation-du-mercredi-23-decembre-pour-rendre-hommage-a-william-sheller-20afd74c-fec4-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  France 3 modifie sa programmation du 23 décembre, jour des obsèques de William Sheller, mort le 17 décembre à 80 ans. La chaîne rediffuse « Le Divan » que Marc-Olivier Fogiel lui avait consacré en 2018.
-- [23/12 15:27] Le Figaro — Dix ans d’amour discret : Christina Sandera, la dernière compagne de la vie de Clint Eastwood
-  https://madame.lefigaro.fr/cinema/dix-ans-d-amour-discret-christina-sandera-la-derniere-compagne-de-la-vie-de-clint-eastwood-20261223
-  Clint Eastwood est mort, mardi 22 décembre à l’âge de 96 ans. En 2024, le célèbre réalisateur perdait sa compagne, Christina Sandera, avec qui il a vécu une histoire d’amour sereine pendant dix ans, jusqu’à son décès br…
-- [23/12 15:21] Le Figaro — Jusqu’à 18°C à Perpignan, du soleil en montagne : découvrez la météo du jeudi 24 décembre, jour du réveillon de Noël
-  https://www.lefigaro.fr/meteo/jusqu-a-180c-a-perpignan-du-soleil-en-montagne-decouvrez-la-meteo-du-jeudi-24-decembre-jour-du-reveillon-de-noel-20261223
-  Après plusieurs jours de perturbation, le calme revient pour le réveillon de Noël. Si la grisaille persiste sur une grande partie du pays, le sud bénéficiera d’une douceur remarquable pour la saison, avec une ambiance p…
-- [23/12 15:21] franceinfo — "Un risque majeur de discrimination" : de nouvelles exigences pour les élèves en situation de handicap qui passent les concours des écoles d'ingénieurs
-  https://www.franceinfo.fr/sante/handicap/un-risque-majeur-de-discrimination-de-nouvelles-exigences-pour-les-eleves-en-situation-de-handicap-qui-passent-les-concours-aux-ecoles-d-ingenieurs_8341493.html#xtor=RSS-3-[lestitres]
-  "Ces nouvelles modalités représentent un risque majeur de discrimination quant à l'accès à l'enseignement supérieur", estiment La Fage, première organisation étudiante, et le bureau national des élèves ingénieurs.
 - [23/12 15:14] Le Figaro — Olivier Bonnassies : « Si Jésus est vraiment ressuscité, alors tout change, absolument tout »
   https://www.lefigaro.fr/actualite-france/olivier-bonnassies-si-jesus-est-vraiment-ressuscite-alors-tout-change-absolument-tout-20261223
   ENTRETIEN - Ancien élève de Polytechnique, l’essayiste vient de publier un ouvrage, 1 000 raisons de croire en Jésus, aux Éditions Guy Trédaniel, après son best-seller Dieu, la science, les preuves, écrit avec Michel-Yv…
 - [23/12 15:08] Le Monde — La Ville de Paris met à l’abri près de 200 jeunes personnes migrantes
   https://www.lemonde.fr/societe/article/2026/12/23/la-ville-de-paris-met-a-l-abri-pres-de-200-jeunes-personnes-migrantes_6824880_3224.html
   Depuis plusieurs semaines, ces personnes dormaient devant une résidence d’artistes non loin de l’Hôtel de ville.
-- [23/12 14:18] franceinfo — "Qu'est-ce qui vous fait dire que le nougat est fabriqué à Montélimar ?" : sur les marchés de Noël, la répression des fraudes traque les arnaques
-  https://www.franceinfo.fr/economie/fraude/reportage-qu-est-ce-qui-vous-fait-dire-que-le-nougat-est-fabrique-a-montelimar-sur-les-marches-de-noel-la-repression-des-fraudes-traque-les-arnaques_8341289.html#xtor=RSS-3-[lestitres]
-  Indications trompeuses, hygiène douteuse… A quelques jours des fêtes, les agents de la répression des fraudes organisent des inspections inopinées sur les marchés de Noël.
-- [23/12 14:00] franceinfo — Les Français ont encore davantage retiré que déposé sur le Livret A en novembre, à cause de son taux jugé moins attractif que d'autres placements
-  https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-[lestitres]
-  Le placement le plus populaire est rémunéré à 1,7%, mais ce taux devrait augmenter en 2027 du fait de l'inflation. En novembre, le total des sommes placées sur des Livrets A a diminué de près de 600 millions d'euros.
-- [23/12 14:00] Le Monde — La mort de Lance Henriksen, « bad guy » du cinéma hollywoodien et célèbre méchant dans « Aliens » et « Terminator »
-  https://www.lemonde.fr/disparitions/article/2026/12/23/la-mort-de-lance-henriksen-bad-guy-du-cinema-hollywoodien-et-celebre-mechant-dans-aliens-et-terminator_6824877_3382.html
-  S’il a rarement tenu le rôle principal des films dans lesquels il est apparu, l’acteur au visage inquiétant, mort le 17 décembre, aura joué dans de nombreux films d’action, d’horreur et de science-fiction des années 198…
-- [23/12 14:00] Le Monde — Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée
-  https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html
-  « La France sous dépendances » (7/8). Lancée dans les années 1960, la stratégie d’indépendance dans la défense a permis de créer une industrie capable de répondre aux besoins de la dissuasion nucléaire et des armées. Ma…
-- [23/12 13:04] Le Monde — A Paris, deux personnes sont mortes dans l’incendie d’une chambre de bonne dans le 16ᵉ arrondissement
-  https://www.lemonde.fr/societe/article/2026/12/23/a-paris-deux-personnes-sont-mortes-dans-l-incendie-d-une-chambre-de-bonne-dans-le-16-arrondissement_6824869_3224.html
-  « Une personne, légèrement intoxiquée aux fumées a été transportée à l’hôpital » et « l’immeuble a été évacué », a fait savoir le parquet de Paris, qui a ouvert une enquête pour déterminer les causes de la mort.
 - [23/12 12:50] Le Figaro — «Pendant cette période, on doit faire diversion» : à Soissons, le Noël des enfants placés, entre frères et sœurs mais loin de leurs parents
   https://www.lefigaro.fr/actualite-france/pendant-cette-periode-on-doit-faire-diversion-a-soissons-le-noel-des-enfants-places-entre-freres-et-soeurs-mais-loin-de-leurs-parents-20261223
   REPORTAGE - Au village Action Enfance de Soissons, la plupart des enfants placés n’iront pas dans leur famille pour Noël. Leurs éducateurs se donnent donc un mal de chien pour les émerveiller. Le Figaro a pu assister à…
+- [23/12 12:45] Le Monde — Emmanuel Macron et les Français, dix ans d’incompréhension réciproque
+  https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html
+  « Macron, histoire d’une révolution manquée » (4/7). Plébiscité en 2017, le chef de l’Etat, qui prétendait nouer une relation directe avec le peuple, s’en est peu à peu détaché. Sa politique a déçu et son style « jupité…
 - [23/12 12:42] Le Figaro — Guides de survie pour Noël : comment parler en famille des enjeux de la présidentielle sans s’étriper avant la bûche
   https://www.lefigaro.fr/actualite-france/guides-de-survie-pour-noel-comment-parler-en-famille-des-enjeux-de-la-presidentielle-sans-s-etriper-avant-la-buche-20261223
   Le Figaro a lu avec attention deux ouvrages adressés aux Français qui ont la chance de pouvoir parler d’écologie ou des origines de l’écriture inclusive quand ils se retrouvent à douze autour d’une table bruyante.
 - [23/12 12:33] franceinfo — "La dynamique est de notre côté" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?
-  https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Bpolitique%5D
   Malgré le soutien des Ecologistes à Jean-Luc Mélenchon, le candidat de Place publique a enregistré plusieurs soutiens de poids en décembre. Dès la rentrée, l'essayiste veut réduire l'écart face aux favoris des sondages,…
 - [23/12 11:46] franceinfo — ÉDITO. David Lisnard : le casting de ses soutiens
   https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D
   Entre piliers du macronisme, Sarah Knafo ou encore Patrick Sébastien... Le maire de Cannes et candidat à la présidentielle David Lisnard attire des profils pour le moins hétéroclites.
-- [23/12 11:23] Le Monde — Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie
-  https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html
-  Les Français ont retiré 590 millions d’euros de plus qu’ils n’en ont déposé sur les Livrets A le mois dernier. Cette situation dite de « décollecte nette » frappe désormais presque chaque mois ce produit d’épargne régle…
 - [23/12 09:33] franceinfo — La cour d’appel écarte l’immunité parlementaire de Nadine Morano et relance l’instruction, dans l'affaire d'un tweet contre la Marche des fiertés
   https://www.franceinfo.fr/politique/ump/nadine-morano/la-cour-d-appel-ecarte-l-immunite-parlementaire-de-nadine-morano-et-relance-l-instruction-dans-l-affaire-d-un-tweet-contre-la-marche-des-fiertes_8341178.html#xtor=RSS-3-%5Bpolitique%5D
   L'association Stop homophobie annonce mercredi que la cour d'appel de Paris a infirmé le non-lieu en faveur l'eurodéputée, dans l'affaire liée à la publication d'un tweet après la Marche des fiertés de 2018. L'informati…
@@ -217,107 +229,71 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [23/12 01:02] Le Monde — Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité
   https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html
   Le dossier de l’adolescent de 14 ans, qui avait affirmé que le président lui avait proposé une possible immersion dans les cuisines du palais, sera « transmis à des structures spécialisées pour son profil et son âge »,…
-- [22/12 22:58] franceinfo — Présidentielle 2027 : "Aucun déplacement" ni "aucune réunion politique" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets
-  https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D
-  Le ministre de l'Intérieur leur demande également de porter "une attention toute particulière aux permanences électorales et aux sièges de campagne, en y assurant une vigilance accrue".
-- [22/12 22:27] franceinfo — Hamza "La Douane" ne fera pas de stage à l'Elysée car il ne remplit pas "les conditions d'exemplarité requises", affirme la présidence
-  https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-%5Bpolitique%5D
-  Le collégien de 14 ans, devenu célèbre sur les réseaux sociaux, avait annoncé qu'il avait un entretien mardi à la présidence pour une demande de stage, quelques jours après une rencontre
-- [22/12 22:08] Le Monde — Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic
-  https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html
-  Le militant de 23 ans, adjoint au maire de Marseille, a quitté Les Ecologistes pour rejoindre la campagne du candidat social-démocrate. Il devrait superviser un plan de lutte contre le narcotrafic, attendu en janvier 20…
-- [22/12 22:00] franceinfo — Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a "déclaré la guerre aux médias"
-  https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-%5Bpolitique%5D
-  Le dirigeant de l'ONG de défense de la liberté de la presse s'alarme mardi des nombreux messages et déclarations hostiles aux journalistes du candidat à la présidentielle de La France insoumise.
-- [22/12 21:46] franceinfo — Ralliement d'Amine Kessaci à Raphaël Glucksmann : "Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas", assure François Kalfon, eurodéputé PS
-  https://www.franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html#xtor=RSS-3-%5Bpolitique%5D
-  Invité du "Duel" politique d'"Avant le 20h" face à Olivier Becht, député apparenté EPR et candidat "Sans étiquette" à la présidentielle, François Kalfon est revenu sur le soutien du militant anti-narcotrafic Amine Kessa…
-- [22/12 21:36] Le Monde — Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir
-  https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html
-  L’ancien ministre de l’économie, qui a renoncé à se présenter, estime que seul un projet « radical » peut l’emporter en 2027 et se félicite de la montée en puissance du maire de Cannes. Néanmoins, il formule un certain…
-- [22/12 20:29] Le Figaro — Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue
-  https://www.lefigaro.fr/actualite-france/meurtres-enlevements-incendies-menaces-les-villes-du-nord-gangrenees-par-la-violence-du-trafic-de-drogue-20261222
-  RÉCIT - Après les deux fusillades qui ont eu lieu le week-end dernier, en moins de 24 heures, à Lille et Roubaix, faisant trois morts, la piste de règlements de comptes est privilégiée. Une nouvelle démonstration de la…
-- [22/12 20:13] Le Figaro — Bac dépassé, orientation par l’échec, impact de l’IA… La Cour des comptes appelle à fixer « un cap stratégique clair » pour les universités
-  https://www.lefigaro.fr/actualite-france/bac-depasse-orientation-par-l-echec-impact-de-l-ia-la-cour-des-comptes-appelle-a-fixer-un-cap-strategique-clair-pour-les-universites-20261222
-  DÉCRYPTAGE - Dans une note datée du 20 décembre, les magistrats excluent un scénario de « réinvestissement public massif ». Ils préconisent une « réforme structurelle », qui mettrait à l’honneur les filières « technique…
-- [22/12 20:03] Le Monde — Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité
-  https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html
-  La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistan…
-- [22/12 19:45] Le Figaro — « C’est une crise inédite » : les saisies de cocaïne ont atteint des records en 2025 selon l’Ofast
-  https://www.lefigaro.fr/actualite-france/c-est-une-crise-inedite-les-saisies-de-cocaine-ont-atteint-des-records-en-2025-selon-l-ofast-20261222
-  DÉCRYPTAGE - Les saisies de cocaïne ont bondi de 263 % entre 2023 et 2025, atteignant un niveau sans précédent en France. Derrière ces volumes, une poignée de réseaux, majoritairement français, pilotent l’essentiel des…
-- [22/12 18:45] Le Figaro — Plus de sélection à l’entrée, cursus adaptés au marché du travail… Un think-tank veut révolutionner l’université publique
-  https://www.lefigaro.fr/actualite-france/plus-de-selection-a-l-entree-cursus-adaptes-au-marche-du-travail-un-think-tank-veut-revolutionner-l-universite-publique-20261222
-  EXCLUSIF – Le cercle de réflexion libéral Hémisphère droit propose une série de mesures pour en finir avec le taux d’échec massif de certaines formations proposées par ces établissements.
-- [22/12 17:59] Le Monde — Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor
-  https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html
-  Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit.
-- [22/12 14:00] Le Figaro — « Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »
-  https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222
-  DÉCRYPTAGE - Près de dix ans après son alliance victorieuse avec Emmanuel Macron, le président du MoDem se voit toujours en « faiseur de roi » de la présidentielle malgré sa perte d’influence.
-- [22/12 11:48] Le Figaro — À Pontivy, l’explosion de colère de la communauté des gens du voyage, après le placement en urgence d’un enfant
-  https://www.lefigaro.fr/actualite-france/a-pontivy-l-explosion-de-colere-de-la-communaute-des-gens-du-voyage-apres-le-placement-en-urgence-d-un-enfant-20261221
-  RÉCIT - Pendant quatre jours, des centaines de personnes ont participé à bloquer les routes du centre de la Bretagne, en réaction à une décision du parquet de Lorient, qui a retiré Denzel, 9 ans, à ses parents, soupçonn…
-- [22/12 11:28] Le Figaro — «On sait depuis longtemps que les fondations sont instables» : à Paris, la communauté orthodoxe de l’église Saint-Serge de Radonège veut sauver son patrimoine
-  https://www.lefigaro.fr/actualite-france/on-sait-depuis-longtemps-que-les-fondations-sont-instables-a-paris-la-communaute-orthodoxe-de-l-eglise-saint-serge-de-radonege-veut-sauver-son-patrimoine-20261222
-  Construit sur la colline artificielle Saint-Serge en 1861, l’édifice fragilisé a été contraint de fermer ses portes le 14 décembre, suite à l’aggravation de fissures le long de ses murs. La paroisse a lancé un appel aux…
 
 ## Gendarmerie-police-justice
-- [23/12 14:42] franceinfo — De nouvelles recherches onze jours après la disparition de Luka
+- [24/12 01:21] Le Figaro — Pantin : un homme défenestre les jumelles de 3 mois de son ex-compagne, leur pronostic vital engagé
+  https://www.lefigaro.fr/faits-divers/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-leur-pronostic-vital-engage-20261223
+  Les bébés, entre la vie et la mort, ont été pris en charge par les sapeurs-pompiers, tandis que l’homme a été passé à tabac par des témoins.
+- [23/12 22:24] franceinfo — Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé
+  https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-[lestitres]
+  L'homme, pris à partie par les habitants du quartier et grièvement blessé, a été hospitalisé.
+- [23/12 21:35] franceinfo — Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France
+  https://www.franceinfo.fr/faits-divers/police/plus-de-46-000-faux-parfums-saisis-les-douanes-demantelent-une-usine-clandestine-en-ile-de-france_8342024.html#xtor=RSS-3-[lestitres]
+  Le 1er décembre, les enquêteurs de la douane ont découvert une usine clandestine de parfums contrefaits au Blanc-Mesnil, en Seine-Saint-Denis. Plus de 46 000 flacons remplis et 60 000 autres prêts à être étiquetés ont é…
+- [23/12 21:26] Le Figaro — Un suspect interpellé à Tours pour la cyberattaque de la Commission de la carte de presse
+  https://www.lefigaro.fr/faits-divers/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-20261223
+  Identités, coordonnées et photographies de journalistes en activité ou retraités figurent parmi les informations dérobées lors de cette cyberattaque.
+- [23/12 21:17] franceinfo — Onze jours après la disparition de Luka près de Strasbourg, à la sortie d'une discothèque, où en est l'enquête ?
+  https://www.franceinfo.fr/faits-divers/onze-jours-apres-la-disparition-de-luka-pres-de-strasbourg-a-la-sortie-d-une-discotheque-ou-en-est-l-enquete_8341235.html#xtor=RSS-3-[lestitres]
+  Le jeune Alsacien de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre, où il a été vu pour la dernière fois à Kehl, en Allemagne. Son père estime que les investigations ont mis trop de temps à déma…
+- [23/12 21:01] franceinfo — Dans le Morbihan, l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi
+  https://www.franceinfo.fr/faits-divers/l-enfant-place-de-la-communaute-des-gens-du-voyage-sera-heberge-chez-sa-tante-a-partir-de-jeudi-dans-le-morbihan_8341982.html#xtor=RSS-3-[lestitres]
+  Le garçon avait été placé après avoir dénoncé des violences physiques et des agressions sociales dans sa famille, provoquant la colère des gens du voyage.
+- [23/12 19:46] franceinfo — Sur le marché de Noël des Champs-Élysées, une employée grièvement blessée aux mains par une machine à beignets
+  https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Ses huit doigts ont été sectionnés après un accident avec un robot pâtissier. L'employée a été transportée à l'hôpital en urgence absolue mardi.
+- [23/12 19:24] Zone Militaire — Le Pérou renforce sa défense aérienne avec l’acquisition d’un radar à longue portée GM400α auprès de Thales
+  https://www.opex360.com/2026/12/23/le-perou-renforce-sa-defense-aerienne-avec-lacquisition-dun-radar-a-longue-portee-gm400%ce%b1-aupres-de-thales/
+  Au début du mois de décembre, Lockheed Martin a fait savoir que le Pérou venait de lui commander un second lot de douze avions de combat F-16 Block 70/72 «Viper», portant à ainsi à vingt-quatre le nombre d’appareils à l…
+- [23/12 18:13] Zone Militaire — La Suède s’associe à l’Allemagne pour développer et acquérir conjointement le futur missile Taurus NEO
+  https://www.opex360.com/2026/12/23/la-suede-sassocie-a-lallemagne-pour-developper-et-acquerir-conjointement-le-futur-missile-taurus-neo/
+  Ce n’est que très récemment que l’état-major suédois a décidé d’acquérir le missile de croisière air-sol à longue portée KEPD-350 Taurus, développé dans le cadre d’une coopération associant Saab à MBDA Deutschland, au s…
+- [23/12 17:00] franceinfo — De nouvelles recherches onze jours après la disparition de Luka
   https://www.franceinfo.fr/faits-divers/de-nouvelles-recherches-onze-jours-apres-la-disparition-de-luka_8341529.html#xtor=RSS-3-%5Bfaits-divers%5D
   Sans nouvelles de leur fils depuis onze jours, les parents de Luka Gaugein le cherchent inlassablement. Le jeune homme de 21 ans a disparu en sortant de boîte de nuit à Kehl, en Allemagne.
+- [23/12 17:00] Le Monde — L’affaire du docteur V., chirurgien orthopédiste soupçonné d’être responsable de la mort de plusieurs patients, devant le conseil de l’ordre des médecins
+  https://www.lemonde.fr/societe/article/2026/12/23/l-affaire-du-docteur-v-chirurgien-orthopediste-soupconne-d-etre-responsable-de-la-mort-de-plusieurs-patients-devant-le-conseil-de-l-ordre-des-medecins_6824894_3224.html
+  Deux médecins sont traduits devant la chambre disciplinaire de l’ordre après le dépôt d’une plainte, en 2025, d’ex-patients d’un chirurgien orthopédiste grenoblois mis en examen depuis 2020 pour « homicides et blessures…
+- [23/12 16:20] Zone Militaire — Un F/A-18 Hornet finlandais a abattu un drone inconnu près de la ville de Pihtipudas
+  https://www.opex360.com/2026/12/23/un-f-a-18-hornet-finlandais-a-abattu-un-drone-inconnu-pres-de-la-ville-de-pihtipudas/
+  Entre 2014 et 2021, sur fond de tensions engendrées par l’annexion de la Crimée, Helsinki a recensé, chaque année, entre une et trois violations de son espace aérien par des aéronefs d’État russes, principalement au-des…
 - [23/12 14:30] franceinfo — Après l'attentat raciste dans les Yvelines, la marche Marseille-Trappes "est un moment formidable avec beaucoup de fraternité", décrit l'organisateur
   https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/apres-l-attentat-raciste-dans-les-yvelines-la-marche-marseille-trappes-est-un-moment-formidable-avec-beaucoup-de-fraternite-decrit-l-organisateur_8341523.html#xtor=RSS-3-%5Bfaits-divers%5D
   Cette marche lancée le 23 novembre à Marseille afin de rejoindre la ville de Trappes le 27 décembre où Pengo Bossio Wangi a été tué lors de l'attentat terroriste raciste du 23 octobre, s'inspire de celle de 1983 au cour…
 - [23/12 13:59] franceinfo — Une enquête ouverte après un mail menaçant Brest d'un attentat le jour de Noël
   https://www.franceinfo.fr/faits-divers/une-enquete-ouverte-apres-un-mail-menacant-brest-d-un-attentat-le-jour-de-noel_8341502.html#xtor=RSS-3-%5Bfaits-divers%5D
   Plusieurs mairies et institutions du Finistère ont reçu un mail de menace d'attentat à Brest le jour de Noël, apprend mercredi ICI Breizh Izel. Une enquête est en cours.
+- [23/12 13:52] franceinfo — Trois personnes meurent dans le crash d'un hélicoptère pendant une mission de prévention des avalanches dans les Pyrénées espagnoles
+  https://www.franceinfo.fr/faits-divers/trois-personnes-meurent-dans-le-crash-d-un-helicoptere-pendant-une-mission-de-prevention-des-avalanches-dans-les-pyrenees-espagnoles_8341499.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Les autorités n'ont, à ce stade, pas avancé d'hypothèses sur les causes de l'accident.
 - [23/12 13:44] franceinfo — Dix ans après la mort d'Adama Traoré, la Cour européenne des droits de l'homme va réexaminer le dossier
   https://www.franceinfo.fr/faits-divers/adama-traore/dix-ans-apres-la-mort-d-adama-traore-la-cour-europeenne-des-droits-de-l-homme-va-reexaminer-le-dossier_8341478.html#xtor=RSS-3-%5Bfaits-divers%5D
   La Cour européenne des droits de l'homme va se pencher sur la régularité de l'enquête qui a conduit à la mise hors de cause des forces de l'ordre, apprend France Inter mercredi. Adama Traoré est mort en juillet 2016 dan…
+- [23/12 13:04] Le Monde — A Paris, deux personnes sont mortes dans l’incendie d’une chambre de bonne dans le 16ᵉ arrondissement
+  https://www.lemonde.fr/societe/article/2026/12/23/a-paris-deux-personnes-sont-mortes-dans-l-incendie-d-une-chambre-de-bonne-dans-le-16-arrondissement_6824869_3224.html
+  « Une personne, légèrement intoxiquée aux fumées a été transportée à l’hôpital » et « l’immeuble a été évacué », a fait savoir le parquet de Paris, qui a ouvert une enquête pour déterminer les causes de la mort.
 - [23/12 12:52] Zone Militaire — L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine
   https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/
   Aligner plusieurs modèles d’avions de combat n’est sans doute pas pertinent au regard des contraintes en matière de logistique, de maintien en condition opérationnelle et de formation. Pourtant, ayant reçu l’assurance q…
 - [23/12 12:18] franceinfo — Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris
   https://www.franceinfo.fr/faits-divers/deux-morts-dans-l-incendie-d-un-immeuble-du-16e-arrondissement-a-paris_8341397.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le drame a eu lieu dans la nuit de lundi à mardi. Le feu s'est déclaré dans une chambre de bonne. Une cinquantaine de résidents ont dû évacuer lors de l'intervention des pompiers.
-- [23/12 11:44] franceinfo — Sur le marché de Noël des Champs-Élysées, une employée grièvement blessée aux mains par une machine à beignets
-  https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Ses huit doigts ont été sectionnés après un accident avec un robot pâtissier. L'employée a été transportée à l'hôpital en urgence absolue mardi.
 - [23/12 10:37] franceinfo — "On espère qu'il va passer Noël avec sa famille" : les recherches se poursuivent pour retrouver Luka Gaugein
   https://www.franceinfo.fr/faits-divers/on-espere-qu-il-va-passer-noel-avec-sa-famille-les-recherches-se-poursuivent-pour-retrouver-luka-gaugein_8341244.html#xtor=RSS-3-%5Bfaits-divers%5D
   Onze jours après sa disparition à Kehl, en Allemagne, de nouvelles recherches sont organisées, mercredi 23 décembre, pour retrouver Luka Gaugein, étudiant alsacien de 21 ans.
-- [23/12 09:10] franceinfo — Les recherches se poursuivent pour retrouver Luka Gaugein, disparu le 12 décembre
-  https://www.franceinfo.fr/faits-divers/police/les-recherches-se-poursuivent-pour-retrouver-luka-gaugein-disparu-le-12-decembre_8341163.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Les recherches se poursuivent pour tenter de retrouver Luka Gaugein. Cet étudiant alsacien de 21 ans, a disparu dans la nuit du 11 au 12 décembre, après une sortie en boîte de nuit à la frontière franco-allemande. Une i…
 - [23/12 04:27] Le Monde — Soupçonné de fraude massive à l’Assurance-maladie, le cofondateur d’un réseau d’ophtalmologie a été extradé d’Israël vers la France
   https://www.lemonde.fr/societe/article/2026/12/23/soupconne-de-fraude-massive-a-l-assurance-maladie-le-cofondateur-d-un-reseau-d-ophtalmologie-a-ete-extrade-d-israel-vers-la-france_6824767_3224.html
   Le réseau Alliance Vision aurait facturé des actes médicaux jamais réalisés ou aurait laissé des personnes non qualifiées effectuer des actes. L’extradition de Yahir Haddad, soupçonné avec des complices d’une fraude est…
-- [22/12 23:05] franceinfo — "S'ils ne payent pas, ils peuvent y rester des mois" : des centaines de migrants découverts prisonniers sur des îles thaïlandaises
-  https://www.franceinfo.fr/faits-divers/s-ils-ne-payent-pas-ils-peuvent-y-rester-des-mois-des-centaines-de-migrants-decouverts-prisonniers-sur-des-iles-thailandaises_8340722.html#xtor=RSS-3-%5Bfaits-divers%5D
-  En Thaïlande, un trafic d’êtres humains a été mis au jour sur des îles inhabitées du sud du pays : 240 migrants, originaires du Bangladesh et de Birmanie, étaient retenus prisonniers par des trafiquants. Deux d’entre eu…
-- [22/12 19:35] Zone Militaire — Pour ses nouvelles missions, la force Sentinelle troque ses Renault Kangoo contre des Dacia Bigster 4×4
-  https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/
-  Lancée après les attentats jihadistes commis à Paris en janvier 2015 avec 10 000 soldats, l’opération intérieure [OPINT] Sentinelle n’a cessé d’évoluer. Désormais, elle ne concerne plus seulement la lutte contre le terr…
-- [22/12 18:25] Zone Militaire — Le Canada est sur le point de commander seize hélicoptères UH-160 Black Hawk américains pour 1,3 milliard de dollars
-  https://www.opex360.com/2026/12/22/le-canada-est-sur-le-point-de-commander-seize-helicopteres-uh-160-black-hawk-americains-pour-13-milliard-de-dollars/
-  Entre provocations diplomatiques et bras de fer commercial, les relations entre Washington et Ottawa sont mises à rude épreuve depuis le retour du président Trump à la Maison Blanche. Cette situation a conduit le Canada…
-- [22/12 17:01] Le Monde — Après la disparition en Allemagne de Luka, un étudiant français de 21 ans, sa famille tente de mobiliser
-  https://www.lemonde.fr/societe/article/2026/12/22/apres-la-disparition-en-allemagne-de-luka-francais-de-21-ans-sa-famille-tente-de-mobiliser_6824535_3224.html
-  Parallèlement à l’enquête ouverte des deux côtés de la frontière, famille et bénévoles participent aux recherches pour retrouver l’étudiant, disparu le 12 décembre, après avoir été expulsé d’une boîte de nuit de Kehl, p…
-- [22/12 16:16] Zone Militaire — L’Arabie saoudite a l’intention d’acquérir des satellites d’alerte avancée américains pour 12 milliards de dollars
-  https://www.opex360.com/2026/12/22/larabie-saoudite-a-lintention-dacquerir-des-satellites-dalerte-avancee-americains-pour-12-milliards-de-dollars/
-  Actuellement, la capacité des États-Unis à détecter les départs de missiles balistiques repose sur le système SBIRS [Space-Based Infrared System], lequel comprend une dizaine de satellites qui, dotés de capteurs infraro…
-- [22/12 12:57] Zone Militaire — L’Allemagne confirme la commande de 75 chars Leopard 2A8 supplémentaires auprès de KNDS
-  https://www.opex360.com/2026/12/22/lallemagne-confirme-la-commande-de-75-chars-leopard-2a8-supplementaires-aupres-de-knds/
-  Dans leur rapport sur l’avenir de l’Arme blindée cavalerie, les députés Michel Criaud [Horizons] et Romain Tonussi [RN] ont estimé que les 200 chars Leclerc XLR prévus par la Loi de programmation militaire 2024-30 actua…
-- [22/12 12:38] Le Monde — Procès requis pour Margaux Dubreuil, figure des « revenantes » françaises de Syrie
-  https://www.lemonde.fr/societe/article/2026/12/22/djihadisme-proces-requis-pour-margaux-dubreuil-figure-des-revenantes-francaises-de-syrie_6824500_3224.html
-  Rapatriée en France en janvier 2023, cette Nantaise de 37 ans attend la décision du juge sur son éventuel procès notamment pour association de malfaiteurs terroriste criminelle et pour violences sur mineur.
-- [22/12 11:00] Le Monde — A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges
-  https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html
-  Lancé en 2025, le projet a pour objectif de bâtir un système performant et sécurisé pour assister les magistrats dans la rédaction de leurs décisions.
 
 ## Diagnostic
-- Tri : 23 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
+- Tri : 17 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International

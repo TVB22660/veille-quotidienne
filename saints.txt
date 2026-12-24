@@ -1,20 +1,22 @@
-SAINTS — généré le 2026-12-23 16:10 (heure de Paris)
-Date : mercredi 23 décembre 2026 (2026-12-23)
+SAINTS — généré le 2026-12-24 05:05 (heure de Paris)
+Date : jeudi 24 décembre 2026 (2026-12-24)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 23 décembre
-- Fête / saint : S. Jean de Kenty, prêtre
+- Jour liturgique : 24 décembre
+- Fête / saint : de la férie
 - Rang : Férie de l'Avent
-- Ligne 1 : 23 décembre
-- Ligne 2 : S. Jean de Kenty, prêtre
-- Ligne 3 : Mémoire facultative
+- Ligne 1 : 24 décembre
+- Ligne 2 : de la férie
 - Couleur liturgique : violet
-- Saint du jour (Nominis) : Bienheureux Armand - Évêque de Brixen (Bolzano) (+ 1164)
+- Saint du jour (Nominis) : Sainte Adèle - Abbesse bénédictine à Pfalzel (+ 735)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Feria IV infra Hebdomadam IV Adventus II. classis
-- Martyrologe : À Rome, sainte Victoire, Vierge et Martyre. Durant la persécution de l’empereur Dèce, étant fiancée à un païen nommé Eugène et ne voulant ni se marier ni sacrifier, elle eut, à la demande de son fiancé, le cœur percé d’un coup…
-- Martyrologe : À Nicomédie, la passion des saints Migdoine et Mardoine. L’un fut brûlé durant la persécution de Dioclétien, l’autre mourut dans une fosse où on l’avait jeté. En ce même temps souffrit aussi un Diacre de saint Anthime, Évêque d…
-- Martyrologe : Au même lieu, l’anniversaire de vingt bienheureux Martyrs, dont la même persécution de Dioclétien fit, par d’horribles tourments, les Martyrs du Christ.
-- Martyrologe : En Crète, les saints Martyrs Théodule, Saturnin, Eupore, Gélase, Eunicien, Zétique, Léomène, Agathope, Basilide et Évariste, qui, durant la persécution de Dèce souffrirent de cruelles tortures et furent décapités.
-- Martyrologe : À Rome, le bienheureux Servule. D’après le Pape saint Grégoire, depuis l’âge le plus tendre jusqu’à la fin de sa vie, il demeura paralytique, étendu sous un portique près de l’église de saint Clément. Enfin, invité par le chant…
+- Jour : In Vigilia Nativitatis Domini I. classis
+- Martyrologe : La Vigile de la Nativité de Notre-Seigneur Jésus-Christ.
+- Martyrologe : À Cracovie, en Pologne, l’anniversaire de saint Jean de Kenty, Prêtre et Confesseur. Célèbre par sa science, par son zèle pour la propagation de la foi, par ses vertus et ses miracles, il a été inscrit au nombre des saints par…
+- Martyrologe : À Spolète, saint Grégoire, Prêtre et Martyr. Au temps des empereurs Dioclétien et Maximien, il fut d’abord frappé avec des bâtons noueux, puis, après avoir souffert sur le gril et langui en prison, il eut les genoux déchirés av…
+- Martyrologe : À Tripoli, en Phénicie, les saints Martyrs Lucien, Métrobe, Paul, Zénobe, Théotime et Druse.
+- Martyrologe : À Nicomédie, saint Euthyme, Martyr. Durant la persécution de Dioclétien, après avoir préparé beaucoup de fidèles à souffrir le martyre, il alla bientôt lui-même partager leur couronne, ayant été percé d’un coup d’épée.
+- Martyrologe : À Antioche, l’anniversaire de quarante bienheureuses Vierges, qui, durant la persécution de Dèce, consommèrent leur martyre par diverses sortes de tourments.
+- Martyrologe : À Bordeaux, saint Delphin, Évêque, qui brilla par sa sainteté au temps de l’empereur Théodose.
+- Martyrologe : À Rome, l’anniversaire de sainte Tharsille, Vierge, tante du Pape saint Grégoire, lequel affirme qu’à l’heure de sa mort elle vit Jésus venir à elle.
