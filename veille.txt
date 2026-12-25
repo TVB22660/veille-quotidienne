@@ -1,7 +1,10 @@
-VEILLE — généré le 2026-12-25 05:34 (heure de Paris)
+VEILLE — généré le 2026-12-25 06:04 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [25/12 05:36] Ouest-France — Guerre en Ukraine : le cessez-le-feu de Noël plutôt respecté, Zelensky souhaite prolonger cette trêve… le point sur la nuit
+  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-le-cessez-le-feu-de-noel-plutot-respecte-zelensky-souhaite-prolonger-cette-treve-le-point-sur-la-nuit-2f3db12a-0005-11f2-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le cessez-le-feu de Noël entre la Russie et l’Ukraine globalement respecté, le président Zelensky souhaite prolonger cette trêve, la Belgique transfère à l’Ukraine dix avions de combat F-16… le point sur la nuit du jeud…
 - [25/12 03:21] Le Monde — RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu
   https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html
   Médecins sans frontières dénonce les violences, ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées.
@@ -163,9 +166,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 20:41] franceinfo — "Je n'arrive pas à réaliser" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque
   https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-[lestitres]
   Son cri de colère a ému la France entière : atteinte d'un cancer du pancréas, Valérie Paecht a lancé un appel lundi, dans le "20 Heures", pour avoir accès à un traitement révolutionnaire et vivre quelques mois supplémen…
-- [24/12 20:30] Ouest-France — Quiz. Connaissez-vous les pires chansons de Noël ?
-  https://www.ouest-france.fr/leditiondusoir/2026-12-24/quiz-connaissez-vous-les-pires-chansons-de-noel-0b1f9f35-0723-445a-bdc0-1bcddefef99c?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Noël est aussi synonyme de chansons. Plus ou moins kitsch… Saurez-vous reconnaître ces morceaux qui figurent au hit-parade des pires chansons de Noël ? À vous de jouer !
 - [24/12 20:19] franceinfo — Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir
   https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-[lestitres]
   Le BHV du centre commercial Parly 2, dans les Yvelines, est lui aussi concerné par cette annonce.
@@ -314,4 +314,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L'une des jumelles de trois mois, défenestrées mercredi 23 décembre dans l'après-midi à Pantin (Seine-Saint-Denis) par l'ex-compagnon de la mère des bébés, est "déc*dée mercredi soir à l'hôpital", a annoncé le parquet d…
 
 ## Diagnostic
-- Tri : 6 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
+- Tri : 6 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
