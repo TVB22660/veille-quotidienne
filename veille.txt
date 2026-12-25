@@ -1,8 +1,11 @@
-VEILLE — généré le 2026-12-25 15:09 (heure de Paris)
+VEILLE — généré le 2026-12-25 15:15 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [25/12 15:04] franceinfo — Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?
+- [25/12 15:10] franceinfo — La Chine appelle les Etats-Unis à "cesser leurs menaces de recours à la force" contre Cuba
+  https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-%5Bmonde%5D
+  Donald Trump a déclaré jeudi qu'il déciderait "au cours des prochaines semaines" de la nécessité ou non d'une opération armée contre La Havane.
+- [25/12 15:09] franceinfo — Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html#xtor=RSS-3-%5Bmonde%5D
   Le premier des trois cessez-le-feu de quarante-huit heures décidés pour les fêtes de fin d'année s'achève vendredi soir et a été émaillé de quelques violations de part et d'autre.
 - [25/12 15:00] Le Monde — En Corée du Sud, le Parti démocrate au pouvoir fragilisé par une forte mobilisation étudiante
@@ -53,9 +56,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 13:10] franceinfo — Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba
   https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-%5Bmonde%5D
   Le ministère des Affaires étrangères de Cuba a réagi immédiatement en dénonçant "une action" répondant "à une soumission totale à la politique américaine".
-- [25/12 13:10] Ouest-France — L’engin volant abattu en Finlande était « probablement » un missile russe transportant des explosifs, l’Otan et l’UE apportent leur soutien
-  https://www.ouest-france.fr/europe/finlande/lengin-volant-abattu-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-lotan-et-lue-apportent-leur-soutien-7a6fea56-0059-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’engin volant abattu mercredi en Finlande était « probablement » un missile de croisière russe transportant des explosifs, a déclaré le président finlandais vendredi 25 décembre. L’Otan et l’Union européenne ont dénonc…
 - [25/12 13:04] Le Monde — Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs
   https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html
   « Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais vendredi. L’ambassadeur russe a été convoqué par la ministre des affaires étrang…
@@ -92,12 +92,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 09:56] Le Figaro — Du Chili à l’Indonésie en passant par les États-Unis, les célébrations de Noël à travers le monde
   https://www.lefigaro.fr/international/du-chili-a-l-indonesie-en-passant-par-les-etats-unis-les-celebrations-de-noel-a-travers-le-monde-20261225
   EN IMAGES - Sapins géants, messes, illuminations… Le monde entier fête Noël avec des festivités.
-- [25/12 09:25] Le Monde — La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba
-  https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html
-  Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.
 - [25/12 09:08] Le Figaro — «Pourquoi moi ?» : quatre enfants ukrainiens survivants de frappes aériennes russes racontent leurs histoires
   https://www.lefigaro.fr/international/pourquoi-moi-quatre-enfants-ukrainiens-survivants-de-frappes-aeriennes-russes-racontent-leurs-histoires-20261225
   TÉMOIGNAGES - 2026 aura été une année particulièrement meurtrière pour les enfants en Ukraine. Selon l’Unicef, au moins 1144 d’entre eux ont été tués ou blessés au cours des dix premiers mois. Nous avons recueilli les t…
+- [25/12 08:30] Le Monde — En Ouganda, des œufs en poudre pour lutter contre la malnutrition
+  https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html
+  Les retards de croissance touchent 2 millions d’enfants dans le pays d’Afrique de l’Est. Pour endiguer cette crise majeure, le Fonds des Nations unies pour l’enfance et le gouvernement ougandais ont lancé, dans la régio…
 - [24/12 19:52] Le Figaro — «C’est aussi du travail» : l’administration Trump veut rémunérer les parents au foyer à hauteur de 9000 dollars par enfant
   https://www.lefigaro.fr/international/c-est-aussi-du-travail-l-administration-trump-veut-remunerer-les-parents-au-foyer-a-hauteur-de-9000-dollars-par-enfant-20261224
   Sous l’impulsion du vice-président JD Vance, qui a fait de la dénatalité l’une de ses grandes préoccupations, l’administration Trump envisage de verser quelque 9000 dollars par an et par enfant à certains parents au foy…
@@ -337,4 +337,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L'une des jumelles de trois mois, défenestrées mercredi 23 décembre dans l'après-midi à Pantin (Seine-Saint-Denis) par l'ex-compagnon de la mère des bébés, est "déc*dée mercredi soir à l'hôpital", a annoncé le parquet d…
 
 ## Diagnostic
-- Tri : 4 article(s) écartés (sport, culture…), 8 renvoyé(s) vers International
+- Tri : 4 article(s) écartés (sport, culture…), 7 renvoyé(s) vers International
