@@ -1,10 +1,13 @@
-VEILLE — généré le 2026-12-25 06:35 (heure de Paris)
+VEILLE — généré le 2026-12-25 07:00 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [25/12 06:33] Le Monde — A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies
-  https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html
-  Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés et 12 personnes…
+- [25/12 06:54] Le Monde — EN DIRECT, guerre en Ukraine : Vladimir Poutine n’envisage pas un cessez-le-feu plus long que les trois trêves négociées pour Noël et le Nouvel An
+  https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html
+  Le premier des trois cessez-le-feu de quarante-huit heures prévus entre la Russie et l’Ukraine autour des festivités de fin d’année doit s’achever vendredi à 22 heures, heure de Paris. Le président russe a affirmé que M…
+- [25/12 06:42] Ouest-France — Guerre au Moyen-Orient : Noël chez les Chrétiens de Cisjordanie, Eisenkot échange avec les démocrates américains… le point sur la nuit
+  https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-noel-chez-les-chretiens-de-cisjordanie-eisenkot-echange-avec-les-democrates-americains-le-point-sur-la-nuit-03364c92-0003-11f2-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  À Bethléem, en Cisjordanie, les Chrétiens fêtent Noël malgré le conflit, Gadi Eisenkot s’est entretenu avec les chefs des démocrates au Congrès américain… le point sur la nuit du 24 au 25 décembre 2026.
 - [25/12 06:13] Ouest-France — Au Venezuela, une veillée de Noël sur les ruines du double séisme meurtrier de juillet qui a fait plus de 6 500 morts
   https://www.ouest-france.fr/monde/venezuela/au-venezuela-une-veillee-de-noel-sur-les-ruines-du-double-seisme-meurtrier-de-juillet-qui-a-fait-plus-de-6-500-morts-3c3349f6-0020-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Six mois après le double séisme qui a coûté la vie à au moins 6 500 personnes et fait des milliers de disparus au Venezuela, environ 400 personnes ont organisé jeudi 24 décembre 2026 une veillée de Noël sur des ruines d…
@@ -20,9 +23,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 23:38] Ouest-France — En RDC, des patients et des soignants fuient les combats dans le Sud-Kivu, selon Médecin sans frontières
   https://www.ouest-france.fr/monde/republique-democratique-du-congo/en-rdc-des-patients-et-des-soignants-fuient-les-combats-dans-le-sud-kivu-selon-medecin-sans-frontieres-1b4403ee-ffe3-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Les combats et les attaques répétées contre les structures de santé en République démocratique du Congo, dans le cadre des violences que vit le pays, menacent les habitants et les patients, indique MSF, jeudi 24 décembr…
-- [24/12 23:36] Le Monde — EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté
-  https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html
-  La Russie ne pourra pas « voler » Noël aux Ukrainiens, a affirmé Volodymyr Zelensky qui a fait état d’une situation globalement « calme » à l’occasion de la trêve de Noël entre Moscou et Kiev, tout en évoquant des « vio…
 - [24/12 23:00] franceinfo — Aux États-Unis, une tempête gâche la fête
   https://www.franceinfo.fr/monde/usa/aux-etats-unis-une-tempete-gache-la-fete_8343416.html#xtor=RSS-3-%5Bmonde%5D
   Depuis plusieurs jours, le nord des États-Unis est touché par une tempête de neige. En pleines fêtes de Noël, le blizzard affecte particulièrement les trafics routier et aérien.
@@ -74,6 +74,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 17:30] Le Figaro — Cancer du pancréas : Emmanuel Macron annonce un accord pour «un accès accéléré» au nouveau traitement Rasonque en France
   https://sante.lefigaro.fr/cancer-du-pancreas-le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-un-acces-precoce-a-son-traitement-20261224
   Le médicament, développé par le laboratoire américain Revolution Medicines, a montré des résultats prometteurs lors des essais cliniques, en doublant la durée médiane de survie des patients. Il est déjà disponible aux É…
+- [24/12 17:30] Le Monde — Au Maroc, le mariage des mineures persiste, tandis que la réforme du code de la famille se fait attendre
+  https://www.lemonde.fr/afrique/article/2026/12/24/au-maroc-le-mariage-des-mineures-persiste-tandis-que-la-reforme-du-code-de-la-famille-se-fait-attendre_6825111_3212.html
+  Près de 10 000 mariages de mineures ont été autorisés dans le pays en 2025, d’après le dernier rapport du Conseil supérieur du pouvoir judiciaire. Même s’il doit être réformé, le code de la famille devrait conserver une…
 - [24/12 17:00] Le Monde — Mohamed Mounir, « El-King » de la pop égyptienne et voix engagée, est mort
   https://www.lemonde.fr/disparitions/article/2026/12/24/mohamed-mounir-el-king-de-la-pop-egyptienne-et-voix-engagee-est-mort_6825107_3382.html
   Le chanteur très populaire, mort à Gizeh à 72 ans, était l’une des voix qui a pressenti le mouvement de colère de la révolution égyptienne de 2011. Sa musique a réussi a réconcilié les cultures du Moyen-Orient, du conti…
@@ -121,6 +124,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Les violences contre la communauté chrétienne se multiplient ces dernières semaines en Syrie, deux ans après l’arrivée au pouvoir du groupe islamiste HTC.
 
 ## France
+- [25/12 07:00] Ouest-France — 84 000, 14 500, 75 018, 35 000… : comment La Poste choisit-elle les codes postaux en France ? Ouest-France vous répond
+  https://www.ouest-france.fr/economie/entreprises/la-poste/84-000-14-500-75-018-35-000-comment-la-poste-choisit-elle-les-codes-postaux-en-france-ouest-france-vous-repond-0d3d4a94-fd18-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Ils figurent sur toutes nos adresses, mais leur logique reste un mystère pour beaucoup. Comment La Poste choisit-elle les codes postaux en France ? Loïc, lecteur d’Ouest-France basé dans le Calvados, s’est posé la quest…
+- [25/12 06:33] Le Monde — A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies
+  https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html
+  Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés et 12 personnes…
+- [25/12 06:30] Le Monde — Dans les Bouches-du-Rhône, la mystérieuse disparition de la Coupo Santo, un symbole provençal
+  https://www.lemonde.fr/m-le-mag/article/2026/12/25/dans-les-bouches-du-rhone-la-mysterieuse-disparition-de-la-coupo-santo-un-symbole-provencal_6825234_4500055.html
+  Cette coupe emblématique du mouvement Félibrige fondé par le poète Frédéric Mistral, a été cassée et dérobée début décembre, suscitant un vif émoi dans le sud de la France.
 - [25/12 06:30] Ouest-France — ENTRETIEN. Série Harry Potter : recyclage de l’histoire d’Harry, distance avec J.K Rowling, casting… Tout comprendre sur la stratégie de HBO
   https://www.ouest-france.fr/cinema/harry-potter/entretien-serie-harry-potter-recyclage-de-lhistoire-dharry-distance-avec-j-k-rowling-casting-tout-comprendre-sur-la-strategie-de-hbo-2c287228-fafa-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   La plateforme dévoile ce vendredi 25 décembre les deux premiers épisodes de sa série « Harry Potter », dont la diffusion se poursuivra à raison d’un épisode par semaine chaque vendredi. Pour comprendre les raisons de ce…
@@ -145,27 +157,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 22:09] franceinfo — Le paiement en ligne des contraventions est suspendu "à titre conservatoire" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur
   https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]
   Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.
-- [24/12 22:06] Ouest-France — Le roi d’Espagne Felipe VI met en garde contre un « climat d’affrontement » face à la montée de l’extrême droite, dans ses vœux de Noël
-  https://www.ouest-france.fr/europe/espagne/le-roi-despagne-felipe-vi-met-en-garde-contre-un-climat-daffrontement-face-a-la-montee-de-lextreme-droite-dans-ses-vux-de-noel-37000922-ffdc-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Dans son traditionnel message de la veille de Noël, le roi Felipe VI a mis en garde jeudi 24 décembre contre un « climat d’affrontement » en Espagne, alors que la droite est aux portes du pouvoir, possiblement avec l’ex…
 - [24/12 22:04] franceinfo — "Je me suis senti extrêmement seul et impuissant" : Ivan, victime d'une "violente agression homophobe" à Paris
   https://france3-regions.franceinfo.fr/paris-ile-de-france/temoignage-je-me-suis-senti-extremement-seul-et-impuissant-ivan-victime-d-une-violente-agression-homophobe-a-paris-3471296.html#xtor=RSS-3-[lestitres]
   Ivan, âgé de 32 ans, a été agressé à plusieurs reprises par un inconnu dans la nuit du samedi 19 décembre aux abords de la place de la République à Paris. Il a perdu deux dents et présente de nombreux hématomes sur le c…
-- [24/12 21:33] Ouest-France — En Polynésie, alerte cyclonique levée face à la dépression Zita, mais la prudence est maintenue
-  https://www.ouest-france.fr/polynesie/en-polynesie-alerte-cyclonique-levee-face-a-la-depression-zita-mais-la-prudence-est-maintenue-d58fc370-ffd7-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les alertes cycloniques sur les Tuamotu et les îles du Vent, en Polynésie française, ont été levées par le haut-commissaire de la République, jeudi 24 décembre 2026, en raison de l’évolution favorable de la dépression t…
 - [24/12 21:12] Le Monde — Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir
   https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html
   Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.
-- [24/12 21:10] Ouest-France — Chants de Noël, cigarettes et partie de football entre soldats ennemis : voici l’histoire oubliée de la trêve de 1914 dans les tranchées
-  https://www.ouest-france.fr/leditiondusoir/2026-12-24/chants-de-noel-cigarettes-et-partie-de-football-entre-soldats-ennemis-voici-l-histoire-oubliee-de-la-treve-de-1914-dans-les-tranchees-5060a1aa-8245-4c31-94d0-39861c83c816?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  À Noël 1914, en pleine Première Guerre mondiale, des trêves spontanées se sont déclarées à plusieurs endroits du front. Certains soldats allemands, britanniques et français en ont même profité pour se rencontrer, échang…
 - [24/12 21:03] franceinfo — Bethléem a donné le coup d'envoi des célébrations de Noël, dans l'espoir de jours meilleurs
   https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html#xtor=RSS-3-[lestitres]
   Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l'église de la Nativité, où, selon la tradition, Jésus est né.
-- [24/12 21:03] Ouest-France — Des millions de contraventions exposées : l’agence nationale qui gère les amendes, basée à Rennes, victime d’une cyberattaque
-  https://www.ouest-france.fr/societe/cyberattaque/des-millions-de-contraventions-exposees-basee-a-rennes-lagence-nationale-qui-gere-les-amendes-victime-dune-cyberattaque-ecba1f9e-ffcf-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Plus de 2,7 millions de contraventions pourraient avoir été exposées après le piratage du site officiel de paiement des amendes. L’Antai, établissement public basé à Rennes et chargé du traitement des infractions, est c…
 - [24/12 20:51] Le Figaro — Le BHV fermera définitivement ses portes le 27 décembre au soir
   https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224
   L’annonce intervient alors que le BHV s’apprête à être placé en liquidation judiciaire, faute d’offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.
@@ -208,12 +208,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 17:54] Le Figaro — «Où va ma France ?» : la justice bloque l’accès à un site qui cartographie l’islam et l’immigration
   https://www.lefigaro.fr/actualite-france/ou-va-ma-france-la-justice-bloque-l-acces-a-un-site-qui-cartographie-l-islam-et-l-immigration-20261224
   Le tribunal de Paris a ordonné le blocage de l’accès au site Internet «Où va ma France» à la suite de plusieurs plaintes d’associations antiracistes et signalements de députés de gauche. Cette application permet notamme…
-- [24/12 17:30] Le Monde — Au Maroc, le mariage des mineures persiste, tandis que la réforme du code de la famille se fait attendre
-  https://www.lemonde.fr/afrique/article/2026/12/24/au-maroc-le-mariage-des-mineures-persiste-tandis-que-la-reforme-du-code-de-la-famille-se-fait-attendre_6825111_3212.html
-  Près de 10 000 mariages de mineures ont été autorisés dans le pays en 2025, d’après le dernier rapport du Conseil supérieur du pouvoir judiciaire. Même s’il doit être réformé, le code de la famille devrait conserver une…
-- [24/12 17:22] Le Monde — ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations
-  https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html
-  « Tout ce qu’on veut pour Noël, c’est un nouveau module de pompe », a plaisanté l’un de leurs collègues avant la sortie des astronautes dans le vide spatial, jeudi. Mais le blocage d’un dispositif de fixation a empêché…
 - [24/12 17:12] Le Figaro — Hijab, «ACAB», «adieu les hommes», chaussettes sales et «Free Palestine» : à Paris, le grand gloubi-boulga du musée du patriarcat
   https://www.lefigaro.fr/actualite-france/hijab-acab-adieu-les-hommes-chaussettes-sales-et-free-palestine-a-paris-le-grand-gloubi-boulga-du-musee-du-patriarcat-20261224
   REPORTAGE - Une exposition subventionnée par la mairie de Paris propose un voyage en 2135 parmi les «vestiges de la domination masculine». On y parle de temps d’attente devant les toilettes publiques, mais pas un mot su…
@@ -320,4 +314,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L'une des jumelles de trois mois, défenestrées mercredi 23 décembre dans l'après-midi à Pantin (Seine-Saint-Denis) par l'ex-compagnon de la mère des bébés, est "déc*dée mercredi soir à l'hôpital", a annoncé le parquet d…
 
 ## Diagnostic
-- Tri : 7 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
+- Tri : 9 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
