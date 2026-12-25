@@ -1,4 +1,4 @@
-VEILLE — généré le 2026-12-25 16:07 (heure de Paris)
+VEILLE — généré le 2026-12-25 16:10 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
@@ -86,9 +86,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 09:56] Le Figaro — Du Chili à l’Indonésie en passant par les États-Unis, les célébrations de Noël à travers le monde
   https://www.lefigaro.fr/international/du-chili-a-l-indonesie-en-passant-par-les-etats-unis-les-celebrations-de-noel-a-travers-le-monde-20261225
   EN IMAGES - Sapins géants, messes, illuminations… Le monde entier fête Noël avec des festivités.
+- [25/12 09:25] Le Monde — La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba
+  https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html
+  Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.
 - [25/12 09:08] Le Figaro — «Pourquoi moi ?» : quatre enfants ukrainiens survivants de frappes aériennes russes racontent leurs histoires
   https://www.lefigaro.fr/international/pourquoi-moi-quatre-enfants-ukrainiens-survivants-de-frappes-aeriennes-russes-racontent-leurs-histoires-20261225
   TÉMOIGNAGES - 2026 aura été une année particulièrement meurtrière pour les enfants en Ukraine. Selon l’Unicef, au moins 1144 d’entre eux ont été tués ou blessés au cours des dix premiers mois. Nous avons recueilli les t…
+- [25/12 08:30] Le Monde — En Ouganda, des œufs en poudre pour lutter contre la malnutrition
+  https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html
+  Les retards de croissance touchent 2 millions d’enfants dans le pays d’Afrique de l’Est. Pour endiguer cette crise majeure, le Fonds des Nations unies pour l’enfance et le gouvernement ougandais ont lancé, dans la régio…
 - [24/12 19:52] Le Figaro — «C’est aussi du travail» : l’administration Trump veut rémunérer les parents au foyer à hauteur de 9000 dollars par enfant
   https://www.lefigaro.fr/international/c-est-aussi-du-travail-l-administration-trump-veut-remunerer-les-parents-au-foyer-a-hauteur-de-9000-dollars-par-enfant-20261224
   Sous l’impulsion du vice-président JD Vance, qui a fait de la dénatalité l’une de ses grandes préoccupations, l’administration Trump envisage de verser quelque 9000 dollars par an et par enfant à certains parents au foy…
@@ -254,12 +260,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Les maires viennent de recevoir une prime 554 euros brut versée par l'État, pour payer certaines missions régaliennes, notamment l'état-civil. Une générosité qui ne fait pas l'unanimité parmi les élus, au point que cert…
 
 ## Gendarmerie-police-justice
+- [25/12 16:03] franceinfo — Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris
+  https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]
+  Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.
 - [25/12 15:51] Le Figaro — Val-de-Marne : une fusillade éclate en pleine rue à Villejuif, un mort et un blessé
   https://www.lefigaro.fr/faits-divers/val-de-marne-une-fusillade-eclate-en-pleine-rue-a-villejuif-un-mort-et-un-blesse-20261225
   Trois suspects vêtus de noir et connus pour occuper un point de deal à proximité du lieu des faits sont actuellement en fuite.
-- [25/12 15:34] franceinfo — Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris
-  https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]
-  Selon une source proche du dossier, la piste du règlement de compte sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.
 - [25/12 12:21] Zone Militaire — Le blindé Jaguar a démontré sa capacité à évoluer en milieu montagnard
   https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard/
   Encore mis en œuvre par le 4e Régiment de Chasseurs [RCh], rattaché à la 27e Brigade d’Infanterie de Montagne [BIM], l’engin blindé de reconnaissance et d’appui-feu AMX-10RCR a eu maintes occasions de démontrer sa capac…
@@ -325,4 +331,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le second nourrisson est toujours en soins intensifs. Les faits ont été requalifiés en « homicide volontaire sur mineur » de moins de 15 ans et « tentative d’homicide aggravé », a fait savoir le procureur de Bobigny.
 
 ## Diagnostic
-- Tri : 9 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
+- Tri : 8 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
