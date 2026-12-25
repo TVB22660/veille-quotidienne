@@ -1,12 +1,21 @@
-VEILLE — généré le 2026-12-25 11:41 (heure de Paris)
+VEILLE — généré le 2026-12-25 12:08 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [25/12 11:48] franceinfo — En Ukraine, des robots acheminent des cadeaux de Noël sur le front
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-robots-acheminent-des-cadeaux-de-noel-sur-le-front_8344199.html#xtor=RSS-3-%5Bmonde%5D
+  Pour la quatrième année consécutive, de nombreuses familles ukrainiennes passent Noël séparées par la guerre. Pour apporter un peu de réconfort aux soldats, des écoliers ont préparé des cadeaux acheminés par des robots…
+- [25/12 11:46] franceinfo — La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]
+  La pause dans les hostilités pour les festivités de fin d'année, qui a commencé mercredi soir, doit s'achever dans la soirée de vendredi.
+- [25/12 11:43] Ouest-France — Guerre en Ukraine : la trêve de Noël touche à sa fin dans quelques heures, Moscou accuse Kiev de l’avoir violée plus de 3 000 fois
+  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-la-treve-de-noel-touche-a-sa-fin-dans-quelques-heures-moscou-accuse-kiev-de-lavoir-violee-plus-de-3-000-fois-08c6be76-0049-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La trêve de Noël décidée dans le conflit qui oppose la Russie à l’Ukraine prendra fin vendredi 25 décembre au soir. Les deux parties ont fait état jeudi d’une situation relativement calme, mais Moscou a finalement accus…
 - [25/12 11:35] Le Monde — Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives
   https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html
   Elon Musk, le patron de l’entreprise, assume cette décision en accusant l’Ukraine d’avoir violé les conditions d’utilisation de son service. Aux Etats-Unis, des élus du Congrès et de la Chambre des représentants demande…
-- [25/12 11:29] franceinfo — REPORTAGE. "Il n'y a pas de repos pour un soldat" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-%5Bmonde%5D
+- [25/12 11:29] franceinfo — "Il n'y a pas de repos pour un soldat" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-[lestitres]
   Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée ukrainienne à Kherson.
 - [25/12 11:24] franceinfo — En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa
   https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-[lestitres]
@@ -17,21 +26,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 11:09] Le Monde — EN DIRECT, guerre en Ukraine : la Russie accuse l’Ukraine d’avoir violé la trêve de Noël plus de 3 000 fois ; des frappes russes visent plusieurs régions ukrainiennes
   https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-la-russie-accuse-l-ukraine-d-avoir-viole-la-treve-de-noel-plus-de-3-000-fois-des-frappes-russes-visent-plusieurs-regions-ukrainiennes_6823647_3210.html
   La trêve de Noël entre la Russie et l’Ukraine doit s’achever vendredi soir, mais les affrontements n’ont jamais complètement cessé. A Kiev et dans sa région l’approvisionnement en électricité « reste difficile » à la su…
-- [25/12 11:03] Ouest-France — RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa
-  https://www.ouest-france.fr/monde/republique-democratique-du-congo/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-39058b68-0048-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les pluies diluviennes qui ont frappé la République démocratique du Congo (RDC) on fait au moins 115 morts et 12 personnes sont toujours portées disparues.
 - [25/12 11:00] Le Figaro — Béthanie, mont Nébo, Madaba : la Jordanie, berceau méconnu du christianisme dans un pays à majorité musulmane
   https://www.lefigaro.fr/international/bethanie-mont-nebo-madaba-la-jordanie-berceau-meconnu-du-christianisme-dans-un-pays-a-majorite-musulmane-20261225
   REPORTAGE - Les chrétiens, à peine 2 % de la population, y vivent depuis toujours en bonne entente avec la majorité musulmane. Si le récent attentat islamiste contre l’église de Hammoud a ébranlé le pays, la famille roy…
 - [25/12 10:48] Le Monde — L’impossible voyage en Corée du Nord d’Anne-Isabelle Tollet, qui prétend dans un livre avoir participé au marathon de Pyongyang
   https://www.lemonde.fr/international/article/2026/12/25/l-impossible-voyage-en-coree-du-nord-d-anne-isabelle-tollet-qui-pretend-dans-un-livre-avoir-participe-au-marathon-de-pyongyang_6825247_3210.html
   Alors que la crédibilité de son livre, « Corée du Nord. Marathon en pays interdit », est mise en cause par plusieurs médias, Anne-Isabelle Tollet reconnaît quelques libertés prises avec des détails, mais maintient l’ess…
-- [25/12 10:48] franceinfo — La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]
-  La pause dans les hostilités pour les festivités de fin d'année, qui a commencé mercredi soir, doit s'achever dans la soirée de vendredi.
-- [25/12 10:45] Ouest-France — Privés d’asile et parfois visés par une OQTF, ces bénévoles sans-papiers continuent de cultiver la solidarité près de Rennes
-  https://www.ouest-france.fr/monde/migrants/prives-dasile-et-parfois-vises-par-une-oqtf-ces-benevoles-sans-papiers-continuent-de-cultiver-la-solidarite-pres-de-rennes-0d59539c-feb7-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Plus de deux tonnes de légumes récoltées pour l’année 2026, toujours au profit des plus précaires, et une association officiellement constituée. À Domloup (Ille-et-Vilaine), près de Rennes, les Agriculteurs philanthrope…
 - [25/12 10:35] Le Monde — RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes
   https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html
   Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts, a déclaré le gouverne…
@@ -39,7 +39,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-treve-de-noel-menacee_8344100.html#xtor=RSS-3-%5Bmonde%5D
   En Ukraine, la trêve de Noël avec la Russie semble avoir été respectée. Mais les hostilités devraient reprendre ce soir. Volodymyr Zelensky aurait souhaité prolonger ce cessez-le-feu.
 - [25/12 09:58] franceinfo — "L'élection présidentielle française permettrait à Vladimir Poutine de changer l'équilibre des forces en Europe", estime Garry Kasparov
-  https://www.franceinfo.fr/monde/russie/vladimir-poutine/l-election-presidentielle-francaise-permettrait-a-vladimir-poutine-de-changer-l-equilibre-des-forces-en-europe-estime-garry-kasparov_8344082.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/russie/vladimir-poutine/l-election-presidentielle-francaise-permettrait-a-vladimir-poutine-de-changer-l-equilibre-des-forces-en-europe-estime-garry-kasparov_8344082.html#xtor=RSS-3-%5Bmonde%5D
   Le champion d'échecs russe, dissident politique en exil depuis 2013, a évoqué vendredi sur France Culture, le défi que représentent pour le régime de Vladimir Poutine les échéances électorales françaises en 2027.
 - [25/12 09:56] Le Figaro — Du Chili à l’Indonésie en passant par les États-Unis, les célébrations de Noël à travers le monde
   https://www.lefigaro.fr/international/du-chili-a-l-indonesie-en-passant-par-les-etats-unis-les-celebrations-de-noel-a-travers-le-monde-20261225
@@ -56,21 +56,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 09:08] Le Figaro — «Pourquoi moi ?» : quatre enfants ukrainiens survivants de frappes aériennes russes racontent leurs histoires
   https://www.lefigaro.fr/international/pourquoi-moi-quatre-enfants-ukrainiens-survivants-de-frappes-aeriennes-russes-racontent-leurs-histoires-20261225
   TÉMOIGNAGES - 2026 aura été une année particulièrement meurtrière pour les enfants en Ukraine. Selon l’Unicef, au moins 1144 d’entre eux ont été tués ou blessés au cours des dix premiers mois. Nous avons recueilli les t…
-- [25/12 08:53] Le Figaro — Le pape Léon XIV espère que «la paix de Noël» se répandra sur toute la terre
-  https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224
-  «Que cette paix de Noël croisse et se répande aujourd’hui dans le monde entier», a déclaré le pape dans son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome.
 - [25/12 08:30] Le Monde — En Ouganda, des œufs en poudre pour lutter contre la malnutrition
   https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html
   Les retards de croissance touchent 2 millions d’enfants dans le pays d’Afrique de l’Est. Pour endiguer cette crise majeure, le Fonds des Nations unies pour l’enfance et le gouvernement ougandais ont lancé, dans la régio…
 - [25/12 08:05] franceinfo — Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba
-  https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-%5Bmonde%5D
   Le ministère des Affaires étrangères de Cuba a réagi immédiatement en dénonçant "une action" répondant "à une soumission totale à la politique américaine".
 - [25/12 07:42] franceinfo — Le pape Léon XIV espère que "la paix de Noël" se répandra sur toute la Terre
-  https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-%5Bmonde%5D
   Le pape a fait cette déclaration lors de la messe du réveillon de Noël à Rome, jeudi soir. Il doit délivrer sa traditionnelle bénédiction de Noël vendredi à midi.
-- [25/12 06:59] franceinfo — Comment Benyamin Nétanyahou, "affaibli, aux abois et déstabilisé", utilise la rue en Israël pour faire pression sur le nouveau gouvernement de Gadi Eisenkot
-  https://www.franceinfo.fr/monde/israel/comment-benyamin-netanyahou-affaibli-aux-abois-et-destabilise-utilise-la-rue-en-israel-pour-faire-pression-sur-le-nouveau-gouvernement-de-gadi-eisenkot_8341220.html#xtor=RSS-3-[lestitres]
-  Depuis son départ, l'ex-Premier ministre a lancé de nombreux appels à la mobilisation pour renverser son rival, dont il conteste la légitimité. La dernière manifestation, samedi à Tel-Aviv, a donné lieu à des affronteme…
 - [25/12 06:33] Le Monde — A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies
   https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html
   Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés.
@@ -121,32 +115,56 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Les violences contre la communauté chrétienne se multiplient ces dernières semaines en Syrie, deux ans après l’arrivée au pouvoir du groupe islamiste HTC.
 
 ## France
+- [25/12 12:05] Ouest-France — « Le Hellfest, c’est mon univers » : un festival de musique métal, punk et rock va naître dans les Deux-Sèvres, 2 500 spectateurs espérés
+  https://www.ouest-france.fr/festivals/le-hellfest-cest-mon-univers-un-festival-de-musique-metal-punk-et-rock-va-naitre-dans-les-deux-sevres-2-500-spectateurs-esperes-7a43cec4-feee-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un petit nouveau débarque dans le paysage des festivals musicaux. Le L’Ama Fest, entre métal, punk et rock, annonce sa première édition le samedi 4 septembre 2027 à Amailloux (Deux-Sèvres). Les organisateurs nous en dis…
+- [25/12 12:03] franceinfo — Pour ses 100 ans, une résidente d'un Ehpad à Toulouse reçoit plus de 500 cartes de vœux
+  https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]
+  Claude Girard a pu souffler ses bougies jeudi entourée de ses filles, petits-enfants, arrière-petits-enfants et de deux caisses pleines de courrier contenant 536 cartes.
+- [25/12 12:02] Le Figaro — «C’est sur des idées qui sont complètement fausses»: des agriculteurs s’élèvent contre le loup d’Intermarché
+  https://www.lefigaro.fr/conso/c-est-sur-des-idees-qui-sont-completement-fausses-des-agriculteurs-s-elevent-contre-le-loup-d-intermarche-20261225
+  Dans une lettre ouverte adressée à Intermarché, des agriculteurs demandent à l’enseigne de ne pas continuer à utiliser sa mascotte, qui véhiculerait de fausses idées sur les loups.
+- [25/12 12:00] Le Figaro — Comment supprimer les chansons générées par IA de sa playlist Deezer, nouvelle fonctionnalité de la plateforme
+  https://www.lefigaro.fr/musique/comment-supprimer-les-chansons-generees-par-ia-de-sa-playlist-deezer-nouvelle-fonctionnalite-de-la-plateforme-20261225
+  L’option disponible depuis le lundi 21 décembre sur l’application permet de masquer les titres créés par ou avec l’aide de l’intelligence artificielle. Une première dans l’industrie du streaming musical.
+- [25/12 11:56] franceinfo — Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale
+  https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-[lestitres]
+  Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.
+- [25/12 11:52] Ouest-France — Il s’est jeté à l’eau pour la sauver : deux personnes se noient la veille de Noël sur cette plage du Morbihan réputée dangereuse
+  https://www.ouest-france.fr/societe/faits-divers/il-sest-jete-a-leau-pour-la-sauver-deux-personnes-se-noient-la-veille-de-noel-sur-cette-plage-du-morbihan-reputee-dangereuse-5b281760-0048-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La Ploemeuroise de 54 ans promenait son chien lorsqu’elle a été happée par une vague. Un témoin, un Parisien de 26 ans, s’est jeté à l’eau pour la sauver. Tous deux ont perdu la vie, jeudi 24 décembre 2026 sur la plage…
+- [25/12 11:49] Ouest-France — AOP : les États-Unis accusés de « voler » la France aux « mille fromages », appel à « surtaxer » les produits américains
+  https://www.ouest-france.fr/economie/consommation/aop-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-appel-a-surtaxer-les-produits-americains-92e347d6-004f-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le président de la Fédération française des producteurs de lait accuse les États-Unis de « voler » la France « aux mille fromages » avec une nouvelle loi menaçant les appellations européennes protégées. Il appelle la Co…
+- [25/12 11:46] franceinfo — Un réseau de prostitution démantelé à Lyon, quatre personnes écrouées
+  https://www.franceinfo.fr/societe/prostitution/un-reseau-de-prostitution-demantele-a-lyon-quatre-personnes-ecrouees_8344181.html#xtor=RSS-3-[lestitres]
+  Parmi les cinq personnes interpellées, quatre ont été mises en examen et placées en détention provisoire, elles sont poursuivies pour "proxénétisme aggravé", "blanchiment", "détention d'armes" et "participation à une as…
+- [25/12 11:42] Le Figaro — Guadeloupe : un homme mortellement blessé par des gendarmes lors d'un braquage
+  https://www.lefigaro.fr/actualite-france/guadeloupe-un-homme-mortellement-blesse-par-des-gendarmes-lors-d-un-braquage-20261225
+  La section de recherche (SR) de la gendarmerie de Pointe-à-Pitre a été saisie de l’enquête sur l’usage par les gendarmes de leur arme.
 - [25/12 11:32] Ouest-France — Grièvement blessé lors d’une collision entre un deux-roues et une voiture en Normandie, le jeune motard est décédé
   https://www.ouest-france.fr/societe/faits-divers/grievement-blesse-lors-dune-collision-entre-un-deux-roues-et-une-voiture-dans-la-manche-le-jeune-motard-est-decede-3863419e-003b-11f2-b7d9-eb0434d0b818?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Dans la soirée du mercredi 23 décembre 2026, il aura fallu l’intervention de nombreux sapeurs-pompiers et de l’hélicoptère de la sécurité civile Dragon 50 pour évacuer un jeune motard âgé de 22 ans, gravement blessé lor…
+- [25/12 11:31] Ouest-France — Ces indices qui montrent qu’Amazon pourrait être le futur locataire de cet entrepôt logistique XXL situé en Vendée
+  https://www.ouest-france.fr/economie/entreprises/amazon/ces-indices-qui-montrent-quamazon-pourrait-etre-le-futur-locataire-de-cet-entrepot-logistique-xxl-situe-en-vendee-1c3115b0-fd65-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  INFO OUEST-FRANCE. Selon nos informations, Amazon pourrait bientôt s’implanter en Vendée, près de l’A 83, dans un entrepôt logistique dont le chantier devrait débuter en janvier 2027.
 - [25/12 11:30] Ouest-France — « Tous bluffants » : après 36 ans de carrière, ce prof d’un lycée agricole du Morbihan reçoit une ovation pour son départ à la retraite
   https://www.ouest-france.fr/education/enseignement/tous-bluffants-apres-36-ans-de-carriere-ce-prof-dun-lycee-agricole-du-morbihan-recoit-une-ovation-pour-son-depart-a-la-retraite-669d438c-fd18-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Jean-François Pihéry, enseignant formateur, a pris sa retraite au moment des vacances de Noël 2026. Il ne s’attendait « pas du tout » à l’ovation qui lui a été faite et qui est visible sur les réseaux sociaux du lycée K…
-- [25/12 11:27] Ouest-France — Présidentielle. Aménagements, accessibilité, sécurité, santé, emploi : les cinq chantiers prioritaires « pour une France cyclable »
-  https://www.ouest-france.fr/elections/presidentielle/presidentielle-amenagements-accessibilite-securite-sante-emploi-les-cinq-chantiers-prioritaires-pour-une-france-cyclable-5ac4a62a-001c-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Quatre associations d’usagers de la bicyclette interpellent les candidats à l’Élysée. Elles leur proposent une série de mesures, aptes à développer la pratique du vélo dans le pays. Cela passe, notamment, par davantage…
+- [25/12 11:27] franceinfo — Cancer du pancréas : l'association Espoir Pancréas "très confiante" pour avoir "des avancées importantes dans le courant" de l'année 2027
+  https://www.franceinfo.fr/sante/cancer/cancer-du-pancreas-l-association-espoir-pancreas-tres-confiante-pour-avoir-des-avancees-importantes-dans-le-courant-de-l-annee-2027_8344139.html#xtor=RSS-3-[lestitres]
+  Le président de la République a annoncé jeudi que la France avait obtenu du laboratoire qui commercialise un traitement contre le cancer du pancréas sous le nom de Rasonque un "engagement pour un accès accéléré" dans le…
 - [25/12 11:20] Le Figaro — Les présidents de la République doivent-ils habiter à l'Élysée ?
   https://www.lefigaro.fr/les-presidents-de-la-republique-doivent-ils-habiter-a-l-elysee-20261225
 - [25/12 11:15] Le Monde — Dans l’est de la RDC, les rebelles mènent une nouvelle offensive d’ampleur vers Uvira, un an après leur départ de la ville
   https://www.lemonde.fr/afrique/article/2026/12/25/dans-l-est-de-la-rdc-les-rebelles-menent-une-nouvelle-offensive-d-ampleur-vers-uvira-un-an-apres-leur-depart-de-la-ville_6825251_3212.html
   Depuis fin novembre, plus d’une dizaine de localités situées dans la plaine de la Ruzizi ont échappé au contrôle de l’armée de République démocratique du Congo. Les insurgés, soutenus par le Rwanda, combattent désormais…
-- [25/12 11:00] Ouest-France — Inscription, procuration, parrainage : ce qu’il faut savoir sur les nouvelles dates de l’élection présidentielle
-  https://www.ouest-france.fr/elections/presidentielle/inscription-procuration-parrainage-ce-quil-faut-savoir-sur-les-nouvelles-dates-de-lelection-presidentielle-f2459858-0042-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Annoncé par le président de la République cette semaine, le scrutin présidentiel est avancé aux 11 et 25 avril 2027. Le calendrier électoral se télescope avec les vacances scolaires de la zone B (17 avril au 3 mai) qui…
-- [25/12 11:00] Ouest-France — « Harry Potter » : on a vu les premiers épisodes de la série HBO Max, qui recycle le premier roman de la saga, voici ce qu’on en a pensé
-  https://programmetv.ouest-france.fr/plateformes/max/harry-potter-on-a-vu-les-premiers-episodes-de-la-serie-hbo-max-qui-recycle-le-premier-roman-de-la-saga-voici-ce-quon-en-a-pense-c78c2152-ffb8-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La plateforme du groupe Warner Bros diffuse ce vendredi 25 décembre les deux premiers épisodes qui ouvrent sa série sur l’apprenti sorcier, dont la première saison en comptera huit. Une entrée en matière convenue, qui n…
+- [25/12 11:00] Le Monde — « C’est aussi émouvant que les mains de la grotte de Lascaux » : les vieilles photos de famille, une gageure à conserver et à transmettre
+  https://www.lemonde.fr/pixels/article/2026/12/25/c-est-aussi-emouvant-que-les-mains-de-la-grotte-de-lascaux-les-vieilles-photos-de-famille-une-gageure-a-conserver-et-a-transmettre_6825249_4408996.html
+  Les amoureux des clichés de leurs aïeux y trouvent des preuves d’amour qui ont traversé le temps et un témoignage de leurs racines. Préserver ces photos représente un défi ; les léguer à ses descendants.
 - [25/12 11:00] Le Figaro — Harry Potter revient en série : la magie reste-t-elle intacte ?
   https://tvmag.lefigaro.fr/programme-tv/ce-soir-tele/harry-potter-revient-en-serie-la-magie-reste-t-elle-intacte-20261225
   HBO Max a montré aux journalistes les deux premiers épisodes de son pari pharaonique. N’en déplaise aux grincheux et aux sceptiques : le résultat est… ensorcelant.
-- [25/12 10:57] Ouest-France — APL des étudiants, hausse de CSG des malades et des demandeurs d’emploi… Ces hausses d’impôts cachées dans le budget 2027
-  https://www.ouest-france.fr/economie/impots-fiscalite/impots/apl-des-etudiants-hausse-de-csg-des-malades-et-des-demandeurs-demploi-ces-hausses-dimpots-cachees-dans-le-budget-2027-25f83efa-fef2-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les ménages sont mis à contribution, afin de contenir le déficit public. Certaines mesures, peu commentées, s’annoncent pourtant amères.
 - [25/12 10:38] franceinfo — En Guadeloupe, un homme de 29 ans tué par des gendarmes lors d'une tentative de braquage
   https://la1ere.franceinfo.fr/guadeloupe/sainte-rose-un-homme-de-29-ans-tue-par-des-gendarmes-lors-d-une-tentative-de-braquage-1770524.html#xtor=RSS-3-[lestitres]
   Vers 18 heures, jeudi, à Sainte-Rose, l'homme, armé, est entré dans un petit supermarché pour braquer le commerçant. L'Inspection générale de la gendarmerie nationale a été avisée.
@@ -156,9 +174,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 10:17] Le Figaro — «Je joue la comédie et je le cède en cachette» : la revente de cadeaux de Noël séduit toujours plus de Français
   https://www.lefigaro.fr/conso/je-joue-la-comedie-et-je-le-cede-en-cachette-la-revente-de-cadeaux-de-noel-seduit-toujours-plus-de-francais-20261225
   Cette année, la conjoncture économique pousse certains Français à revendre leurs cadeaux, pas seulement pour se faire plaisir, mais aussi pour soutenir leur pouvoir d’achat.
-- [25/12 10:15] Le Figaro — « Un survivant du milieu traditionnel marseillais » : Raymond Mihière, dit « Le Chinois », ancien voyou rattrapé par ses démons
-  https://www.lefigaro.fr/marseille/un-survivant-du-milieu-traditionnel-marseillais-raymond-mihiere-dit-le-chinois-ancien-voyou-rattrape-par-ses-demons-20261225
-  PORTRAIT - L’ex-parrain des machines à sous est soupçonné d’avoir commandité l’assassinat d’un trafiquant d’armes en 2025 à Fréjus. Réputé intelligent, le septuagénaire vient de retomber dans les filets de la justice.
 - [25/12 10:14] Le Figaro — Offerts à Noël puis rappelés des mois plus tard : vérifiez vos cadeaux
   https://www.lefigaro.fr/conso/offerts-a-noel-puis-rappeles-des-mois-plus-tard-verifiez-vos-cadeaux-20261225
   ALERTES CONSO - Jouets, électroménager, cosmétiques : un cadeau est parfois rappelé des mois après avoir été offert. Au moins 275 cadeaux en vente à Noël 2025 l’ont été depuis, et 66 rappels ont déjà été publiés depuis…
@@ -168,42 +183,30 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 09:30] Le Figaro — Chômage, IA, alternance en berne… Ces jeunes tentés de lâcher leurs études
   https://www.lefigaro.fr/actualite-france/chomage-ia-alternance-en-berne-ces-jeunes-tentes-de-lacher-leurs-etudes-20261225
   RÉCIT - Face à la crise du marché du travail, certains étudiants doutent de l’utilité d’obtenir un diplôme universitaire et envisagent de commencer leur carrière professionnelle sans plus attendre.
-- [25/12 09:14] Le Figaro — Guadeloupe : un homme mortellement blessé par des gendarmes lors d'un braquage
-  https://www.lefigaro.fr/actualite-france/guadeloupe-un-homme-mortellement-blesse-par-des-gendarmes-lors-d-un-braquage-20261225
-  La section de recherche (SR) de la gendarmerie de Pointe-à-Pitre a été saisie de l’enquête sur l’usage par les gendarmes de leur arme.
 - [25/12 09:00] Le Monde — Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie
   https://www.lemonde.fr/intimites/article/2026/12/25/un-jour-une-visite-pour-preparer-le-bac-admirer-des-meteorites-et-des-quartz-geants-a-la-galerie-de-mineralogie_6825240_6190330.html
   « L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites…
 - [25/12 09:00] Le Figaro — Cette enquête fouillée qui démontre plus que jamais la réalité historique de l’existence de Jésus
   https://www.lefigaro.fr/actualite-france/cette-enquete-fouillee-qui-demontre-plus-que-jamais-la-realite-historique-de-l-existence-de-jesus-20261225
   L’ingénieur Olivier Bonnassies démontre que jamais la crédibilité du christianisme n’a reposé sur autant de faits convergents et solidement documentés.
-- [25/12 08:57] franceinfo — Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale
-  https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-[lestitres]
-  Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.
 - [25/12 08:25] franceinfo — Réveillon de Noël : des maraudes et repas partagés pour rompre l’isolement
   https://www.franceinfo.fr/decouverte/noel/reveillon-de-noel-des-maraudes-et-repas-partages-pour-rompre-l-isolement_8344034.html#xtor=RSS-3-[lestitres]
   Pour le réveillon de Noël, plusieurs maraudes et repas solidaires ont été organisés de Bordeaux aux Côtes-d'Armor. Découvrez comment des bénévoles accompagnent les plus démunis pour un moment de partage et de dignité re…
-- [25/12 08:15] Le Figaro — Picard, Legami, Pandora… Avant la sortie de la série, comment la folie Harry Potter s’invite dans tous les rayons
-  https://www.lefigaro.fr/conso/picard-legami-pandora-avant-la-sortie-de-la-serie-comment-la-folie-harry-potter-s-invite-dans-tous-les-rayons-20261225
-  À l’occasion du retour du célèbre sorcier à l’écran ce vendredi 25 décembre, dans une nouvelle série diffusée sur HBO Max, des marques de tous horizons multiplient les collaborations avec la licence star. Avec la promes…
 - [25/12 08:08] franceinfo — Cancer du pancréas : l'accès au Rasonque "est le plus beau cadeau de Noël que j'aie pu recevoir", déclare Valérie Paecht
   https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]
   Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.
 - [25/12 08:00] Le Monde — Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record
   https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html
   L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours l…
-- [25/12 07:09] franceinfo — Périscolaire parisien : "C'est difficile à digérer", réagit le père d'un élève après la remise en liberté d'un animateur accusé de viol
-  https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/periscolaire-parisien-c-est-difficile-a-digerer-reagit-le-pere-d-un-eleve-apres-la-remise-en-liberte-d-un-animateur-accuse-de-viol_8343941.html#xtor=RSS-3-[lestitres]
-  La remise en liberté sous bracelet électronique d'un animateur périscolaire accusé de viol à Paris suscite l'incompréhension des familles. Le père d'un des enfants plaignants dénonce une décision difficile à accepter et…
 - [25/12 07:00] Le Monde — Dans « Les Enfants », l’historienne Manon Pignot dresse le constat sévère de l’échec de l’Etat dans la protection des mineurs
   https://www.lemonde.fr/livres/article/2026/12/25/dans-les-enfants-l-historienne-manon-pignot-dresse-le-constat-severe-de-l-echec-de-l-etat-dans-la-protection-des-mineurs_6825236_3260.html
   A partir d’un impressionnant corpus, la chercheuse scrute les évolutions de la société, du XIXᵉ siècle à nos jours, pour établir une histoire de France à hauteur d’enfants.
-- [25/12 06:30] Le Monde — Dans les Bouches-du-Rhône, la mystérieuse disparition de la Coupo Santo, un symbole provençal
-  https://www.lemonde.fr/m-le-mag/article/2026/12/25/dans-les-bouches-du-rhone-la-mysterieuse-disparition-de-la-coupo-santo-un-symbole-provencal_6825234_4500055.html
-  Cette coupe emblématique du mouvement Félibrige fondé par le poète Frédéric Mistral, a été cassée et dérobée début décembre, suscitant un vif émoi dans le sud de la France.
 - [25/12 06:00] Le Monde — Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : l’émancipation du judaïsme
   https://www.lemonde.fr/le-monde-des-religions/article/2026/12/25/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-l-emancipation-du-judaisme_6825233_6038514.html
   « Les débuts du christianisme » (1/3). Au départ simple tendance innovante au sein de la tradition juive, le culte du Christ s’en distingue peu à peu pour devenir une nouvelle religion à part entière. « Le Monde des rel…
+- [25/12 06:00] Le Monde — Les lunettes devaient disparaître, pourtant il n’a jamais été aussi chic d’en porter
+  https://www.lemonde.fr/m-perso/article/2026/12/25/les-lunettes-devaient-disparaitre-pourtant-il-n-a-jamais-ete-aussi-chic-d-en-porter_6825232_4497916.html
+  « Futurs manqués » (1/5). A chaque innovation, les futurologues nous prédisent, parfois un peu vite, une révolution de nos usages. Lentilles et chirurgie réfractive devaient ainsi sonner le glas des lunettes, raconte Gu…
 - [25/12 03:21] Le Monde — RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu
   https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html
   Médecins sans frontières dénonce les violences ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées.
@@ -216,9 +219,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 20:41] franceinfo — "Je n'arrive pas à réaliser" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque
   https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bpolitique%5D
   Son cri de colère a ému la France entière : atteinte d'un cancer du pancréas, Valérie Paecht a lancé un appel lundi, dans le "20 Heures", pour avoir accès à un traitement révolutionnaire et vivre quelques mois supplémen…
-- [24/12 19:58] Le Monde — Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »
-  https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html
-  La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles pr…
 - [24/12 18:26] Le Monde — Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique
   https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html
   L’avocat de plusieurs familles parties civiles dans les deux écoles où a travaillé l’animateur a qualifié jeudi la décision de la cour d’appel de « gifle au pied du sapin ».
@@ -269,6 +269,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Depuis l'annonce de Marine Le Pen de vouloir couper les subventions des "associations politisées", la Ligue des droits de l'homme a obtenu un peu plus de 1 500 nouvelles adhésions, apprend France Culture jeudi.
 
 ## Gendarmerie-police-justice
+- [25/12 11:59] franceinfo — "C'est un acte inhumain..." : à Pantin, les habitants restent sous le choc
+  https://www.franceinfo.fr/faits-divers/c-est-un-acte-inhumain-a-pantin-les-habitants-restent-sous-le-choc_8344196.html#xtor=RSS-3-%5Bfaits-divers%5D
+  À Pantin, un infanticide a secoué la ville ce 24 décembre après qu'un homme a jeté deux nourrissons par la fenêtre. Le suspect de 48 ans a tué une fillette de trois mois et blessé gravement sa jumelle. L'auteur présumé…
 - [25/12 11:00] Zone Militaire — Zone Militaire vous souhaite un très joyeux Noël 2026 !
   https://www.opex360.com/2026/12/25/zone-militaire-vous-souhaite-un-tres-joyeux-noel-2026/
   Voici donc Noël. En ce jour si particulier qui appelle la joie, l’espérance et la concorde, que vous soyez en famille, en opération, seuls ou avec vos frères d’armes, Zone Militaire vous souhaite un heureux Noël 2026. U…
@@ -284,6 +287,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 19:58] Zone Militaire — L’armée de l’Air & de l’Espace valide une nouvelle capacité pour le drone MQ-9A Reaper
   https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper/
   Que ce soit à cause d’une dégradation des conditions météorologiques, d’une avarie ou, plus simplement d’un impératif opérationnel, il peut être intéressant de permettre à un drone MALE [Moyenne Altitude Longue Enduranc…
+- [24/12 19:58] Le Monde — Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »
+  https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html
+  La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles pr…
 - [24/12 19:32] franceinfo — Dans le Morbihan, deux personnes meurent après avoir été emportées par les vagues près de Lorient
   https://www.franceinfo.fr/faits-divers/dans-le-morbihan-deux-personnes-meurent-apres-avoir-ete-emportees-par-les-vagues-pres-de-lorient_8343371.html#xtor=RSS-3-%5Bfaits-divers%5D
   Deux personnes sont mortes ce jeudi 24 décembre à Ploemeur (Morbihan), près de Lorient, emportées par les vagues.
@@ -328,4 +334,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L'une des jumelles de trois mois, défenestrées mercredi 23 décembre dans l'après-midi à Pantin (Seine-Saint-Denis) par l'ex-compagnon de la mère des bébés, est "déc*dée mercredi soir à l'hôpital", a annoncé le parquet d…
 
 ## Diagnostic
-- Tri : 10 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
+- Tri : 11 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
