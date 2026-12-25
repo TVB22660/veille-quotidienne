@@ -1,7 +1,10 @@
-VEILLE — généré le 2026-12-25 09:05 (heure de Paris)
+VEILLE — généré le 2026-12-25 09:16 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [25/12 09:08] Le Figaro — «Pourquoi moi ?» : quatre enfants ukrainiens survivants de frappes aériennes russes racontent leurs histoires
+  https://www.lefigaro.fr/international/pourquoi-moi-quatre-enfants-ukrainiens-survivants-de-frappes-aeriennes-russes-racontent-leurs-histoires-20261225
+  TÉMOIGNAGES - 2026 aura été une année particulièrement meurtrière pour les enfants en Ukraine. Selon l’Unicef, au moins 1144 d’entre eux ont été tués ou blessés au cours des dix premiers mois. Nous avons recueilli les t…
 - [25/12 08:53] Le Figaro — Le pape Léon XIV espère que «la paix de Noël» se répandra sur toute la terre
   https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224
   «Que cette paix de Noël croisse et se répande aujourd’hui dans le monde entier», a déclaré le pape dans son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome.
@@ -103,6 +106,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Les violences contre la communauté chrétienne se multiplient ces dernières semaines en Syrie, deux ans après l’arrivée au pouvoir du groupe islamiste HTC.
 
 ## France
+- [25/12 09:14] Le Figaro — Guadeloupe : un homme mortellement blessé par des gendarmes lors d'un braquage
+  https://www.lefigaro.fr/actualite-france/guadeloupe-un-homme-mortellement-blesse-par-des-gendarmes-lors-d-un-braquage-20261225
+  La section de recherche (SR) de la gendarmerie de Pointe-à-Pitre a été saisie de l’enquête sur l’usage par les gendarmes de leur arme.
+- [25/12 09:00] Le Monde — Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie
+  https://www.lemonde.fr/intimites/article/2026/12/25/un-jour-une-visite-pour-preparer-le-bac-admirer-des-meteorites-et-des-quartz-geants-a-la-galerie-de-mineralogie_6825240_6190330.html
+  « L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites…
+- [25/12 09:00] Le Figaro — Cette enquête fouillée qui démontre plus que jamais la réalité historique de l’existence de Jésus
+  https://www.lefigaro.fr/actualite-france/cette-enquete-fouillee-qui-demontre-plus-que-jamais-la-realite-historique-de-l-existence-de-jesus-20261225
+  L’ingénieur Olivier Bonnassies démontre que jamais la crédibilité du christianisme n’a reposé sur autant de faits convergents et solidement documentés.
 - [25/12 08:57] franceinfo — Jusqu'à 23 °C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale
   https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-[lestitres]
   Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.
@@ -115,7 +127,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 08:14] Ouest-France — Agression raciste d’enfants en Normandie : un rassemblement de soutien organisé le 7 janvier, la classe politique locale réagit
   https://www.ouest-france.fr/normandie/lisieux-14100/agression-raciste-denfants-en-normandie-un-rassemblement-de-soutien-organise-le-7-janvier-la-classe-politique-locale-reagit-cffa992c-ff6d-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Un rassemblement de soutien à la famille des enfants victimes d’une agression raciste, à Lisieux (Calvados), sera organisé à l’initiative de La France insoumise, le jeudi 7 janvier 2027. Une semaine après l’interpellati…
-- [25/12 08:08] franceinfo — L'accès accéléré au nouveau traitement contre le cancer du pancréas est "le plus beau cadeau de Noël que j'aie pu recevoir", salue Valérie Paecht
+- [25/12 08:08] franceinfo — Cancer du pancréas : l’accès au Rasonque "est le plus cadeau de Noël que j'aie pu recevoir", déclare Valérie Paecht
   https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]
   Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.
 - [25/12 08:00] Ouest-France — APL des étudiants, hausse de CSG des malades et des demandeurs d’emploi… Ces hausses d’impôts cachées dans le budget 2027
@@ -181,9 +193,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 19:58] Le Monde — Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »
   https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html
   La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles pr…
-- [24/12 19:30] Le Figaro — Échappant au contrôle d’Anthropic, des millions d’IA bâtissent les inquiétantes fondations d’une «civilisation» non humaine
-  https://www.lefigaro.fr/secteur/high-tech/echappant-au-controle-d-anthropic-des-millions-d-ia-batissent-les-inquietantes-fondations-d-une-civilisation-non-humaine-20261224
-  DÉCRYPTAGE - Les chercheurs indépendants du METR ont eu accès pendant deux mois aux entrailles des laboratoires d’IA de la firme californienne. Ils craignent, dans un rapport de 358 pages, que les humains ne soient plus…
 - [24/12 19:00] Le Monde — Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée »
   https://www.lemonde.fr/le-monde-des-religions/article/2026/12/24/alain-cabantous-historien-des-imperatifs-religieux-d-hier-aux-injonctions-societales-aujourd-hui-noel-n-a-jamais-ete-une-fete-apaisee_6825121_6038514.html
   Loin d’être une célébration immuable, la manière de fêter Noël a beaucoup changé tout au long des siècles. Chrétienne mais volontiers folklorique, sujette à débordements, elle a longtemps puisé dans divers imaginaires r…
@@ -202,6 +211,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 17:54] Le Figaro — «Où va ma France ?» : la justice bloque l’accès à un site qui cartographie l’islam et l’immigration
   https://www.lefigaro.fr/actualite-france/ou-va-ma-france-la-justice-bloque-l-acces-a-un-site-qui-cartographie-l-islam-et-l-immigration-20261224
   Le tribunal de Paris a ordonné le blocage de l’accès au site Internet «Où va ma France» à la suite de plusieurs plaintes d’associations antiracistes et signalements de députés de gauche. Cette application permet notamme…
+- [24/12 17:22] Le Monde — ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations
+  https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html
+  « Tout ce qu’on veut pour Noël, c’est un nouveau module de pompe », a plaisanté l’un de leurs collègues avant la sortie des astronautes dans le vide spatial, jeudi. Mais le blocage d’un dispositif de fixation a empêché…
 - [24/12 17:12] Le Figaro — Hijab, «ACAB», «adieu les hommes», chaussettes sales et «Free Palestine» : à Paris, le grand gloubi-boulga du musée du patriarcat
   https://www.lefigaro.fr/actualite-france/hijab-acab-adieu-les-hommes-chaussettes-sales-et-free-palestine-a-paris-le-grand-gloubi-boulga-du-musee-du-patriarcat-20261224
   REPORTAGE - Une exposition subventionnée par la mairie de Paris propose un voyage en 2135 parmi les «vestiges de la domination masculine». On y parle de temps d’attente devant les toilettes publiques, mais pas un mot su…
@@ -305,4 +317,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L'une des jumelles de trois mois, défenestrées mercredi 23 décembre dans l'après-midi à Pantin (Seine-Saint-Denis) par l'ex-compagnon de la mère des bébés, est "déc*dée mercredi soir à l'hôpital", a annoncé le parquet d…
 
 ## Diagnostic
-- Tri : 17 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
+- Tri : 16 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
