@@ -1,13 +1,22 @@
-VEILLE — généré le 2026-12-25 10:41 (heure de Paris)
+VEILLE — généré le 2026-12-25 11:07 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [25/12 11:03] Ouest-France — RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa
+  https://www.ouest-france.fr/monde/republique-democratique-du-congo/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-39058b68-0048-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les pluies diluviennes qui ont frappé la République démocratique du Congo (RDC) on fait au moins 115 morts et 12 personnes sont toujours portées disparues.
+- [25/12 10:48] Le Monde — L’impossible voyage en Corée du Nord d’Anne-Isabelle Tollet, qui prétend dans un livre avoir participé au marathon de Pyongyang
+  https://www.lemonde.fr/international/article/2026/12/25/l-impossible-voyage-en-coree-du-nord-d-anne-isabelle-tollet-qui-pretend-dans-un-livre-avoir-participe-au-marathon-de-pyongyang_6825247_3210.html
+  Alors que la crédibilité de son livre, « Corée du Nord : marathon en pays interdit », est mise en cause par plusieurs médias, Anne-Isabelle Tollet reconnaît quelques libertés prises avec des détails, mais maintient l’es…
+- [25/12 10:48] franceinfo — La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]
+  La pause dans les hostilités pour les festivités de fin d'année, qui a commencé mercredi soir, doit s'achever dans la soirée de vendredi.
+- [25/12 10:35] Le Monde — RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes
+  https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html
+  Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts, a déclaré le gouverne…
 - [25/12 10:11] franceinfo — En Ukraine, la trêve de Noël menacée
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-treve-de-noel-menacee_8344100.html#xtor=RSS-3-%5Bmonde%5D
   En Ukraine, la trêve de Noël avec la Russie semble avoir été respectée. Mais les hostilités devraient reprendre ce soir. Volodymyr Zelensky aurait souhaité prolonger ce cessez-le-feu.
-- [25/12 10:06] franceinfo — Guerre en Ukraine : dernières heures de la trêve avec la Russie pour Noël
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]
-  La pause dans les hostilités pour les festivités de fin d'année, qui a commencé mercredi soir, doit s'achever dans la soirée de vendredi.
 - [25/12 10:02] Ouest-France — La Chine appelle les États-Unis à « cesser leurs menaces de recours à la force » contre Cuba
   https://www.ouest-france.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba-af4aab26-0040-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   La Chine appelle les États-Unis à mettre fin à leurs menaces d’intervention militaire contre Cuba et promis qu’elle continuera à « soutenir fermement » l’île face à toute atteinte à sa souveraineté.
@@ -45,11 +54,14 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/israel/comment-benyamin-netanyahou-affaibli-aux-abois-et-destabilise-utilise-la-rue-en-israel-pour-faire-pression-sur-le-nouveau-gouvernement-de-gadi-eisenkot_8341220.html#xtor=RSS-3-[lestitres]
   Depuis son départ, l'ex-Premier ministre a lancé de nombreux appels à la mobilisation pour renverser son rival, dont il conteste la légitimité. La dernière manifestation, samedi à Tel-Aviv, a donné lieu à des affronteme…
 - [25/12 06:57] franceinfo — "Quelque chose de spectaculaire et positif va se produire" : comment l'éventualité d'une intervention des Etats-Unis à Cuba a pris de l'épaisseur
-  https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-%5Bmonde%5D
   L'armée américaine a annoncé mardi qu'elle menait une série d'exercices dans les Caraïbes, y compris près de Cuba. De son côté, Donald Trump a affirmé que "quelque chose de spectaculaire et positif" se produirait sur l'…
 - [25/12 06:54] Le Monde — EN DIRECT, guerre en Ukraine : l’état-major ukrainien fait état de 101 affrontements au cours des dernières vingt-quatre heures, en dépit de la trêve annoncée
   https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html
   Au moins quatre personnes ont été blessées à Zaporijia, et quatre autres dans la région de Kherson, selon les autorités, qui font état d’attaques de drones et de tirs d’artillerie russes alors que la trêve temporaire de…
+- [25/12 06:33] Le Monde — A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies
+  https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html
+  Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés.
 - [25/12 06:00] Le Monde — Etre correspondant à Jérusalem : « Un journaliste ne devrait pas ressentir cela »
   https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html
   Comment ne pas être gagné par l’émotion lorsqu’il faut écrire au quotidien sur un pays où rien n’est neutre ? Correspondant du « Monde » en Israël et en Palestine depuis 2025, Luc Bronner vit à Jérusalem, au rythme d’un…
@@ -71,9 +83,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [24/12 18:30] Le Monde — Anne Carson, Prix Nobel de littérature 2026 : « Je crois que je suis fondamentalement une personne qui aime divertir les autres »
   https://www.lemonde.fr/livres/article/2026/12/24/anne-carson-prix-nobel-de-litterature-2026-je-crois-que-je-suis-fondamentalement-une-personne-qui-aime-divertir-les-autres_6825119_3260.html
   L’écrivaine et poète canadienne se fait rare dans les médias depuis sa consécration par l’Académie suédoise. Elle a néanmoins répondu à trois questions de Tiphaine Samoyault, feuilletoniste au « Monde des livres ».
-- [24/12 18:29] Le Monde — Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz
-  https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html
-  Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouverne…
 - [24/12 17:40] Le Monde — Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France
   https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html
   Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet…
@@ -109,9 +118,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Les violences contre la communauté chrétienne se multiplient ces dernières semaines en Syrie, deux ans après l’arrivée au pouvoir du groupe islamiste HTC.
 
 ## France
-- [25/12 10:35] Le Monde — RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes
-  https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html
-  Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts, a déclaré le gouverne…
+- [25/12 11:00] Ouest-France — Inscription, procuration, parrainage : ce qu’il faut savoir sur les nouvelles dates de l’élection présidentielle
+  https://www.ouest-france.fr/elections/presidentielle/inscription-procuration-parrainage-ce-quil-faut-savoir-sur-les-nouvelles-dates-de-lelection-presidentielle-f2459858-0042-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Annoncé par le président de la République cette semaine, le scrutin présidentiel est avancé aux 11 et 25 avril 2027. Le calendrier électoral se télescope avec les vacances scolaires de la zone B (17 avril au 3 mai) qui…
+- [25/12 11:00] Ouest-France — « Harry Potter » : on a vu les premiers épisodes de la série HBO Max, qui recycle le premier roman de la saga, voici ce qu’on en a pensé
+  https://programmetv.ouest-france.fr/plateformes/max/harry-potter-on-a-vu-les-premiers-episodes-de-la-serie-hbo-max-qui-recycle-le-premier-roman-de-la-saga-voici-ce-quon-en-a-pense-c78c2152-ffb8-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La plateforme du groupe Warner Bros diffuse ce vendredi 25 décembre les deux premiers épisodes qui ouvrent sa série sur l’apprenti sorcier, dont la première saison en comptera huit. Une entrée en matière convenue, qui n…
+- [25/12 11:00] Le Figaro — Harry Potter revient en série : la magie reste-t-elle intacte ?
+  https://tvmag.lefigaro.fr/programme-tv/ce-soir-tele/harry-potter-revient-en-serie-la-magie-reste-t-elle-intacte-20261225
+  HBO Max a montré aux journalistes les deux premiers épisodes de son pari pharaonique. N’en déplaise aux grincheux et aux sceptiques : le résultat est… ensorcelant.
+- [25/12 10:57] Ouest-France — APL des étudiants, hausse de CSG des malades et des demandeurs d’emploi… Ces hausses d’impôts cachées dans le budget 2027
+  https://www.ouest-france.fr/economie/impots-fiscalite/impots/apl-des-etudiants-hausse-de-csg-des-malades-et-des-demandeurs-demploi-ces-hausses-dimpots-cachees-dans-le-budget-2027-25f83efa-fef2-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les ménages sont mis à contribution, afin de contenir le déficit public. Certaines mesures, peu commentées, s’annoncent pourtant amères.
+- [25/12 10:38] franceinfo — En Guadeloupe, un homme de 29 ans tué par des gendarmes lors d'une tentative de braquage
+  https://la1ere.franceinfo.fr/guadeloupe/sainte-rose-un-homme-de-29-ans-tue-par-des-gendarmes-lors-d-une-tentative-de-braquage-1770524.html#xtor=RSS-3-[lestitres]
+  Vers 18 heures, jeudi, à Sainte-Rose, l'homme, armé, est entré dans un petit supermarché pour braquer le commerçant. L'Inspection générale de la gendarmerie nationale a été avisée.
 - [25/12 10:22] Le Figaro — Hijab, «ACAB», «adieu les hommes», chaussettes sales et «Free Palestine» : à Paris, le grand gloubi-boulga du musée du patriarcat
   https://www.lefigaro.fr/actualite-france/hijab-acab-adieu-les-hommes-chaussettes-sales-et-free-palestine-a-paris-le-grand-gloubi-boulga-du-musee-du-patriarcat-20261224
   REPORTAGE - Une exposition subventionnée par la mairie de Paris propose un voyage en 2135 parmi les «vestiges de la domination masculine». On y parle de temps d’attente devant les toilettes publiques, mais pas un mot su…
@@ -130,21 +151,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 10:14] Le Figaro — Offerts à Noël puis rappelés des mois plus tard : vérifiez vos cadeaux
   https://www.lefigaro.fr/conso/offerts-a-noel-puis-rappeles-des-mois-plus-tard-verifiez-vos-cadeaux-20261225
   ALERTES CONSO - Jouets, électroménager, cosmétiques : un cadeau est parfois rappelé des mois après avoir été offert. Au moins 275 cadeaux en vente à Noël 2025 l’ont été depuis, et 66 rappels ont déjà été publiés depuis…
-- [25/12 10:00] Ouest-France — « Une expérience qui restera gravée dans nos mémoires » : cette mère et ses deux enfants ont tout quitté pour faire un tour du monde en 2026
-  https://www.ouest-france.fr/bretagne/vitre-35500/une-experience-qui-restera-gravee-dans-nos-memoires-cette-mere-et-ses-deux-enfants-ont-tout-quitte-pour-faire-un-tour-du-monde-en-2026-d4c38b60-fd17-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  En 2026, ces habitants du pays de Vitré ont réalisé un rêve, fait une pause professionnelle et scolaire ou se sont engagés pour une cause importante. Pour Ouest-France, ils ont accepté de regarder dans le rétro. Pour ce…
-- [25/12 10:00] Ouest-France — « Je me suis sentie importante » : l’émouvante histoire de la fillette gravement malade qui a reçu 500 000 lettres à Noël, en 1960
-  https://www.ouest-france.fr/leditiondusoir/2026-12-24/je-me-suis-sentie-importante-l-emouvante-histoire-de-la-fillette-gravement-malade-qui-a-recu-500-000-lettres-a-noel-en-1960-c5694e92-3b0a-4a18-b76a-54fc1fd540fa?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Il y a soixante-six ans, Dorothy Ridgeway, une fillette américaine âgée de 9 ans et atteinte d’une maladie rare, avait fait le vœu, dans la presse, de recevoir des cartes de Noël. Le monde entier avait alors répondu pré…
 - [25/12 09:43] franceinfo — Colère des maires : plusieurs élus refusent la prime versée par l’État
   https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D
   À Sainte-Savine (Aude) le maire Arnaud Magloire (SE) a décidé de refuser la prime de 500 euros allouée aux maires pour protester contre les coupes budgétaires imposées aux communes. Cette démarche est soutenue par de no…
-- [25/12 09:42] Ouest-France — Guadeloupe : un homme mortellement blessé par des gendarmes lors d’un braquage
-  https://www.ouest-france.fr/societe/faits-divers/guadeloupe-un-homme-mortellement-blesse-par-des-gendarmes-lors-dun-braquage-aa347734-003b-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un homme de 29 ans a été tué par des gendarmes jeudi en Guadeloupe après avoir ouvert le feu sur eux lors d’un braquage d’un petit supermarché.
-- [25/12 09:35] Ouest-France — ENTRETIEN. Série Harry Potter : recyclage de l’histoire d’Harry, distance avec J.K Rowling, casting… Tout comprendre sur la stratégie de HBO
-  https://www.ouest-france.fr/cinema/harry-potter/entretien-serie-harry-potter-recyclage-de-lhistoire-dharry-distance-avec-j-k-rowling-casting-tout-comprendre-sur-la-strategie-de-hbo-2c287228-fafa-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La plateforme dévoile ce vendredi 25 décembre les deux premiers épisodes de sa série « Harry Potter », dont la diffusion se poursuivra à raison d’un épisode par semaine chaque vendredi. Pour comprendre les raisons de ce…
 - [25/12 09:30] Le Figaro — Chômage, IA, alternance en berne… Ces jeunes tentés de lâcher leurs études
   https://www.lefigaro.fr/actualite-france/chomage-ia-alternance-en-berne-ces-jeunes-tentes-de-lacher-leurs-etudes-20261225
   RÉCIT - Face à la crise du marché du travail, certains étudiants doutent de l’utilité d’obtenir un diplôme universitaire et envisagent de commencer leur carrière professionnelle sans plus attendre.
@@ -184,9 +193,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 06:58] franceinfo — Vous recevez ou offrez des objets connectés à Noël ? Voici sept conseils pour limiter les risques de cyberattaques
   https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/vous-recevez-ou-offrez-des-objets-connectes-a-noel-voici-sept-conseils-pour-limiter-les-risques-de-cyberattaques_8340368.html#xtor=RSS-3-[lestitres]
   Du changement régulier des mots de passe sécurisés à la double authentification, franceinfo revient sur les bonnes pratiques à adopter pour éviter d'exposer son nouvel appareil à un piratage.
-- [25/12 06:33] Le Monde — A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies
-  https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html
-  Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés.
 - [25/12 06:30] Le Monde — Dans les Bouches-du-Rhône, la mystérieuse disparition de la Coupo Santo, un symbole provençal
   https://www.lemonde.fr/m-le-mag/article/2026/12/25/dans-les-bouches-du-rhone-la-mysterieuse-disparition-de-la-coupo-santo-un-symbole-provencal_6825234_4500055.html
   Cette coupe emblématique du mouvement Félibrige fondé par le poète Frédéric Mistral, a été cassée et dérobée début décembre, suscitant un vif émoi dans le sud de la France.
@@ -264,6 +270,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Depuis l'annonce de Marine Le Pen de vouloir couper les subventions des "associations politisées", la Ligue des droits de l'homme a obtenu un peu plus de 1 500 nouvelles adhésions, apprend France Culture jeudi.
 
 ## Gendarmerie-police-justice
+- [25/12 11:00] Zone Militaire — Zone Militaire vous souhaite un très joyeux Noël 2026 !
+  https://www.opex360.com/2026/12/25/zone-militaire-vous-souhaite-un-tres-joyeux-noel-2026/
+  Voici donc Noël. En ce jour si particulier qui appelle la joie, l’espérance et la concorde, que soyez en famille, en opération, seuls ou avec vos frères d’armes, Zone Militaire vous souhaite un heureux Noël 2026. Une pe…
 - [24/12 23:06] franceinfo — Bébés de trois mois jetés du 3e étage : sous le choc après la mort d'un des nourrissons, des témoins racontent le drame
   https://www.franceinfo.fr/faits-divers/bebes-de-trois-mois-jetes-du-3e-etage-sous-le-choc-apres-la-mort-d-un-des-nourrissons-des-temoins-racontent-le-drame_8343404.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'horreur et le choc se font encore ressentir à Pantin, en Seine-Saint-Denis, après qu'un homme a jeté deux bébés du troisième étage, mercredi 23 décembre. L'une des jumelles âgées de trois mois est décédée, l'autre est…
@@ -320,4 +329,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L'une des jumelles de trois mois, défenestrées mercredi 23 décembre dans l'après-midi à Pantin (Seine-Saint-Denis) par l'ex-compagnon de la mère des bébés, est "déc*dée mercredi soir à l'hôpital", a annoncé le parquet d…
 
 ## Diagnostic
-- Tri : 11 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
+- Tri : 11 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
