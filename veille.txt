@@ -1,7 +1,10 @@
-VEILLE — généré le 2026-12-26 10:15 (heure de Paris)
+VEILLE — généré le 2026-12-26 11:09 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [26/12 10:36] franceinfo — Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite
+  https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]
+  La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.
 - [26/12 10:07] Ouest-France — Privés d’asile et parfois visés par une OQTF, ces bénévoles sans-papiers continuent de cultiver la solidarité près de Rennes
   https://www.ouest-france.fr/monde/migrants/prives-dasile-et-parfois-vises-par-une-oqtf-ces-benevoles-sans-papiers-continuent-de-cultiver-la-solidarite-pres-de-rennes-0d59539c-feb7-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Plus de deux tonnes de légumes récoltées pour l’année 2026, toujours au profit des plus précaires, et une association officiellement constituée. À Domloup (Ille-et-Vilaine), près de Rennes, les Agriculteurs philanthrope…
@@ -38,14 +41,11 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [26/12 07:41] franceinfo — La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien
   https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]
   Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.
-- [26/12 07:40] Le Figaro — En Corée du Nord, Kim et sa fille inaugurent une station de ski
-  https://www.lefigaro.fr/flash-actu/en-coree-du-nord-kim-et-sa-fille-inaugurent-une-station-de-ski-20261226
-  Le pays multiplie les efforts pour développer le tourisme et s’assurer de nouvelles sources de revenus.
 - [26/12 07:16] franceinfo — Kiev frappée par des missiles russes dès la fin de la trêve de Noël
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]
   "La capitale est visée par une attaque aux missiles balistiques", a déclaré dès vendredi soir sur Telegram le maire de la plus grande ville ukrainienne.
 - [26/12 07:01] franceinfo — "Un drone met des heures à parcourir la même distance" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-%5Bmonde%5D
   Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et frapper des cibles ru…
 - [26/12 06:25] Le Monde — EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées
   https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html
@@ -64,7 +64,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   « Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit e…
 - [26/12 01:01] Le Monde — Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »
   https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html
-  Près de 150 soldats ont également été blessés, a annoncé l’armée, qui a aussi affirmé que plus de 200 combattants du groupe djihadiste avaient été tués, dont quatre hauts responsables.
+  Près de 150 soldats ont également été blessés, a annoncé samedi l’armée, qui a aussi affirmé que plus de 200 combattants du groupe djihadiste avaient été tués, dont quatre hauts responsables.
 - [26/12 00:04] Le Monde — En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño
   https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html
   Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.
@@ -74,9 +74,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 21:38] franceinfo — Pour son discours de Noël, Charles III rompt avec la tradition et met en garde contre les dangers de l'intelligence artificielle
   https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bmonde%5D
   Le roi Charles III a choisi sa résidence privée de Highgrove pour enregistrer son traditionnel message de Noël, diffusé vendredi 25 décembre. Face aux progrès de la technologie, le souverain britannique a appelé à prése…
-- [25/12 21:18] franceinfo — "J'ai tout perdu" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo
-  https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D
-  Des pluies diluviennes se sont abattues sur la capitale de la République démocratique du Congo depuis lundi 21 décembre, provoquant notamment l'effondrement de plusieurs bâtiments. Au moins 115 personnes ont perdu la vi…
 - [25/12 20:45] Le Monde — Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens
   https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html
   La destruction, par l’armée de l’air finlandaise, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN. Elle ravive les craintes d’une esca…
@@ -112,33 +109,45 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   TÉMOIGNAGES - 2026 aura été une année particulièrement meurtrière pour les enfants en Ukraine. Selon l’Unicef, au moins 1144 d’entre eux ont été tués ou blessés au cours des dix premiers mois. Nous avons recueilli les t…
 
 ## France
+- [26/12 11:00] Ouest-France — Virée en bateau sur la Loire, maisons troglodytiques, et prestigieux cépage : ce village près de Tours est plein de charme
+  https://www.ouest-france.fr/tourisme/viree-en-bateau-sur-la-loire-maisons-troglodytiques-et-prestigieux-cepage-ce-village-pres-de-tours-est-plein-de-charme-35f1d6c4-fafe-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Rochecorbon (Indre-et-Loire) fait partie du réseau des « Petites cités de caractère ». Niché au bord de la Loire, ce village vous surprendra avec ses habitations creusées dans la roche et ses balades en bateau sur le fl…
+- [26/12 11:00] Ouest-France — « Le Roi Soleil » : moins de 24 heures après l’avoir programmé, M6 décale la diffusion de la comédie musicale prévue le 8 janvier
+  https://programmetv.ouest-france.fr/chaines/programme-tv-m6-118/le-roi-soleil-moins-de-24-heures-apres-lavoir-programme-m6-decale-la-diffusion-de-la-comedie-musicale-prevue-le-8-janvier-f231db2e-fed5-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La soirée événement était annoncée depuis plusieurs jours mais elle n’aura finalement pas lieu à la date prévue. M6 renonce à diffuser « Le Roi Soleil » le 8 janvier et reporte la comédie musicale, invoquant des aléas d…
+- [26/12 11:00] Le Figaro — La Folie Douce fait un nouveau pas de côté en inaugurant une boulangerie, avec un plan bien précis
+  https://www.lefigaro.fr/voyages/montagne/la-folie-douce-fait-un-nouveau-pas-de-cote-en-inaugurant-une-boulangerie-avec-un-plan-bien-precis-20261226
+  Connu pour ses restaurants d’altitude et leurs après-ski animés, le groupe familial, qui s’était lancé dans l’hôtellerie à Chamonix, inaugure cet hiver sa première boulangerie dans son bastion historique de Val d’Isère.
+- [26/12 10:46] franceinfo — Pneus neige : pour la première fois, des automobilistes mal équipés peuvent être verbalisés dans deux départements des Alpes
+  https://www.franceinfo.fr/environnement/meteo/neige/pneus-neige-pour-la-premiere-fois-des-automobilistes-mal-equipes-peuvent-etre-verbalises-dans-deux-departements-des-alpes_8344976.html#xtor=RSS-3-[lestitres]
+  Depuis la mi-décembre, les départements de la Savoie et des Hautes-Alpes ont mis en place des amendes pour les automobilistes sans équipements adaptés à la conduite hivernale en zone montagneuse. Depuis le vote de la lo…
+- [26/12 10:44] Ouest-France — « J’ai terminé la soirée sur un brancard d’hôpital » : mordue par un chien le soir de Noël, cette Bretonne témoigne
+  https://www.ouest-france.fr/societe/faits-divers/je-voulais-feter-noel-jai-termine-la-soiree-sur-un-brancard-dhopital-agressee-par-un-chien-en-cotes-darmor-elle-temoigne-42697634-0083-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Habitante de Lanrodec, dans les Côtes-d’Armor, Ève Pastor s’apprêtait à prendre la route pour fêter Noël avec sa famille, jeudi 24 décembre 2026. Sauf qu’elle a été agressée par un chien, vers 16 h 45, rue de la Poste,…
+- [26/12 10:32] Le Monde — Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle
+  https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html
+  La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette et sa cigarette électronique ont été retrouvées par la gendarmerie de Lunéville, qui continue ses recherches, aidée par des bénévoles.
 - [26/12 10:00] franceinfo — C'est Benjamin... en boîte de nuit à Kirrwiller
   https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D
   C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeur…
-- [26/12 10:00] Le Figaro — «L’intuition repose sur notre capacité à décoder des signaux faibles» : ce que l’IA ne pourra jamais faire à notre place
-  https://madame.lefigaro.fr/bien-etre/psycho/l-intuition-repose-sur-notre-capacite-a-decoder-des-signaux-faibles-ce-que-l-ia-ne-pourra-jamais-faire-a-notre-place-20261226
-  Alors que les algorithmes rationalisent nos décisions, les croyances liées à la prédiction humaine se développent. Le sixième sens ferait-il plus “sens” que la machine ? Enquête.
 - [26/12 10:00] Le Figaro — Près de Bordeaux, un maire coupe les subventions d’un prix littéraire étudiant après des appels à voter LFI
   https://www.lefigaro.fr/bordeaux/pres-de-bordeaux-un-maire-coupe-les-subventions-d-un-prix-litteraire-etudiant-apres-des-appels-a-voter-lfi-20261226
   Ces prises de parole politique ont eu lieu lors de la remise des prix d’un concours organisé par l’université Bordeaux-Montaigne. Franck Raynal, maire de Pessac, a décidé de suspendre la participation de la Ville.
+- [26/12 10:00] Le Figaro — «L’intuition repose sur notre capacité à décoder des signaux faibles» : ce que l’IA ne pourra jamais faire à notre place
+  https://madame.lefigaro.fr/bien-etre/psycho/l-intuition-repose-sur-notre-capacite-a-decoder-des-signaux-faibles-ce-que-l-ia-ne-pourra-jamais-faire-a-notre-place-20261226
+  Alors que les algorithmes rationalisent nos décisions, les croyances liées à la prédiction humaine se développent. Le sixième sens ferait-il plus “sens” que la machine ? Enquête.
 - [26/12 10:00] Le Figaro — Ella Travolta, Deva Cassel, Sienna Spiro... les nouveaux visages qui ont conquis 2026
   https://madame.lefigaro.fr/style/ella-travolta-deva-cassel-sienna-spiro-les-nouveaux-visages-qui-ont-conquis-2026-20261226
   Artistes en pleine ascension, mannequins à succès, sportifs de haut niveau… cette année, les jeunes personnalités se sont imposées dans le paysage médiatique. Tour d’horizon de ces visages qui ont marqué l’année et que…
 - [26/12 09:52] Le Figaro — 20 millions d’euros pour le principal gagnant du loto de Noël
   https://www.lefigaro.fr/flash-actu/20-millions-d-euros-pour-le-principal-gagnant-du-loto-de-noel-20261226
   Il fallait bien sûr cocher le 7, le 9, le 10, le 17 et le 33 et le numéro chance 4. Un de nos compatriotes a fait cet heureux choix.
-- [26/12 09:30] Le Figaro — Comment le christianisme a fait de ses martyrs un pilier de son identité
-  https://www.lefigaro.fr/histoire/comment-le-christianisme-a-fait-de-ses-martyrs-un-pilier-de-son-identite-20261226
-  RÉCIT - Morts pour leur foi face à la haine qu’elle suscitait, les martyrs chrétiens furent l’objet d’une vénération des fidèles dès les premiers temps du christianisme. Leur culte occupe une place essentielle dans l’év…
 - [26/12 09:13] franceinfo — Cela fait "60 ans qu’il n'avait pas fait aussi chaud le jour de Noël", note le météorologue Patrick Marlière
   https://www.franceinfo.fr/environnement/meteo/cela-fait-60-ans-qu-il-n-avait-pas-fait-aussi-chaud-le-jour-de-noel-note-le-meteorologue-patrick-marliere_8345018.html#xtor=RSS-3-[lestitres]
   Les températures en moyenne sur le territoire étaient "entre 5 et 7°C au-dessus des normales de saison", explique sur franceinfo le météorologue, avec à certains endroits des températures déjà printanières, voire quasi…
 - [26/12 09:00] Ouest-France — Ces films à gros budget n’ont franchement pas attiré les foules : voici les plus grands flops de l’année 2026 au cinéma
   https://www.ouest-france.fr/cinema/ces-films-a-gros-budget-nont-franchement-pas-attire-les-foules-voici-les-plus-grands-flops-de-lannee-2026-au-cinema-79abdeb0-fa58-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Tom Cruise, Hugh Jackman, Disney, DC Comics… Les grands noms et les franchises populaires n’ont pas toujours suffi à remplir les salles cette année. Des productions américaines aux films français, voici dix films qui on…
-- [26/12 08:56] Ouest-France — Loto de Noël : « On a un nouveau millionnaire », un joueur remporte le jackpot de 20 millions d’euros
-  https://www.ouest-france.fr/societe/jeux-loteries/loto/loto-de-noel-on-a-un-nouveau-millionnaire-un-joueur-remporte-le-jackpot-de-20-millions-deuros-87c37998-00fe-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le joueur a validé sa grille sur Internet et décroché 20 millions d’euros lors du Grand Loto de Noël, organisé ce vendredi 25 décembre. Son identité et sa région demeurent inconnues.
 - [26/12 08:54] franceinfo — Une carte détaillée et inédite de l'état de nos forêts anciennes produite par l'Inrae pour mieux appréhender les zones à protéger
   https://www.franceinfo.fr/environnement/crise-climatique/forets/une-carte-detaillee-et-inedite-de-l-etat-de-nos-forets-anciennes-produite-par-l-inrae-pour-mieux-apprehender-les-zones-a-proteger_8345006.html#xtor=RSS-3-[lestitres]
   Cette carte a été réalisée à partir de la première carte d’état-major datant de 1850. Elle apporte de nouveaux éléments pour la conservation de la nature et constitue un nouvel outil d’aide à la prise de décisions pour…
@@ -151,15 +160,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [26/12 08:15] Le Figaro — À Saint-Nazaire, l’étrange série de vols de bancs publics prend fin grâce à une lettre anonyme
   https://www.lefigaro.fr/nantes/a-saint-nazaire-l-etrange-serie-de-vols-de-bancs-publics-prend-fin-grace-a-une-lettre-anonyme-20261226
   RÉCIT - Dérobés entre novembre et décembre, huit bancs de près de 90 kg ont été retrouvés par des gendarmes à Blain (Loire-Atlantique). Les élus de la région s’inquiètent de la multiplication des vols d’équipements muni…
-- [26/12 08:00] Le Figaro — «Ils ont cassé le thermomètre» : pourquoi les DPE de classe C vont devenir la norme, même sans travaux dans les logements
-  https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226
-  DÉCRYPTAGE - Au 1er janvier 2027, le diagnostic de performance énergétique de plusieurs millions de logements va encore s’améliorer. Pour les acquéreurs, la vigilance s’impose : une meilleure étiquette n’est pas la gara…
 - [26/12 07:52] franceinfo — Alpine lance un rappel des modèles A390 à cause d'un risque incendie
   https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-[lestitres]
   Les voitures électriques A390 de la marque Alpine sont à l'arrêt forcé. Un an après le début de sa commercialisation, le luxueux modèle fait l'objet d'une campagne de rappel en raison d'un risque incendie
 - [26/12 07:00] franceinfo — Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle
-  https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D
   Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère poli…
+- [26/12 06:01] Le Monde — ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses
+  https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html
+  Grâce aux ETF synthétiques, les épargnants peuvent investir dans les grandes valeurs américaines ou mondiales tout en profitant de la fiscalité du PEA. Leurs frais et performances sont proches de ceux des fonds classiqu…
 - [26/12 06:00] Le Monde — Que faire, que voir, où aller ? L’agenda culturel et lifestyle à partir du 26 décembre
   https://www.lemonde.fr/m-styles/article/2026/12/26/que-faire-que-voir-ou-aller-l-agenda-culturel-et-lifestyle-a-partir-du-26-decembre_6825472_4497319.html
   Chaque samedi, « Le Goût du Monde » vous propose sa sélection de rendez-vous et d’adresses, à Paris et partout en France. Cette semaine, les photographies de Stephan Vanfleteren exposées à la galerie Rabouan Moussion à…
@@ -219,15 +228,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   L’ingénieur Olivier Bonnassies démontre que jamais la crédibilité du christianisme n’a reposé sur autant de faits convergents et solidement documentés.
 
 ## Gendarmerie-police-justice
-- [26/12 09:59] Ouest-France — Disparition inquiétante en Meurthe-et-Moselle : une battue organisée pour retrouver Joy, une adolescente de 15 ans
+- [26/12 11:03] franceinfo — REPORTAGE. "Il faut qu'on s'aime" : après 800 km parcourus, la marche Marseille-Trappes contre le racisme touche à sa fin
+  https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/reportage-il-faut-qu-on-s-aime-apres-800-km-parcourus-la-marche-marseille-trappes-contre-le-racisme-touche-a-sa-fin_8345012.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Partie il y a plus d'un mois de Marseille, la "marche pour le vivre ensemble" lancée après l'attentat raciste dans les Yvelines, se termine dimanche à Trappes.
+- [26/12 10:59] Le Figaro — Meurthe-et-Moselle : une battue en cours pour retrouver Joy, 15 ans, disparue depuis jeudi matin
+  https://www.lefigaro.fr/faits-divers/meurthe-et-moselle-une-enquete-ouverte-apres-la-disparition-inquietante-de-joy-valentin-15-ans-20261226
+  L’adolescente a disparu dans la nuit du 23 au 24 décembre. Sa trottinette et sa cigarette électronique ont été retrouvées. Une première battue est organisée ce samedi.
+- [26/12 10:56] franceinfo — Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée avec l'aide de centaines de bénévoles
+  https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]
+  Sa trottinette électrique et sa cigarette électronique ont été retrouvées lors de premières recherches, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.
+- [26/12 10:56] franceinfo — L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté à un juge d'instruction
+  https://www.franceinfo.fr/societe/justice/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-a-un-juge-d-instruction_8345075.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Pantin : l’homme suspecté d’avoir défenestré deux bébés à Pantin mercredi 23 décembre sera présenté ce samedi à un juge d’instruction. Le suspect nie les faits “en dépit des témoignages convergents le mettant formelleme…
+- [26/12 10:38] Ouest-France — Disparition inquiétante d’une adolescente de 15 ans en Meurthe-et-Moselle : « Il y a urgence pour retrouver Joy », une battue organisée
   https://www.ouest-france.fr/faits-divers/disparition/disparition-inquietante-en-meurthe-et-moselle-une-battue-organisee-pour-retrouver-joy-une-adolescente-de-15-ans-039e8170-0104-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Joy Valentin, âgée de 15 ans, a disparu la veille du réveillon de Noël, dans la soirée du mercredi 23 au jeudi 24 décembre, alors qu’elle venait de partir du domicile familial à Bauzemont (Meurthe-et-Moselle). Une battu…
-- [26/12 09:54] franceinfo — Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée avec l'aide de centaines de bénévoles
-  https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]
-  Sa trottinette électrique et sa cigarette électronique ont été retrouvées lors de premières recherches, a annoncé la sous-préfète, Hélène Geronimi samedi matin lors d'un point-presse.
-- [26/12 08:30] Ouest-France — TÉMOIGNAGES. « On a perdu des amis, on a même perdu notre santé… » : ces rescapés de l’attaque à la gare de Caen se confient
-  https://www.ouest-france.fr/faits-divers/meurtres/temoignages-on-a-perdu-des-amis-on-a-meme-perdu-notre-sante-ces-rescapes-de-lattaque-a-la-gare-de-caen-se-confient-cb278318-fde9-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  C’est le drame le plus meurtrier de l’année 2026 à Caen (Calvados) : le 26 août, une voiture fonçait sur un groupe de piétons assis près d’un arrêt de bus à la gare. Deux jeunes étaient tués, neuf autres étaient blessés…
 - [26/12 07:33] franceinfo — Dans l'Eure, un enfant et sa mère grièvement blessés après avoir été percutés par deux trains
   https://www.franceinfo.fr/faits-divers/dans-l-eure-un-enfant-et-sa-mere-grievement-blesses-apres-avoir-ete-percutes-par-deux-trains_8344973.html#xtor=RSS-3-%5Bfaits-divers%5D
   Une femme de 43 ans et son fils de 6 ans ont été percutés, chacun par un train différent, peu avant la gare de Bernay, rapporte ICI Normandie. Les victimes ont été transportées au CHU de Rouen dans un état grave.
@@ -258,15 +273,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [25/12 18:21] Le Monde — Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison
   https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html
   Le rappeur avait été libéré en novembre de la prison marocaine où il purgeait une peine d’un an ferme, contre sept initialement prononcés, pour « tentative d’enlèvement et de séquestration ». En France, il est soupçonné…
-- [25/12 18:02] franceinfo — "Nous sommes dans un pays où l'on finit par légitimer les discours racistes", regrette Lilian Thuram, présent à la "Marche pour le vivre ensemble"
-  https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/nous-sommes-dans-un-pays-ou-l-on-finit-par-legitimer-les-discours-racistes-regrette-lilian-thuram-present-a-la-marche-pour-le-vivre-ensemble_8344535.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Pour l'ancien footballeur, si l'on ne fait pas "attention" "à ne pas légitimer les discours racistes" cela peut pousser "certaines personnes à passer à l'acte", à l'image de l'attentat raciste de Trappes où Pengo Bossio…
-- [25/12 16:16] franceinfo — Grandes marées : deux personnes meurent noyées
-  https://www.franceinfo.fr/environnement/meteo/grandes-marees/grandes-marees-deux-personnes-meurent-noyees_8344445.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Deux personnes sont mortes noyées jeudi 24 décembre à Plomeur, près de Lorient. Une femme qui promenait son chien a été emportée par une vague. Un jeune homme de 25 ans, témoin de la scène, a également perdu la vie en t…
-- [25/12 16:03] franceinfo — Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris
-  https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.
 - [25/12 14:00] Le Monde — Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales
   https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html
   Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la protection des animaux…
@@ -278,4 +284,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Voici donc Noël. En ce jour si particulier qui appelle la joie, l’espérance et la concorde, que vous soyez en famille, en opération, seuls ou avec vos frères d’armes, Zone Militaire vous souhaite un heureux Noël 2026. U…
 
 ## Diagnostic
-- Tri : 14 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 15 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
