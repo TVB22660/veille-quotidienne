@@ -1,5 +1,123 @@
-JORF — généré le 2026-12-25 19:11 (heure de Paris)
-Archives lues : 6 ; textes retenus : 430 ; JO trouvés : 2026-12-24, 2026-12-23, 2026-12-22
+JORF — généré le 2026-12-26 05:04 (heure de Paris)
+Archives lues : 6 ; textes retenus : 422 ; JO trouvés : 2026-12-26, 2026-12-24, 2026-12-23
+
+# JO du 2026-12-26 (n° 0301) — 117 textes au total
+## Présidence de la République
+- rien
+
+## Premier ministre
+Textes :
+- Avis de vacance d'un emploi de directeur de projet
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347025
+Mesures nominatives :
+- Arrêté du 18 décembre 2026 portant admission à la retraite (administrateurs de l'Etat)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346582
+- Arrêté du 23 décembre 2026 portant admission à la retraite (administrateurs de l'Etat)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346588
+
+## Intérieur
+Textes :
+- Arrêté du 17 décembre 2026 modifiant l'arrêté du 31 janvier 2012 fixant la localisation des emplois éligibles à la nouvelle bonification indiciaire dans les services du ministère de l'intérieur pour les fonctionnaires appartenant aux corps des systèmes d'information et de communication
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345711
+- Arrêté du 17 décembre 2026 modifiant l'arrêté du 13 janvier 2026 fixant la localisation des emplois éligibles à la nouvelle bonification indiciaire dans les services du ministère de l'intérieur pour les fonctionnaires appartenant aux corps des services techniques du matériel
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345726
+- Arrêté du 22 décembre 2026 modifiant l'arrêté du 29 novembre 2023 fixant la liste des emplois ouvrant l'accès à la classe fonctionnelle du grade de major du corps des sous-officiers de gendarmerie
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345735
+- Arrêté du 22 décembre 2026 fixant les conditions de délivrance du brevet d'aptitude à l'encadrement supérieur aux sous-officiers de gendarmerie
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345744
+- Arrêté du 22 décembre 2026 portant création de zone protégée
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345795
+- Avis de vacance à compter du 1er avril 2027 d'un emploi de chargé de mission à temps plein auprès du préfet de la région Nouvelle-Aquitaine dans le domaine des mobilités et infrastructures
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347044
+Mesures nominatives :
+- Arrêté du 14 décembre 2026 fixant les taux de promotion dans le corps des ingénieurs de police technique et scientifique de la police nationale du ministère de l'intérieur au titre de l'année 2027
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345705
+- Décision du 22 décembre 2026 portant délégation de signature (direction générale de la gendarmerie nationale, direction des ressources humaines de la gendarmerie nationale)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345806
+- Décision du 23 décembre 2026 portant délégation de signature (direction de l'évaluation de la performance, de l'achat, des finances et de l'immobilier)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345816
+- Décret du 21 décembre 2026 portant rectification de décrets de naturalisation, réintégration, libération des liens d'allégeance à l'égard de la France et francisation de noms et prénoms (Accès protégé)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346595
+- Décret du 23 décembre 2026 portant naturalisation, réintégration, mention d'enfants mineurs bénéficiant de l'effet collectif attaché à l'acquisition de la nationalité française par leurs parents et francisation de noms et de prénoms (Accès protégé)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346598
+
+## Justice
+Textes :
+- Décret n° 2026-1251 du 22 décembre 2026 relatif aux modalités d'agrément et d'assermentation des agents des gestionnaires des réseaux publics de distribution d'électricité et de gaz naturel habilités à constater les destructions, dégradations ou détériorations légères sur les dispositifs de comptage
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346010
+- Arrêté du 14 décembre 2026 portant suppression de la régie d'avances et de recettes auprès de la direction interrégionale de la protection judiciaire de la jeunesse Grand Ouest
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346053
+- Arrêté du 14 décembre 2026 modifiant l'arrêté du 20 novembre 2026 portant désignation des autorités qualifiées pour la sécurité des systèmes d'information dans les services d'administration centrale, les services déconcentrés, les organismes et établissements sous tutelle du ministre de la justice
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346063
+- Arrêté du 22 décembre 2026 portant suppression des maisons de justice et du droit de Toulouse Sud (La Reynerie) et Toulouse Nord (Les Izards anciennement Lalande) et modifiant le tableau III annexé au code de l'organisation judiciaire
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346092
+- Décret du 23 décembre 2026 portant maintien en activité au-delà de la limite d'âge (Conseil d'Etat) - M. LAMY (Francis)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346640
+- Décret du 23 décembre 2026 portant maintien en activité au-delà de la limite d'âge (Conseil d'Etat) - Mme PHEMOLANT (Brigitte)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346646
+- Arrêté du 17 décembre 2026 autorisant le transfert d'un office de notaire (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346688
+- Arrêté du 18 décembre 2026 relatif à la transformation d'une société civile professionnelle en société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346725
+- Arrêté du 21 décembre 2026 relatif à une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346760
+- Arrêté du 22 décembre 2026 portant annonce du projet d'une société titulaire d'un office de greffier de tribunal de commerce d'exercer son droit de présentation (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346787
+Mesures nominatives :
+- Arrêté du 18 décembre 2026 portant modification de l'arrêté du 21 mai 2026 portant délégation de signature (Conseil d'Etat)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346072
+- Décret du 22 décembre 2026 portant nomination (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346617
+- Décret du 22 décembre 2026 portant détachement (magistrature) - Mme FABRE (Pauline)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346625
+- Décret du 23 décembre 2026 portant admission à la retraite (Conseil d'Etat) - Mme VESTUR (Hélène)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346652
+- Décret du 23 décembre 2026 portant nomination (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346661
+- Décret du 23 décembre 2026 portant nomination (magistrature)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346665
+- Décret du 23 décembre 2026 portant maintien en détachement (magistrature) - Mme MAXWELL (Caroline)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346672
+- Arrêté du 18 décembre 2026 portant nomination d'une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346692
+- Arrêté du 18 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346702
+- Arrêté du 18 décembre 2026 portant nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346706
+- Arrêté du 18 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346716
+- Arrêté du 18 décembre 2026 portant nomination d'une greffière de tribunal de commerce salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346720
+- Arrêté du 21 décembre 2026 portant nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346730
+- Arrêté du 21 décembre 2026 portant dissolution d'une société civile professionnelle et nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346739
+- Arrêté du 21 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346750
+- Arrêté du 21 décembre 2026 relatif à une société d'exercice libéral à responsabilité limitée et portant nomination d'une notaire (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346754
+- Arrêté du 21 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346770
+- Arrêté du 21 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346774
+- Arrêté du 21 décembre 2026 portant nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346778
+- Arrêté du 22 décembre 2026 portant nomination (administration centrale)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346794
+
+## Armées
+Textes :
+- Décret n° 2026-1249 du 22 décembre 2026 portant suppression des dispositions réglementaires relatives au Conseil supérieur de la réserve militaire
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345876
+- Arrêté du 10 décembre 2026 relatif à l'attribution de la médaille commémorative française avec l'agrafe « Mer Rouge et Golfe d'Aden »
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345885
+- Arrêté du 18 décembre 2026 fixant la liste des pièces justificatives à fournir pour bénéficier du congé de paternité et d'accueil de l'enfant des militaires
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345893
+Mesures nominatives :
+- Décret du 22 décembre 2026 portant nomination et promotion dans la réserve opérationnelle
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346602
+- Arrêté du 22 décembre 2026 portant nomination (administration centrale)
+  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346608
 
 # JO du 2026-12-24 (n° 0300) — 148 textes au total
 ## Présidence de la République
@@ -188,84 +306,4 @@ Mesures nominatives :
   https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319674
 - Arrêté du 21 décembre 2026 portant nomination (administration centrale)
   https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319679
-
-# JO du 2026-12-22 (n° 0298) — 125 textes au total
-## Présidence de la République
-- rien
-
-## Premier ministre
-Mesures nominatives :
-- Décision du 8 décembre 2026 portant délégation de signature (budget annexe « publications officielles et information administrative »)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309098
-- Arrêté du 17 décembre 2026 portant inscription au tableau d'avancement et promotion au grade d'administrateur hors classe au titre de l'année 2027
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309911
-- Arrêté du 17 décembre 2026 portant inscription au tableau d'avancement et promotion au grade d'administrateur général au titre de l'année 2027
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309918
-- Arrêté du 18 décembre 2026 portant admission à la retraite (administrateurs de l'Etat)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309925
-- Arrêté du 18 décembre 2026 portant admission à la retraite (administrateurs de l'Etat)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309931
-
-## Intérieur
-Textes :
-- Avis de vacance d'un emploi de directeur départemental interministériel (direction départementale des territoires des Alpes-de-Haute-Provence)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310330
-- Avis de vacance d'un emploi de directeur départemental interministériel (direction départementale des territoires de l'Essonne)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310360
-- Avis de vacance d'un emploi de chargé de mission cohésion sociale, adjoint au sous-préfet délégué à la cohésion sociale (secrétariat général adjoint - sous-préfet délégué à la cohésion sociale)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310390
-Mesures nominatives :
-- Décret du 21 décembre 2026 portant cessation de fonctions de la sous-préfète de Vouziers - Mme TRINQUIER (Sandrine)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309938
-- Décret du 21 décembre 2026 portant cessation de fonctions de la secrétaire générale de la préfecture de la Corrèze, sous-préfète de Tulle - Mme CHABANNIER (Nicole)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309946
-- Décret du 21 décembre 2026 portant nomination de la secrétaire générale de la préfecture de la Corrèze, sous-préfète de Tulle - Mme MERCURY-GIORGETTI (Jacqueline)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309954
-- Décret du 21 décembre 2026 portant nomination du sous-préfet de Béthune (groupe II) - M. GUINAMANT (Ludovic)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309962
-- Décret du 21 décembre 2026 portant nomination de la sous-préfète de Rochechouart - Mme PRADIER (Gracy)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309970
-- Décret du 21 décembre 2026 portant nomination du sous-préfet chargé de mission auprès du préfet de la Vendée - M. CARRE (Frédéric)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309978
-- Décret du 21 décembre 2026 portant nomination du sous-préfet de Saint-Georges - M. LAFFARGUE (Éric)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309986
-- Décret du 21 décembre 2026 portant nomination de la sous-préfète de Neufchâteau - Mme GUILLOT-JUIN (Nathalie)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309994
-
-## Justice
-Textes :
-- Arrêté du 17 décembre 2026 relatif à une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310073
-Mesures nominatives :
-- Décret du 20 décembre 2026 portant nomination du secrétaire général du Conseil d'Etat - M. LALLET (Alexandre)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310012
-- Arrêté du 16 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310017
-- Arrêté du 16 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310021
-- Arrêté du 16 décembre 2026 portant dissolution d'une société par actions simplifiée et nomination d'une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310025
-- Arrêté du 16 décembre 2026 portant nomination d'une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310035
-- Arrêté du 16 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310045
-- Arrêté du 16 décembre 2026 portant nomination d'un commissaire de justice salarié (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310049
-- Arrêté du 16 décembre 2026 portant nomination d'une commissaire de justice salariée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310054
-- Arrêté du 16 décembre 2026 portant nomination de deux notaires salariées (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310059
-- Arrêté du 17 décembre 2026 portant nomination d'une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310063
-
-## Armées
-Mesures nominatives :
-- Arrêté du 26 novembre 2026 portant admission à la retraite (attachés d'administration de l'Etat)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310003
-- Arrêté du 9 décembre 2026 portant admission à la retraite (ingénieurs civils de la défense)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310005
-- Arrêté du 17 décembre 2026 portant admission à la retraite (ingénieurs civils de la défense)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310007
-- Arrêté du 17 décembre 2026 portant admission à la retraite (attachés d'administration de l'Etat)
-  https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310009
 

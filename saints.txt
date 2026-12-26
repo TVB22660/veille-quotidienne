@@ -1,21 +1,22 @@
-SAINTS — généré le 2026-12-25 19:13 (heure de Paris)
-Date : vendredi 25 décembre 2026 (2026-12-25)
+SAINTS — généré le 2026-12-26 05:05 (heure de Paris)
+Date : samedi 26 décembre 2026 (2026-12-26)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : Nativité du Seigneur
-- Fête / saint : Solennité du Seigneur
-- Rang : Solennité du Seigneur
-- Ligne 1 : Nativité du Seigneur
-- Ligne 2 : Solennité du Seigneur
-- Couleur liturgique : blanc
-- Temps liturgique : noel
-- Saint du jour (Nominis) : Nativité du Christ - Noël chrétien, fête de la naissance de Jésus (I er siècle)
+- Jour liturgique : Saint Etienne, premier martyr
+- Fête / saint : Fête
+- Rang : Fête
+- Ligne 1 : Saint Etienne, premier martyr
+- Ligne 2 : Fête
+- Couleur liturgique : rouge
+- Saint du jour (Nominis) : Saint Étienne - Diacre et premier martyr (+ 35)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : In Nativitate Domini in nocte I. classis
-- Martyrologe : Depuis la création du monde, quand Dieu au commencement tira du néant le ciel et la terre, l’an cinq mille cent quatre-vingt-dix-neuf ; depuis le déluge, l’an deux mille neuf cent cinquante-sept ; depuis la naissance d’Abraham,…
-- Martyrologe : :/On se relève et on continue sur le ton habituel de lecture du Martyrologe:/
-- Martyrologe : Le même jour, l’anniversaire de sainte Anastasie. Au temps de Dioclétien, elle fut d’abord enfermée par son mari Publius dans une affreuse et cruelle prison, où elle fut cependant grandement consolée et fortifiée par le Confess…
-- Martyrologe : À Barcelone, en Espagne, l’anniversaire de saint Pierre Nolasque, Confesseur, fondateur de l’Ordre de Sainte Marie de la Merci pour le rachat des captifs, célèbre par ses vertus et ses miracles. Sa fête se célèbre le cinquième…
-- Martyrologe : À Rome, au cimetière d’Apronien, sainte Eugénie, Vierge, fille du bienheureux Martyr Philippe. Au temps de l’empereur Gallien, après avoir donné plusieurs marques éclatantes de ses vertus et avoir gagné au Christ beaucoup de Vi…
-- Martyrologe : À Nicomédie, la passion de plusieurs milliers de Martyrs. Étant assemblés pour les saints mystères le jour de la Nativité du Christ, l’empereur Dioclétien donna l’ordre de fermer les portes de l’église et d’en préparer l’incend…
+- Jour : S. Stephani Protomartyris II. classis
+- Commemoratio: Diei II infra Octavam Nativitatis
+- Martyrologe : À Jérusalem, l’anniversaire de saint Étienne, premier Martyr, qui fut lapidé par les Juifs, peu de temps après l’Ascension du Seigneur.
+- Martyrologe : À Rome, saint Marin, de l’ordre sénatorial. Sous l’empereur Numérien et le préfet Marcien, il fut arrêté à cause de la religion chrétienne, étendu sur le chevalet et déchiré avec des ongles de fer comme un simple esclave, puis…
+- Martyrologe : À Rome encore, sur la voie Appia, la mise au tombeau du Pape saint Denis qui se rendit célèbre par les nombreux travaux qu’il entreprit pour l’Église et par son enseignement doctrinal.
+- Martyrologe : De plus, à Rome, saint Zosime, Pape et Confesseur.
+- Martyrologe : En Mésopotamie, saint Archélaüs, Évêque, célèbre par sa science et sa sainteté.
+- Martyrologe : À Majuma, en Palestine, saint Zénon, Évêque.
+- Martyrologe : À Rome, saint Théodore, missionnaire de l’Église de saint Pierre, dont le bienheureux Pape Grégoire fait mention.
