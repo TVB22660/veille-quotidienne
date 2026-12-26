@@ -39,8 +39,10 @@ FEEDS = [
 # --- Tri par rubrique -------------------------------------------------------
 # Les flux « généraux » des journaux mélangent tout. On reclasse chaque article d'après
 # la première partie de son adresse (rubrique du journal), sans liste de sujets.
-SEG_INTERNATIONAL = {"international", "monde"}
 SEG_JUSTICE = {"faits-divers", "justice", "police-justice"}
+SEG_INTERNATIONAL = {"international", "monde", "afrique", "ameriques", "asie-pacifique", "europe", "proche-orient", "etats-unis"}
+# rubriques françaises par nature : un pays étranger dans le titre ne suffit pas à en sortir l'article
+SEG_FRANCE = {"politique", "elections", "societe", "actualite-france"} | SEG_JUSTICE
 SEG_ECARTES = {"sport", "sports", "football", "rugby", "tennis", "cyclisme", "culture", "videos", "video",
                "replay-radio", "podcasts", "jeux", "loisirs", "route-du-rhum", "voile", "sortir", "gastronomie", "idees"}
 
@@ -51,6 +53,29 @@ PAYS_ETRANGERS = ("États-Unis|Etats-Unis|Chine|Russie|Ukraine|Israël|Iran|Irak
                   "Mexique|Cuba|Haïti|Algérie|Maroc|Tunisie|Égypte|Soudan|Éthiopie|Afrique du Sud|Nigeria|Mali|Niger|"
                   "Arabie saoudite|Australie|Birmanie|Thaïlande|Philippines|Indonésie")
 RE_PAYS_EN_TETE = re.compile(r"^(?:%s)\s*:" % PAYS_ETRANGERS)
+
+# Titres qui situent les faits à l'étranger : « Au Nigeria, … », « … morts au Paraguay … », « Le Brésil célèbre… »
+AUTRES_PAYS = ("Équateur|Equateur|Écosse|Ecosse|Paraguay|Uruguay|Bolivie|Chili|Pérou|Guatemala|Honduras|Nicaragua|Panama|Salvador|"
+               "Jamaïque|République dominicaine|Angleterre|Irlande|Autriche|Danemark|Suède|Norvège|Finlande|Islande|Estonie|"
+               "Lettonie|Lituanie|Biélorussie|Bulgarie|Serbie|Croatie|Slovénie|Slovaquie|République tchèque|Tchéquie|Bosnie|"
+               "Kosovo|Albanie|Macédoine du Nord|Monténégro|Chypre|Malte|Arménie|Azerbaïdjan|Géorgie|Kazakhstan|Afghanistan|"
+               "Bangladesh|Sri Lanka|Népal|Vietnam|Viêt Nam|Cambodge|Laos|Malaisie|Singapour|Nouvelle-Zélande|Jordanie|Yémen|"
+               "Qatar|Koweït|Bahreïn|Émirats arabes unis|Oman|Libye|Mauritanie|Sénégal|Guinée|Côte d[’']Ivoire|Ghana|Togo|Bénin|"
+               "Burkina Faso|Burkina|Cameroun|Tchad|Centrafrique|Gabon|Congo|RDC|République démocratique du Congo|Rwanda|Burundi|"
+               "Ouganda|Kenya|Tanzanie|Somalie|Érythrée|Angola|Zambie|Zimbabwe|Mozambique|Madagascar|Namibie|Botswana|Malawi|"
+               "Kinshasa|Cisjordanie|Groenland")
+RE_LIEU_ETRANGER = re.compile(r"^(?:.{0,60}\b)?(?:[Aa]ux?|[Ee]n|À|A|à) (?:%s)\b|^(?:Le |La |Les |L[’'])?(?:%s)\b"
+                              % ((PAYS_ETRANGERS + "|" + AUTRES_PAYS,) * 2))
+# « la presse américaine », « le président russe »… : une institution suivie d'une nationalité étrangère
+RE_INSTITUTION = re.compile(r"\b(?:presse|président|présidente|gouvernement|armée|police|justice|parlement|ministre|autorités) "
+                            r"(?:américain|russe|ukrainien|chinois|britannique|allemand|italien|espagnol|israélien|iranien|turc|"
+                            r"japonais|indien|brésilien|canadien|belge|suisse|polonais|syrien|libanais|algérien|marocain|tunisien)")
+RE_FRANCE = re.compile(r"\bFrance\b|\b[Ff]rançais|\bParis\b|\bMacron\b|\bMatignon\b|\bÉlysée\b")
+
+
+def lieu_etranger(titre):
+    """Vrai si le titre situe les faits à l'étranger sans parler de la France."""
+    return bool(RE_LIEU_ETRANGER.search(titre) or RE_INSTITUTION.search(titre)) and not RE_FRANCE.search(titre)
 
 # Mots trop courants pour caractériser une affaire (comparaison entre articles)
 MOTS_VIDES = set(("apres avant contre selon entre depuis pendant cette leurs ainsi alors dans sous cinq trois "
@@ -94,6 +119,8 @@ def rubrique_reelle(rubrique, url, titre=""):
     if seg in SEG_ECARTES:
         return None
     if seg in SEG_INTERNATIONAL or RE_PAYS_EN_TETE.match(titre):
+        return "International"
+    if rubrique == "France" and seg not in SEG_FRANCE and lieu_etranger(titre):
         return "International"
     if seg in SEG_JUSTICE and rubrique == "France":
         return "Gendarmerie-police-justice"
