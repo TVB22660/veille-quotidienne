@@ -1,7 +1,16 @@
-VEILLE — généré le 2026-12-27 12:04 (heure de Paris)
+VEILLE — généré le 2026-12-27 13:03 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [27/12 12:36] Ouest-France — Trois drones détectés en Moldavie, une partie de l’espace aérien de ce pays membre de l’Otan brièvement fermé
+  https://www.ouest-france.fr/europe/moldavie/trois-drones-detectes-en-moldavie-une-partie-de-lespace-aerien-de-ce-pays-membre-de-lotan-brievement-ferme-8a4db4d6-01e3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’espace aérien du nord de la Moldavie a été fermé une quinzaine de minutes ce dimanche 27 décembre. La raison ? Deux drones ont été détectés depuis l’Ukraine voisine, en guerre avec la Russie.
+- [27/12 12:36] franceinfo — Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]
+  Selon les autorités, certains fragments retrouvés dimanche "ressemblent" à ceux d'un drone de type Geran, un drone d'attaque russe dérivé du Shahed iranien.
+- [27/12 12:00] Le Figaro — 3 drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé
+  https://www.lefigaro.fr/international/3-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme-20261227
+  Plus de 120 incidents impliquant des missiles ou des drones ont été enregistrés depuis le début de la guerre en Ukraine, dont 20 pour le seul mois de novembre.
 - [27/12 12:00] Le Monde — Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système
   https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html
   Le président gabonais Brice Oligui Nguema a mis fin à cinquante-six ans de règne de la famille Bongo par un putsch, en 2023. Depuis, il réprime la modeste opposition qui lui résiste encore et muselle la presse.
@@ -36,10 +45,10 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html#xtor=RSS-3-[lestitres]
   Il s'agit du premier ordre de ce type depuis septembre au Liban. Cet appel intervient après l'annonce par Israël, dans la nuit de samedi à dimanche, de la mort de Bilal Abou Issa, haut responsable militaire du mouvement…
 - [27/12 09:38] franceinfo — Un drone "très probablement russe" s'est écrasé en Pologne
-  https://www.franceinfo.fr/monde/russie/un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_8345831.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/russie/un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_8345831.html#xtor=RSS-3-%5Bmonde%5D
   Le drone est tombé dans un champ, loin de toute habitation, près du village de Mietkie-Kolonia, situé à environ 20 kilomètres de la frontière entre la Pologne et l'Ukraine.
 - [27/12 09:13] franceinfo — Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou, 31 policiers blessés
-  https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-%5Bmonde%5D
   La police, qui avait mobilisé plus de 2 000 agents, a annoncé avoir interpellé "29 émeutiers" et assuré qu'elle s'employait "à rétablir l'ordre dans un contexte de troubles violents".
 - [27/12 08:43] franceinfo — En Serbie, le mouvement étudiant favori de la présidentielle dans un pays encore marqué par les explosions meurtrières dans une usine
   https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html#xtor=RSS-3-%5Bmonde%5D
@@ -56,9 +65,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 07:14] franceinfo — Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne au sud de Beyrouth
   https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth_8345765.html#xtor=RSS-3-%5Bmonde%5D
   Le mouvement islamiste pro-iranien a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025. Ses funérailles auront lieu dimanche après-…
-- [27/12 07:05] franceinfo — Comment la Finlande, en première ligne face à la menace russe, renforce sa défense
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-la-finlande-en-premiere-ligne-face-a-la-menace-russe-renforce-sa-defense_8345213.html#xtor=RSS-3-%5Bmonde%5D
-  Le pays, qui a rejoint l'Otan en 2023 et a connu ces derniers jours plusieurs violations de son espace aérien, multiplie les efforts pour assurer sa sécurité. La part du budget national consacré à la défense a ainsi aug…
 - [27/12 07:00] Le Monde — « La brutalité israélienne a sapé le soutien jusque là indéfectible des Pays-Bas »
   https://www.lemonde.fr/un-si-proche-orient/article/2026/12/27/la-brutalite-israelienne-a-sape-le-soutien-jusque-la-indefectible-des-pays-bas_6825791_6116995.html
   La guerre d’anéantissement de Gaza, sur fond de campagne israélo-américaine contre la justice internationale, a fait basculer la position de La Haye au Moyen-Orient, analyse l’historien Jean-Pierre Filiu, dans sa chroni…
@@ -82,39 +88,51 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   RÉCIT - À une heure où la figure du Grand Timonier fascine en Chine, cet ancien professeur d’université dresse un portrait sans concession de son passé maoïste. Interdites par Pékin, ses Mémoires ont été publiés à Taïwa…
 
 ## France
+- [27/12 12:56] Ouest-France — Grenoble : blessé par balles après un refus d’obtempérer, l’automobiliste sera jugé le 16 février 2027
+  https://www.ouest-france.fr/societe/justice/grenoble-blesse-par-balles-apres-un-refus-dobtemperer-lautomobiliste-sera-juge-le-16-fevrier-2027-9d4482fc-01ea-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Blessé à l’épaule par des tirs policiers après une spectaculaire course-poursuite dans les rues de Grenoble, un automobiliste recherché dans une affaire de trafic de stupéfiants comparaîtra devant la justice le 16 févri…
+- [27/12 12:44] Ouest-France — Livret A, livret d’épargne populaire... Voici les dates auxquelles les banques vont verser les intérêts à leurs clients pour l’année 2026
+  https://www.ouest-france.fr/economie/epargne/livret-a/livret-a-livret-depargne-populaire-voici-les-dates-auxquelles-les-banques-vont-verser-les-interets-a-leurs-clients-pour-lannee-2026-687551f4-01e1-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les intérêts du Livret A, du livret de développement durable et solidaire (LDDS) et du livret d’épargne populaire (LEP) vont bientôt être crédités sur les comptes des épargnants. Selon les établissements bancaires, ils…
+- [27/12 12:41] Le Figaro — Pourquoi le gouvernement mise sur une montée en gamme de la sécurité privée
+  https://www.lefigaro.fr/actualite-france/pourquoi-le-gouvernement-mise-sur-une-montee-en-gamme-de-la-securite-privee-20261223
+  DÉCRYPTAGE - Dans le cadre du «Beauvau de la sécurité privée», le ministère de l’Intérieur consulte les opérateurs du secteur. Recrutement, formation, professionnalisation : tout doit être évoqué.
+- [27/12 12:38] Ouest-France — RÉCIT. De l’euphorie du nouveau SUV aux craintes d’une année sombre : l’usine Stellantis de Rennes à un tournant
+  https://www.ouest-france.fr/economie/entreprises/psa/recit-de-leuphorie-du-nouveau-suv-aux-craintes-dune-annee-sombre-lusine-stellantis-de-rennes-a-un-tournant-9513e084-ffa9-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Fin 2025, lancement du nouveau SUV Citroën C5 Aircross, construit à l’usine de Rennes-La Janais, était accueilli avec enthousiasme. Un an plus tard, dans le contexte d’un marché mondial morose, les stocks s’accumulent s…
+- [27/12 12:25] Ouest-France — Les parents d’un enfant handicapé vont pouvoir débloquer leur Plan d’épargne-retraite
+  https://www.ouest-france.fr/economie/placements/les-parents-dun-enfant-handicape-vont-pouvoir-debloquer-leur-plan-depargne-retraite-ea4062e6-01e6-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les parents d’un enfant en situation de handicap pourront désormais débloquer de manière anticipée leur Plan d’épargne retraite (PER). Une mesure gouvernementale qui élargit les possibilités d’accès à cette épargne avan…
+- [27/12 12:18] franceinfo — Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme
+  https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-[lestitres]
+  Un jeune homme de 17 ans est décédé lors d'une partie de chasse, ce samedi 26 décembre, au cours de la matinée. Le drame s'est produit à Cannessières, près d'Oisement, dans la Somme. Prévenus, les pompiers n'ont pu réan…
+- [27/12 12:13] Ouest-France — « Parfois sept heures d’attente pour les patients » : pendant les fêtes en Vendée, les urgences de médecine générale sont sous tension
+  https://www.ouest-france.fr/sante/parfois-7-heures-dattente-pour-les-patients-en-vendee-les-urgences-de-medecine-generale-au-bord-de-la-saturation-e405ca7c-fac2-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le 116 117, à joindre pour échanger avec un médecin de garde, alerte : entre les praticiens en vacances et les épidémies hivernales, le numéro pourrait recevoir jusqu’à 2 500 appels par jour. Le docteur Arnaud Guillaume…
+- [27/12 12:12] franceinfo — "Ces animaux qui ont changé le monde" : comment le poulet est parti à la conquête de la planète
+  https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=CS2-765-[copy]-#xtor=RSS-3-[lestitres]
+  Plus de 30 milliards de poulets vivent actuellement sur notre planète, soit quatre fois plus que le nombre d'êtres humains. Mais comment cet animal est-il passé d'un oiseau rare caché dans la jungle au vertébré terrestr…
+- [27/12 12:10] Ouest-France — Sébastien Lecornu passera le réveillon du Nouvel an en Guyane auprès des militaires qui luttent contre l’orpaillage illégal
+  https://www.ouest-france.fr/politique/sebastien-lecornu/sebastien-lecornu-passera-le-reveillon-du-nouvel-an-en-guyane-aupres-des-militaires-qui-luttent-contre-lorpaillage-illegal-df099940-01e3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le Premier ministre Sébastien Lecornu se rendra le 31 décembre en Guyane, où il fêtera le passage à l’année 2027 auprès de militaires engagés dans la lutte contre l’orpaillage illégal, un phénomène dopé par la flambée d…
 - [27/12 12:00] Le Figaro — Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal
   https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227
   Lancée en 2008 et dotée de 70 millions d’euros par an, l’opération Harpie mobilise quotidiennement quelque 300 gendarmes et militaires en forêt.
 - [27/12 11:42] Le Monde — Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne
   https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html
   Le nouveau motif de déblocage anticipé du PER, introduit par une loi votée en juin, entrera en vigueur dès lundi.
-- [27/12 11:34] Le Monde — Dans la Somme, un mineur trouve la mort lors d’une partie de chasse ; une enquête a été ouverte
+- [27/12 11:34] Le Monde — Dans la Somme, un adolescent trouve la mort lors d’une partie de chasse ; une enquête a été ouverte
   https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html
-  L’adolescent se trouvait dans une cabane de chasse avec une autre personne, lorsqu’il a été touché par un tir. La thèse de l’accident est privilégiée.
-- [27/12 11:30] Ouest-France — Enfant de Seine-Saint-Denis et ingénieur dans le spatial, Allan Petre veut que les jeunes s’autorisent à rêver d’une carrière scientifique
-  https://www.ouest-france.fr/sciences/enfant-de-seine-saint-denis-et-ingenieur-dans-le-spatial-allan-petre-veut-que-les-jeunes-sautorisent-a-rever-dune-carriere-scientifique-eccd0a6e-ecd8-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  S’il a grandi en banlieue parisienne, Allan Petre n’a jamais perdu de vue son objectif. Passé par la Nasa, l’ingénieur dans le spatial insiste auprès des jeunes qui ne se sentiraient pas autorisés à le faire : « Croyez…
+  Agée de 17 ans, la victime se trouvait, avec une autre personne, dans une cabane de chasse lorsqu’elle a été touchée par un tir. La thèse de l’accident est privilégiée.
 - [27/12 11:23] Le Monde — Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches ont repris afin de retrouver l’adolescente portée disparue
   https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-ont-repris-afin-de-retrouver-l-adolescente-portee-disparue_6825864_3224.html
   Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de l’adolescente, est au centre de l’attention des enquête…
-- [27/12 11:05] Ouest-France — ENTRETIEN. L’Agence française de développement défend son bilan : « l’AFD est une banque publique rentable, pas un guichet de subventions »
-  https://www.ouest-france.fr/economie/banques-finance/entretien-lagence-francaise-de-developpement-defend-son-bilan-lafd-est-une-banque-publique-rentable-pas-un-guichet-de-subventions-c353c828-fd16-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Soumise à un programme d’économies drastiques, l’Agence française de développement se recentre. Sans renoncer à défendre la lutte contre le changement climatique. Mais avec une action tournée vers les amis de la France…
 - [27/12 11:03] franceinfo — "Ça reste très tendu" dans les hôpitaux, constate Samu-Urgences de France qui "attend toujours" des mesures de la part du gouvernement
   https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html#xtor=RSS-3-[lestitres]
   La porte-parole de Samu-Urgences de France déplore le nombre insuffisant de lits pour accueillir les patients, cumulé à l'augmentation des appels au Samu et le manque d'assistants de régulation pour orienter les patient…
-- [27/12 11:01] Ouest-France — RÉCIT. De l’euphorie du nouveau SUV aux craintes d’une année sombre : l’usine Stellantis de Rennes à un tournant
-  https://www.ouest-france.fr/economie/entreprises/psa/recit-de-leuphorie-du-nouveau-suv-aux-craintes-dune-annee-sombre-lusine-stellantis-de-rennes-a-un-tournant-9513e084-ffa9-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Fin 2025, lancement du nouveau SUV Citroën C5 Aircross, construit à l’usine de Rennes-La Janais, était accueilli avec enthousiasme. Un an plus tard, dans le contexte d’un marché mondial morose, les stocks s’accumulent s…
-- [27/12 11:00] Ouest-France — Les piscines de la métropole lilloise boivent la tasse : « Le prochain Léon Marchand ne viendra pas de Lille »
-  https://www.ouest-france.fr/societe/les-piscines-de-la-metropole-lilloise-boivent-la-tasse-le-prochain-leon-marchand-ne-viendra-pas-de-lille-10bbd604-f46c-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La fermeture brutale d’une piscine inaugurée il y a seulement quelques mois braque le projecteur sur un problème chronique dans la métropole lilloise : l’absence de bassins, qui complique la vie des athlètes et des nage…
-- [27/12 11:00] Ouest-France — « Faut qu’on parle » : ils ont participé à cette initiative invitant à discuter de leurs opinions différentes, et ils en sont sortis ravis
-  https://www.ouest-france.fr/partenaires/faut-qu-on-parle/faut-quon-parle-ils-ont-participe-a-cette-initiative-invitant-a-discuter-de-leurs-opinions-differentes-et-ils-en-sont-sortis-ravis-e4e52ce2-fd44-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Depuis 2024, l’opération « Faut qu’on parle » permet à des gens qui ne se connaissent pas et qui pensent différemment de se rencontrer pour un temps d’échange. Des milliers de citoyens, issus de toute la France, ont par…
-- [27/12 11:00] Ouest-France — Vous partez bientôt visiter Dublin ? Voici cinq choses à voir ou à faire absolument lors d’un séjour dans la capitale irlandaise
-  https://www.ouest-france.fr/tourisme/vous-partez-bientot-visiter-dublin-voici-cinq-choses-a-voir-ou-a-faire-absolument-lors-dun-sejour-dans-la-capitale-irlandaise-74804b2c-f89d-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Dublin n’est pas la plus réputée des capitales européennes, sûrement à tort. Installée en bord de mer, riche d’une longue et passionnante histoire, la ville irlandaise regorge de musées, de pubs typiques et de promenade…
+- [27/12 11:00] Le Figaro — « Les procrastinateurs sont souvent dans le déni » : en 2027, voici comment tromper votre cerveau pour enfin travailler dans les temps
+  https://www.lefigaro.fr/decideurs/management/les-procrastinateurs-sont-souvent-dans-le-deni-en-2027-voici-comment-tromper-votre-cerveau-pour-enfin-travailler-dans-les-temps-20261227
+  Vous avez tendance à finir vos travaux à la dernière minute et en stress ? Vous vous mettez vos collègues à dos avec vos retards perpétuels ? Peut-être êtes-vous un procrastineur qui s’ignore... mais qui peut s’amender.…
 - [27/12 10:56] Le Monde — Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire
   https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html
   L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.
@@ -124,18 +142,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 10:29] Le Figaro — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting
   https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227
   À moins de quatre mois du premier tour, le champion olympique de judo s’est exprimé devant plus de 400 personnes à Bouliqui, aux Abymes, au moment où il cherche à relancer sa campagne.
-- [27/12 10:04] Le Figaro — L’emblématique BHV ferme définitivement ses portes ce dimanche
-  https://www.lefigaro.fr/actualite-france/l-emblematique-bhv-ferme-definitivement-ses-portes-ce-dimanche-20261227
-  Le grand magasin parisien devait initialement rester ouvert jusqu’au 11 janvier, mais aucune des offres de reprise examinées n’a satisfait les conditions requises.
 - [27/12 10:00] Le Monde — Est-ce bien raisonnable de… traîner en pyjama entre Noël et le Jour de l’an ?
   https://www.lemonde.fr/m-styles/article/2026/12/27/est-ce-bien-raisonnable-de-trainer-en-pyjama-entre-noel-et-le-jour-de-l-an_6825860_4497319.html
   Dans la mode comme dans la vie, il convient de connaître les limites à ne pas franchir. Ou alors en connaissance de cause.
-- [27/12 09:18] franceinfo — Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme
-  https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-[lestitres]
-  Un jeune homme de 17 ans est décédé lors d'une partie de chasse, ce samedi 26 décembre, au cours de la matinée. Le drame s'est produit à Cannessières, près d'Oisement, dans la Somme. Prévenus, les pompiers n'ont pu réan…
-- [27/12 09:07] franceinfo — "C'est la chute totale, on est tous tristes" : après 170 ans d'existence, le BHV vit ses dernières heures
-  https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html#xtor=RSS-3-[lestitres]
-  Ouvert en 1856 à Paris, le Bazar de l'Hôtel de Ville ferme définitivement ses portes dimanche. Ce grand magasin emblématique de la capitale laisse ses clients et ses salariés faire leurs adieux avec beaucoup de regrets.
 - [27/12 07:30] Le Monde — Dans la Creuse, les métiers du bâtiment font rayonner la petite ville de Felletin : « Ce qui se construit ici, c’est un récit alternatif à celui des grandes métropoles »
   https://www.lemonde.fr/m-le-mag/article/2026/12/27/dans-la-creuse-les-metiers-du-batiment-font-rayonner-la-petite-ville-de-felletin-ce-qui-se-construit-ici-c-est-un-recit-alternatif-a-celui-des-grandes-metropoles_6825823_4500055.html
   Dans le sud d’un département emblématique de l’exode rural et du vieillissement, la commune attire plusieurs centaines d’élèves dans son lycée des métiers du bâtiment. Un succès qui dynamise la vie économique et culture…
@@ -157,7 +166,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 05:30] Le Monde — Catherine Nay : « J’avais juste envie d’être journaliste pour partir seule et être libre »
   https://www.lemonde.fr/actualite-medias/article/2026/12/27/catherine-nay-j-avais-juste-envie-d-etre-journaliste-pour-partir-seule-et-etre-libre_6825592_3236.html
   « Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. L’éditorialiste et biographe revient sur l’origine de sa passion pour la politique.
-- [27/12 05:30] Le Monde — Menace russe : comment l’Europe fortifie ses frontières à l’Est
+- [27/12 05:30] Le Monde — Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est
   https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html
   A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle off…
 - [26/12 19:09] Le Monde — A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police
@@ -178,20 +187,23 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [26/12 10:00] franceinfo — C'est Benjamin... en boîte de nuit à Kirrwiller
   https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D
   C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeur…
-- [26/12 07:00] franceinfo — Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle
-  https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D
-  Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère poli…
 
 ## Gendarmerie-police-justice
+- [27/12 12:32] Ouest-France — Disparition de Joy en Meurthe-et-Moselle : téléphone et trottinette de l’adolescente retrouvés, canal vidangé… Où en sont les recherches ?
+  https://www.ouest-france.fr/faits-divers/disparition/disparition-de-joy-en-meurthe-et-moselle-telephone-et-trottinette-de-ladolescente-retrouves-canal-vidange-ou-en-sont-les-recherches-0365da26-01c4-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les recherches doivent se poursuivre ce dimanche 27 décembre pour tenter de retrouver une adolescente de 15 ans portée disparue depuis trois jours dans un village de Meurthe-et-Moselle. Les opérations d’apurement du can…
+- [27/12 12:31] franceinfo — "On sait que ce n'est pas une fugue", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle
+  https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]
+  "Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition", a affirmé le père de la jeune fille dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, elle avait quitté la maison familiale…
+- [27/12 12:22] Zone Militaire — Le Royaume-Uni a envisagé d’acquérir des Rafale Marine en 2006
+  https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/
+  En 1999, la France proposa au Royaume-Uni de nouer une coopération pour construire trois porte-avions, dont un pour la Marine nationale, afin de réduire les coûts dans un contexte déjà marqué par les contraintes budgéta…
+- [27/12 12:03] franceinfo — Canal vidé, téléphone retrouvé, thèse de l'accident privilégiée... Ce que l'on sait de la disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle
+  https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]
+  L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. L'enquête privilégie la piste accidentelle.
 - [27/12 11:42] franceinfo — Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille
   https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D
   Les circonstances du drame sont encore à éclaircir. Une enquête a été ouverte et les investigations sont confiées à la brigade de recherches de la gendarmerie d’Abbeville, rapporte ICI Picardie.
-- [27/12 11:41] franceinfo — "On sait que ce n'est pas une fugue", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle
-  https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]
-  "Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition", a-t-il encore affirmé dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale à Ba…
-- [27/12 11:38] Ouest-France — Disparition de Luka Gaugein : ses parents « en colère » mais « déterminés à le retrouver » après plus de deux semaines de recherches
-  https://www.ouest-france.fr/faits-divers/disparition/disparition-de-luka-gaugein-ses-parents-en-colere-mais-determines-a-le-retrouver-apres-plus-de-deux-semaines-de-recherches-1be10a38-01da-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Plus de deux semaines après la disparition de Luka Gaugein à Kehl en Allemagne, dans la nuit du 11 au 12 décembre, les recherches se poursuivent sans relâche. Malgré l’inquiétude et le manque d’informations dénoncé par…
 - [27/12 11:15] franceinfo — Disparition de Joy : la thèse accidentelle est "privilégiée" et les recherches se poursuivent autour du canal qui va être vidé "lentement", explique la gendarmerie
   https://www.franceinfo.fr/faits-divers/disparition-de-joy-la-these-accidentelle-est-privilegiee-et-les-recherches-se-poursuivent-autour-du-canal-qui-va-etre-vide-lentement-explique-la-gendarmerie_8345894.html#xtor=RSS-3-[lestitres]
   Les recherches pour retrouver l'adolescente de 15 ans ont repris dimanche en Meurthe-et-Moselle. La thèse accidentelle est "privilégiée" explique sur franceinfo le lieutenant-colonel Pascal Kleck.
@@ -216,9 +228,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [26/12 23:21] franceinfo — Disparition de Joy Valentin, 15 ans : d'importantes recherches mobilisent les habitants de Meurthe-et-Moselle
   https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-valentin-15-ans-d-importantes-recherches-mobilisent-les-habitants-de-meurthe-et-moselle_8345453.html#xtor=RSS-3-%5Bfaits-divers%5D
   Un avis de recherche national a été lancé pour retrouver une jeune fille de 15 ans. Joy Valentin est portée disparue depuis le 24 décembre en Meurthe-et-Moselle. D'importantes recherches sont en cours, auxquelles se son…
-- [26/12 21:13] franceinfo — Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle
-  https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfaits-divers%5D
-  L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. L'enquête privilégie la piste accidentelle.
 - [26/12 20:25] Le Monde — Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche
   https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html
   La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.
@@ -245,4 +254,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le 23 décembre, soit vingt-quatre heures après avoir confirmé sa contribution au système intégré de défense aérienne et antimissile de l’Otan, la Finlande a fait savoir que l’un de ses F/A-18 Hornet avait abattu un «obj…
 
 ## Diagnostic
-- Tri : 15 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 13 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
