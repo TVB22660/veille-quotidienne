@@ -1,19 +1,31 @@
-VEILLE — généré le 2026-12-27 13:03 (heure de Paris)
+VEILLE — généré le 2026-12-27 14:56 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [27/12 12:36] Ouest-France — Trois drones détectés en Moldavie, une partie de l’espace aérien de ce pays membre de l’Otan brièvement fermé
-  https://www.ouest-france.fr/europe/moldavie/trois-drones-detectes-en-moldavie-une-partie-de-lespace-aerien-de-ce-pays-membre-de-lotan-brievement-ferme-8a4db4d6-01e3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’espace aérien du nord de la Moldavie a été fermé une quinzaine de minutes ce dimanche 27 décembre. La raison ? Deux drones ont été détectés depuis l’Ukraine voisine, en guerre avec la Russie.
+- [27/12 14:06] franceinfo — Liban : Beyrouth fait état d'une "série de frappes" hors du périmètre défini par l'avertissement israélien
+  https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]
+  L'Etat hébreu a frappé dimanche un secteur dans l'est du Liban, après avoir appelé les habitants à évacuer la zone.
+- [27/12 14:05] Le Monde — EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine
+  https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-les-attaques-cyniques-et-massives-de-la-russie-cette-semaine_6825724_3210.html
+  Au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans différentes attaques aériennes russes sur l’oblast de Kharkiv, selon le gouverneur militaire régional, et une attaque russe à Krementchouk…
+- [27/12 14:05] Le Monde — EN IMAGES - Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban ; Gadi Eisenkot salue « la neutralisation de menaces immédiates »
+  https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-israel-elimine-un-chef-militaire-du-hezbollah-et-bombarde-l-est-du-liban-gadi-eisenkot-salue-la-neutralisation-de-menaces-immediates_6825881_6717263.html
+  Le premier ministre israélien a félicité l’armée pour la mort du chef militaire du Hezbollah, Bilal Abou Issa, dans un bombardement israélien au sud de Beyrouth, le samedi 26 décembre.
+- [27/12 14:00] Le Monde — Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen
+  https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html
+  Depuis le 17 décembre, la compagnie nationale sud-coréenne a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies, hors low cost, en nombre de sièges. Elle peut compter sur son hub de Séoul-Incheon,…
+- [27/12 13:30] franceinfo — Concert de Tiakola au Cameroun : plusieurs morts dans une bousculade
+  https://www.franceinfo.fr/faits-divers/concert-de-tiakola-au-cameroun-plusieurs-morts-dans-une-bousculade_8346017.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Au moins neuf personnes sont mortes dans une bousculade, samedi 26 décembre, à Yaoundé, au Cameroun, alors que des spectateurs tentaient d’accéder à un concert du rappeur français Tiakola.
+- [27/12 13:06] Le Monde — Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot
+  https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html
+  Le troisième samedi consécutif de manifestations, appelées par l’ex-premier ministre Benyamin Nétanyahou, a réuni des milliers de personnes à Tel-Aviv, où des émeutes se sont encore produites.
 - [27/12 12:36] franceinfo — Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]
   Selon les autorités, certains fragments retrouvés dimanche "ressemblent" à ceux d'un drone de type Geran, un drone d'attaque russe dérivé du Shahed iranien.
-- [27/12 12:00] Le Figaro — 3 drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé
-  https://www.lefigaro.fr/international/3-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme-20261227
-  Plus de 120 incidents impliquant des missiles ou des drones ont été enregistrés depuis le début de la guerre en Ukraine, dont 20 pour le seul mois de novembre.
 - [27/12 12:00] Le Monde — Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système
   https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html
-  Le président gabonais Brice Oligui Nguema a mis fin à cinquante-six ans de règne de la famille Bongo par un putsch, en 2023. Depuis, il réprime la modeste opposition qui lui résiste encore et muselle la presse.
+  Le président gabonais, Brice Oligui Nguema, a mis fin à cinquante-six ans de règne de la famille Bongo par un putsch, en 2023. Depuis, il réprime la modeste opposition qui lui résiste encore et muselle la presse.
 - [27/12 12:00] Le Monde — « StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps
   https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html
   Malgré la guerre en Ukraine et les précédentes révélations du « Monde » sur les failles de l’application sportive Strava, des gardes du corps du président russe continuent d’alimenter leur profil personnel. Ils révèlent…
@@ -23,18 +35,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 11:57] Le Figaro — Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth
   https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227
   L’armée israélienne avait annoncé samedi soir avoir visé Bilal Abou Issa, présenté comme «le chef d’état-major» du mouvement islamiste pro-iranien, «afin d’éliminer une menace immédiate», sans confirmer sa mort.
-- [27/12 11:57] Le Figaro — Frappes israéliennes au Liban, le président dénonce une «dangereuse escalade»
-  https://www.lefigaro.fr/international/frappes-israeliennes-au-liban-le-president-denonce-une-dangereuse-escalade-20261227
-  Beyrouth a pointé une violation de l’accord avec Jérusalem après la frappe israélienne qui a tué samedi un chef militaire du Hezbollah près de Beyrouth et celle menée dimanche matin dans l’est du Liban.
 - [27/12 11:37] Le Figaro — Soldats ou civils le jour, secouristes volontaires la nuit : à Kiev, MedCrew-13 vole au secours des victimes des missiles russes
   https://www.lefigaro.fr/international/soldats-ou-civils-le-jour-secouristes-volontaires-la-nuit-a-kiev-medcrew-13-vole-au-secours-des-victimes-des-missiles-russes-20261227
   REPORTAGE - Dans une camionnette reconvertie en ambulance, une petite unité de jeunes veille la nuit pour secourir les victimes des frappes russes. L’été dernier, deux d’entre eux y ont laissé la vie.
 - [27/12 11:28] franceinfo — Tel-Aviv : des milliers de manifestants antigouvernement à l'appel de Benjamin Nétanyahou
   https://www.franceinfo.fr/monde/israel/tel-aviv-des-milliers-de-manifestants-antigouvernement-a-l-appel-de-benjamin-netanyahou_8345918.html#xtor=RSS-3-%5Bmonde%5D
   Une nouvelle manifestation réunissant des milliers de personnes à l’appel de l’ancien Premier ministre Benyamin Nétanyahou contre le nouveau gouvernement de Gadi Eisenkot a tourné à l’affrontement, samedi 26 décembre, d…
-- [27/12 11:05] franceinfo — Frappes israéliennes au Liban : le président libanais dénonce une "dangereuse escalade"
-  https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]
-  L'Etat hébreu a frappé dimanche un secteur dans l'est du Liban, après avoir appelé les habitants à évacuer la zone. Le Liban fait cependant état d'une "série de frappes" hors de la zone visée par l'avertissement.
 - [27/12 10:42] Le Monde — Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes
   https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html
   Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan.
@@ -42,7 +48,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lefigaro.fr/international/tenter-la-floride-au-texas-les-conservateurs-gagnes-par-l-idee-d-un-nouvel-exode-apres-la-victoire-democrate-20261227
   LA BASCULE DU TEXAS (4/4) - L’État républicain, devenu démocrate pour la première fois depuis 31 ans après les élections de mi-mandat, était devenu un refuge pour les conservateurs.
 - [27/12 09:42] franceinfo — L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation
-  https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html#xtor=RSS-3-%5Bmonde%5D
   Il s'agit du premier ordre de ce type depuis septembre au Liban. Cet appel intervient après l'annonce par Israël, dans la nuit de samedi à dimanche, de la mort de Bilal Abou Issa, haut responsable militaire du mouvement…
 - [27/12 09:38] franceinfo — Un drone "très probablement russe" s'est écrasé en Pologne
   https://www.franceinfo.fr/monde/russie/un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_8345831.html#xtor=RSS-3-%5Bmonde%5D
@@ -62,59 +68,71 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 07:23] franceinfo — Le Hezbollah lève le blocage de l'aéroport de Beyrouth après la mort de son chef militaire
   https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-leve-le-blocage-de-l-aeroport-de-beyrouth-apres-la-mort-de-son-chef-militaire_8345771.html#xtor=RSS-3-%5Bmonde%5D
   Les funérailles de Bilal Abou Issa, tué dans un bombardement israélien, sont prévues dimanche au sud de Beyrouth. Afin de permettre à ses partisans d'y assister, le Hezbollah a annoncé suspendre dès dimanche matin le si…
-- [27/12 07:14] franceinfo — Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne au sud de Beyrouth
-  https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth_8345765.html#xtor=RSS-3-%5Bmonde%5D
-  Le mouvement islamiste pro-iranien a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025. Ses funérailles auront lieu dimanche après-…
 - [27/12 07:00] Le Monde — « La brutalité israélienne a sapé le soutien jusque là indéfectible des Pays-Bas »
   https://www.lemonde.fr/un-si-proche-orient/article/2026/12/27/la-brutalite-israelienne-a-sape-le-soutien-jusque-la-indefectible-des-pays-bas_6825791_6116995.html
   La guerre d’anéantissement de Gaza, sur fond de campagne israélo-américaine contre la justice internationale, a fait basculer la position de La Haye au Moyen-Orient, analyse l’historien Jean-Pierre Filiu, dans sa chroni…
-- [27/12 06:37] Le Monde — EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne
-  https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html
-  L’appareil a terminé sa course dans un champ, dans le sud-est du pays, samedi soir, selon le ministre de la défense polonais, Wladyslaw Kosiniak-Kamysz. L’incident s’est produit au lendemain de l’expiration de la premiè…
 - [27/12 06:30] Le Monde — Le militant anti-Kremlin Pavel Krisevitch poursuit ses performances politiques dans les rues de Paris
   https://www.lemonde.fr/m-le-mag/article/2026/12/27/le-militant-anti-kremlin-pavel-krisevitch-poursuit-ses-performances-politiques-dans-les-rues-de-paris_6825693_4500055.html
   A Moscou, l’artiste et activiste s’opposait au régime de Vladimir Poutine par de saisissants happenings qui l’ont conduit en prison. Il est aujourd’hui réfugié à Paris, où il poursuit ses actions artistiques militantes.
+- [27/12 06:27] Le Monde — La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur
+  https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html
+  Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence.
 - [27/12 06:02] Le Monde — Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes
   https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html
   Le mouvement islamiste a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025.
-- [27/12 04:39] Le Monde — El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur
-  https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html
-  Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pa…
-- [27/12 00:45] Le Monde — Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot
-  https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html
-  Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutie…
 - [26/12 15:00] Le Figaro — « Nous avons compris que tout cela était faux » : les confessions de Ding Xueliang, ex-garde rouge durant la Révolution culturelle chinoise
   https://www.lefigaro.fr/international/nous-avons-compris-que-tout-cela-etait-faux-les-confessions-de-ding-xueliang-ex-garde-rouge-durant-la-revolution-culturelle-chinoise-20261226
   RÉCIT - À une heure où la figure du Grand Timonier fascine en Chine, cet ancien professeur d’université dresse un portrait sans concession de son passé maoïste. Interdites par Pékin, ses Mémoires ont été publiés à Taïwa…
 
 ## France
-- [27/12 12:56] Ouest-France — Grenoble : blessé par balles après un refus d’obtempérer, l’automobiliste sera jugé le 16 février 2027
-  https://www.ouest-france.fr/societe/justice/grenoble-blesse-par-balles-apres-un-refus-dobtemperer-lautomobiliste-sera-juge-le-16-fevrier-2027-9d4482fc-01ea-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Blessé à l’épaule par des tirs policiers après une spectaculaire course-poursuite dans les rues de Grenoble, un automobiliste recherché dans une affaire de trafic de stupéfiants comparaîtra devant la justice le 16 févri…
-- [27/12 12:44] Ouest-France — Livret A, livret d’épargne populaire... Voici les dates auxquelles les banques vont verser les intérêts à leurs clients pour l’année 2026
-  https://www.ouest-france.fr/economie/epargne/livret-a/livret-a-livret-depargne-populaire-voici-les-dates-auxquelles-les-banques-vont-verser-les-interets-a-leurs-clients-pour-lannee-2026-687551f4-01e1-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les intérêts du Livret A, du livret de développement durable et solidaire (LDDS) et du livret d’épargne populaire (LEP) vont bientôt être crédités sur les comptes des épargnants. Selon les établissements bancaires, ils…
-- [27/12 12:41] Le Figaro — Pourquoi le gouvernement mise sur une montée en gamme de la sécurité privée
+- [27/12 14:53] Le Figaro — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting
+  https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227
+  À moins de quatre mois du premier tour, le champion olympique de judo s’est exprimé devant plus de 400 personnes à Bouliqui, aux Abymes, au moment où il cherche à relancer sa campagne.
+- [27/12 14:47] Ouest-France — DIRECT VIDEO. Suivez la sortie de deux astronautes dans l’espace pour réparer une panne sur la Station spatiale internationale
+  https://www.ouest-france.fr/sciences/espace/station-spatiale/direct-video-suivez-la-sortie-de-deux-astronautes-dans-lespace-pour-reparer-une-panne-sur-la-station-spatiale-internationale-f88393fc-01f8-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’Américain Anil Menon et le Canadien Joshua Kutryk ont commencé leur nouvelle sortie peu avant 13 h 30 heure française, dimanche 27 décembre, rapporte la Nasa. Des travaux sont menés à l’extérieur de l’ISS depuis jeudi.
+- [27/12 14:45] Le Figaro — Olivier Grenouilleau : « Les grandes régions ont été dessinées sur un coin de table, sans aucun débat »
+  https://www.lefigaro.fr/vox/histoire/olivier-grenouilleau-les-grandes-regions-ont-ete-dessinees-sur-un-coin-de-table-sans-aucun-debat-20261227
+  ENTRETIEN - David Lisnard entend supprimer les départements et les régions pour les remplacer par une cinquantaine de « provinces ». Cette décision ne réglerait toutefois pas les questions du délaissement des campagnes…
+- [27/12 14:39] Ouest-France — En Normandie, le corps sans vie de l’octogénaire recherché depuis plusieurs semaines a été retrouvé
+  https://www.ouest-france.fr/societe/faits-divers/en-normandie-le-corps-sans-vie-de-loctogenaire-recherche-depuis-plusieurs-semaines-a-ete-retrouve-7b277520-01eb-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Après plusieurs semaines de recherches, le corps de Fernand Turquetil a été retrouvé sans vie. Cet habitant de Marcilly, dans le Sud-Manche, était porté disparu depuis le 1er décembre 2026.
+- [27/12 14:26] franceinfo — Nouvelle sortie spatiale de deux astronautes de l'ISS pour effectuer une réparation du système de refroidissement
+  https://www.franceinfo.fr/sciences/espace/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-pour-effectuer-une-reparation-du-systeme-de-refroidissement_8346047.html#xtor=RSS-3-[lestitres]
+  Après une première tentative de 6 heures, la veille de Noël, Anil Meson et Joshua Kutryk poursuivent leurs essais pour trouver une solution
+- [27/12 14:19] Le Figaro — Un an après la disparition de Brigitte Bardot, la guerre fait rage entre son compagnon et sa fondation
+  https://www.lefigaro.fr/cinema/un-an-apres-la-disparition-de-brigitte-bardot-la-guerre-fait-rage-entre-son-compagnon-et-sa-fondation-20261227
+  EXCLUSIF - Sa succession a été réglée, les dons à sa fondation affluent, des animaux sont sauvés tous les jours et la Madrague va être restaurée. Mais Bernard d’Ormale, son dernier compagnon, absent du testament, joue l…
+- [27/12 14:15] franceinfo — "La France n'est pas si divisée que ça" : la marche contre le racisme arrive à son terme après 800 km
+  https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-france-n-est-pas-si-divisee-que-ca-la-marche-contre-le-racisme-arrive-a-son-terme-apres-800-km_8346032.html#xtor=RSS-3-[lestitres]
+  Ils sont partis de Marseille il y a un peu plus d'un mois et sont attendus à Trappes ce dimanche 27 décembre dans la soirée. Des marcheurs de tous horizons ont parcouru 800 km à pied pour promouvoir le vivre-ensemble et…
+- [27/12 14:15] Ouest-France — « Pendant cinquante ans, nous avons cru à ce récit sur nos arrière-grands-parents, avant d’apprendre l’histoire secrète de notre famille »
+  https://www.ouest-france.fr/societe/famille/pendant-cinquante-ans-nous-avons-cru-a-ce-recit-sur-nos-arriere-grands-parents-avant-dapprendre-lhistoire-secrete-de-notre-famille-11249d80-feb5-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Courrier des lectrices et des lecteurs. « Durant toutes ces années, nous vécûmes avec ce récit. Mon grand-père décéda en 1980 dans un tragique accident de la route, emportant avec lui ce pan de vie chargé de secrets. Il…
+- [27/12 14:05] Le Figaro — Pourquoi le gouvernement mise sur une montée en gamme de la sécurité privée
   https://www.lefigaro.fr/actualite-france/pourquoi-le-gouvernement-mise-sur-une-montee-en-gamme-de-la-securite-privee-20261223
-  DÉCRYPTAGE - Dans le cadre du «Beauvau de la sécurité privée», le ministère de l’Intérieur consulte les opérateurs du secteur. Recrutement, formation, professionnalisation : tout doit être évoqué.
-- [27/12 12:38] Ouest-France — RÉCIT. De l’euphorie du nouveau SUV aux craintes d’une année sombre : l’usine Stellantis de Rennes à un tournant
-  https://www.ouest-france.fr/economie/entreprises/psa/recit-de-leuphorie-du-nouveau-suv-aux-craintes-dune-annee-sombre-lusine-stellantis-de-rennes-a-un-tournant-9513e084-ffa9-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Fin 2025, lancement du nouveau SUV Citroën C5 Aircross, construit à l’usine de Rennes-La Janais, était accueilli avec enthousiasme. Un an plus tard, dans le contexte d’un marché mondial morose, les stocks s’accumulent s…
-- [27/12 12:25] Ouest-France — Les parents d’un enfant handicapé vont pouvoir débloquer leur Plan d’épargne-retraite
-  https://www.ouest-france.fr/economie/placements/les-parents-dun-enfant-handicape-vont-pouvoir-debloquer-leur-plan-depargne-retraite-ea4062e6-01e6-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les parents d’un enfant en situation de handicap pourront désormais débloquer de manière anticipée leur Plan d’épargne retraite (PER). Une mesure gouvernementale qui élargit les possibilités d’accès à cette épargne avan…
+  DÉCRYPTAGE - Dans le cadre du « Beauvau de la sécurité privée », le ministère de l’Intérieur consulte les opérateurs du secteur. Recrutement, formation, professionnalisation : tout doit être évoqué.
+- [27/12 14:00] Ouest-France — « Adèle est la création d’un enfant qui voulait être entendu » : Mortelle Adèle, la petite peste de la bande dessinée, s’anime sur Gulli
+  https://programmetv.ouest-france.fr/chaines/programme-tv-gulli-482/adele-est-la-creation-dun-enfant-qui-voulait-etre-entendu-mortelle-adele-la-petite-peste-de-la-bande-dessinee-sanime-sur-gulli-717f9416-f972-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Quatorze ans après le premier tome, l’héroïne à couettes est arrivée en dessin animé sur Gulli. Son créateur Antoine Dole et sa dessinatrice Diane Le Feyer racontent comment ils ont fait passer leur personnage de la cas…
+- [27/12 13:59] franceinfo — "Il faut plusieurs semaines pour éloigner le nuage d'oiseaux" : à Rome, l'arrivée de centaines de milliers d'étourneaux pour l'hiver exaspère les habitants
+  https://www.franceinfo.fr/environnement/reportage-il-faut-plusieurs-semaines-pour-eloigner-le-nuage-d-oiseaux-a-rome-l-arrivee-de-centaines-de-milliers-d-etourneaux-pour-l-hiver-exaspere-les-habitants_8345840.html#xtor=RSS-3-[lestitres]
+  En hiver, les étourneaux choisissent la capitale italienne pour se reposer. Si leurs ballets dans le ciel ravissent les touristes, les habitants, eux, sont confrontés à d'importantes nuisances.
+- [27/12 13:04] Le Monde — Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal
+  https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html
+  Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soi…
+- [27/12 12:56] franceinfo — Un nouveau foyer de grippe aviaire détecté dans un élevage des Deux-Sèvres
+  https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html#xtor=RSS-3-[lestitres]
+  Ce nouveau foyer a été identifié dans un élevage du département alors qu'aucun cas n'avait été détecté en France depuis le 20 novembre. Cela a conduit à l'abattage préventif de 20 000 volailles.
 - [27/12 12:18] franceinfo — Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme
   https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-[lestitres]
   Un jeune homme de 17 ans est décédé lors d'une partie de chasse, ce samedi 26 décembre, au cours de la matinée. Le drame s'est produit à Cannessières, près d'Oisement, dans la Somme. Prévenus, les pompiers n'ont pu réan…
-- [27/12 12:13] Ouest-France — « Parfois sept heures d’attente pour les patients » : pendant les fêtes en Vendée, les urgences de médecine générale sont sous tension
-  https://www.ouest-france.fr/sante/parfois-7-heures-dattente-pour-les-patients-en-vendee-les-urgences-de-medecine-generale-au-bord-de-la-saturation-e405ca7c-fac2-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le 116 117, à joindre pour échanger avec un médecin de garde, alerte : entre les praticiens en vacances et les épidémies hivernales, le numéro pourrait recevoir jusqu’à 2 500 appels par jour. Le docteur Arnaud Guillaume…
 - [27/12 12:12] franceinfo — "Ces animaux qui ont changé le monde" : comment le poulet est parti à la conquête de la planète
   https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=CS2-765-[copy]-#xtor=RSS-3-[lestitres]
   Plus de 30 milliards de poulets vivent actuellement sur notre planète, soit quatre fois plus que le nombre d'êtres humains. Mais comment cet animal est-il passé d'un oiseau rare caché dans la jungle au vertébré terrestr…
-- [27/12 12:10] Ouest-France — Sébastien Lecornu passera le réveillon du Nouvel an en Guyane auprès des militaires qui luttent contre l’orpaillage illégal
-  https://www.ouest-france.fr/politique/sebastien-lecornu/sebastien-lecornu-passera-le-reveillon-du-nouvel-an-en-guyane-aupres-des-militaires-qui-luttent-contre-lorpaillage-illegal-df099940-01e3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le Premier ministre Sébastien Lecornu se rendra le 31 décembre en Guyane, où il fêtera le passage à l’année 2027 auprès de militaires engagés dans la lutte contre l’orpaillage illégal, un phénomène dopé par la flambée d…
+- [27/12 12:00] Le Monde — Ma vie d’ado : « Mon père ne nous a pas appris l’arabe, peut-être pour qu’on s’intègre mieux en France ? »
+  https://www.lemonde.fr/intimites/article/2026/12/27/ma-vie-d-ado-mon-pere-ne-nous-a-pas-appris-l-arabe-peut-etre-pour-qu-on-s-integre-mieux-en-france_6825871_6190330.html
+  « Le Monde » donne la parole à des jeunes gens qui évoquent leurs états d’âme, leurs envies, leurs difficultés. Française par sa mère, Tunisienne par son père, Sarah, 17 ans, explique les tiraillements que le bicultural…
 - [27/12 12:00] Le Figaro — Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal
   https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227
   Lancée en 2008 et dotée de 70 millions d’euros par an, l’opération Harpie mobilise quotidiennement quelque 300 gendarmes et militaires en forêt.
@@ -126,49 +144,19 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Agée de 17 ans, la victime se trouvait, avec une autre personne, dans une cabane de chasse lorsqu’elle a été touchée par un tir. La thèse de l’accident est privilégiée.
 - [27/12 11:23] Le Monde — Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches ont repris afin de retrouver l’adolescente portée disparue
   https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-ont-repris-afin-de-retrouver-l-adolescente-portee-disparue_6825864_3224.html
-  Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de l’adolescente, est au centre de l’attention des enquête…
-- [27/12 11:03] franceinfo — "Ça reste très tendu" dans les hôpitaux, constate Samu-Urgences de France qui "attend toujours" des mesures de la part du gouvernement
-  https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html#xtor=RSS-3-[lestitres]
-  La porte-parole de Samu-Urgences de France déplore le nombre insuffisant de lits pour accueillir les patients, cumulé à l'augmentation des appels au Samu et le manque d'assistants de régulation pour orienter les patient…
-- [27/12 11:00] Le Figaro — « Les procrastinateurs sont souvent dans le déni » : en 2027, voici comment tromper votre cerveau pour enfin travailler dans les temps
-  https://www.lefigaro.fr/decideurs/management/les-procrastinateurs-sont-souvent-dans-le-deni-en-2027-voici-comment-tromper-votre-cerveau-pour-enfin-travailler-dans-les-temps-20261227
-  Vous avez tendance à finir vos travaux à la dernière minute et en stress ? Vous vous mettez vos collègues à dos avec vos retards perpétuels ? Peut-être êtes-vous un procrastineur qui s’ignore... mais qui peut s’amender.…
+  Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre de l’attention des…
 - [27/12 10:56] Le Monde — Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire
   https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html
   L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.
-- [27/12 10:41] franceinfo — Les parents d'un enfant handicapé vont pouvoir débloquer leur Plan d'épargne-retraite
-  https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-[lestitres]
-  Ce produit est destiné à être débloqué à la retraite, mais il existe quelques motifs de déblocage anticipé.
-- [27/12 10:29] Le Figaro — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting
-  https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227
-  À moins de quatre mois du premier tour, le champion olympique de judo s’est exprimé devant plus de 400 personnes à Bouliqui, aux Abymes, au moment où il cherche à relancer sa campagne.
-- [27/12 10:00] Le Monde — Est-ce bien raisonnable de… traîner en pyjama entre Noël et le Jour de l’an ?
-  https://www.lemonde.fr/m-styles/article/2026/12/27/est-ce-bien-raisonnable-de-trainer-en-pyjama-entre-noel-et-le-jour-de-l-an_6825860_4497319.html
-  Dans la mode comme dans la vie, il convient de connaître les limites à ne pas franchir. Ou alors en connaissance de cause.
-- [27/12 07:30] Le Monde — Dans la Creuse, les métiers du bâtiment font rayonner la petite ville de Felletin : « Ce qui se construit ici, c’est un récit alternatif à celui des grandes métropoles »
-  https://www.lemonde.fr/m-le-mag/article/2026/12/27/dans-la-creuse-les-metiers-du-batiment-font-rayonner-la-petite-ville-de-felletin-ce-qui-se-construit-ici-c-est-un-recit-alternatif-a-celui-des-grandes-metropoles_6825823_4500055.html
-  Dans le sud d’un département emblématique de l’exode rural et du vieillissement, la commune attire plusieurs centaines d’élèves dans son lycée des métiers du bâtiment. Un succès qui dynamise la vie économique et culture…
 - [27/12 06:55] Le Monde — Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html
   Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.
-- [27/12 06:27] Le Monde — La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur
-  https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html
-  Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence.
-- [27/12 06:00] Le Monde — Les romans préférés des lecteurs du « Monde » en 2026
-  https://www.lemonde.fr/les-decodeurs/article/2026/12/27/les-romans-preferes-des-lecteurs-du-monde-en-2026_6825663_4355770.html
-  « Nous aussi », « L’Inconnue du quai de Javel », « Les Lieux souterrains »… Voici les romans qui vous ont le plus marqués au cours de l’année.
-- [27/12 06:00] Le Monde — Les débuts du christianisme, par l’historien Pierre Maraval : quand l’empereur romain devint chrétien
-  https://www.lemonde.fr/le-monde-des-religions/article/2026/12/27/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-quand-l-empereur-romain-devint-chretien_6825659_6038514.html
-  Après des décennies de persécutions intermittentes, la religion chrétienne est légitimée en 313 par l’édit de Milan des coempereurs Constantin et Licinius. Une évolution-clé pour le développement du culte, racontée par…
 - [27/12 05:45] Le Monde — « On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA
   https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html
   Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, dev…
 - [27/12 05:30] Le Monde — Catherine Nay : « J’avais juste envie d’être journaliste pour partir seule et être libre »
   https://www.lemonde.fr/actualite-medias/article/2026/12/27/catherine-nay-j-avais-juste-envie-d-etre-journaliste-pour-partir-seule-et-etre-libre_6825592_3236.html
   « Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. L’éditorialiste et biographe revient sur l’origine de sa passion pour la politique.
-- [27/12 05:30] Le Monde — Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est
-  https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html
-  A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle off…
 - [26/12 19:09] Le Monde — A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police
   https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html
   Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP.
@@ -189,9 +177,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeur…
 
 ## Gendarmerie-police-justice
-- [27/12 12:32] Ouest-France — Disparition de Joy en Meurthe-et-Moselle : téléphone et trottinette de l’adolescente retrouvés, canal vidangé… Où en sont les recherches ?
-  https://www.ouest-france.fr/faits-divers/disparition/disparition-de-joy-en-meurthe-et-moselle-telephone-et-trottinette-de-ladolescente-retrouves-canal-vidange-ou-en-sont-les-recherches-0365da26-01c4-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les recherches doivent se poursuivre ce dimanche 27 décembre pour tenter de retrouver une adolescente de 15 ans portée disparue depuis trois jours dans un village de Meurthe-et-Moselle. Les opérations d’apurement du can…
+- [27/12 14:00] Le Figaro — En Meurthe-et-Moselle, Joy, 15 ans, est toujours introuvable, le canal «vidé progressivement»
+  https://www.lefigaro.fr/faits-divers/en-meurthe-et-moselle-joy-15-ans-est-toujours-introuvable-la-piste-accidentelle-privilegiee-20261227
+  La jeune fille avait quitté la maison familiale de Bauzemont, un village de 150 habitants situé à une quarantaine de kilomètres de Nancy, vers 3 heures du matin le 24 décembre.
+- [27/12 13:53] Le Figaro — Var : une statue de la Vierge dégradée devant une église de La Seyne-sur-Mer
+  https://www.lefigaro.fr/faits-divers/var-une-statue-de-la-vierge-degradee-devant-une-eglise-de-la-seyne-sur-mer-20261227
+  Le prêtre de la paroisse a signalé les dégradations samedi soir. Une enquête a été ouverte et la police a procédé à des constatations.
+- [27/12 13:51] Ouest-France — Disparition de Joy en Meurthe-et-Moselle : « On sait que ce n’est pas une fugue », assure le père de l’adolescente
+  https://www.ouest-france.fr/faits-divers/disparition/disparition-de-joy-en-meurthe-et-moselle-on-sait-que-ce-nest-pas-une-fugue-assure-le-pere-de-ladolescente-334bfa90-01ec-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les recherches ont repris ce dimanche 27 décembre dans un petit village de Meurthe-et-Moselle, où le canal doit être vidé afin de retrouver une adolescente de 15 ans portée disparue depuis la veille de Noël. La thèse de…
+- [27/12 13:29] franceinfo — Disparition de Joy, 15 ans : la piste accidentelle désormais privilégiée par les enquêteurs
+  https://www.franceinfo.fr/replay-jt/france-2/13-heures/disparition-de-joy-15-ans-la-piste-accidentelle-desormais-privilegiee-par-les-enqueteurs_8346020.html#xtor=RSS-3-%5Bfaits-divers%5D
+  À Bauzemont, en Meurthe-et-Moselle, l'attente est insoutenable. Joy Valentin, 15 ans, a disparu depuis le 24 décembre. La piste accidentelle est désormais privilégiée par les enquêteurs, qui ont repêché son téléphone da…
+- [27/12 13:14] Zone Militaire — La France et les Pays-Bas développent VitalsIQ, un système numérique dédié au suivi médical des combattants blessés
+  https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/
+  Lors d’une opération dite de «basse intensité», l’évacuation d’un combattant gravement blessé vers un hôpital militaire [rôle 4] en France est assez rapide. Mais il en va tout autrement dans un conflit de haute intensit…
 - [27/12 12:31] franceinfo — "On sait que ce n'est pas une fugue", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle
   https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]
   "Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition", a affirmé le père de la jeune fille dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, elle avait quitté la maison familiale…
@@ -199,17 +199,14 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/
   En 1999, la France proposa au Royaume-Uni de nouer une coopération pour construire trois porte-avions, dont un pour la Marine nationale, afin de réduire les coûts dans un contexte déjà marqué par les contraintes budgéta…
 - [27/12 12:03] franceinfo — Canal vidé, téléphone retrouvé, thèse de l'accident privilégiée... Ce que l'on sait de la disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle
-  https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. L'enquête privilégie la piste accidentelle.
 - [27/12 11:42] franceinfo — Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille
   https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D
   Les circonstances du drame sont encore à éclaircir. Une enquête a été ouverte et les investigations sont confiées à la brigade de recherches de la gendarmerie d’Abbeville, rapporte ICI Picardie.
 - [27/12 11:15] franceinfo — Disparition de Joy : la thèse accidentelle est "privilégiée" et les recherches se poursuivent autour du canal qui va être vidé "lentement", explique la gendarmerie
-  https://www.franceinfo.fr/faits-divers/disparition-de-joy-la-these-accidentelle-est-privilegiee-et-les-recherches-se-poursuivent-autour-du-canal-qui-va-etre-vide-lentement-explique-la-gendarmerie_8345894.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/disparition-de-joy-la-these-accidentelle-est-privilegiee-et-les-recherches-se-poursuivent-autour-du-canal-qui-va-etre-vide-lentement-explique-la-gendarmerie_8345894.html#xtor=RSS-3-%5Bfaits-divers%5D
   Les recherches pour retrouver l'adolescente de 15 ans ont repris dimanche en Meurthe-et-Moselle. La thèse accidentelle est "privilégiée" explique sur franceinfo le lieutenant-colonel Pascal Kleck.
-- [27/12 11:09] Le Figaro — En Meurthe-et-Moselle, Joy, 15 ans, est toujours introuvable, la piste accidentelle «privilégiée», le canal va être «vidé progressivement»
-  https://www.lefigaro.fr/faits-divers/en-meurthe-et-moselle-joy-15-ans-est-toujours-introuvable-la-piste-accidentelle-privilegiee-20261227
-  La jeune fille avait quitté la maison familiale de Bauzemont, un village de 150 habitants situé à une quarantaine de kilomètres de Nancy, vers 3 heures du matin le 24 décembre.
 - [27/12 10:10] franceinfo — Disparition de Joy, quinze ans : la piste accidentelle privilégiée
   https://www.franceinfo.fr/faits-divers/disparition-de-joy-quinze-ans-la-piste-accidentelle-privilegiee_8345864.html#xtor=RSS-3-%5Bfaits-divers%5D
   Joy Valentin, 15 ans, a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. La piste accidentelle est privilégiée et le canal, dans lequel sa trottinette et son téléphone ont été retr…
@@ -225,21 +222,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [26/12 23:25] franceinfo — Une mère et son fils de 6 ans percutés par deux trains le jour de Noël dans l’Eure
   https://www.franceinfo.fr/replay-jt/france-2/13-heures/une-mere-et-son-fils-de-6-ans-percutes-par-deux-trains-le-jour-de-noel-dans-l-eure_8345456.html#xtor=RSS-3-%5Bfaits-divers%5D
   Un enfant de 6 ans a été fauché par un train vendredi 25 décembre. Sa mère a été percutée à son tour alors qu'elle tentait de lui porter secours. Le déroulé de l'accident survenu à Bernay, dans l'Eure, commence à se des…
-- [26/12 23:21] franceinfo — Disparition de Joy Valentin, 15 ans : d'importantes recherches mobilisent les habitants de Meurthe-et-Moselle
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-valentin-15-ans-d-importantes-recherches-mobilisent-les-habitants-de-meurthe-et-moselle_8345453.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Un avis de recherche national a été lancé pour retrouver une jeune fille de 15 ans. Joy Valentin est portée disparue depuis le 24 décembre en Meurthe-et-Moselle. D'importantes recherches sont en cours, auxquelles se son…
 - [26/12 20:25] Le Monde — Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche
   https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html
   La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.
-- [26/12 18:14] franceinfo — L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre
-  https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bfaits-divers%5D
-  L'homme de 48 ans est soupçonné d'avoir tenté de projeter son ex-compagne par la fenêtre de l'appartement, avant de s'en prendre aux deux nourrissons, âgés d'à peine 3 mois et dont il n'est pas le père.
 - [26/12 18:11] Le Monde — Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre, et placé en détention provisoire
   https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-et-place-en-detention-provisoire_6825503_3225.html
   Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson était toujours en soins intensifs, vendredi soir.
-- [26/12 17:55] franceinfo — Dans la Manche, un pêcheur amateur contrôlé avec plus de 200 coquilles Saint-Jacques, sept fois la limite autorisée
-  https://www.franceinfo.fr/faits-divers/dans-la-manche-un-pecheur-amateur-controle-avec-plus-de-200-coquilles-saint-jacques-sept-fois-la-limite-autorisee_8345345.html#xtor=RSS-3-%5Bfaits-divers%5D
-  La gendarmerie indique samedi avoir contrôlé un plaisancier à Granville (Manche) qui avait à bord de son véhicule 211 coquilles Saint-Jacques. Les pêcheurs amateurs ne peuvent ramasser que 30 coquilles par jour et par p…
 - [26/12 16:04] Zone Militaire — Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face à un afflux massif de blessés
   https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/
   Son expérience opérationnelle n’étant plus à démontrer, le Service de santé des armées [SSA] va pourtant devoir se réapproprier certains savoir-faire afin de faire éventuellement face à un engagement de haute intensité.…
@@ -254,4 +242,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le 23 décembre, soit vingt-quatre heures après avoir confirmé sa contribution au système intégré de défense aérienne et antimissile de l’Otan, la Finlande a fait savoir que l’un de ses F/A-18 Hornet avait abattu un «obj…
 
 ## Diagnostic
-- Tri : 13 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
+- Tri : 20 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
