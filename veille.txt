@@ -1,22 +1,25 @@
-VEILLE — généré le 2026-12-27 10:39 (heure de Paris)
+VEILLE — généré le 2026-12-27 11:24 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [27/12 10:20] Ouest-France — Présidentielle en Serbie : les électeurs appelés aux urnes ce dimanche, quelques jours après le choc des explosions, les étudiants favoris
-  https://www.ouest-france.fr/europe/serbie/presidentielle-en-serbie-les-electeurs-appeles-aux-urnes-ce-dimanche-quelques-jours-apres-le-choc-des-explosions-les-etudiants-favoris-8923791a-01d4-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les Serbes élisent ce dimanche 27 décembre leur président lors d’un scrutin qui devrait confirmer la domination de la Liste étudiante, majoritaire au Parlement depuis novembre, sur fond d’interrogations concernant les e…
-- [27/12 10:18] franceinfo — DIRECT. Frappes israéliennes au Liban : le président libanais dénonce une "dangereuse escalade"
-  https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-%5Bmonde%5D
+- [27/12 11:05] franceinfo — Frappes israéliennes au Liban : le président libanais dénonce une "dangereuse escalade"
+  https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]
   L'Etat hébreu a frappé dimanche un secteur dans l'est du Liban, après avoir appelé les habitants à évacuer la zone. Le Liban fait cependant état d'une "série de frappes" hors de la zone visée par l'avertissement.
+- [27/12 10:58] Le Figaro — Soldats ou civils le jour, secouristes volontaires la nuit : à Kiev, MedCrew-13 vole au secours des victimes des missiles russes
+  https://www.lefigaro.fr/international/soldats-ou-civils-le-jour-secouristes-volontaires-la-nuit-a-kiev-medcrew-13-vole-au-secours-des-victimes-des-missiles-russes-20261227
+  REPORTAGE - Dans une camionnette reconvertie en ambulance, une petite unité de jeunes veille la nuit pour secourir les victimes des frappes russes. L’été dernier, deux d’entre eux y ont laissé la vie.
+- [27/12 10:42] Le Monde — Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes
+  https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html
+  Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan.
+- [27/12 10:38] Le Figaro — Frappes israéliennes au Liban, le président dénonce une «dangereuse escalade»
+  https://www.lefigaro.fr/international/frappes-israeliennes-au-liban-le-president-denonce-une-dangereuse-escalade-20261227
+  Beyrouth a pointé une violation de l’accord avec Jérusalem après la frappe israélienne qui a tué samedi un chef militaire du Hezbollah près de Beyrouth et celle menée dimanche matin dans l’est du Liban.
 - [27/12 10:04] Le Figaro — «Tenter la Floride ?» : au Texas, les conservateurs gagnés par l’idée d’un nouvel exode après la victoire démocrate
   https://www.lefigaro.fr/international/tenter-la-floride-au-texas-les-conservateurs-gagnes-par-l-idee-d-un-nouvel-exode-apres-la-victoire-democrate-20261227
   LA BASCULE DU TEXAS (4/4) - L’État républicain, devenu démocrate pour la première fois depuis 31 ans après les élections de mi-mandat, était devenu un refuge pour les conservateurs.
 - [27/12 10:01] Le Figaro — Après la mort de son chef militaire, le Hezbollah lève le blocage de l'aéroport de Beyrouth
   https://www.lefigaro.fr/flash-actu/apres-la-mort-de-son-chef-militaire-le-hezbollah-leve-le-blocage-de-l-aeroport-de-beyrouth-20261227
   Les funérailles du combattant de 55 ans sont prévues en début d’après-midi dans un quartier populaire de la banlieue sud de la capitale libanaise.
-- [27/12 10:00] Ouest-France — ENTRETIEN. « Une production ne reste à l’affiche que quelques jours » : l’Opéra de Vienne au coeur d’un documentaire Arte ce dimanche
-  https://programmetv.ouest-france.fr/documentaire/entretien-une-production-ne-reste-a-laffiche-que-quelques-jours-lopera-de-vienne-au-coeur-dun-documentaire-arte-ce-dimanche-6b1608b2-fed6-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Édifié en 1869, le « Wiener staatsoper » ou Opéra national de Vienne est rapidement devenu un haut lieu de la capitale autrichienne, à l’époque cœur battant de la culture européenne. Erik Etschel, le réalisateur du docu…
 - [27/12 09:42] franceinfo — L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation
   https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html#xtor=RSS-3-[lestitres]
   Il s'agit du premier ordre de ce type depuis septembre au Liban. Cet appel intervient après l'annonce par Israël, dans la nuit de samedi à dimanche, de la mort de Bilal Abou Issa, haut responsable militaire du mouvement…
@@ -27,7 +30,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]
   La police, qui avait mobilisé plus de 2 000 agents, a annoncé avoir interpellé "29 émeutiers" et assuré qu'elle s'employait "à rétablir l'ordre dans un contexte de troubles violents".
 - [27/12 08:43] franceinfo — En Serbie, le mouvement étudiant favori de la présidentielle dans un pays encore marqué par les explosions meurtrières dans une usine
-  https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html#xtor=RSS-3-%5Bmonde%5D
   Le premier tour de l'élection présidentielle se tient dimanche en Serbie. Un scrutin qui doit confirmer la position de force de la Liste étudiante, majoritaire au Parlement depuis octobre, dans un contexte tendu, après…
 - [27/12 08:29] franceinfo — Guerre en Ukraine : les bombardements russes reprennent quelques heures après la trêve
   https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-bombardements-russes-reprennent-quelques-heures-apres-la-treve_8345804.html#xtor=RSS-3-%5Bmonde%5D
@@ -74,38 +77,59 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [26/12 20:31] Le Monde — En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant
   https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html
   Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élect…
-- [26/12 18:28] Le Monde — Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions
-  https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/au-bangladesh-le-retour-de-l-ancienne-premiere-ministre-sheikh-hasina-ravive-des-tensions_6825517_6717263.html
-  La Ligue Awami, le parti de l’ex-première ministre déchue, a appelé ses partisans à se rassembler en masse pour son retour au Bangladesh, annoncé lundi 28 décembre.
 - [26/12 15:00] Le Figaro — « Nous avons compris que tout cela était faux » : les confessions de Ding Xueliang, ex-garde rouge durant la Révolution culturelle chinoise
   https://www.lefigaro.fr/international/nous-avons-compris-que-tout-cela-etait-faux-les-confessions-de-ding-xueliang-ex-garde-rouge-durant-la-revolution-culturelle-chinoise-20261226
   RÉCIT - À une heure où la figure du Grand Timonier fascine en Chine, cet ancien professeur d’université dresse un portrait sans concession de son passé maoïste. Interdites par Pékin, ses Mémoires ont été publiés à Taïwa…
 
 ## France
+- [27/12 11:05] Ouest-France — ENTRETIEN. L’Agence française de développement défend son bilan : « l’AFD est une banque publique rentable, pas un guichet de subventions »
+  https://www.ouest-france.fr/economie/banques-finance/entretien-lagence-francaise-de-developpement-defend-son-bilan-lafd-est-une-banque-publique-rentable-pas-un-guichet-de-subventions-c353c828-fd16-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Soumise à un programme d’économies drastiques, l’Agence française de développement se recentre. Sans renoncer à défendre la lutte contre le changement climatique. Mais avec une action tournée vers les amis de la France…
+- [27/12 11:03] franceinfo — "Ça reste très tendu" dans les hôpitaux, constate Samu-Urgences de France qui "attend toujours" des mesures de la part du gouvernement
+  https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html#xtor=RSS-3-[lestitres]
+  La porte-parole de Samu-Urgences de France déplore le nombre insuffisant de lits pour accueillir les patients, cumulé à l'augmentation des appels au Samu et le manque d'assistants de régulation pour orienter les patient…
+- [27/12 11:01] Ouest-France — RÉCIT. De l’euphorie du nouveau SUV aux craintes d’une année sombre : l’usine Stellantis de Rennes à un tournant
+  https://www.ouest-france.fr/economie/entreprises/psa/recit-de-leuphorie-du-nouveau-suv-aux-craintes-dune-annee-sombre-lusine-stellantis-de-rennes-a-un-tournant-9513e084-ffa9-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Fin 2025, lancement du nouveau SUV Citroën C5 Aircross, construit à l’usine de Rennes-La Janais, était accueilli avec enthousiasme. Un an plus tard, dans le contexte d’un marché mondial morose, les stocks s’accumulent s…
+- [27/12 11:00] Ouest-France — Les piscines de la métropole lilloise boivent la tasse : « Le prochain Léon Marchand ne viendra pas de Lille »
+  https://www.ouest-france.fr/societe/les-piscines-de-la-metropole-lilloise-boivent-la-tasse-le-prochain-leon-marchand-ne-viendra-pas-de-lille-10bbd604-f46c-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  La fermeture brutale d’une piscine inaugurée il y a seulement quelques mois braque le projecteur sur un problème chronique dans la métropole lilloise : l’absence de bassins, qui complique la vie des athlètes et des nage…
+- [27/12 11:00] Ouest-France — « Faut qu’on parle » : ils ont participé à cette initiative invitant à discuter de leurs opinions différentes, et ils en sont sortis ravis
+  https://www.ouest-france.fr/partenaires/faut-qu-on-parle/faut-quon-parle-ils-ont-participe-a-cette-initiative-invitant-a-discuter-de-leurs-opinions-differentes-et-ils-en-sont-sortis-ravis-e4e52ce2-fd44-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Depuis 2024, l’opération « Faut qu’on parle » permet à des gens qui ne se connaissent pas et qui pensent différemment de se rencontrer pour un temps d’échange. Des milliers de citoyens, issus de toute la France, ont par…
+- [27/12 11:00] Ouest-France — Vous partez bientôt visiter Dublin ? Voici cinq choses à voir ou à faire absolument lors d’un séjour dans la capitale irlandaise
+  https://www.ouest-france.fr/tourisme/vous-partez-bientot-visiter-dublin-voici-cinq-choses-a-voir-ou-a-faire-absolument-lors-dun-sejour-dans-la-capitale-irlandaise-74804b2c-f89d-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Dublin n’est pas la plus réputée des capitales européennes, sûrement à tort. Installée en bord de mer, riche d’une longue et passionnante histoire, la ville irlandaise regorge de musées, de pubs typiques et de promenade…
+- [27/12 10:56] Le Monde — Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire
+  https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html
+  L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.
+- [27/12 10:55] Ouest-France — Un jeune homme héliporté au CHU d’Angers dans un état critique après une sortie de route dans le Maine-et-Loire
+  https://www.ouest-france.fr/societe/faits-divers/un-jeune-homme-heliporte-au-chu-dangers-dans-un-etat-critique-apres-une-sortie-de-route-dans-le-maine-et-loire-8c01497a-01d7-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un homme de 25 ans a été grièvement blessé après une sortie de route, dimanche 27 décembre 2026, à Andigné, commune déléguée du Lion-d’Angers. Il a été héliporté vers le CHU d’Angers.
+- [27/12 10:50] Ouest-France — Bloqués par la marée sur une île dans le golfe du Morbihan, cinq adultes et quatre enfants secourus par les pompiers et les gendarmes
+  https://www.ouest-france.fr/societe/faits-divers/cinq-adultes-et-quatre-enfants-bloques-par-la-maree-sur-une-ile-dans-le-golfe-du-morbihan-secourus-par-les-pompiers-et-les-gendarmes-e334b46a-01d3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Des moyens de secours ont été engagés pour venir à la rescousse de neuf personnes (cinq adultes et quatre enfants) qui se sont retrouvées coincées sur l’île Berder, samedi 26 décembre 2026, en fin d’après-midi, à Larmor…
+- [27/12 10:46] Ouest-France — Ne jetez pas votre sapin de Noël : paillage, compost, refuge pour les animaux… Voici cinq idées pour le recycler au jardin
+  https://www.ouest-france.fr/jardin/ne-jetez-pas-votre-sapin-de-noel-paillage-compost-refuge-pour-les-animaux-voici-cinq-idees-pour-le-recycler-au-jardin-d00e39a2-01d7-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Cette année, pourquoi ne pas recycler votre sapin de Noël au lieu de le jeter ? Voici cinq idées pour le réutiliser au jardin ou à la maison.
+- [27/12 10:44] Ouest-France — Un homme de 17 ans meurt lors d’une sortie de chasse dans la Somme, une enquête ouverte
+  https://www.ouest-france.fr/societe/faits-divers/un-homme-de-17-ans-meurt-lors-dune-sortie-de-chasse-dans-la-somme-une-enquete-ouverte-7a6f57f0-01d8-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une enquête est en cours pour déterminer les circonstances de la mort d’un garçon de 17 ans dans la Somme. Il est décédé lors d’une partie de chasse, ce samedi 26 décembre, rapportent les médias locaux.
+- [27/12 10:41] franceinfo — Les parents d'un enfant handicapé vont pouvoir débloquer leur Plan d'épargne-retraite
+  https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-[lestitres]
+  Ce produit est destiné à être débloqué à la retraite, mais il existe quelques motifs de déblocage anticipé.
 - [27/12 10:29] Le Figaro — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting
   https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227
   À moins de quatre mois du premier tour, le champion olympique de judo s’est exprimé devant plus de 400 personnes à Bouliqui, aux Abymes, au moment où il cherche à relancer sa campagne.
-- [27/12 10:25] Ouest-France — « C’est ici que fut cartographié le sol lunaire en préparation des missions Apollo » : le Pic du Midi, citadelle céleste en toutes saisons
-  https://www.ouest-france.fr/tourisme/cest-ici-que-fut-cartographie-le-sol-lunaire-en-preparation-des-missions-apollo-le-pic-du-midi-citadelle-celeste-en-toutes-saisons-fa1507f2-e6bc-11f1-b9ed-164c427aef07?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le Pic du Midi est accessible neuf mois dans l’année. Le site de Bigorre (Hautes-Pyrénées) propose un voyage entre histoire, science et nature, avec une vue époustouflante sur les montagnes.
-- [27/12 10:25] Ouest-France — « Subantarctica » raconte l’expédition d’Under The Pole à la recherche de merveilleuses forêts marines antarctiques
-  https://www.ouest-france.fr/mer/subantarctica-raconte-lexpedition-dunder-the-pole-a-la-recherche-de-merveilleuses-forets-marines-antarctiques-307859a6-fdf2-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  « Subantarctica » raconte l’expédition d’Under The Pole, basée à Concarneau et partie trois mois dans l’Antarctique à la recherche de forêts animales marines.
 - [27/12 10:04] Le Figaro — L’emblématique BHV ferme définitivement ses portes ce dimanche
   https://www.lefigaro.fr/actualite-france/l-emblematique-bhv-ferme-definitivement-ses-portes-ce-dimanche-20261227
   Le grand magasin parisien devait initialement rester ouvert jusqu’au 11 janvier, mais aucune des offres de reprise examinées n’a satisfait les conditions requises.
-- [27/12 10:00] Ouest-France — ENTRETIEN. « L’association StudHelp met en lien des étudiants avec des gens qui les invitent pour un repas de fin d’année »
-  https://www.ouest-france.fr/education/etudiant/entretien-lassociation-studhelp-met-en-lien-des-etudiants-avec-des-gens-qui-les-invitent-pour-un-repas-de-fin-dannee-fed2299e-fb13-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La solitude pèse souvent beaucoup plus lourd en fin d’année. Et ce fléau ne touche pas que les personnes âgées. Des jeunes aussi, loin de chez eux ou en rupture familiale, ne voient personne à la période des fêtes. L’as…
+- [27/12 10:00] Le Monde — Est-ce bien raisonnable de… traîner en pyjama entre Noël et le Jour de l’an ?
+  https://www.lemonde.fr/m-styles/article/2026/12/27/est-ce-bien-raisonnable-de-trainer-en-pyjama-entre-noel-et-le-jour-de-l-an_6825860_4497319.html
+  Dans la mode comme dans la vie, il convient de connaître les limites à ne pas franchir. Ou alors en connaissance de cause.
 - [27/12 10:00] Le Figaro — Heavy metal : la « malédiction des batteurs » n’existerait pas
   https://www.lefigaro.fr/musique/heavy-metal-la-malediction-des-batteurs-n-existerait-pas-20261227
   Selon une étude du British Medical Journal, les batteurs de metal ne meurent pas plus tôt que les guitaristes ou les bassistes, contrairement à la légende que Spinal Tap a rendue culte. Les plus exposés sont en réalité…
-- [27/12 09:33] Ouest-France — Le BHV ferme définitivement ses portes ce dimanche après 170 ans d’histoire : le grand magasin parisien disparaît, faute de repreneur
-  https://www.ouest-france.fr/economie/commerce/le-bhv-ferme-definitivement-ses-portes-ce-dimanche-apres-170-ans-dhistoire-le-grand-magasin-parisien-disparait-faute-de-repreneur-079053b8-01cb-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  C’est une page de l’histoire commerciale parisienne qui se tourne. Le BHV Marais, installé depuis 1856 au cœur de la capitale, ainsi que le BHV Parly 2, dans les Yvelines, ferment définitivement leurs portes ce dimanche…
-- [27/12 09:30] Le Figaro — Nantes, berceau méconnu du mouvement surréaliste
-  https://www.lefigaro.fr/nantes/nantes-berceau-meconnu-du-mouvement-surrealiste-20261227
-  RÉCIT - De Jacques Vaché à Claude Cahun, en passant par un séjour décisif d’André Breton, la sixième ville de France a joué un rôle important dans l’émergence intellectuelle du surréalisme, et ce dès la veille de la Pre…
 - [27/12 09:30] Le Figaro — Location meublée : les bonnes raisons de faire classer son Airbnb
   https://www.lefigaro.fr/finances-perso/location-meublee-les-bonnes-raisons-de-faire-classer-son-airbnb-20261227
   NOS CONSEILS - Avec le durcissement constant de la fiscalité, la démarche devient intéressante. Il existe d’ailleurs de multiples atouts à faire classer sa location touristique.
@@ -115,9 +139,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 09:07] franceinfo — "C'est la chute totale, on est tous tristes" : après 170 ans d'existence, le BHV vit ses dernières heures
   https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html#xtor=RSS-3-[lestitres]
   Ouvert en 1856 à Paris, le Bazar de l'Hôtel de Ville ferme définitivement ses portes dimanche. Ce grand magasin emblématique de la capitale laisse ses clients et ses salariés faire leurs adieux avec beaucoup de regrets.
-- [27/12 09:00] Le Figaro — Parfums talismans : ces fragrances qui promettent protection, chance et confiance en soi
-  https://madame.lefigaro.fr/beaute/parfum/parfums-talismans-ces-fragrances-qui-promettent-protection-chance-et-confiance-en-soi-20261227
-  Quand le parfum devient sortilège, grigri protecteur, il distille ses bonnes ondes et le charme opère.
 - [27/12 07:30] Le Monde — Dans la Creuse, les métiers du bâtiment font rayonner la petite ville de Felletin : « Ce qui se construit ici, c’est un récit alternatif à celui des grandes métropoles »
   https://www.lemonde.fr/m-le-mag/article/2026/12/27/dans-la-creuse-les-metiers-du-batiment-font-rayonner-la-petite-ville-de-felletin-ce-qui-se-construit-ici-c-est-un-recit-alternatif-a-celui-des-grandes-metropoles_6825823_4500055.html
   Dans le sud d’un département emblématique de l’exode rural et du vieillissement, la commune attire plusieurs centaines d’élèves dans son lycée des métiers du bâtiment. Un succès qui dynamise la vie économique et culture…
@@ -142,12 +163,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 05:30] Le Monde — Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est
   https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html
   A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle off…
-- [26/12 20:25] Le Monde — Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche
-  https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html
-  La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.
-- [26/12 19:40] Le Monde — La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée
-  https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html
-  La RATP avait prévenu, mercredi, que le trafic pourrait reprendre au plus tôt le 28 décembre sur cette portion qui compte sept gares actuellement non desservies en train, dans les Hauts-de-Seine et en Essonne.
 - [26/12 19:09] Le Monde — A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police
   https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html
   Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP.
@@ -180,12 +195,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   « Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit e…
 
 ## Gendarmerie-police-justice
+- [27/12 11:23] Le Monde — Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches ont repris afin de retrouver l’adolescente portée disparue
+  https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-ont-repris-afin-de-retrouver-l-adolescente-portee-disparue_6825864_3224.html
+  Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de l’adolescente, est au centre de l’attention des enquête…
+- [27/12 11:15] franceinfo — Disparition de Joy : la thèse accidentelle est "privilégiée" et les recherches se poursuivent autour du canal qui va être vidé "lentement", explique la gendarmerie
+  https://www.franceinfo.fr/faits-divers/disparition-de-joy-la-these-accidentelle-est-privilegiee-et-les-recherches-se-poursuivent-autour-du-canal-qui-va-etre-vide-lentement-explique-la-gendarmerie_8345894.html#xtor=RSS-3-[lestitres]
+  Les recherches pour retrouver l'adolescente de 15 ans ont repris dimanche en Meurthe-et-Moselle. La thèse accidentelle est "privilégiée" explique sur franceinfo le lieutenant-colonel Pascal Kleck.
+- [27/12 11:09] Le Figaro — En Meurthe-et-Moselle, Joy, 15 ans, est toujours introuvable, la piste accidentelle «privilégiée», le canal va être «vidé progressivement»
+  https://www.lefigaro.fr/faits-divers/en-meurthe-et-moselle-joy-15-ans-est-toujours-introuvable-la-piste-accidentelle-privilegiee-20261227
+  La jeune fille avait quitté la maison familiale de Bauzemont, un village de 150 habitants situé à une quarantaine de kilomètres de Nancy, vers 3 heures du matin le 24 décembre.
 - [27/12 10:10] franceinfo — Disparition de Joy, quinze ans : la piste accidentelle privilégiée
   https://www.franceinfo.fr/faits-divers/disparition-de-joy-quinze-ans-la-piste-accidentelle-privilegiee_8345864.html#xtor=RSS-3-%5Bfaits-divers%5D
   Joy Valentin, 15 ans, a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. La piste accidentelle est privilégiée et le canal, dans lequel sa trottinette et son téléphone ont été retr…
-- [27/12 10:01] Le Figaro — En Meurthe-et-Moselle, Joy, 15 ans, est toujours introuvable, la piste accidentelle «privilégiée»
-  https://www.lefigaro.fr/faits-divers/en-meurthe-et-moselle-joy-15-ans-est-toujours-introuvable-la-piste-accidentelle-privilegiee-20261227
-  La jeune fille avait quitté la maison familiale de Bauzemont, un village de 150 habitants situé à une quarantaine de kilomètres de Nancy, vers 3 heures du matin le 24 décembre.
 - [27/12 08:58] franceinfo — Pantin : l'homme suspecté d'avoir défenestré deux bébés mis en examen pour tentative de meurtre
   https://www.franceinfo.fr/faits-divers/pantin-l-homme-suspecte-d-avoir-defenestre-deux-bebes-mis-en-examen-pour-tentative-de-meurtre_8345819.html#xtor=RSS-3-%5Bfaits-divers%5D
   À Pantin, un homme de 48 ans a été écroué après avoir projeté deux nourrissons du 3e étage. Le bilan est lourd : une jumelle est décédée, la seconde est entre la vie et la mort. Le suspect encourt la réclusion criminell…
@@ -204,6 +225,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [26/12 21:13] franceinfo — Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle
   https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. L'enquête privilégie la piste accidentelle.
+- [26/12 20:25] Le Monde — Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche
+  https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html
+  La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.
 - [26/12 18:14] franceinfo — L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre
   https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'homme de 48 ans est soupçonné d'avoir tenté de projeter son ex-compagne par la fenêtre de l'appartement, avant de s'en prendre aux deux nourrissons, âgés d'à peine 3 mois et dont il n'est pas le père.
@@ -225,9 +249,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [26/12 14:44] Zone Militaire — L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin»
   https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/
   En septembre, l’armée de Terre a fait savoir qu’elle venait de recevoir 400 M4 AI Drone Guardian, c’est-à-dire des fusils de chasse de calibre 12 optimisés par l’armurier italien Benelli pour la lutte antidrone. Plus pr…
-- [26/12 14:29] franceinfo — Meurthe-et-Moselle : où est Joy Valentin, 15 ans, disparue depuis jeudi ?
-  https://www.franceinfo.fr/faits-divers/meurthe-et-moselle-ou-est-joy-valentin-15-ans-disparue-depuis-jeudi_8345216.html#xtor=RSS-3-%5Bfaits-divers%5D
-  L’inquiétude monte à Bauzemont, en Meurthe-et-Moselle. Une adolescente de 15 ans est portée disparue depuis jeudi 24 décembre au matin. D’importants moyens de recherche ont été déployés, avec une battue citoyenne samedi.
 - [26/12 13:27] Le Figaro — «Je ne voyais pas le danger» : un an après l’incendie de Crans-Montana, le grand jeu de la défausse
   https://www.lefigaro.fr/faits-divers/je-ne-voyais-pas-le-danger-un-an-apres-l-incendie-de-crans-montana-le-grand-jeu-de-la-defausse-20261226
   ENQUÊTE - Le Figaro a consulté les dernières auditions de plusieurs prévenus. Malgré les nombreux éléments à charge versés au dossier, ni le couple Moretti ni les élus et agents communaux mis en cause ne reconnaissent u…
@@ -236,4 +257,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le 23 décembre, soit vingt-quatre heures après avoir confirmé sa contribution au système intégré de défense aérienne et antimissile de l’Otan, la Finlande a fait savoir que l’un de ses F/A-18 Hornet avait abattu un «obj…
 
 ## Diagnostic
-- Tri : 18 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
+- Tri : 13 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
