@@ -1,153 +1,183 @@
-VEILLE — généré le 2026-12-27 15:45 (heure de Paris)
+VEILLE — généré le 2026-12-28 05:04 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [27/12 15:35] franceinfo — Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-[lestitres]
-  Kiev est à la recherche d'alternatives aux missiles occidentaux et à son système Flamingo facilement abattable.
-- [27/12 15:30] Le Monde — En Turquie, malgré un taux de mortalité au travail très élevé, « les inspections restent superficielles »
-  https://www.lemonde.fr/international/article/2026/12/27/en-turquie-malgre-un-taux-de-mortalite-au-travail-tres-eleve-les-inspections-restent-superficielles_6825884_3210.html
-  Selon les sources, entre 5 et 6 personnes meurent chaque jour dans l’exercice de leur métier dans le pays. Des associations de la société civile se mobilisent pour dénoncer l’impunité des dirigeants.
-- [27/12 15:14] franceinfo — Liban : le Hezbollah promet que la mort de son chef militaire aura de "dangereuses conséquences" pour la région
-  https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]
+- [28/12 05:00] Le Monde — Controverse autour de l’héritage des Qing, dernière dynastie chinoise
+  https://www.lemonde.fr/international/article/2026/12/28/controverse-autour-de-l-heritage-des-qing-derniere-dynastie-chinoise_6825990_3210.html
+  Des nationalistes chinois s’en sont pris sur Internet à l’histoire des Qing, d’origine mandchoue. Cette critique vient troubler la vision de grande nation multiethnique défendue par le pouvoir chinois actuel, qui a susp…
+- [28/12 04:16] Ouest-France — Liban : trois explosions ébranlent la banlieue sud de Beyrouth, le Hezbollah évoque un accident industriel
+  https://www.ouest-france.fr/monde/liban/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-le-hezbollah-evoque-un-accident-industriel-06af859a-026b-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Trois puissantes explosions ont retenti lundi 28 décembre au matin dans la banlieue sud de Beyrouth. Si les médias libanais ont initialement attribué les explosions à des frappes israéliennes, le Hezbollah a ensuite pré…
+- [28/12 02:08] Ouest-France — « Devoir moral » pour Milei, « invasion violente et destructive » pour Mélenchon… La possible intervention américaine à Cuba fait réagir
+  https://www.ouest-france.fr/monde/cuba/devoir-moral-pour-milei-invasion-violente-et-destructive-pour-melenchon-la-possible-intervention-americaine-a-cuba-fait-reagir-55475f6e-0254-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Des députés américains au président argentin Javier Milei en passant par les figures de la gauche française, les politiques internationaux ont réagi dimanche 27 décembre à l’intervention américaine qui semble se profile…
+- [28/12 02:08] Le Monde — Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques
+  https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html
+  Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.
+- [28/12 02:07] Le Figaro — Cuba clame son «droit légitime» à se défendre face à une attaque américaine
+  https://www.lefigaro.fr/international/cuba-clame-son-droit-legitime-a-se-defendre-face-a-une-attaque-americaine-20261228
+  Depuis plusieurs semaines, des médias américains évoquent la possibilité que Donald Trump ordonne une opération militaire pour renverser le gouvernement communiste cubain.
+- [28/12 01:04] Le Figaro — «Soutenir la libération» de Cuba est un «devoir moral», estime l'Argentin Milei
+  https://www.lefigaro.fr/international/soutenir-la-liberation-de-cuba-est-un-devoir-moral-estime-l-argentin-milei-20261228
+  Alors que les médias américains bruissent de détails sur une possible intervention américaine, Milei a justifié sa position en disant que «la dictature cubaine (avait) été particulièrement cruelle avec sa population».
+- [28/12 00:22] Ouest-France — Donald Trump annonce que la loi limitant les ventes de puces d’IA entrera en vigueur sans sa signature
+  https://www.ouest-france.fr/monde/etats-unis/donald-trump-annonce-que-la-loi-limitant-les-ventes-de-puces-dia-entrera-en-vigueur-sans-sa-signature-d3bbeb2c-0249-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Donald Trump a annoncé dimanche 27 décembre qu’il ne signerait pas la loi qui durcit les restrictions sur les exportations de puces, estimant qu’il est « néfaste et dangereux ». Il a néanmoins confirmé qu’il n’opposerai…
+- [28/12 00:15] Le Monde — Etats-Unis : des élus s’opposent à une offensive militaire à Cuba ; Donald Trump entretient le doute sur une possible opération
+  https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html
+  « Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la commission des affaires étran…
+- [28/12 00:09] Le Figaro — Trump qualifie la Fed d'«ennemi» pire que la Russie ou la Chine
+  https://www.lefigaro.fr/international/trump-qualifie-la-fed-d-ennemi-pire-que-la-russie-ou-la-chine-20261228
+  Depuis le début de son second mandat présidentiel, Donald Trump cherche à influer sur les décisions de politique monétaire de la Fed.
+- [27/12 23:57] franceinfo — Manifestations de partisans de Benyamin Netanyahou : de nouvelles scènes de chaos à Tel-Aviv
+  https://www.franceinfo.fr/monde/israel/manifestations-de-partisans-de-benyamin-netanyahou-de-nouvelles-scenes-de-chaos-a-tel-aviv_8346365.html#xtor=RSS-3-%5Bmonde%5D
+  En Israël, de nouvelles manifestations ont tourné à l'émeute, samedi 26 décembre. Les partisans les plus radicaux de Benyamin Netanyahou s'en sont pris aux policiers, mais aussi à des journalistes. Des scènes d'une rare…
+- [27/12 23:37] franceinfo — Pologne, Moldavie, Allemagne ou Norvège : les incursions russes se multiplient au-dessus des pays européens
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pologne-moldavie-allemagne-ou-norvege-les-incursions-russes-se-multiplient-au-dessus-des-pays-europeens_8346302.html#xtor=RSS-3-%5Bmonde%5D
+  Un missile chargé d’explosifs a survolé la Finlande, mercredi 23 décembre. Trois jours plus tard, un drone s’est écrasé en Pologne, et un autre, dimanche 27 décembre, en Moldavie. Les incursions aériennes attribuées à l…
+- [27/12 23:19] Le Monde — EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Mykolaïv, dans le sud du pays, s’alourdit à deux morts et quatre blessés
+  https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-mykolaiv-dans-le-sud-du-pays-s-alourdit-a-deux-morts-et-quatre-blesses_6825724_3210.html
+  Une femme de 74 ans, blessée lors de l’attaque menée dimanche contre cette ville, est morte à l’hôpital, a annoncé l’administration militaire régionale.
+- [27/12 23:04] franceinfo — Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant tué par une frappe israélienne
+  https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_8346281.html#xtor=RSS-3-[lestitres]
+  Le mouvement pro iranien exerce également une pression sur le gouvernement libanais qui souhaite le désarmer.
+- [27/12 23:01] Le Figaro — Des élus américains mettent en garde Donald Trump contre une intervention militaire à Cuba
+  https://www.lefigaro.fr/international/des-elus-americains-mettent-en-garde-donald-trump-contre-une-intervention-militaire-a-cuba-20261227
+  Le président américain a affirmé jeudi qu’il déciderait «au cours des prochaines semaines» d’une éventuelle opération militaire. Au moins 22 avions ravitailleurs américains ont été déployés ces derniers jours vers des b…
+- [27/12 22:59] franceinfo — Frappes israéliennes au Liban : le Hezbollah promet que la mort de son chef militaire aura de "dangereuses conséquences" pour la région
+  https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-%5Bmonde%5D
   L'Etat hébreu a frappé à nouveau dimanche un secteur dans l'est du Liban, alors que des bombardements de la veille ont tué Mohammad Ali Sharaf.
-- [27/12 15:04] Ouest-France — Les tensions entre les États-Unis et Cuba s’intensifient, mais que se passe-t-il concrètement ? On fait le point
-  https://www.ouest-france.fr/monde/les-tensions-entre-les-etats-unis-et-cuba-sintensifient-mais-que-se-passe-t-il-concretement-on-fait-le-point-e8fcac5e-01f1-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Déploiements militaires, menaces d’intervention et restrictions pétrolières : les États-Unis accentuent la pression sur Cuba. Donald Trump envisage désormais une éventuelle opération militaire, sans toutefois avoir anno…
-- [27/12 15:03] franceinfo — En Égypte, la journaliste Lina Attalah à la tête du média indépendant Mada Masr risque jusqu'à un an de prison
-  https://www.franceinfo.fr/monde/afrique/egypte/en-egypte-la-journaliste-lina-attalah-a-la-tete-du-media-independant-mada-masr-risque-jusqu-a-un-an-de-prison_8345915.html#xtor=RSS-3-%5Bmonde%5D
-  Après avoir déjà été condamnée à une lourde amende en octobre, la journaliste égyptienne, à la tête du média indépendant Mada Masr, comparaît de nouveau devant la justice. Une affaire qui révèle l'état de la liberté de…
-- [27/12 15:02] Le Monde — En Turquie, à Izmir, le combat des familles d’ouvriers tués dans l’explosion de l’usine Habas
-  https://www.lemonde.fr/international/article/2026/12/27/en-turquie-a-izmir-le-combat-des-familles-d-ouvriers-tues-dans-l-explosion-de-l-usine-habas_6825883_3210.html
-  Dix-neuf personnes sont mortes et une dizaine ont été blessées dans l’explosion d’une aciérie de la zone industrielle d’Aliaga, au nord d’Izmir, le 9 novembre. Les familles dénoncent un « massacre » causé par les néglig…
-- [27/12 14:51] Le Figaro — Israël : nouvelles scènes d’émeutes d’extrémistes de droite à Tel Aviv
+- [27/12 22:23] Ouest-France — En Serbie, Radomir Saicic, le candidat des étudiants, remporte l’élection présidentielle anticipée marquée par une participation très faible
+  https://www.ouest-france.fr/europe/serbie/en-serbie-radomir-saicic-le-candidat-des-etudiants-remporte-lelection-presidentielle-anticipee-marquee-par-une-participation-tres-faible-0485f6d2-0239-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Radomir Saicic, le candidat de la liste étudiante, a été élu dimanche 27 décembre président de la Serbie, à l’issue du premier tour avec 86,6 % des voix, selon les résultats préliminaires. Il remplace le nationaliste Al…
+- [27/12 22:19] Le Figaro — Radomir Saičić, le nationaliste orthodoxe porté à la présidence par les étudiants serbes
+  https://www.lefigaro.fr/international/radomir-saicic-le-nationaliste-orthodoxe-porte-a-la-presidence-par-les-etudiants-serbes-20261227
+  Le premier tour du scrutin a eu lieu ce dimanche en Serbie. Ce professeur d’université, fervent orthodoxe et nationaliste, a remporté la présidentielle dès le premier tour.
+- [27/12 22:19] Le Monde — En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires
+  https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html
+  Novice en politique, le professeur de chimie a remporté 86,6 % des voix selon des résultats préliminaires, annoncés par la Liste étudiante. La participation, estimée aux alentours de 33 % à la sortie des urnes, a été fa…
+- [27/12 22:16] franceinfo — "Il faut le tenter" : aux États-Unis, un couple sauve de justesse des automobilistes en train de couler dans un lac gelé
+  https://www.franceinfo.fr/monde/usa/il-faut-le-tenter-aux-etats-unis-un-couple-sauve-de-justesse-des-automobilistes-en-train-de-couler-dans-un-lac-gele_8346341.html#xtor=RSS-3-%5Bmonde%5D
+  C'est la belle histoire de Noël, aux États-Unis : en pleine tempête de neige, dans le Minnesota, un couple d'automobilistes a fait une sortie de route, atterrissant dans un lac gelé. Ils se retrouvent alors piégés par l…
+- [27/12 21:39] Le Figaro — « Ici, sans la Russie, nous ne sommes rien » : Kaliningrad redoute l’extension du conflit ukrainien à la Baltique
+  https://www.lefigaro.fr/international/ici-sans-la-russie-nous-ne-sommes-rien-kaliningrad-redoute-l-extension-du-conflit-ukrainien-a-la-baltique-20261227
+  REPORTAGE - Les habitants de l’exclave, bastion russe avancé en Europe, ne croient pas à un blocus des Européens, mais déplorent les sanctions imposées par leurs voisins polonais et baltes et voient avec inquiétude se p…
+- [27/12 21:38] franceinfo — Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe
+  https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html#xtor=RSS-3-[lestitres]
+  Le scrutin a été marqué par une participation très faible, autour de 30%.
+- [27/12 21:06] Le Monde — Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées
+  https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html
+  Des partisans du mouvement pro-iranien ont de nouveau bloqué dimanche, dans la soirée, d’importantes routes de la capitale après les funérailles de Bilal Abou Issa, tué samedi dans une frappe israélienne.
+- [27/12 20:48] Le Monde — Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique
+  https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html
+  Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercept…
+- [27/12 20:38] franceinfo — L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html#xtor=RSS-3-[lestitres]
+  Les enquêteurs cherchent désormais à établir quelle était la destination finale de ce missile et quelle était la quantité d'explosifs.
+- [27/12 20:04] Le Figaro — Cuba : Jean-Luc Mélenchon accuse les États-Unis de préparer une «invasion violente et destructrice» de l’île
+  https://www.lefigaro.fr/politique/cuba-jean-luc-melenchon-accuse-les-etats-unis-de-preparer-une-invasion-violente-et-destructrice-de-l-ile-20261227
+  Le candidat insoumis à la présidentielle s’en est pris samedi soir à «l’Empire criminel de Trump», tandis que le Parti communiste français a appelé le gouvernement à sortir de son silence.
+- [27/12 19:20] Le Monde — Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola
+  https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html
+  Au moins 21 personnes sont mortes samedi 26 décembre au cours d’un mouvement de foule qui s’est produit à l’entrée du stade de Yaoundé où devait se produire l’artiste. Après un autre concert à l’organisation défaillante…
+- [27/12 18:34] Le Monde — A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile
+  https://www.lemonde.fr/international/article/2026/12/27/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825899_3210.html
+  D’après les secours, une fillette de 11 ans « a été tuée par des tirs de l’armée israélienne à l’est de Deir Al-Balah », dans le centre de la bande de Gaza.
+- [27/12 18:15] Le Figaro — Face aux menaces de Vladimir Poutine sur Kaliningrad, les Européens refusent l’escalade
+  https://www.lefigaro.fr/international/face-aux-menaces-de-vladimir-poutine-sur-kaliningrad-les-europeens-refusent-l-escalade-20261227
+  RÉCIT - Disant vouloir la protéger d’une possible invasion, Vladimir Poutine a annoncé l’envoi de renforts militaires dans cette exclave russe coincée entre la Pologne et la Lituanie.
+- [27/12 18:07] Le Figaro — Israël : nouvelles scènes d’émeutes d’extrémistes de droite à Tel Aviv
   https://www.lefigaro.fr/international/israel-nouvelles-scenes-d-emeutes-d-extremistes-de-droite-a-tel-aviv-20261227
   Des centaines de manifestants ont participé samedi soir à des heurts en marge d’un rassemblement de l’opposition menée par Benyamin Netanyahou contre le gouvernement de Gadi Eisenkot.
-- [27/12 14:05] Le Monde — EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine
-  https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-les-attaques-cyniques-et-massives-de-la-russie-cette-semaine_6825724_3210.html
-  Au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans différentes attaques aériennes russes sur l’oblast de Kharkiv, selon le gouverneur militaire régional, et une attaque russe à Krementchouk…
-- [27/12 14:05] Le Monde — EN IMAGES - Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban ; Gadi Eisenkot salue « la neutralisation de menaces immédiates »
-  https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-israel-elimine-un-chef-militaire-du-hezbollah-et-bombarde-l-est-du-liban-gadi-eisenkot-salue-la-neutralisation-de-menaces-immediates_6825881_6717263.html
-  Le premier ministre israélien a félicité l’armée pour la mort du chef militaire du Hezbollah, Bilal Abou Issa, dans un bombardement israélien au sud de Beyrouth, le samedi 26 décembre.
-- [27/12 14:00] Le Monde — Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen
-  https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html
-  Depuis le 17 décembre, la compagnie nationale sud-coréenne a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies, hors low cost, en nombre de sièges. Elle peut compter sur son hub de Séoul-Incheon,…
-- [27/12 13:30] franceinfo — Concert de Tiakola au Cameroun : plusieurs morts dans une bousculade
-  https://www.franceinfo.fr/faits-divers/concert-de-tiakola-au-cameroun-plusieurs-morts-dans-une-bousculade_8346017.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Au moins neuf personnes sont mortes dans une bousculade, samedi 26 décembre, à Yaoundé, au Cameroun, alors que des spectateurs tentaient d’accéder à un concert du rappeur français Tiakola.
-- [27/12 13:06] Le Monde — Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot
-  https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html
-  Le troisième samedi consécutif de manifestations, appelées par l’ex-premier ministre Benyamin Nétanyahou, a réuni des milliers de personnes à Tel-Aviv, où des émeutes se sont encore produites.
-- [27/12 12:36] franceinfo — Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]
-  Selon les autorités, certains fragments retrouvés dimanche "ressemblent" à ceux d'un drone de type Geran, un drone d'attaque russe dérivé du Shahed iranien.
-- [27/12 12:00] Le Monde — Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système
-  https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html
-  Le président gabonais, Brice Oligui Nguema, a mis fin à cinquante-six ans de règne de la famille Bongo par un putsch, en 2023. Depuis, il réprime la modeste opposition qui lui résiste encore et muselle la presse.
-- [27/12 12:00] Le Monde — « StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps
-  https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html
-  Malgré la guerre en Ukraine et les précédentes révélations du « Monde » sur les failles de l’application sportive Strava, des gardes du corps du président russe continuent d’alimenter leur profil personnel. Ils révèlent…
-- [27/12 11:59] Le Figaro — Après la mort de son chef militaire, le Hezbollah lève le blocage de l'aéroport de Beyrouth
-  https://www.lefigaro.fr/flash-actu/apres-la-mort-de-son-chef-militaire-le-hezbollah-leve-le-blocage-de-l-aeroport-de-beyrouth-20261227
-  Les funérailles du combattant de 55 ans sont prévues en début d’après-midi dans un quartier populaire de la banlieue sud de la capitale libanaise.
+- [27/12 17:52] Le Monde — En images. Au concert de Tiakola à Yaoundé, au moins 21 personnes décèdent dans une bousculade
+  https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-au-concert-de-tiakola-au-moins-21-personnes-decedent-dans-une-bousculade_6825893_6717263.html
+  Au moins 21 personnes sont mortes et 31 autres, blessées dans un mouvement de foule samedi 26 décembre, à Yaoundé, avant le concert du rappeur français Tiakola.
+- [27/12 17:32] franceinfo — Tiakola, "profondément bouleversé" par la bousculade meurtrière avant son concert au Cameroun, annonce l'annulation de sa tournée en Afrique
+  https://www.franceinfo.fr/faits-divers/tiakola-profondement-bouleverse-par-la-bousculade-meurtriere-avant-son-concert-au-cameroun-annonce-l-annulation-de-sa-tournee-en-afrique_8346185.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Le rappeur Tiakola et son label annoncent dimanche l'annulation du reste de la tournée en Africaine de l'artiste. Cette décision fait suite à la bousculade survenue lors du concert à Yaoundé au Cameroun samedi soir, dan…
+- [27/12 17:12] franceinfo — Jean-Luc Mélenchon dénonce la préparation d'une "invasion violente et destructrice" de Cuba par les États-Unis
+  https://www.franceinfo.fr/elections/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis_8346146.html#xtor=RSS-3-%5Bmonde%5D
+  Le Parti communiste de son côté demande au gouvernement français de faire pression "pour la paix et le respect du droit international"
+- [27/12 17:00] Le Monde — Au Yémen, dans la ville assiégée de Taëz, le système de santé au bord de la paralysie : « D’ici à dix jours, les blocs opératoires vont devoir être fermés, faute d’anesthésiants »
+  https://www.lemonde.fr/international/article/2026/12/27/au-yemen-dans-la-ville-assiegee-de-taez-le-systeme-de-sante-au-bord-de-la-paralysie-d-ici-a-dix-jours-les-blocs-operatoires-vont-devoir-etre-fermes-faute-d-anesthesiant_6825889_3210.html
+  La troisième ville du pays demeure isolée après une offensive qui a donné aux houthistes le contrôle de la majeure partie du gouvernorat, jusqu’au détroit de Bab Al-Mandab. La dernière route qui permettait d’acheminer l…
+- [27/12 16:52] Le Figaro — Pour la première fois en six mois, Israël bombarde le sud de Beyrouth
+  https://www.lefigaro.fr/international/pour-la-premiere-fois-en-six-mois-israel-bombarde-le-sud-de-beyrouth-20261227
+  En éliminant le chef militaire du Hezbollah, Tel-Aviv met en garde l’organisation chiite qui appelle ses partisans à manifester depuis le 1er décembre.
+- [27/12 16:19] franceinfo — Début des soldes, plongeon en costume et matchs de football : les Britanniques profitent pleinement de Boxing Day
+  https://www.franceinfo.fr/monde/royaume-uni/debut-des-soldes-plongeon-en-costume-et-matchs-de-football-les-britanniques-profitent-pleinement-de-boxing-day_8346107.html#xtor=RSS-3-%5Bmonde%5D
+  À peine les cadeaux de Noël déballés, une autre tradition très populaire prend le relais : le Boxing Day. Le 26 décembre est férié outre-manche, et les Britanniques profitent en famille du premier jour des soldes, mais…
+- [27/12 15:35] franceinfo — Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-%5Bmonde%5D
+  Kiev est à la recherche d'alternatives aux missiles occidentaux et à son système Flamingo facilement abattable.
 - [27/12 11:37] Le Figaro — Soldats ou civils le jour, secouristes volontaires la nuit : à Kiev, MedCrew-13 vole au secours des victimes des missiles russes
   https://www.lefigaro.fr/international/soldats-ou-civils-le-jour-secouristes-volontaires-la-nuit-a-kiev-medcrew-13-vole-au-secours-des-victimes-des-missiles-russes-20261227
   REPORTAGE - Dans une camionnette reconvertie en ambulance, une petite unité de jeunes veille la nuit pour secourir les victimes des frappes russes. L’été dernier, deux d’entre eux y ont laissé la vie.
-- [27/12 11:28] franceinfo — Tel-Aviv : des milliers de manifestants antigouvernement à l'appel de Benjamin Nétanyahou
-  https://www.franceinfo.fr/monde/israel/tel-aviv-des-milliers-de-manifestants-antigouvernement-a-l-appel-de-benjamin-netanyahou_8345918.html#xtor=RSS-3-%5Bmonde%5D
-  Une nouvelle manifestation réunissant des milliers de personnes à l’appel de l’ancien Premier ministre Benyamin Nétanyahou contre le nouveau gouvernement de Gadi Eisenkot a tourné à l’affrontement, samedi 26 décembre, d…
-- [27/12 10:42] Le Monde — Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes
-  https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html
-  Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan.
 - [27/12 10:04] Le Figaro — «Tenter la Floride ?» : au Texas, les conservateurs gagnés par l’idée d’un nouvel exode après la victoire démocrate
   https://www.lefigaro.fr/international/tenter-la-floride-au-texas-les-conservateurs-gagnes-par-l-idee-d-un-nouvel-exode-apres-la-victoire-democrate-20261227
   LA BASCULE DU TEXAS (4/4) - L’État républicain, devenu démocrate pour la première fois depuis 31 ans après les élections de mi-mandat, était devenu un refuge pour les conservateurs.
-- [27/12 09:42] franceinfo — L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation
-  https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html#xtor=RSS-3-%5Bmonde%5D
-  Il s'agit du premier ordre de ce type depuis septembre au Liban. Cet appel intervient après l'annonce par Israël, dans la nuit de samedi à dimanche, de la mort de Bilal Abou Issa, haut responsable militaire du mouvement…
-- [27/12 09:38] franceinfo — Un drone "très probablement russe" s'est écrasé en Pologne
-  https://www.franceinfo.fr/monde/russie/un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_8345831.html#xtor=RSS-3-%5Bmonde%5D
-  Le drone est tombé dans un champ, loin de toute habitation, près du village de Mietkie-Kolonia, situé à environ 20 kilomètres de la frontière entre la Pologne et l'Ukraine.
-- [27/12 08:43] franceinfo — En Serbie, le mouvement étudiant favori de la présidentielle dans un pays encore marqué par les explosions meurtrières dans une usine
-  https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html#xtor=RSS-3-%5Bmonde%5D
-  Le premier tour de l'élection présidentielle se tient dimanche en Serbie. Un scrutin qui doit confirmer la position de force de la Liste étudiante, majoritaire au Parlement depuis octobre, dans un contexte tendu, après…
-- [27/12 08:29] franceinfo — Guerre en Ukraine : les bombardements russes reprennent quelques heures après la trêve
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-bombardements-russes-reprennent-quelques-heures-apres-la-treve_8345804.html#xtor=RSS-3-%5Bmonde%5D
-  La guerre en Ukraine reprend avec intensité après une courte trêve de Noël. À Zaporijia et Kiev, des frappes russes massives ont visé des immeubles résidentiels ce 26 décembre, faisant plusieurs morts. Ces attaques marq…
-- [27/12 07:41] franceinfo — Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine
-  https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html#xtor=RSS-3-%5Bmonde%5D
-  Ces mouvements surviennent alors que plusieurs médias assurent que l'armée américaine a élaboré des plans pour intervenir sur l'île communiste.
-- [27/12 07:00] Le Monde — « La brutalité israélienne a sapé le soutien jusque là indéfectible des Pays-Bas »
-  https://www.lemonde.fr/un-si-proche-orient/article/2026/12/27/la-brutalite-israelienne-a-sape-le-soutien-jusque-la-indefectible-des-pays-bas_6825791_6116995.html
-  La guerre d’anéantissement de Gaza, sur fond de campagne israélo-américaine contre la justice internationale, a fait basculer la position de La Haye au Moyen-Orient, analyse l’historien Jean-Pierre Filiu, dans sa chroni…
-- [27/12 06:30] Le Monde — Le militant anti-Kremlin Pavel Krisevitch poursuit ses performances politiques dans les rues de Paris
-  https://www.lemonde.fr/m-le-mag/article/2026/12/27/le-militant-anti-kremlin-pavel-krisevitch-poursuit-ses-performances-politiques-dans-les-rues-de-paris_6825693_4500055.html
-  A Moscou, l’artiste et activiste s’opposait au régime de Vladimir Poutine par de saisissants happenings qui l’ont conduit en prison. Il est aujourd’hui réfugié à Paris, où il poursuit ses actions artistiques militantes.
-- [26/12 15:00] Le Figaro — « Nous avons compris que tout cela était faux » : les confessions de Ding Xueliang, ex-garde rouge durant la Révolution culturelle chinoise
-  https://www.lefigaro.fr/international/nous-avons-compris-que-tout-cela-etait-faux-les-confessions-de-ding-xueliang-ex-garde-rouge-durant-la-revolution-culturelle-chinoise-20261226
-  RÉCIT - À une heure où la figure du Grand Timonier fascine en Chine, cet ancien professeur d’université dresse un portrait sans concession de son passé maoïste. Interdites par Pékin, ses Mémoires ont été publiés à Taïwa…
 
 ## France
-- [27/12 15:32] franceinfo — Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme
-  https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-[lestitres]
-  Un jeune homme de 17 ans est décédé lors d'une partie de chasse, ce samedi 26 décembre, au cours de la matinée. Le drame s'est produit à Cannessières, près d'Oisement, dans la Somme. Prévenus, les pompiers n'ont pu réan…
-- [27/12 15:24] franceinfo — Nouvelle sortie spatiale de deux astronautes de l'ISS pour effectuer une réparation du système de refroidissement
-  https://www.franceinfo.fr/sciences/espace/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-pour-effectuer-une-reparation-du-systeme-de-refroidissement_8346047.html#xtor=RSS-3-[lestitres]
-  Après une première tentative de six heures, la veille de Noël, Anil Meson et Joshua Kutryk poursuivent leurs essais pour trouver une solution
+- [28/12 05:00] Le Monde — Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens
+  https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html
+  Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution.
+- [28/12 04:43] Ouest-France — L’entreprise Megaspeed, au cœur du scandale de Nvidia, inculpée à Singapour pour des infractions financières
+  https://www.ouest-france.fr/societe/justice/lentreprise-megaspeed-au-cur-du-scandale-de-nvidia-inculpee-a-singapour-pour-des-infractions-financieres-8d3af6c2-026f-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le parquet de Singapour a inculpé lundi 28 décembre l’entreprise Megaspeed pour des infractions financières. L’entreprise est par ailleurs soupçonnée d’avoir aidé des entreprises chinoises à contourner les restrictions…
+- [27/12 23:33] franceinfo — Disparition de Joy, 15 ans : le canal de Bauzemont partiellement vidé pour retrouver l’adolescente
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html#xtor=RSS-3-[lestitres]
+  Qu’est-il arrivé à JoyValentin ? L’adolescente de 15 ans a disparu la veille de Noël en Meurthe-et-Moselle. Un important dispositif de recherche a été mis en place. Une opération de vidange du canal, dans lequel ont été…
+- [27/12 23:06] Le Figaro — Violences : alerte aux manifestations sauvages dans Paris, la préfecture de police sur le qui-vive
+  https://www.lefigaro.fr/actualite-france/violence-sociale-alerte-aux-manifestations-sauvages-dans-paris-la-prefecture-de-police-sur-le-qui-vive-20261227
+  DÉCRYPTAGE - Depuis plusieurs jours, des dizaines d’étudiants politisés et d’activistes d’extrême gauche appellent à former des cortèges pour relancer le chaos, avant un nouvel appel au soulèvement le 2 janvier prochain…
+- [27/12 23:00] Le Monde — Une sélection de livres de poche : Nathalie Azoulai, Albert Camus, Laurent Joly, Sabri Louatah, Stephan Zweig…
+  https://www.lemonde.fr/critique-litteraire/article/2026/12/27/une-selection-de-livres-de-poche-nathalie-azoulai-albert-camus-laurent-joly-sabri-louatah-stephan-zweig_6825909_5473203.html
+  Les recommandations du « Monde des livres », parmi les récentes parutions en format poche.
+- [27/12 21:14] Le Monde — Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal
+  https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html
+  Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre de l’attention des…
+- [27/12 20:36] Le Figaro — «C’est un désastre, ça me brise le cœur» : à Paris, le BHV a vécu son dernier jour d’existence
+  https://www.lefigaro.fr/flash-actu/c-est-un-desastre-ca-me-brise-le-coeur-a-paris-le-bhv-a-vecu-son-dernier-jour-d-existence-20261227
+  REPORTAGE - Ce dimanche 27 décembre, le bazar de l’hôtel de ville a fermé après 170 ans d’existence. Notamment connue pour son rayon bricolage, l’enseigne allait très mal depuis plusieurs années. Le 18 décembre, l’offre…
+- [27/12 20:31] franceinfo — La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html#xtor=RSS-3-[lestitres]
+  Une petite fille de 7 ans est morte ce dimanche 27 décembre à La Grande-Motte. Elle aurait chuté d’un manège. La personne chargée de la sécurité a été placée en garde à vue, tout comme le propriétaire du manège.
+- [27/12 20:00] Le Figaro — Entretien, normes… Dans les villages, ces terrains de football en sursis ou voués à disparaître
+  https://www.lefigaro.fr/actualite-france/entretien-normes-dans-les-villages-ces-terrains-de-football-en-sursis-ou-voues-a-disparaitre-20261227
+  DÉCRYPTAGE - La facture est de plus en plus lourde pour les communes qui tentent de conserver ces équipements sportifs.
+- [27/12 19:09] Le Monde — Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire
+  https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html
+  L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.
+- [27/12 19:09] Le Monde — Accident de manège à La Grande-Motte : une fillette de 6 ans est morte
+  https://www.lemonde.fr/societe/article/2026/12/27/une-fille-de-6-ans-est-morte-dans-un-accident-de-manege-dans-l-herault_6825901_3224.html
+  La fillette, qui était accompagnée de ses grands-parents et qui est originaire de Lunel, est tombée sur les rails du manège, alors que ce dernier était en fonctionnement, a précisé le maire de la Grande-Motte, Stéphan R…
+- [27/12 19:00] Le Monde — Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social
+  https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html
+  « Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est…
+- [27/12 18:22] franceinfo — “Chaque jour compte” : contre son cancer du pancréas, Sarah lance une cagnotte pour obtenir le Rasonque
+  https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/chaque-jour-compte-contre-son-cancer-du-pancreas-sarah-lance-une-cagnotte-pour-obtenir-le-rasonque-3472148.html#xtor=RSS-3-[lestitres]
+  À 40 ans, cette Drômoise a lancé une cagnotte pour accéder au plus vite à un traitement encore indisponible en France. Alors que la Haute Autorité de santé devrait rendre son avis ce mercredi 30 décembre, pour Sarah, ch…
+- [27/12 18:10] franceinfo — Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail
+  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]
+  La cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail.
+- [27/12 18:00] Le Monde — Ce qu’il faut retenir de l’actualité du week-end des 26 et 27 décembre
+  https://www.lemonde.fr/les-decodeurs/article/2026/12/27/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-26-et-27-decembre_6825897_4355770.html
+  Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures.
+- [27/12 17:59] franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent "soumettre" la France à Poutine après les violations de l'espace aérien finlandais
+  https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-[lestitres]
+  "Ceux qui font aujourd'hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre", ajoute le candidat de Place publique.
+- [27/12 17:30] Le Monde — Dans le diocèse de Fréjus-Toulon, les efforts de l’évêque François Touvet pour remettre les affaires en ordre
+  https://www.lemonde.fr/societe/article/2026/12/27/dans-le-diocese-de-frejus-toulon-les-efforts-de-l-eveque-francois-touvet-pour-remettre-les-affaires-en-ordre_6825891_3224.html
+  Nommé coadjuteur du diocèse en 2023, puis évêque en 2025, Monseigneur François Touvet hérite d’années de mauvaise gestion par son prédécesseur. Près de 20 % du clergé du diocèse est « en difficulté » pour des « problème…
 - [27/12 15:00] Le Monde — Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences
   https://www.lemonde.fr/politique/article/2026/12/27/crise-de-l-eau-a-mayotte-la-reprise-autorisee-des-travaux-de-l-usine-de-dessalement-ne-repond-pas-aux-urgences_6825882_823448.html
   Alors qu’une pollution naturelle au manganèse rend le peu d’eau disponible impropre à la consommation dans 41 villages de ce département français, le tribunal administratif a rejeté une requête qui visait à interrompre…
-- [27/12 14:53] Le Figaro — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting
-  https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227
-  À moins de quatre mois du premier tour, le champion olympique de judo s’est exprimé devant plus de 400 personnes à Bouliqui, aux Abymes, au moment où il cherche à relancer sa campagne.
-- [27/12 14:47] Ouest-France — DIRECT VIDEO. Suivez la sortie de deux astronautes dans l’espace pour réparer une panne sur la Station spatiale internationale
-  https://www.ouest-france.fr/sciences/espace/station-spatiale/direct-video-suivez-la-sortie-de-deux-astronautes-dans-lespace-pour-reparer-une-panne-sur-la-station-spatiale-internationale-f88393fc-01f8-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’Américain Anil Menon et le Canadien Joshua Kutryk ont commencé leur nouvelle sortie peu avant 13 h 30 heure française, dimanche 27 décembre, rapporte la Nasa. Des travaux sont menés à l’extérieur de l’ISS depuis jeudi.
-- [27/12 14:45] Le Figaro — Olivier Grenouilleau : « Les grandes régions ont été dessinées sur un coin de table, sans aucun débat »
-  https://www.lefigaro.fr/vox/histoire/olivier-grenouilleau-les-grandes-regions-ont-ete-dessinees-sur-un-coin-de-table-sans-aucun-debat-20261227
-  ENTRETIEN - David Lisnard entend supprimer les départements et les régions pour les remplacer par une cinquantaine de « provinces ». Cette décision ne réglerait toutefois pas les questions du délaissement des campagnes…
-- [27/12 14:39] Ouest-France — En Normandie, le corps sans vie de l’octogénaire recherché depuis plusieurs semaines a été retrouvé
-  https://www.ouest-france.fr/societe/faits-divers/en-normandie-le-corps-sans-vie-de-loctogenaire-recherche-depuis-plusieurs-semaines-a-ete-retrouve-7b277520-01eb-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Après plusieurs semaines de recherches, le corps de Fernand Turquetil a été retrouvé sans vie. Cet habitant de Marcilly, dans le Sud-Manche, était porté disparu depuis le 1er décembre 2026.
-- [27/12 14:19] Le Figaro — Un an après la disparition de Brigitte Bardot, la guerre fait rage entre son compagnon et sa fondation
-  https://www.lefigaro.fr/cinema/un-an-apres-la-disparition-de-brigitte-bardot-la-guerre-fait-rage-entre-son-compagnon-et-sa-fondation-20261227
-  EXCLUSIF - Sa succession a été réglée, les dons à sa fondation affluent, des animaux sont sauvés tous les jours et la Madrague va être restaurée. Mais Bernard d’Ormale, son dernier compagnon, absent du testament, joue l…
-- [27/12 14:15] franceinfo — "La France n'est pas si divisée que ça" : la marche contre le racisme arrive à son terme après 800 km
-  https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-france-n-est-pas-si-divisee-que-ca-la-marche-contre-le-racisme-arrive-a-son-terme-apres-800-km_8346032.html#xtor=RSS-3-[lestitres]
-  Ils sont partis de Marseille il y a un peu plus d'un mois et sont attendus à Trappes ce dimanche 27 décembre dans la soirée. Des marcheurs de tous horizons ont parcouru 800 km à pied pour promouvoir le vivre-ensemble et…
-- [27/12 14:15] Ouest-France — « Pendant cinquante ans, nous avons cru à ce récit sur nos arrière-grands-parents, avant d’apprendre l’histoire secrète de notre famille »
-  https://www.ouest-france.fr/societe/famille/pendant-cinquante-ans-nous-avons-cru-a-ce-recit-sur-nos-arriere-grands-parents-avant-dapprendre-lhistoire-secrete-de-notre-famille-11249d80-feb5-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Courrier des lectrices et des lecteurs. « Durant toutes ces années, nous vécûmes avec ce récit. Mon grand-père décéda en 1980 dans un tragique accident de la route, emportant avec lui ce pan de vie chargé de secrets. Il…
 - [27/12 14:05] Le Figaro — Pourquoi le gouvernement mise sur une montée en gamme de la sécurité privée
   https://www.lefigaro.fr/actualite-france/pourquoi-le-gouvernement-mise-sur-une-montee-en-gamme-de-la-securite-privee-20261223
   DÉCRYPTAGE - Dans le cadre du « Beauvau de la sécurité privée », le ministère de l’Intérieur consulte les opérateurs du secteur. Recrutement, formation, professionnalisation : tout doit être évoqué.
-- [27/12 13:59] franceinfo — "Il faut plusieurs semaines pour éloigner le nuage d'oiseaux" : à Rome, l'arrivée de centaines de milliers d'étourneaux pour l'hiver exaspère les habitants
-  https://www.franceinfo.fr/environnement/reportage-il-faut-plusieurs-semaines-pour-eloigner-le-nuage-d-oiseaux-a-rome-l-arrivee-de-centaines-de-milliers-d-etourneaux-pour-l-hiver-exaspere-les-habitants_8345840.html#xtor=RSS-3-[lestitres]
-  En hiver, les étourneaux choisissent la capitale italienne pour se reposer. Si leurs ballets dans le ciel ravissent les touristes, les habitants, eux, sont confrontés à d'importantes nuisances.
 - [27/12 13:04] Le Monde — Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal
   https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html
   Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soi…
-- [27/12 12:56] franceinfo — Un nouveau foyer de grippe aviaire détecté dans un élevage des Deux-Sèvres
-  https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html#xtor=RSS-3-[lestitres]
-  Ce nouveau foyer a été identifié dans un élevage du département alors qu'aucun cas n'avait été détecté en France depuis le 20 novembre. Cela a conduit à l'abattage préventif de 20 000 volailles.
-- [27/12 12:00] Le Monde — Ma vie d’ado : « Mon père ne nous a pas appris l’arabe, peut-être pour qu’on s’intègre mieux en France ? »
-  https://www.lemonde.fr/intimites/article/2026/12/27/ma-vie-d-ado-mon-pere-ne-nous-a-pas-appris-l-arabe-peut-etre-pour-qu-on-s-integre-mieux-en-france_6825871_6190330.html
-  « Le Monde » donne la parole à des jeunes gens qui évoquent leurs états d’âme, leurs envies, leurs difficultés. Française par sa mère, Tunisienne par son père, Sarah, 17 ans, explique les tiraillements que le bicultural…
-- [27/12 12:00] Le Figaro — Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal
-  https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227
-  Lancée en 2008 et dotée de 70 millions d’euros par an, l’opération Harpie mobilise quotidiennement quelque 300 gendarmes et militaires en forêt.
-- [27/12 11:42] Le Monde — Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne
-  https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html
-  Le nouveau motif de déblocage anticipé du PER, introduit par une loi votée en juin, entrera en vigueur dès lundi.
-- [27/12 11:34] Le Monde — Dans la Somme, un adolescent trouve la mort lors d’une partie de chasse ; une enquête a été ouverte
-  https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html
-  Agée de 17 ans, la victime se trouvait, avec une autre personne, dans une cabane de chasse lorsqu’elle a été touchée par un tir. La thèse de l’accident est privilégiée.
-- [27/12 11:23] Le Monde — Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches ont repris afin de retrouver l’adolescente portée disparue
-  https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-ont-repris-afin-de-retrouver-l-adolescente-portee-disparue_6825864_3224.html
-  Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre de l’attention des…
-- [27/12 10:56] Le Monde — Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire
-  https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html
-  L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.
 - [27/12 06:55] Le Monde — Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne
   https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html
   Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.
@@ -157,86 +187,41 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 05:30] Le Monde — Catherine Nay : « J’avais juste envie d’être journaliste pour partir seule et être libre »
   https://www.lemonde.fr/actualite-medias/article/2026/12/27/catherine-nay-j-avais-juste-envie-d-etre-journaliste-pour-partir-seule-et-etre-libre_6825592_3236.html
   « Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. L’éditorialiste et biographe revient sur l’origine de sa passion pour la politique.
-- [26/12 19:09] Le Monde — A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police
-  https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html
-  Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP.
-- [26/12 14:30] Le Figaro — Des grands hommes aux oiseaux migrateurs, la grande saga des billets de banque
-  https://www.lefigaro.fr/actualite-france/des-grands-hommes-aux-oiseaux-migrateurs-la-grande-saga-des-billets-de-banque-20261226
-  RÉCIT - Bruxelles vient de dévoiler une nouvelle version désincarnée des billets en euros. Dès la Révolution et jusqu’à l’arrivée de la monnaie unique, les coupures représentaient d’incontournables figures mythologiques…
-- [26/12 14:14] Le Figaro — Christophe Guilluy : « Macronie et mélenchonie, deux bourgeoisies voisines de palier »
-  https://www.lefigaro.fr/actualite-france/christophe-guilluy-macronie-et-melenchonie-deux-bourgeoisies-voisines-de-palier-20261223
-  GRAND ENTRETIEN DU FIGARO TV - Le théoricien de « La France périphérique » revient sur l’année écoulée qui aura, selon lui, démontré l’autonomisation des classes moyennes et populaires du récit imposé jusqu’alors par de…
-- [26/12 12:00] Le Figaro — McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français
-  https://www.lefigaro.fr/actualite-france/mcdonald-s-contre-le-groupe-bertrand-la-course-au-gigantisme-de-deux-enseignes-de-la-restauration-qui-tissent-leur-toile-sur-le-territoire-francais-20261226
-  DÉCRYPTAGE - Dotés d’un appétit insatiable, les deux groupes multiplient les ouvertures et le développement de leur réseau de franchises.
-- [26/12 11:36] Le Figaro — LFI run VS Lisnard run : qui gagne le match des joggings politiques du dimanche matin ?
-  https://www.lefigaro.fr/politique/lfi-run-vs-lisnard-run-qui-gagne-le-match-des-joggings-politiques-du-dimanche-matin-20261226
-  REPORTAGE - Les partisans de Jean-Luc Mélenchon et de David Lisnard font campagne en baskets. Nous avons suivi les deux camps et avons tenté de les départager.
-- [26/12 10:00] franceinfo — C'est Benjamin... en boîte de nuit à Kirrwiller
-  https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D
-  C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeur…
 
 ## Gendarmerie-police-justice
-- [27/12 15:36] Le Figaro — «Tout le monde est très inquiet»: en Meurthe-et-Moselle, le village de Bauzemont suspendu à la disparition de Joy, 15 ans
-  https://www.lefigaro.fr/faits-divers/tout-le-monde-est-tres-inquiet-en-meurthe-et-moselle-le-village-de-bauzemont-suspendu-a-la-disparition-de-joy-15-ans-20261227
-  REPORTAGE - L’adolescente a quitté le domicile familial dans la nuit du 23 au 24 décembre et reste, depuis, introuvable. Sa trottinette et son téléphone ont été découverts dans le canal qui doit progressivement être vid…
-- [27/12 13:53] Le Figaro — Var : une statue de la Vierge dégradée devant une église de La Seyne-sur-Mer
-  https://www.lefigaro.fr/faits-divers/var-une-statue-de-la-vierge-degradee-devant-une-eglise-de-la-seyne-sur-mer-20261227
-  Le prêtre de la paroisse a signalé les dégradations samedi soir. Une enquête a été ouverte et la police a procédé à des constatations.
-- [27/12 13:29] franceinfo — Disparition de Joy, 15 ans : la piste accidentelle désormais privilégiée par les enquêteurs
-  https://www.franceinfo.fr/replay-jt/france-2/13-heures/disparition-de-joy-15-ans-la-piste-accidentelle-desormais-privilegiee-par-les-enqueteurs_8346020.html#xtor=RSS-3-%5Bfaits-divers%5D
-  À Bauzemont, en Meurthe-et-Moselle, l'attente est insoutenable. Joy Valentin, 15 ans, a disparu depuis le 24 décembre. La piste accidentelle est désormais privilégiée par les enquêteurs, qui ont repêché son téléphone da…
+- [27/12 23:51] franceinfo — Qu'est-il arrivé à la famille Méchinaud, disparue à Noël en 1972 ? Retour sur le plus vieux cold case de France
+  https://www.franceinfo.fr/faits-divers/qu-est-il-arrive-a-la-famille-mechinaud-disparue-a-noel-en-1972-retour-sur-le-plus-vieux-cold-case-de-france_8346329.html#xtor=RSS-3-%5Bfaits-divers%5D
+  C'est l'un des plus grands mystères de l'histoire judiciaire française : l'affaire des disparus de Noël. En 1972, la famille Méchinaud s'est volatilisée le soir du réveillon. Accident, homicide intrafamilial ou disparit…
+- [27/12 23:43] franceinfo — Mortiers d’artifice : les contrôles et les saisies se multiplient à l’approche du Nouvel An
+  https://www.franceinfo.fr/replay-jt/france-2/20-heures/mortiers-d-artifice-les-controles-et-les-saisies-se-multiplient-a-l-approche-du-nouvel-an_8346305.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Les mortiers d'artifice sont sous haute surveillance à l'approche du 31 décembre. Comme chaque année, de nombreux arrêtés sont pris pour interdire leur utilisation. Ces derniers jours, les contrôles et les saisies se mu…
+- [27/12 22:44] franceinfo — Un homme d'une cinquantaine d'années tué par balles à Valence, trois hommes placés en garde à vue
+  https://www.franceinfo.fr/faits-divers/un-homme-d-une-cinquantaine-d-annees-tue-par-balles-a-valence-trois-hommes-places-en-garde-a-vue_8346362.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Le quinquagénaire, qui ne présente pas d'antécédents judiciaires notables, a été visé par plusieurs tirs dans le quartier de Fontbarlettes à Valence (Drôme) dimanche. Une enquête est ouverte.
+- [27/12 20:42] franceinfo — Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte
+  https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]
+  La fillette serait tombée d'une nacelle. Transportée en urgence en hélicoptère par les pompiers à Montpellier, elle n'a pas survécu à ses blessures.
+- [27/12 19:57] franceinfo — Le maire de La Grande-Motte évoque une ville "sous le choc", après la mort d'une fillette de 7 ans suite à une chute sur un manège
+  https://www.franceinfo.fr/faits-divers/le-maire-de-la-grande-motte-evoque-une-ville-sous-le-choc-apres-la-mort-d-une-fillette-de-7-ans-suite-a-une-chute-sur-un-manege_8346284.html#xtor=RSS-3-[lestitres]
+  "Il n'y a pas plus horrible que de vivre cela", réagit sur franceinfo Stéphan Rossignol, après la mort d'une fillette de 7 ans, à la suite d'une chute d'un manège à la Grande-Motte, installé dans le cadre des animations…
+- [27/12 19:48] Le Figaro — Hérault : une fillette de six ans meurt dans un accident de manège à La Grande-Motte, plusieurs personnes en garde à vue
+  https://www.lefigaro.fr/faits-divers/herault-une-fillette-de-six-ans-meurt-dans-un-accident-de-manege-a-la-grande-motte-20261227
+  Accompagnée de ses grands-parents, la fillette est tombée d’une nacelle d’un manège ce dimanche vers midi. Le parquet de Montpellier a ouvert une enquête notamment pour homicide involontaire.
+- [27/12 18:13] franceinfo — "Elle était heureuse, pas dépressive" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?
+  https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]
+  L'adolescente est décrite par son père, Cédric Valentin, comme "bien dans sa tête". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille "à sortir à cette heure en pleine nuit".
+- [27/12 17:19] franceinfo — A Lisieux, un homme en garde à vue pour avoir fait des saluts nazis et proféré des menaces d’attentat
+  https://www.franceinfo.fr/faits-divers/un-homme-en-garde-a-vue-a-lisieux-pour-avoir-fait-des-saluts-nazis-et-profere-des-menaces-d-attentat_8346116.html#xtor=RSS-3-%5Bfaits-divers%5D
+  L'homme, âgé de 54 ans et connu des services de police, était dans un train au moment des faits.
 - [27/12 13:14] Zone Militaire — La France et les Pays-Bas développent VitalsIQ, un système numérique dédié au suivi médical des combattants blessés
   https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/
   Lors d’une opération dite de «basse intensité», l’évacuation d’un combattant gravement blessé vers un hôpital militaire [rôle 4] en France est assez rapide. Mais il en va tout autrement dans un conflit de haute intensit…
-- [27/12 12:31] franceinfo — "On sait que ce n'est pas une fugue", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle
-  https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-%5Bfaits-divers%5D
-  "Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition", a affirmé le père de la jeune fille dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, elle avait quitté la maison familiale…
 - [27/12 12:22] Zone Militaire — Le Royaume-Uni a envisagé d’acquérir des Rafale Marine en 2006
   https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/
   En 1999, la France proposa au Royaume-Uni de nouer une coopération pour construire trois porte-avions, dont un pour la Marine nationale, afin de réduire les coûts dans un contexte déjà marqué par les contraintes budgéta…
-- [27/12 12:03] franceinfo — Canal vidé, téléphone retrouvé, thèse de l'accident privilégiée... Ce que l'on sait de la disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle
-  https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfaits-divers%5D
-  L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. L'enquête privilégie la piste accidentelle.
-- [27/12 11:42] franceinfo — Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille
-  https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Les circonstances du drame sont encore à éclaircir. Une enquête a été ouverte et les investigations sont confiées à la brigade de recherches de la gendarmerie d’Abbeville, rapporte ICI Picardie.
-- [27/12 11:15] franceinfo — Disparition de Joy : la thèse accidentelle est "privilégiée" et les recherches se poursuivent autour du canal qui va être vidé "lentement", explique la gendarmerie
-  https://www.franceinfo.fr/faits-divers/disparition-de-joy-la-these-accidentelle-est-privilegiee-et-les-recherches-se-poursuivent-autour-du-canal-qui-va-etre-vide-lentement-explique-la-gendarmerie_8345894.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Les recherches pour retrouver l'adolescente de 15 ans ont repris dimanche en Meurthe-et-Moselle. La thèse accidentelle est "privilégiée" explique sur franceinfo le lieutenant-colonel Pascal Kleck.
-- [27/12 10:10] franceinfo — Disparition de Joy, quinze ans : la piste accidentelle privilégiée
-  https://www.franceinfo.fr/faits-divers/disparition-de-joy-quinze-ans-la-piste-accidentelle-privilegiee_8345864.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Joy Valentin, 15 ans, a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. La piste accidentelle est privilégiée et le canal, dans lequel sa trottinette et son téléphone ont été retr…
-- [27/12 08:58] franceinfo — Pantin : l'homme suspecté d'avoir défenestré deux bébés mis en examen pour tentative de meurtre
-  https://www.franceinfo.fr/faits-divers/pantin-l-homme-suspecte-d-avoir-defenestre-deux-bebes-mis-en-examen-pour-tentative-de-meurtre_8345819.html#xtor=RSS-3-%5Bfaits-divers%5D
-  À Pantin, un homme de 48 ans a été écroué après avoir projeté deux nourrissons du 3e étage. Le bilan est lourd : une jumelle est décédée, la seconde est entre la vie et la mort. Le suspect encourt la réclusion criminell…
-- [27/12 07:05] franceinfo — REPORTAGE. "Nous continuerons d'avancer sans jamais oublier" : un an après l'incendie de Crans-Montana, la mémoire à vif d'une station encore meurtrie
-  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-nous-continuerons-d-avancer-sans-jamais-oublier-un-an-apres-l-incendie-de-crans-montana-la-memoire-a-vif-d-une-station-encore-meurtrie_8333997.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Le souvenir de l'incendie du bar Le Constellation, qui a coûté la vie à 41 personnes dans la nuit du Nouvel An 2026, reste omniprésent dans la station de ski suisse. Franceinfo a rencontré ses habitants, entre reprise d…
-- [26/12 23:27] franceinfo — "C'est le seul moyen que j'ai trouvé" : pour éviter les vols de cuivre dans son immeuble, une propriétaire monte la garde
-  https://www.franceinfo.fr/faits-divers/c-est-le-seul-moyen-que-j-ai-trouve-pour-eviter-les-vols-de-cuivre-dans-son-immeuble-une-proprietaire-monte-la-garde_8345477.html#xtor=RSS-3-%5Bfaits-divers%5D
-  À Aix-en-Provence (Bouches-du-Rhône), un immeuble a été ciblé deux fois en une semaine par des vols de cuivre. Une habitante a décidé de monter la garde.
-- [26/12 23:25] franceinfo — Une mère et son fils de 6 ans percutés par deux trains le jour de Noël dans l’Eure
-  https://www.franceinfo.fr/replay-jt/france-2/13-heures/une-mere-et-son-fils-de-6-ans-percutes-par-deux-trains-le-jour-de-noel-dans-l-eure_8345456.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Un enfant de 6 ans a été fauché par un train vendredi 25 décembre. Sa mère a été percutée à son tour alors qu'elle tentait de lui porter secours. Le déroulé de l'accident survenu à Bernay, dans l'Eure, commence à se des…
-- [26/12 20:25] Le Monde — Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche
-  https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html
-  La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.
-- [26/12 18:11] Le Monde — Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre, et placé en détention provisoire
-  https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-et-place-en-detention-provisoire_6825503_3225.html
-  Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson était toujours en soins intensifs, vendredi soir.
-- [26/12 16:04] Zone Militaire — Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face à un afflux massif de blessés
-  https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/
-  Son expérience opérationnelle n’étant plus à démontrer, le Service de santé des armées [SSA] va pourtant devoir se réapproprier certains savoir-faire afin de faire éventuellement face à un engagement de haute intensité.…
-- [26/12 14:44] Zone Militaire — L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin»
-  https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/
-  En septembre, l’armée de Terre a fait savoir qu’elle venait de recevoir 400 M4 AI Drone Guardian, c’est-à-dire des fusils de chasse de calibre 12 optimisés par l’armurier italien Benelli pour la lutte antidrone. Plus pr…
-- [26/12 13:27] Le Figaro — «Je ne voyais pas le danger» : un an après l’incendie de Crans-Montana, le grand jeu de la défausse
-  https://www.lefigaro.fr/faits-divers/je-ne-voyais-pas-le-danger-un-an-apres-l-incendie-de-crans-montana-le-grand-jeu-de-la-defausse-20261226
-  ENQUÊTE - Le Figaro a consulté les dernières auditions de plusieurs prévenus. Malgré les nombreux éléments à charge versés au dossier, ni le couple Moretti ni les élus et agents communaux mis en cause ne reconnaissent u…
-- [26/12 12:06] Zone Militaire — L’objet abattu par un F/A-18 Hornet finlandais était un missile de croisière russe Kh-101
-  https://www.opex360.com/2026/12/26/lobjet-abattu-par-un-f-a-18-hornet-finlandais-etait-un-missile-de-croisiere-russe-kh-101/
-  Le 23 décembre, soit vingt-quatre heures après avoir confirmé sa contribution au système intégré de défense aérienne et antimissile de l’Otan, la Finlande a fait savoir que l’un de ses F/A-18 Hornet avait abattu un «obj…
+- [27/12 11:34] Le Monde — Dans la Somme, un adolescent meurt lors d’une partie de chasse, la thèse de l’accident privilégiée
+  https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html
+  Agée de 17 ans, la victime se trouvait, avec une autre personne, dans une cabane de chasse lorsqu’elle a été touchée par un tir. Une enquête a été ouverte.
 
 ## Diagnostic
-- Tri : 24 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
+- Tri : 12 article(s) écartés (sport, culture…), 1 renvoyé(s) vers International
