@@ -1,99 +1,88 @@
-VEILLE — généré le 2026-12-28 12:41 (heure de Paris)
+VEILLE — généré le 2026-12-28 13:57 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [28/12 12:40] Le Figaro — EN DIRECT - Attaques américaines à Cuba : la France appelle à la «désescalade» et au «dialogue»
+- [28/12 13:55] franceinfo — Frappes américaines sur La Havane : le président cubain dénonce une attaque "lâche" et avertit que ses forces armées sont "prêtes à repousser toute agression"
+  https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]
+  Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent "une attaque beaucoup plus puissante et grave" en cas de réplique.
+- [28/12 13:52] Le Figaro — EN DIRECT - Attaques américaines à Cuba : le président cubain assure que l’île «répondra avec force» à toute nouvelle agression
   https://www.lefigaro.fr/international/en-direct-cuba-les-etats-unis-lance-une-premiere-frappe-a-la-havane-et-menacent-d-une-attaque-plus-puissante-20261228
-  La France a exprimé lundi sa «grave préoccupation» à la suite des frappes américaines contre des installations militaires à Cuba, estimant que «la priorité doit être à la désescalade, à la retenue et au dialogue», dans…
-- [28/12 12:35] Le Monde — EN DIRECT, Cuba : le président Miguel Diaz-Canel affirme que l’attaque américaine a fait « un blessé » et que l’armée est « en état d’alerte maximale »
+  Miguel Díaz-Canel appelle également ce lundi l’ONU et la communauté internationale à intervenir pour préserver la paix, tout en exhortant la population à rester mobilisée et vigilante.
+- [28/12 13:46] franceinfo — L'Iran confirme avoir reçu un "message" du vice-président américain, J.D. Vance, pour instaurer des négociations directes
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/apres-10-mois-de-guerre-l-iran-confirme-avoir-recu-un-message-du-vice-president-americain-j-d-vance-pour-des-negociations-directes_8347100.html#xtor=RSS-3-[lestitres]
+  Téhéran a dénoncé une manœuvre relevant de "la guerre cognitive et psychologique" et a déploré une démarche "suggérant que les Américains cherchent la diplomatie alors que l'Iran refuse", provoquant "une inversion de la…
+- [28/12 13:42] franceinfo — "Donald Trump tient là sa nouvelle bataille", estime le général Paloméros après l'attaque des États-Unis contre Cuba
+  https://www.franceinfo.fr/monde/cuba/donald-trump-tient-la-sa-nouvelle-bataille-estime-le-general-palomeros-apres-l-attaque-des-etats-unis-contre-cuba_8347037.html#xtor=RSS-3-%5Bmonde%5D
+  Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, visant une installation militaire d'après Donald Trump. "Il va aller plus loin", assure le général Jean-Paul Paloméros, ancien commanda…
+- [28/12 13:41] Le Figaro — 300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?
+  https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228
+  Donald Trump a annoncé lundi que les États-Unis avaient lancé une frappe «de précision» contre une installation militaire à Cuba, où Washington fait pression pour que le gouvernement quitte le pouvoir.
+- [28/12 13:28] Le Figaro — Attaques américaines à Cuba : Emmanuel Macron déplore une «violation du droit international» et appelle Washington à la «retenue»
+  https://www.lefigaro.fr/politique/attaques-americaines-a-cuba-emmanuel-macron-deplore-une-violation-du-droit-international-et-appelle-washington-a-la-retenue-20261228
+  Le président de la République s’est exprimé quelques heures après les frappes américaines qui ont visé le port de La Havane, à Cuba. Il y voit une violation du droit international et déplore une «ingérence militaire».
+- [28/12 13:08] franceinfo — Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba
+  https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]
+  Le président cubain, Miguel Diaz-Canel, a dénoncé, lundi, quelques heures après les frappes, une attaque "lâche" et a averti que ses forces armées se tenaient "prêtes à repousser toute agression".
+- [28/12 13:00] Le Monde — En vidéo. Etats-Unis/Cuba : comment en est-on arrivé là ? Comprendre en trois minutes
+  https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/28/etats-unis-cuba-comment-en-est-on-arrive-la-comprendre-en-trois-minutes_6738772_6176283.html
+  Alors que les Etats-Unis ont bombardé le port de la Havane, plongée dans l’histoire mouvementée de la relation entre Washington et Cuba.
+- [28/12 13:00] Le Figaro — Frappes américaines à Cuba : l’Europe demande aux compagnies aériennes d’éviter l’île, Air Europa maintient ses vols
+  https://www.lefigaro.fr/voyages/conseils/frappes-americaines-a-cuba-l-europe-demande-aux-compagnies-aeriennes-d-eviter-l-ile-air-europa-maintient-ses-vols-20261228
+  Après les frappes américaines sur La Havane ce lundi 28 décembre, l’Europe recommande aux transporteurs d’éviter l’espace aérien cubain jusqu’au 4 janvier. Washington en a, pour sa part, interdit temporairement l’accès…
+- [28/12 13:00] franceinfo — "Il est urgent que la France et ses alliés européens se désolidarisent" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle
+  https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html#xtor=RSS-3-[lestitres]
+  Les prétendants à l'Elysée qui se sont exprimés lundi dénoncent les frappes américaines sur l'île caribéenne et appellent la France à condamner également cette attaque.
+- [28/12 12:58] franceinfo — En quoi l’arsenal de drones cubains, détruit par Washington, pouvait être une menace pour les Etats-Unis ?
+  https://www.franceinfo.fr/monde/cuba/en-quoi-l-arsenal-de-drones-cubains-detruit-par-washington-pouvait-etre-une-menace-pour-les-etats-unis_8347022.html#xtor=RSS-3-[lestitres]
+  Pour la première fois depuis 1961, l'armée américaine a attaqué une infrastructure militaire cubaine, détruisant des usines de drones dans le port de La Havane. Donald Trump assure qu'il s'agit d'une opération isolée.
+- [28/12 12:57] Le Figaro — À Kaliningrad, la Russie se dote d’un radar pour surveiller l’Europe
+  https://www.lefigaro.fr/international/a-kaliningrad-la-russie-se-dote-d-un-radar-pour-surveiller-l-europe-20261228
+  VIDÉO - La construction de ce radar transhorizon, commencée en 2022, doit permettre à la Russie d’observer les mouvements dans l’espace aérien européen grâce à sa portée de 3000 km.
+- [28/12 12:54] franceinfo — "Jamais l’ingérence militaire ne produit le changement" : Emmanuel Macron déplore une "violation du droit international" après les frappes américaines à Cuba
+  https://www.franceinfo.fr/monde/cuba/jamais-l-ingerence-militaire-ne-produit-le-changement-emmanuel-macron-deplore-une-violation-du-droit-international-apres-les-frappes-americaines-a-cuba_8347058.html#xtor=RSS-3-[lestitres]
+  Le président français pointe "les aspirations du peuple cubain à la liberté et à la prospérité" et demande "au régime en place à La Havane d’y faire droit". Il appelle les Etats-Unis à faire "preuve de retenue".
+- [28/12 12:53] Ouest-France — Cuba : l’attaque américaine unanimement condamnée par les candidats à la présidentielle française 2027, de Mélenchon à Le Pen
+  https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Donald Trump a annoncé une frappe aérienne américaine de précision contre une installation militaire à Cuba. L’attaque est unanimement condamnée par les personnalités politiques françaises candidates à la présidentielle…
+- [28/12 12:52] Zone Militaire — Des chasseurs-bombardiers américains F-35 ont visé des installations militaires à La Havane
+  https://www.opex360.com/2026/12/28/des-chasseurs-bombardiers-americains-f-35-ont-vise-des-installations-militaires-a-la-havane/
+  Les premiers signes sérieux d’une possible action militaire des États-Unis contre Cuba apparurent au mois de mai, quand le site d’information Axios s’était fait l’écho d’une note confidentielle du renseignement américai…
+- [28/12 12:51] Le Figaro — «La patrie ou la mort, nous vaincrons!» : un haut responsable cubain affiche sa fermeté face aux attaques américaines
+  https://www.lefigaro.fr/international/la-patrie-ou-la-mort-nous-vaincrons-un-haut-responsable-cubain-affiche-sa-fermete-face-aux-attaques-americaines-20261228
+  Alors que les tensions entre Cuba et les États-Unis s’intensifient, le vice-ministre cubain des Affaires étrangères, Carlos Fernández de Cossío, a affiché la détermination du régime à défendre sa souveraineté face aux m…
+- [28/12 12:35] Le Monde — EN DIRECT, Cuba : Emmanuel Macron dénonce une « violation du droit international » et appelle les Etats-Unis à la « retenue »
   https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-le-president-miguel-diaz-canel-affirme-que-l-attaque-americaine-a-fait-un-blesse-et-que-l-armee-est-en-etat-d-alerte-maximale_6826037_3210.html
-  Dans la nuit de dimanche à lundi, l’armée américaine a détruit une installation militaire et un chantier naval, selon le président américain, lequel menace Cuba d’une « attaque beaucoup plus puissante » en cas de ripost…
-- [28/12 12:31] Ouest-France — Frappes américaines à Cuba. « On ne libère pas un peuple en le bombardant » : la CGT appelle à un rassemblement au Mans lundi 28 décembre
-  https://www.ouest-france.fr/monde/cuba/frappes-americaines-a-cuba-on-ne-libere-pas-un-peuple-en-le-bombardant-la-cgt-appelle-a-un-rassemblement-au-mans-lundi-28-decembre-60970c1a-02aa-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Ce lundi 28 décembre 2026, les États-Unis ont attaqué des installations militaires à La Havane (Cuba). « 32 bombes guidées » ont été utilisées, selon le président Donald Trump, dans le but de détruire les armes offensiv…
+  L’armée américaine a détruit une installation militaire et un chantier naval dans le port de La Havane, selon Donald Trump, lequel menace Cuba d’une « attaque beaucoup plus puissante » en cas de riposte. « Cuba n’a ni a…
 - [28/12 12:30] Le Monde — En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique
   https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html
   Face à un climat de plus en plus imprévisible et des virus qui déciment une partie des plantations, les planteurs de cacao tentent de s’adapter. Mais sans soutien concret de l’Etat, ils craignent une diminution drastiqu…
-- [28/12 12:27] Le Figaro — Attaques américaines contre Cuba : LFI appelle à un «rassemblement de solidarité» ce lundi soir à Paris
-  https://www.lefigaro.fr/international/attaques-americaines-contre-cuba-lfi-appelle-a-un-rassemblement-de-solidarite-ce-lundi-soir-a-paris-20261228
-  Après les frappes américaines revendiquées contre La Havane, La France insoumise appelle à un rassemblement ce lundi 28 décembre à 18 heures, place de la République à Paris.
 - [28/12 12:27] franceinfo — Des déplacements privés de Vladimir Poutine peuvent être localisés grâce aux données sportives de ses gardes du corps sur l'application Strava, selon "Le Monde"
-  https://www.franceinfo.fr/monde/russie/vladimir-poutine/des-deplacements-prives-de-vladimir-poutine-peuvent-etre-localises-grace-aux-donnees-sportives-de-ses-gardes-du-corps-sur-l-application-strava-selon-le-monde_8346869.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/russie/vladimir-poutine/des-deplacements-prives-de-vladimir-poutine-peuvent-etre-localises-grace-aux-donnees-sportives-de-ses-gardes-du-corps-sur-l-application-strava-selon-le-monde_8346869.html#xtor=RSS-3-%5Bmonde%5D
   Ces informations renforcent les soupçons autour de la nature de villas de luxes qui appartiendraient au président russe. Elles interrogent aussi sur des failles dans sa sécurité lors de ses déplacements.
-- [28/12 12:26] franceinfo — Frappes américaines sur La Havane : le président cubain dénonce une attaque "lâche" et avertit que ses forces armées sont "prêtes à repousser toute agression"
-  https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]
-  Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent "une attaque beaucoup plus puissante et grave" en cas de réplique.
-- [28/12 12:17] Ouest-France — Cuba : les États-Unis attaquent une île où l’économie est à bout de souffle après plus de 60 ans d’embargo américain
-  https://www.ouest-france.fr/monde/cuba/les-etats-unis-attaquent-cuba-une-ile-ou-leconomie-est-a-bout-de-souffle-apres-plus-de-60-ans-dembargo-americain-debe9236-02a3-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Sous la pression des sanctions américaines et d’une grave crise énergétique, les Cubains ont entamé une révolution économique. Au bénéfice de Washington.
-- [28/12 12:12] Le Figaro — «La patrie ou la mort, nous vaincrons!» : un haut responsable cubain affiche sa fermeté face aux attaques américaines
-  https://www.lefigaro.fr/international/la-patrie-ou-la-mort-nous-vaincrons-un-haut-responsable-cubain-affiche-sa-fermete-face-aux-attaques-americaines-20261228
-  Alors que les tensions entre Cuba et les États-Unis s’intensifient, le vice-ministre cubain des Affaires étrangères, Carlos Fernández de Cossío, a affiché la détermination du régime à défendre sa souveraineté face aux m…
-- [28/12 12:11] franceinfo — "Faire tomber ce gouvernement de gauchistes maudits" : en Israël, des scènes de chaos à Tel-Aviv lors de nouvelles manifestations de partisans de Benyamin Nétanyahou
-  https://www.franceinfo.fr/monde/israel/manifestations-de-partisans-de-benyamin-netanyahou-de-nouvelles-scenes-de-chaos-a-tel-aviv_8346365.html#xtor=RSS-3-[lestitres]
-  En Israël, de nouvelles manifestations ont tourné à l'émeute, samedi 26 décembre. Les partisans les plus radicaux de Benyamin Nétanyahou s'en sont pris aux policiers, mais aussi à des journalistes. Des scènes d'une rare…
-- [28/12 12:09] Le Figaro — 300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?
-  https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228
-  Donald Trump a annoncé lundi que les États-Unis avaient lancé une frappe «de précision» contre une installation militaire à Cuba, où Washington fait pression pour que le gouvernement quitte le pouvoir.
-- [28/12 12:05] Le Figaro — Frappe américaine à Cuba : que pèsent les échanges commerciaux entre la France et l’île communiste ?
-  https://www.lefigaro.fr/conjoncture/frappe-americaine-a-cuba-que-pesent-les-echanges-commerciaux-entre-la-france-et-l-ile-communiste-20261228
-  INFOGRAPHIES - Si les liens entre Paris et La Havane se sont réduits ces dernières années, les deux pays gardaient un lien commercial.
-- [28/12 12:01] Ouest-France — « Cuba n’a jamais agressé aucun pays » : le Parti communiste 79 appelle à un rassemblement ce lundi soir devant la préfecture
-  https://www.ouest-france.fr/monde/cuba/cuba-na-jamais-agresse-aucun-pays-le-parti-communiste-79-appelle-a-un-rassemblement-ce-lundi-soir-devant-la-prefecture-9c08ff46-02ab-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le Parti communiste des Deux-Sèvres organise un rassemblement ce lundi 28 décembre à 18 h devant la préfecture. Cette manifestation vise à dénoncer l’agression exercée contre Cuba par les États-Unis (désignés comme « Tr…
 - [28/12 11:57] franceinfo — En immersion à Cuba, une île en survie
-  https://www.franceinfo.fr/monde/cuba/immersion-rare-a-cuba-une-ile-en-survie_8346944.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/cuba/immersion-rare-a-cuba-une-ile-en-survie_8346944.html#xtor=RSS-3-%5Bmonde%5D
   Ce reportage au plus près de la population cubaine, qui offre un regard rare sur l'île, a été réalisé par une équipe de France Télévisions en septembre dernier, quelques mois avant les frappes américaines sur le port de…
-- [28/12 11:47] franceinfo — Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba
-  https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]
-  Le programme de drones de Cuba représente "une menace pour la sécurité nationale" des Etats-Unis, a justifié lundi le chef la diplomatie américaine, Marco Rubio, quelques instants après l'annonce de cette intervention.
 - [28/12 11:40] franceinfo — Un immeuble s'effondre en Allemagne, un mort et une dizaine de personnes portées disparues
-  https://www.franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html#xtor=RSS-3-%5Bmonde%5D
   Au total, 15 personnes habitent ce bâtiment de Leverkusen, mais trois d'entre elles étaient absentes, d'après les médias allemands.
-- [28/12 11:33] Le Figaro — Approuvez-vous la frappe américaine contre le régime cubain ?
-  https://www.lefigaro.fr/international/approuvez-vous-la-frappe-americaine-contre-le-regime-cubain-20261228
-- [28/12 11:32] Le Figaro — À Kaliningrad, la Russie se dote d’un radar pour surveiller l’Europe
-  https://www.lefigaro.fr/international/a-kaliningrad-la-russie-se-dote-d-un-radar-pour-surveiller-l-europe-20261228
-  VIDÉO - La construction de ce radar transhorizon, commencée en 2022, doit permettre à la Russie d’observer les mouvements dans l’espace aérien européen grâce à sa portée de 3000 km.
-- [28/12 11:30] Le Figaro — Frappes américaines sur Cuba: les images de la joie de la communauté cubaine à Miami
-  https://www.lefigaro.fr/flash-actu/frappes-americaines-sur-cuba-les-images-de-la-joie-de-la-communaute-cubaine-a-miami-20261228
-  VIDÉO - Washington a annoncé ce lundi 28 décembre avoir mené des frappes «de précision» sur des installations militaires situées dans le port de La Havane.
-- [28/12 11:28] Le Figaro — Attaques américaines contre Cuba: ce que l’on sait du dispositif militaire déployé par les États-Unis autour de l’île
-  https://www.lefigaro.fr/international/attaques-americaines-contre-cuba-ce-que-l-on-sait-du-dispositif-militaire-deploye-par-les-etats-unis-autour-de-l-ile-20261228
-  La semaine dernière, des exercices militaires ont eu lieu autour de la base américaine de Guantánamo. Mais des données de trafic montrent que le dispositif aérien, maritime et terrestre est plus important que prévu.
 - [28/12 11:03] Le Monde — EN DIRECT, guerre en Ukraine : Kherson privée d’électricité, des pannes dans six autres régions d’Ukraine
   https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-kherson-privee-d-electricite-des-pannes-dans-six-autres-regions-d-ukraine_6825724_3210.html
   Les installations ukrainiennes de production et de distribution d’énergie ont été prises pour cibles une centaine de fois au cours de la semaine dernière, selon Artem Nekrassov, premier vice-ministre de l’énergie. Des c…
 - [28/12 10:59] franceinfo — L'ex-Première ministre bangladaise Sheikh Hasina dit s'être vu refuser l'entrée dans le pays
-  https://www.franceinfo.fr/monde/bangladesh/l-ex-premiere-ministre-bangladaise-dit-s-etre-vue-refuser-l-entree-dans-le-pays_8346821.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/bangladesh/l-ex-premiere-ministre-bangladaise-dit-s-etre-vue-refuser-l-entree-dans-le-pays_8346821.html#xtor=RSS-3-%5Bmonde%5D
   Agée de 79 ans, Sheikh Hasina avait fui en Inde après le renversement de son gouvernement par un soulèvement mené par des étudiants, en août 2024. Elle a été condamnée à mort au Bangladesh.
-- [28/12 10:55] franceinfo — REPORTAGE. Au Royaume-Uni, la création d'une première génération sans tabac en 2027 suscite des critiques
-  https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/reportage-au-royaume-uni-la-creation-d-une-premiere-generation-sans-tabac-en-2027-suscite-des-critiques_8346623.html#xtor=RSS-3-%5Bmonde%5D
-  A partir du 1er janvier 2027, toutes les personnes nées à partir de 2009 ne pourront jamais légalement acheter de cigarettes, même à 30 ou 50 ans. Concrètement, l'âge légal pour acheter du tabac va augmenter d'un an cha…
-- [28/12 10:54] franceinfo — Frappes israéliennes au Liban : "Eisenkot est exactement sur la même ligne que Netanyahou", selon Jean-Paul Chagnollaud
-  https://www.franceinfo.fr/monde/proche-orient/liban/frappes-israeliennes-au-liban-eisenkot-est-exactement-sur-la-meme-ligne-que-netanyahou-selon-jean-paul-chagnollaud_8346890.html#xtor=RSS-3-%5Bmonde%5D
-  Jean-Paul Chagnollaud, président honoraire de l'Institut de recherche et d'études Méditerranée Moyen-Orient était l'invité de "La Matinale" de franceinfo, lundi 28 décembre. Il est revenu sur la politique menée par le n…
 - [28/12 10:42] Le Monde — Rafael Rojas, historien : « A l’égard de Cuba, c’est comme si les Etats-Unis réactivaient certains schémas de la guerre froide »
   https://www.lemonde.fr/international/article/2026/12/28/rafael-rojas-historien-a-l-egard-de-cuba-c-est-comme-si-les-etats-unis-reactivaient-certains-schemas-de-la-guerre-froide_6716369_3211.html
   En juin 2026, dans un entretien au « Monde », l’historien cubain retraçait plus d’un siècle de relations tumultueuses entre Washington et La Havane, des interventions militaires du début du XXᵉ siècle à la révolution ca…
-- [28/12 10:42] franceinfo — Les images de la frappe américaine sur Cuba
-  https://www.franceinfo.fr/monde/usa/les-images-de-la-frappe-americaine-sur-cuba_8346905.html#xtor=RSS-3-%5Bmonde%5D
-  Les États-Unis ont lancé une série de frappes sur La Havane, lundi 28 décembre, et promettent “une attaque beaucoup plus puissante et grave” en cas de réplique cubaine.
 - [28/12 10:31] franceinfo — Dire que "la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bmonde%5D
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D
   Si Marine Le Pen est élue présidente, la France soutiendra Kiev "par d'autres voies qui existent : les voies diplomatiques, les voies de formation militaire, les voies de logistique", assure le député RN des Vosges, lun…
-- [28/12 10:30] Le Monde — Batteries électriques : au Québec, le rêve industriel tourne au fiasco
-  https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html
-  La province canadienne se rêvait en grande puissance nord-américaine de l’industrie des batteries, mais des investissements ratés et le ralentissement de la demande mondiale pour les voitures électriques ont eu raison d…
 - [28/12 10:21] Le Monde — A Leverkusen, en Allemagne, un mort et des dizaines de personnes portées disparues après l’effondrement d’un immeuble
   https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html
   L’immeuble s’est écroulé tôt dans la matinée, et les secours ont pu sauver trois personnes des décombres. « Nous ne pouvons absolument rien dire sur la cause » de l’explosion, a déclaré le maire de Leverkusen.
 - [28/12 10:18] Le Monde — Cuba : les Etats-Unis bombardent le port de La Havane, la première offensive américaine contre l’île depuis 1961
   https://www.lemonde.fr/international/article/2026/12/28/cuba-les-etats-unis-bombardent-le-port-de-la-havane-la-premiere-offensive-americaine-depuis-1961_6826044_3210.html
   Donald Trump a lancé, lundi 28 décembre, des frappes contre des installations militaires, qu’il justifie par la menace de drones cubains. Cette offensive survient après des mois de pressions sur le régime.
-- [28/12 10:11] franceinfo — "Nous devons tout faire pour éviter toute escalade", réagit la députée Prisca Thevenot après une frappe américaine sur Cuba
-  https://www.franceinfo.fr/monde/cuba/nous-devons-tout-faire-pour-eviter-toute-escalade-reagit-la-deputee-prisca-thevenot-apres-une-frappe-americaine-sur-cuba_8346830.html#xtor=RSS-3-%5Bmonde%5D
-  L'ancienne porte-parole du gouvernement dénonce lundi sur franceinfo "les grandes puissances qui affirment leurs intérêts de façon extrêmement forte". Les États-Unis ont révélé dans la matinée avoir lancé une frappe "de…
 - [28/12 09:36] Le Figaro — « Ici, sans la Russie, nous ne sommes rien » : Kaliningrad redoute l’extension du conflit ukrainien à la Baltique
   https://www.lefigaro.fr/international/ici-sans-la-russie-nous-ne-sommes-rien-kaliningrad-redoute-l-extension-du-conflit-ukrainien-a-la-baltique-20261227
   REPORTAGE - Les habitants de l’exclave, bastion russe avancé en Europe, ne croient pas à un blocus des Européens, mais déplorent les sanctions imposées par leurs voisins polonais et baltes et voient avec inquiétude se p…
@@ -103,6 +92,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [28/12 09:23] Le Monde — En frappant le Hezbollah, Israël s’invite au cœur de la crise politique libanaise
   https://www.lemonde.fr/international/article/2026/12/28/en-frappant-le-hezbollah-israel-s-invite-au-c-ur-de-la-crise-libanaise_6826041_3210.html
   La frappe lancée par l’Etat hébreu, samedi 26 décembre, qui a tué Mohammed Ali Charaf, le chef militaire du Hezbollah, non loin de Beyrouth, survient alors que le parti-milice chiite fait monter la pression sur le gouve…
+- [28/12 09:00] Le Monde — Le FMI solde son programme de prêts à l’Egypte et salue des progrès « satisfaisants » mais « inégaux »
+  https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html
+  L’institution financière a débloqué un dernier prêt de 2,3 milliards de dollars dans le cadre d’un programme entamé en 2022. Si la croissance est solide, les vulnérabilités structurelles de l’économie égyptienne demeure…
 - [28/12 09:00] Le Figaro — «On se méfie des espions» : à la frontière russe, les Polonais sont en alerte
   https://www.lefigaro.fr/international/on-se-mefie-des-espions-a-la-frontiere-russe-les-polonais-sont-en-alerte-20261228
   RÉCIT - Alors que la Russie annonce l’augmentation de ses effectifs militaires dans l’exclave de Kaliningrad, la Pologne voisine organise ses lignes de défense pour pouvoir faire face au plus sombre des scénarios, dans…
@@ -130,6 +122,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [28/12 05:54] franceinfo — La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images
   https://www.franceinfo.fr/monde/la-capture-de-nicolas-maduro-les-incendies-dans-le-sud-ouest-les-concerts-de-celine-dion-le-choc-du-17-octobre-les-26-evenements-marquants-de-2026-en-images_8339969.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs. Rétrospective.
+- [27/12 19:00] Le Monde — Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social
+  https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html
+  « Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est…
 - [27/12 18:07] Le Figaro — Israël : nouvelles scènes d’émeutes d’extrémistes de droite à Tel Aviv
   https://www.lefigaro.fr/international/israel-nouvelles-scenes-d-emeutes-d-extremistes-de-droite-a-tel-aviv-20261227
   Des centaines de manifestants ont participé samedi soir à des heurts en marge d’un rassemblement de l’opposition menée par Benyamin Netanyahou contre le gouvernement de Gadi Eisenkot.
@@ -147,36 +142,57 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   LA BASCULE DU TEXAS (4/4) - L’État républicain, devenu démocrate pour la première fois depuis 31 ans après les élections de mi-mandat, était devenu un refuge pour les conservateurs.
 
 ## France
-- [28/12 12:39] Ouest-France — Une altercation éclate, un agent de sécurité d’un bar du centre-ville de Vitré reçoit un coup de couteau : deux personnes en garde à vue
-  https://www.ouest-france.fr/societe/faits-divers/une-altercation-eclate-un-agent-de-securite-dun-bar-du-centre-ville-de-vitre-recoit-un-coup-de-couteau-deux-personnes-en-garde-a-vue-f1c2398a-02aa-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Dans la nuit de samedi 26 à dimanche 27 décembre 2026, une altercation a eu lieu, dans le centre-ville de Vitré (Ille-et-Vilaine). Un agent de sécurité d’un bar de nuit a été blessé, une autre personne violentée. Une en…
-- [28/12 12:15] Ouest-France — REPORTAGE. « Un format redoutable » : Olivier Minne et M6 font renaître « Money Drop » et l’efficacité des trappes
-  https://programmetv.ouest-france.fr/chaines/programme-tv-m6-118/reportage-un-format-redoutable-olivier-minne-et-m6-font-renaitre-money-drop-et-lefficacite-des-trappes-69d97376-02a5-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les célèbres trappes de « Money Drop » font leur retour ce lundi 28 décembre 2026 sur M6. Tout en apportant son lot de nouveautés, l’émission reste fidèle à ce qui avait fait son succès dans les années 2010.
+- [28/12 13:55] Ouest-France — Les virements interbancaires seront bloqués pendant le Nouvel an, du 1er au 3 janvier 2027
+  https://www.ouest-france.fr/economie/banques-finance/les-virements-interbancaires-seront-bloques-pendant-le-nouvel-an-du-1er-au-3-janvier-2027-cb6a39f0-02b8-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Après le blocage entre le 25 et le 27 décembre, les virements interbancaires seront à nouveau suspendus pour le Nouvel an, du 1er au 3 janvier 2027. Les virements instantanés et entre deux comptes d’une même banque fonc…
+- [28/12 13:47] Ouest-France — Une jeune baleine de six mètres retrouvée sur une plage de Bidart : elle serait morte avant de s’échouer
+  https://www.ouest-france.fr/societe/animaux/une-jeune-baleine-de-six-metres-retrouvee-sur-une-plage-de-bidart-elle-serait-morte-avant-de-sechouer-121f9068-02b7-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le jeune cétacé a été retrouvé échoué sur une plage de Bidart (Pyrénées-Atlantiques), dimanche 27 décembre. Il était déjà mort avant d’atterrir sur le sable, a avancé la police. Des analyses doivent encore être effectué…
+- [28/12 13:38] Le Monde — En Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande
+  https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html
+  Le chinois Estun s’est installé dans les locaux laissés vacants par Bosch, à Schwäbisch Gmünd. C’est le reflet d’un renversement : en 2026, pour la première fois, l’Allemagne en crise devrait importer plus de machines i…
+- [28/12 13:38] Ouest-France — En moins d’une heure, ils volent 30 000 bouteilles de vin dans un domaine en Italie : le préjudice estimé à cinq millions d’euros
+  https://www.ouest-france.fr/societe/faits-divers/en-moins-dune-heure-ils-volent-30-000-bouteilles-de-vin-dans-un-domaine-en-italie-le-prejudice-estime-a-cinq-millions-deuros-15876d0e-02b5-11f2-b7d9-eb0434d0b818?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  En Italie, plus de 30 000 bouteilles de grands vins ont été volées début octobre dans un domaine de Toscane. Le cambriolage, parfaitement orchestré, n’a été découvert que deux jours plus tard et l’enquête n’a encore per…
+- [28/12 13:33] franceinfo — Paracétamol fabriqué en France : "des retombées économiques et sociales, avec de l'emploi", attendues par le maire de la ville d'Isère où est produit le médicament
+  https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-[lestitres]
+  Robert Duranton, maire de Roussillon, en Isère, a salué "une très bonne nouvelle, importante" pour sa commune et tout le territoire.
+- [28/12 13:33] Ouest-France — Le Parti communiste vendéen s’oppose à la tenue de trois banquets du Canon français aux Herbiers en mars 2027
+  https://www.ouest-france.fr/pays-de-la-loire/les-herbiers-85500/le-parti-communiste-vendeen-soppose-a-la-tenue-de-trois-banquets-du-canon-francais-en-mars-2027-f7581574-02a3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Relié à l’extrême droite conservatrice par ses financeurs, dont Pierre-Édouard Stérin, et les nombreux signalements pour propos et actes racistes comme fascistes, le Canon français prévoit de dresser ses longues tables…
+- [28/12 13:29] Le Figaro — Face à une situation qui «se dégrade», les artisans et commerçants prêts à voter Marine Le Pen ou David Lisnard
+  https://www.lefigaro.fr/elections/presidentielles/face-a-une-situation-qui-se-degrade-les-artisans-et-commercants-prets-a-voter-marine-le-pen-ou-david-lisnard-20261228
+  Publié mi-décembre, un sondage Odoxa pour la Cnams souligne que la gauche est «à la peine» chez ces professionnels, en particulier dans le cas de Jean-Luc Mélenchon.
+- [28/12 13:25] Ouest-France — Disparition de Joy Valentin : un corps retrouvé en Meurthe-et-Moselle, quatre jours après que l’adolescente a quitté son domicile
+  https://www.ouest-france.fr/societe/faits-divers/disparition-de-joy-valentin-un-corps-retrouve-dans-un-canal-de-meurthe-et-moselle-quatre-jours-apres-la-disparition-de-ladolescente-0862cdf6-02b2-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Quatre jours après la disparition de Joy Valentin, une adolescente de 15 ans, dans la nuit du 23 au 24 décembre 2026, un corps a été retrouvé, annoncent ce lundi « RTL » et l’« Agence France-Presse ».
+- [28/12 13:18] Ouest-France — Un homme meurt après avoir été victime d’un malaise sur les montagnes russes dans un célèbre parc d’attractions américain
+  https://www.ouest-france.fr/societe/faits-divers/un-homme-meurt-apres-avoir-ete-victime-dun-malaise-sur-les-montagnes-russes-dans-un-celebre-parc-dattractions-americain-606dde8c-02b2-11f2-b7d9-eb0434d0b818?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Lundi 21 décembre, un homme de 52 ans est mort après un malaise survenu sur des montagnes russes dans le parc Universal Islands of Adventure à Orlando (États-Unis). Selon le parc, rien ne laisse penser que l’attraction…
+- [28/12 13:18] Ouest-France — Une maladie « courte et grave » : de retour d’un voyage en Asie, une journaliste belge de 37 ans meurt brutalement le jour de Noël
+  https://www.ouest-france.fr/societe/faits-divers/une-maladie-courte-et-grave-de-retour-dun-voyage-en-asie-une-journaliste-belge-de-37-ans-meurt-brutalement-le-jour-de-noel-847c27d2-02af-11f2-b7d9-eb0434d0b818?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Dimanche 27 décembre, la Radio-Télévision belge germanophone (BRF) a annoncé le décès soudain d’une de ses journalistes, survenu le jour de Noël. Selon le média, Anne Kelleter a succombé à une maladie « courte et grave…
+- [28/12 12:43] franceinfo — "C'est toute notre vie" : au dernier jour du BHV, clients et salariés ne cachent pas leur "tristesse énorme" au moment de quitter les lieux
+  https://www.franceinfo.fr/economie/entreprises/reportage-c-est-toute-notre-vie-au-dernier-jour-du-bhv-clients-et-salaries-ne-cachent-pas-leur-tristesse-enorme-au-moment-de-quitter-les-lieux_8346731.html#xtor=RSS-3-[lestitres]
+  Après 170 ans d'histoire, c'en est désormais fini du Bazar de l'Hôtel de Ville. Le BHV a définitivement fermé ses portes dimanche soir, placé en liquidation judiciaire, faute de repreneur. Quelque 650 salariés vont être…
+- [28/12 12:34] Le Figaro — Comprendre l’attaque contre Cuba grâce aux cartes
+  https://www.lefigaro.fr/fig-data/comprendre-l-attaque-a-cuba-en-cartes-20261228/
+  <strong>CARTES</strong> - Dans la nuit du 27 au 28 décembre, des F-35 américains ont frappé le port de La Havane, à Cuba. Donald Trump affirme avoir détruit un programme de drones et de missiles qui menaçait, selon lui,…
+- [28/12 12:05] Le Figaro — Frappe américaine à Cuba : que pèsent les échanges commerciaux entre la France et l’île communiste ?
+  https://www.lefigaro.fr/conjoncture/frappe-americaine-a-cuba-que-pesent-les-echanges-commerciaux-entre-la-france-et-l-ile-communiste-20261228
+  INFOGRAPHIES - Si les liens entre Paris et La Havane se sont réduits ces dernières années, les deux pays gardaient un lien commercial.
 - [28/12 12:01] Le Figaro — À Paris, un syndic condamné pour avoir ignoré pendant près d’un an les réclamations d’un couple de copropriétaires
   https://immobilier.lefigaro.fr/article/a-paris-un-syndic-condamne-pour-avoir-ignore-pendant-pres-d-un-an-les-reclamations-d-un-couple-de-coproprietaires-20261228
   RÉCIT - Dans cette affaire révélatrice des difficultés rencontrées avec certains syndics, les juges ont estimé que les deux copropriétaires pouvaient «légitimement se sentir méprisés».
-- [28/12 11:59] Ouest-France — Incendie de Crans-Montana : un père raconte que sa fille, brûlée sur 60 % du corps, « ne veut pas se voir dans un miroir »
-  https://www.ouest-france.fr/societe/faits-divers/incendie-de-crans-montana-un-pere-raconte-que-sa-fille-brulee-sur-60-pourcent-du-corps-ne-veut-pas-se-voir-dans-un-miroir-90f7a1b6-02ab-11f2-b7d9-eb0434d0b818?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le 1er janvier 2026, 41 personnes ont perdu la vie dans l’incendie du bar Le Constellation à Crans-Montana (Suisse). 115 autres ont été blessées, dont une Française de 26 ans brûlée sur 60 % du corps. Près d’un an après…
-- [28/12 11:56] franceinfo — Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son "statut indemne"
-  https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_8347010.html#xtor=RSS-3-[lestitres]
-  Le nouveau foyer a été confirmé par des analyses, alors que la ministre de l'Agriculture venait d'annoncer que la France ne comptait "plus aucun foyer de grippe aviaire dans ses élevages de volailles".
-- [28/12 11:46] Ouest-France — « C’était quelqu’un d’absolument adorable et dévoué » : l’équipe de Canal Rugby Club a rendu hommage au sauveteur décédé en Bretagne
-  https://www.ouest-france.fr/societe/faits-divers/cetait-quelquun-dabsolument-adorable-et-devoue-lequipe-de-canal-rugby-club-a-rendu-hommage-au-sauveteur-decede-en-bretagne-6aeda530-02a4-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’homme qui est décédé jeudi 24 décembre 2026, en tentant de sauver une femme de la noyade à Ploemeur (Morbihan), était assistant réalisateur sur la chaîne Canal+, où la présentatrice Astrid Bard lui a dédié l’émission…
-- [28/12 10:59] franceinfo — L'Alsace va taxer les poids lourds sur certaines routes à partir du 1er janvier
-  https://www.franceinfo.fr/france/grand-est/bas-rhin/l-alsace-va-taxer-les-poids-lourds-a-partir-du-1er-janvier_8346845.html#xtor=RSS-3-[lestitres]
-  Baptisée R-Pass, cette taxe visant les camions d'au moins 3,5 tonnes empruntant notamment l'autoroute A35 et une partie de l'A36, doit rapporter 50 millions d'euros en 2027.
 - [28/12 10:47] Le Monde — Disparition de Joy Valentin en Meurthe-et-Moselle : les plongeurs reprennent les recherches
   https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-en-meurthe-et-moselle-les-plongeurs-reprennent-les-recherches_6826048_3224.html
   Les autorités ont entrepris de vider l’eau du canal sur un tronçon d’environ 4 kilomètres de long entre deux écluses, afin de faciliter les recherches. L’adolescente a disparu pendant la nuit du 23 au 24 décembre à Bauz…
+- [28/12 10:30] Le Monde — Batteries électriques : au Québec, le rêve industriel tourne au fiasco
+  https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html
+  La province canadienne se rêvait en grande puissance nord-américaine de l’industrie des batteries, mais des investissements ratés et le ralentissement de la demande mondiale pour les voitures électriques ont eu raison d…
 - [28/12 10:14] Le Monde — Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027
   https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html
   Son prix sera revalorisé de « 6 centimes d’euros » pour les industriels, « sans augmentation de prix pour le patient », a assuré le ministre délégué à l’industrie.
-- [28/12 09:00] Le Monde — Le FMI solde son programme de prêts à l’Egypte et salue des progrès « satisfaisants » mais « inégaux »
-  https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html
-  L’institution financière a débloqué un dernier prêt de 2,3 milliards de dollars dans le cadre d’un programme entamé en 2022. Si la croissance est solide, les vulnérabilités structurelles de l’économie égyptienne demeure…
 - [28/12 08:26] Le Figaro — Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue
   https://www.lefigaro.fr/actualite-france/meurtres-enlevements-incendies-menaces-les-villes-du-nord-gangrenees-par-la-violence-du-trafic-de-drogue-20261222
   RÉCIT - Après les deux fusillades qui ont eu lieu le week-end dernier, en moins de 24 heures, à Lille et Roubaix, faisant trois morts, la piste de règlements de comptes est privilégiée. Une nouvelle démonstration de la…
@@ -198,9 +214,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 19:09] Le Monde — Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire
   https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html
   L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.
-- [27/12 19:00] Le Monde — Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social
-  https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html
-  « Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est…
 - [27/12 17:30] Le Monde — Dans le diocèse de Fréjus-Toulon, les efforts de l’évêque François Touvet pour remettre les affaires en ordre
   https://www.lemonde.fr/societe/article/2026/12/27/dans-le-diocese-de-frejus-toulon-les-efforts-de-l-eveque-francois-touvet-pour-remettre-les-affaires-en-ordre_6825891_3224.html
   Nommé coadjuteur du diocèse en 2023, puis évêque en 2025, Monseigneur François Touvet hérite d’années de mauvaise gestion par son prédécesseur. Près de 20 % du clergé du diocèse est « en difficulté » pour des « problème…
@@ -213,23 +226,17 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [27/12 13:04] Le Monde — Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal
   https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html
   Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soi…
-- [27/12 06:55] Le Monde — Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne
-  https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html
-  Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.
 
 ## Gendarmerie-police-justice
-- [28/12 12:41] Ouest-France — Enquête, questions sur la sécurité… Ce que l’on sait après la mort d’une fillette de 6 ans dans un accident de manège à La Grande-Motte
-  https://www.ouest-france.fr/faits-divers/accidents/enquete-questions-sur-la-securite-ce-que-lon-sait-apres-la-mort-dune-fillette-de-6-ans-dans-un-accident-de-manege-a-la-grande-motte-2ddc649c-02a4-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Une fillette âgée de 6 ans est décédée dimanche 27 décembre 2026 en tombant de la nacelle d’un manège à La Grande-Motte (Hérault). Le parquet de Montpellier a ouvert une enquête, confiée à la brigade de recherches de Lu…
-- [28/12 12:32] Le Figaro — Disparition de Joy Valentin en Meurthe-et-Moselle : un corps découvert dans le canal
+- [28/12 13:49] franceinfo — Chute d'une nacelle, enquête ouverte pour homicide involontaire… Ce que l'on sait de la mort d'une fillette dans un accident de manège à La Grande-Motte
+  https://www.franceinfo.fr/faits-divers/chute-d-une-nacelle-enquete-ouverte-pour-homicide-involontaire-ce-que-l-on-sait-de-la-mort-d-une-fillette-dans-un-accident-de-manege-a-la-grande-motte_8346866.html#xtor=RSS-3-[lestitres]
+  Agée de sept ans, la victime a été prise en charge en urgence par le CHU de Montpellier, où elle a succombé à ses blessures. Des gardes à vue sont en cours, a fait savoir le parquet.
+- [28/12 13:36] franceinfo — Disparition de Joy Valentin : un corps a été retrouvé lors de fouilles dans le canal de la Marne au Rhin
+  https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]
+  Pour des raisons encore inconnues, l'adolescente de 15 ans avait quitté la maison familiale à Bauzemont (Meurthe-et-Moselle), près de Nancy, dans la nuit du 23 au 24 décembre.
+- [28/12 12:56] Le Figaro — Disparition de Joy Valentin en Meurthe-et-Moselle : un corps découvert dans le canal
   https://www.lefigaro.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle-un-corps-decouvert-dans-le-canal-20261228
   L’adolescente de 15 ans est portée disparue depuis la veille de Noël. Pour des raisons inconnues, elle a quitté son domicile en pleine nuit. D’importants moyens de recherches sont depuis mobilisés.
-- [28/12 12:20] Ouest-France — Une fusillade fait un mort à Valence, trois personnes interpellées et placées en garde à vue
-  https://www.ouest-france.fr/faits-divers/fusillade/valence-une-fusillade-fait-un-mort-trois-personnes-interpellees-et-placees-en-garde-a-vue-40e6b586-02a6-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un homme a été tué par balles à Valence, dans la Drôme, dimanche 27 décembre. Trois personnes ont été placées en garde à vue. Les faits se sont déroulés dans le quartier de Fontbarlettes.
-- [28/12 11:52] Le Figaro — Disparition de Joy en Meurthe-et-Moselle: reprise des recherches par les plongeurs
-  https://www.lefigaro.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-reprise-des-recherches-par-les-plongeurs-20261228
-  La gendarmerie a précisé que la brigade fluviale de Metz, équipée d’une embarcation, d’un sonar immergé et de plongeurs, allait de nouveau sonder les eaux. Les enquêteurs prévoient aussi d’utiliser un drone.
 - [28/12 10:45] franceinfo — Deux hommes placés en détention provisoire après la mort d'un homme de 41 ans, retrouvé dans une baignoire à Gien, dans le Loiret
   https://www.franceinfo.fr/faits-divers/meurtres/deux-hommes-places-en-detention-provisoire-apres-la-mort-d-un-homme-de-41-ans-retrouve-dans-une-baignoire-a-gien-dans-le-loiret_8346896.html#xtor=RSS-3-%5Bfaits-divers%5D
   Une information judiciaire a été ouverte au pôle de l'instruction d'Orléans pour "meurtre aggravé" et "non-assistance à personne en danger".
@@ -254,15 +261,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [28/12 06:52] franceinfo — Quatre jeunes agressés à coups de couteau et de barres de fer à Pfastatt, dans le Haut-Rhin, deux d'entre eux hospitalisés en urgence absolue
   https://www.franceinfo.fr/faits-divers/quatre-jeunes-agresses-a-coups-de-couteau-et-de-barres-de-fer-a-pfastatt-dans-le-haut-rhin-deux-d-entre-eux-hospitalises-en-urgence-absolue_8346629.html#xtor=RSS-3-%5Bfaits-divers%5D
   Ces jeunes, âgés de 20 à 26 ans, étaient en train de consommer du protoxyde d'azote à l'abri des regards, dans un véhicule, selon la police.
-- [28/12 05:56] franceinfo — "Elle était heureuse, pas dépressive" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?
-  https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-%5Bfaits-divers%5D
-  L'adolescente est décrite par son père, Cédric Valentin, comme "bien dans sa tête". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille "à sortir à cette heure en pleine nuit".
 - [27/12 23:51] franceinfo — Qu'est-il arrivé à la famille Méchinaud, disparue à Noël en 1972 ? Retour sur le plus vieux cold case de France
   https://www.franceinfo.fr/faits-divers/qu-est-il-arrive-a-la-famille-mechinaud-disparue-a-noel-en-1972-retour-sur-le-plus-vieux-cold-case-de-france_8346329.html#xtor=RSS-3-%5Bfaits-divers%5D
   C'est l'un des plus grands mystères de l'histoire judiciaire française : l'affaire des disparus de Noël. En 1972, la famille Méchinaud s'est volatilisée le soir du réveillon. Accident, homicide intrafamilial ou disparit…
-- [27/12 23:43] franceinfo — Mortiers d’artifice : les contrôles et les saisies se multiplient à l’approche du Nouvel An
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/mortiers-d-artifice-les-controles-et-les-saisies-se-multiplient-a-l-approche-du-nouvel-an_8346305.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Les mortiers d'artifice sont sous haute surveillance à l'approche du 31 décembre. Comme chaque année, de nombreux arrêtés sont pris pour interdire leur utilisation. Ces derniers jours, les contrôles et les saisies se mu…
 - [27/12 21:14] Le Monde — Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal
   https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html
   Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre de l’attention des…
@@ -280,4 +281,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Agée de 17 ans, la victime se trouvait, avec une autre personne, dans une cabane de chasse lorsqu’elle a été touchée par un tir. Une enquête a été ouverte.
 
 ## Diagnostic
-- Tri : 11 article(s) écartés (sport, culture…), 4 renvoyé(s) vers International
+- Tri : 13 article(s) écartés (sport, culture…), 5 renvoyé(s) vers International
