@@ -1,24 +1,24 @@
-SAINTS — généré le 2026-12-28 19:08 (heure de Paris)
-Date : lundi 28 décembre 2026 (2026-12-28)
+SAINTS — généré le 2026-12-29 05:05 (heure de Paris)
+Date : mardi 29 décembre 2026 (2026-12-29)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : Les Saints Innocents, martyrs
-- Fête / saint : Fête
-- Rang : Fête
-- Ligne 1 : Les Saints Innocents, martyrs
-- Ligne 2 : Fête
-- Ligne 3 : (semaine I dans le Psautier)
-- Couleur liturgique : rouge
-- Saint du jour (Nominis) : Saints Innocents - Enfants de moins de 2 ans massacrés pour le Christ par Hérode à Bethléem (I er siècle)
+- Jour liturgique : 5ème jour dans l'octave de Noël
+- Fête / saint : S. Thomas Becket, évêque, martyr
+- Ligne 1 : 5ème jour dans l'octave de Noël
+- Ligne 2 : S. Thomas Becket, évêque, martyr
+- Ligne 3 : Mémoire facultative
+- Couleur liturgique : blanc
+- Temps liturgique : noel
+- Saint du jour (Nominis) : Saint David - Fils de Jessé, roi de Juda et d'Israël, ancien testament (X e siècle av. J.-C.)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Ss. Innocentium II. classis
-- Commemoratio: Diei IV infra Octavam Nativitatis
-- Martyrologe : À Bethléem de Juda, l’anniversaire des saints Innocents, qui pour le Christ furent massacrés par le roi Hérode.
-- Martyrologe : À Lyon, en France, l’anniversaire de saint François de Sales, Évêque de Genève et Confesseur. Illustre par sa science et par son zèle ardent pour la conversion des hérétiques, il a été inscrit au nombre des saints par le Pape A…
-- Martyrologe : À Ancyre, en Galatie, les saints Martyrs Eutyche, Prêtre, et Domitien, Diacre.
-- Martyrologe : En Afrique, l’anniversaire des saints Martyrs Castor, Victor et Rogatien.
-- Martyrologe : À Nicomédie, l’eunuque saint Indès, les Vierges Domna, Agape et Théophile, et leurs compagnons, Martyrs. Durant la persécution de Dioclétien, après de longues épreuves, ils obtinrent la couronne du martyre par divers genres de…
-- Martyrologe : À Néocésarée, dans le Pont (aujourd’hui Niksar en Turquie), saint Troade, Martyr de la persécution de Dèce. Pendant qu’il agonisait, saint Grégoire le Thaumaturge lui apparut en esprit, et l’encouragea à souffrir avec constance.
-- Martyrologe : À Arabisse, dans la Basse-Arménie (aujourd’hui Afşin en Turquie), saint Césaire, Martyr, qui souffrit sous Galère Maximien.
-- Martyrologe : À Rome, saint Domnion, Prêtre.
+- Jour : Die V infra Octavam Nativitatis II. classis
+- Commemoratio : S. Thomæ Cantuariensis Episcopi et Martyris
+- Martyrologe : À Cantorbery, en Angleterre, l’anniversaire de saint Thomas, Évêque et Martyr. Pour la défense de la justice et des immunités ecclésiastiques, il fut percé d’un coup d’épée dans sa basilique par une faction d’hommes impies, et,…
+- Martyrologe : À Jérusalem, le saint roi et prophète David.
+- Martyrologe : À Arles, en Gaule, l’anniversaire de saint Trophime, dont saint Paul fait mention dans sa seconde Épître à Timothée. Trophime, ordonné Évêque par ce même Apôtre, fut envoyé le premier à Arles pour y prêcher l’Évangile. Suivant…
+- Martyrologe : À Rome, les saints Martyrs Callixte, Félix et Boniface.
+- Martyrologe : En Afrique, la passion des saints Martyrs Dominique, Victor, Primien, Libose, Saturnin, Crescent, Second et Honorat.
+- Martyrologe : À Constantinople, saint Marcel, Abbé.
+- Martyrologe : Dans le Hiémois (en Normandie), en France, saint Évroul, Abbé et Confesseur, qui vécut au temps du roi Childebert.
+- Martyrologe : À Vienne, en Gaule, la commémoraison de saint Crescent, Évêque et Martyr, disciple du bienheureux Apôtre Paul et premier Évêque de Vienne. Son anniversaire est célébré le 5 des calendes de juillet (27 juin).
