@@ -1,24 +1,20 @@
-SAINTS — généré le 2026-12-29 16:59 (heure de Paris)
-Date : mardi 29 décembre 2026 (2026-12-29)
+SAINTS — généré le 2026-12-30 05:07 (heure de Paris)
+Date : mercredi 30 décembre 2026 (2026-12-30)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 5ème jour dans l'octave de Noël
-- Fête / saint : S. Thomas Becket, évêque, martyr
-- Ligne 1 : 5ème jour dans l'octave de Noël
-- Ligne 2 : S. Thomas Becket, évêque, martyr
-- Ligne 3 : Mémoire facultative
+- Jour liturgique : 6ème jour dans l'octave de Noël
+- Ligne 1 : 6ème jour dans l'octave de Noël
 - Couleur liturgique : blanc
 - Temps liturgique : noel
-- Saint du jour (Nominis) : Saint David - Fils de Jessé, roi de Juda et d'Israël, ancien testament (X e siècle av. J.-C.)
+- Saint du jour (Nominis) : Saint Roger - Saint légendaire, vénéré à Barletta, dans les Pouilles (+ v. 1129)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Die V infra Octavam Nativitatis II. classis
-- Commemoratio : S. Thomæ Cantuariensis Episcopi et Martyris
-- Martyrologe : À Cantorbery, en Angleterre, l’anniversaire de saint Thomas, Évêque et Martyr. Pour la défense de la justice et des immunités ecclésiastiques, il fut percé d’un coup d’épée dans sa basilique par une faction d’hommes impies, et,…
-- Martyrologe : À Jérusalem, le saint roi et prophète David.
-- Martyrologe : À Arles, en Gaule, l’anniversaire de saint Trophime, dont saint Paul fait mention dans sa seconde Épître à Timothée. Trophime, ordonné Évêque par ce même Apôtre, fut envoyé le premier à Arles pour y prêcher l’Évangile. Suivant…
-- Martyrologe : À Rome, les saints Martyrs Callixte, Félix et Boniface.
-- Martyrologe : En Afrique, la passion des saints Martyrs Dominique, Victor, Primien, Libose, Saturnin, Crescent, Second et Honorat.
-- Martyrologe : À Constantinople, saint Marcel, Abbé.
-- Martyrologe : Dans le Hiémois (en Normandie), en France, saint Évroul, Abbé et Confesseur, qui vécut au temps du roi Childebert.
-- Martyrologe : À Vienne, en Gaule, la commémoraison de saint Crescent, Évêque et Martyr, disciple du bienheureux Apôtre Paul et premier Évêque de Vienne. Son anniversaire est célébré le 5 des calendes de juillet (27 juin).
+- Jour : Die VI infra Octavam Nativitatis II. classis
+- Martyrologe : À Rome, l’anniversaire de saint Félix Ier, Pape et Martyr, qui gouverna l’Église sous l’empereur Aurélien. Sa fête se célèbre le 3 des calendes de juin (30 mai).
+- Martyrologe : À Spolète, l’anniversaire de saint Sabin, Évêque d’Assise, des Diacres Exupérance et Marcel, du gouverneur Vénustien avec sa femme et ses fils, sous l’empereur Maximien. Marcel et Exupérance furent d’abord tourmentés sur le che…
+- Martyrologe : À Alexandrie, les saints Mansuet, Sévère, Appien, Donat, Honorius, et leurs compagnons, Martyrs.
+- Martyrologe : À Thessalonique, sainte Anysie, Martyre.
+- Martyrologe : Dans la même ville, saint Anyse, qui en fut Évêque.
+- Martyrologe : À Milan, saint Eugène, Évêque et Confesseur.
+- Martyrologe : À Ravenne, saint Libère, Évêque.
+- Martyrologe : À Aquila dans les Abruzzes, saint Rainier, Évêque.
