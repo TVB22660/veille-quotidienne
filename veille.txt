@@ -1,22 +1,39 @@
-VEILLE — généré le 2026-12-30 11:06 (heure de Paris)
+VEILLE — généré le 2026-12-30 11:51 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [30/12 11:49] Le Figaro — Russie : une frappe ukrainienne fait 10 morts et 27 blessés dans la région de Koursk
+  https://www.lefigaro.fr/international/russie-une-frappe-ukrainienne-fait-10-morts-et-27-blesses-dans-la-region-de-koursk-20261230
+  La guerre continue de faire rage entre l’Ukraine et la Russie, à quelques heures d’une trêve pour le Nouvel an. Les autorités russes ont annoncé la mort de 10 personnes après une frappe ukrainienne visant l’oblast de Ko…
+- [30/12 11:47] franceinfo — "Les humains sont tellement stupides" : le directeur de l'intelligence artificielle de Meta s'excuse après avoir qualifié les humains d'"attardés"
+  https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/les-humains-sont-tellement-stupides-le-directeur-de-l-intelligence-artificielle-de-meta-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_8349773.html#xtor=RSS-3-%5Bmonde%5D
+  Alexandr Wang avait tenu ces propos jugés très offensants lors d'une rencontre privée avec des dirigeants de start-up de la Silicon Valley durant l'été 2026.
+- [30/12 11:43] franceinfo — La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-[lestitres]
+  Dix personnes ont été tuées et 27 autres blessées mercredi dans une frappe ukrainienne dans la région de Koursk, en Russie, selon les autorités locales.
+- [30/12 11:26] Le Figaro — Pensez-vous qu'Emmanuel Macron sera en mesure de se représenter à l'élection présidentielle de 2032 ?
+  https://www.lefigaro.fr/politique/pensez-vous-qu-emmanuel-macron-sera-en-mesure-de-se-representer-a-l-election-presidentielle-de-2032-20261230
+- [30/12 11:20] franceinfo — "La génération kangourou" : en Corée du Sud, les jeunes adultes retournent vivre chez leurs parents à cause du coût de la vie
+  https://www.franceinfo.fr/monde/coree-du-sud/la-generation-kangourou-en-coree-du-sud-les-jeunes-adultes-retournent-vivre-chez-leurs-parents-a-cause-du-cout-de-la-vie_8347406.html#xtor=RSS-3-[lestitres]
+  Dans ce pays d'Asie, un bon nombre de trentenaires vivent encore au domicile familial. Surnommés les "enfants à plein temps", ces jeunes adultes réalisent les tâches ménagères de leurs parents en échange d'un loyer grat…
+- [30/12 11:18] franceinfo — Frappes américaines à Cuba : le pape appelle à un "dialogue constructif" entre les deux pays
+  https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]
+  Le souverain pontife, de nationalité américaine, a également appelé au "respect de la souveraineté nationale", deux jours après les frappes des Etats-Unis sur l'île.
+- [30/12 11:10] Ouest-France — La difficile évacuation de 223 mineurs piégés sous terre en Ukraine après des frappes russes sur le réseau électrique : ce que l’on sait
+  https://www.ouest-france.fr/europe/ukraine/la-difficile-evacuation-de-223-mineurs-bloques-sous-terre-en-ukraine-apres-des-frappes-russes-sur-le-reseau-electrique-ce-que-lon-sait-ba2b3b4c-0422-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Une coupure de courant généralisée a touché, dans la nuit de mardi 29 à mercredi 20 décembre, plusieurs régions d’Ukraine, après des attaques russes contre les infrastructures énergétiques. À Kryvyï Rih, dans le centre…
+- [30/12 11:08] Le Figaro — EN DIRECT - Frappes américaines à Cuba : le pape Léon XIV appelle à un «dialogue constructif» entre La Havane et Washington
+  https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230
+  Le pape Léon XIV a appelé mercredi à un «dialogue sincère et constructif» entre les États-Unis et Cuba, dans le «respect de la souveraineté nationale», ainsi qu’à «éviter toute forme de violence» après les frappes améri…
 - [30/12 11:00] Le Monde — En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation
   https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html
   Les producteurs ivoiriens exportant du cacao vers l’Union européenne devront désormais veiller à ce que les fèves mises sur le marché ne soient pas issues de parcelles déboisées après 2020. Une vaste entreprise de traça…
-- [30/12 10:52] Le Figaro — EN DIRECT - Cuba : «Le peuple cubain mérite […] de pouvoir déterminer qui le dirige et quelle direction son pays peut prendre», affirme Marco Rubio
-  https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230
-  Lors du dîner dans la résidence de Donald Trump à Mar-a-Lago en Floride, le secrétaire d’État américain Marco Rubio a assuré que Washington cherchait à favoriser une évolution vers la démocratie à Cuba, jugeant «inaccep…
 - [30/12 10:50] franceinfo — L'effondrement d'un immeuble en Allemagne a fait huit morts
   https://www.franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html#xtor=RSS-3-[lestitres]
   La police et le parquet ont ouvert mardi une enquête contre un habitant de l'immeuble soupçonné d'avoir provoqué une explosion.
 - [30/12 10:41] Le Figaro — Effondrement d'un immeuble en Allemagne : le bilan s’élève à huit morts, enquête ouverte contre un habitant
   https://www.lefigaro.fr/international/effondrement-d-un-immeuble-en-allemagne-le-bilan-s-eleve-a-huit-morts-enquete-ouverte-contre-un-habitant-20261230
   Un habitant de 56 ans, grièvement blessé dans le drame, est soupçonné d’avoir provoqué la déflagration à l’aide d’explosifs. La police et le parquet ont ouvert une enquête pour déterminer les circonstances de l’accident.
-- [30/12 10:40] Ouest-France — La difficile évacuation de 223 mineurs piégés sous terre en Ukraine après des frappes russes sur le réseau électrique : ce que l’on sait
-  https://www.ouest-france.fr/europe/ukraine/la-difficile-evacuation-de-223-mineurs-bloques-sous-terre-en-ukraine-apres-des-frappes-russes-sur-le-reseau-electrique-ce-que-lon-sait-ba2b3b4c-0422-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Une coupure de courant généralisée a touché, dans la nuit de mardi 29 à mercredi 20 décembre, plusieurs régions d’Ukraine, après des attaques russes contre les infrastructures énergétiques. À Kryvyï Rih, dans le centre…
 - [30/12 10:28] Le Figaro — « Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes
   https://www.lefigaro.fr/international/dans-quelques-mois-kramatorsk-sera-entierement-rasee-dans-le-donbass-les-ukrainiens-s-accrochent-aux-villes-forteresses-pilonnees-par-les-russes-20261229
   REPORTAGE - L’armée ukrainienne tient le front, mais, à coups de bombes, de missiles et de drones, la Russie étend de plus en plus loin les ravages de la guerre. Elle cherche à faire plier la population civile.
@@ -27,7 +44,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/donald-trump-evoque-de-tres-bonnes-discussions-avec-cuba_8349671.html#xtor=RSS-3-%5Bmonde%5D
   Donald Trump a affirmé, mardi 29 décembre, que les Etats-Unis menaient des “discussions extrêmement bonnes” avec Cuba, deux jours après avoir bombardé le port de La Havane.
 - [30/12 10:10] franceinfo — Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-%5Bmonde%5D
   La compagnie régionale d'électricité n'a pas précisé quand le courant serait rétabli. La population ukrainienne doit éviter les déplacements non indispensables.
 - [30/12 10:02] Le Monde — Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant
   https://www.lemonde.fr/international/article/2026/12/30/allemagne-le-bilan-de-l-effondrement-d-un-immeuble-a-leverkusen-s-alourdit-a-huit-morts-une-enquete-ouverte-contre-un-habitant_6826569_3210.html
@@ -35,27 +52,15 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 10:00] Le Monde — « You Can See Everything » : pourquoi Elizabeth Holmes a été reconnue coupable de fraudes avec Theranos
   https://www.lemonde.fr/pixels/article/2026/12/30/you-can-see-everything-pourquoi-elizabeth-holmes-a-ete-reconnue-coupable-de-fraudes-avec-theranos_6826568_4408996.html
   Le long-métrage de Nathan Fielder et Lance Oppenheim, qui sort au cinéma le 30 décembre en France, entretient le flou sur ce qui pouvait réellement être reproché à la fondatrice de la start-up médicale, en prison depuis…
-- [30/12 09:51] Le Monde — EN DIRECT, guerre en Ukraine : Kiev attaque Sébastopol, en Crimée ; le bilan de l’attaque nocturne dans la capitale s’alourdit
+- [30/12 09:54] Le Monde — Le patron de l’IA de Meta, Alexandr Wang, s’excuse après avoir qualifié les humains d’« attardés »
+  https://www.lemonde.fr/pixels/article/2026/12/30/le-patron-de-l-ia-de-meta-alexandr-wang-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_6826566_4408996.html
+  « On est vraiment des attardés. Les humains sont tellement stupides. L’IA sera à coup sûr meilleure que les humains pour monter des entreprises », avait lancé le dirigeant de 29 ans l’été dernier devant des fondateurs d…
+- [30/12 09:51] Le Monde — EN DIRECT, guerre en Ukraine : la Russie a envoyé plus de 50 missiles, dont 15 missiles balistiques, annonce Volodymyr Zelensky
   https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-le-pays-attaque-sebastopol-en-crimee-occupee-le-bilan-de-l-attaque-nocturne-a-kiev-s-alourdit_6825724_3210.html
-  Des explosions ont été entendues à Sébastopol au cours de la nuit. Le gouverneur installé par Moscou affirmait encore, mercredi matin, que la défense antiaérienne et des groupes mobiles repoussaient des drones ukrainien…
-- [30/12 09:51] franceinfo — Kiev, la capitale ukrainienne, de nouveau attaquée par la Russie à quelques heures de la trêve du Nouvel An
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-[lestitres]
-  D'après le maire de la ville, Vitali Klitschko, deux sites de la rive est du Dniepr, le fleuve qui traverse Kiev, ont été touchés.
-- [30/12 09:31] franceinfo — Guerre en Ukraine : le Philharmonique de Vienne défend le choix controversé d'un chef d'orchestre russe pour son concert du Nouvel An
-  https://www.franceinfo.fr/monde/nouvel-an-2026/guerre-en-ukraine-le-philharmonique-de-vienne-defend-le-choix-controverse-d-un-chef-d-orchestre-russe-pour-son-concert-du-nouvel-an_8348933.html#xtor=RSS-3-%5Bmonde%5D
-  En raison de cette décision, le diffuseur public ukrainien a annoncé qu'il ne diffuserait pas le spectacle pour la première fois depuis 2014.
-- [30/12 09:17] franceinfo — "C'est le peuple qui souffre et c'est terrible" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane
-  https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-[lestitres]
+  Le président ukrainien a fait état, mercredi, de 15 missiles balistiques lancés par la Russie sur le territoire depuis mardi soir à 18 heures, mais aussi « jusqu’à 40 missiles de croisière et environ 350 drones d’attaqu…
+- [30/12 09:17] franceinfo — REPORTAGE. "C'est le peuple qui souffre et c'est terrible" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane
+  https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-%5Bmonde%5D
   Alors que la communauté internationale appelle à ne pas continuer les attaques contre Cuba, les ressortissants cubains installés aux États-Unis ont des réactions divergentes face à l'intervention de leur président.
-- [30/12 09:01] franceinfo — DIRECT. Frappes américaines à Cuba : les Etats-Unis sont en pourparlers avec l'île, affirme Donald Trump
-  https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-%5Bmonde%5D
-  Le président américain a assuré mardi soir que son secrétaire d'Etat, Marco Rubio, parlait "quotidiennement", voire "une fois par heure", à des responsables cubains.
-- [30/12 08:59] franceinfo — Guerre en Ukraine : Volodymyr Zelensky alerte sur une "attaque massive" russe avant la trêve du Nouvel An
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-%5Bmonde%5D
-  Un nouveau cessez-le-feu est prévu du 31 décembre au 2 janvier pour le Nouvel An. Mais avant son entrée en vigueur, le président ukrainien affirme que Moscou a préparé "environ 70 missiles" pour frapper son voisin.
-- [30/12 08:39] franceinfo — La loi anti-déforestation de l'UE est "une victoire historique", salue l'ONG Mighty Earth, qui estime que "l'Europe envoie un signal fort"
-  https://www.franceinfo.fr/environnement/crise-climatique/forets/la-loi-anti-deforestation-de-l-ue-est-une-victoire-historique-salue-l-ong-mighty-earth-qui-estime-que-l-europe-envoie-un-signal-fort_8349563.html#xtor=RSS-3-%5Bmonde%5D
-  Ce texte interdit la commercialisation en Europe de matières premières issues de terres déforestées après 2020. Elle entre en application mercredi pour les grandes entreprises et à partir du 30 juin pour les petites.
 - [30/12 07:47] Le Monde — Cuba : « Le peuple cubain mérite de pouvoir déterminer qui le dirige », selon Marco Rubio
   https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-selon-marco-rubio_6826037_3210.html
   « Nous ne voulons pas de mainmise. Nous ne voulons pas de domination », a déclaré le chef de la diplomatie américaine au cours du dîner, mardi soir, dans la résidence de Mar-a-Lago de Donald Trump, à Palm Beach (Floride…
@@ -74,12 +79,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 06:00] Le Monde — Pourquoi la Russie lorgne la Lettonie, l’Estonie et la Lituanie : « Dans le narratif russe, quand vous lui avez appartenu une fois, vous devez encore lui appartenir »
   https://www.lemonde.fr/international/article/2026/12/30/pourquoi-la-russie-lorgne-la-lettonie-l-estonie-et-la-lituanie-dans-le-narratif-russe-quand-vous-lui-avez-appartenu-une-fois-vous-devez-encore-lui-appartenir_6826553_3210.html
   « Les Baltes dans le viseur de Moscou » (1/3). Riga, Tallinn et Vilnius sont les plus exposés aux menaces et attaques hybrides russes parmi les membres de l’UE et de l’OTAN. Pour avoir été occupés par l’Union soviétique…
-- [30/12 06:00] Le Monde — Bombardements américains à Cuba : les démocrates comptent mettre la pression sur Donald Trump au Congrès
-  https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-les-democrates-comptent-mettre-la-pression-sur-donald-trump-au-congres_6826552_3210.html
-  Au lendemain de l’attaque contre La Havane, la nouvelle majorité démocrate, qui doit s’installer, le 3 janvier, à la Chambre des représentants et au Sénat, semble décidée à brider les ambitions de la Maison Blanche en m…
-- [30/12 05:00] Le Monde — En Australie, la tique paralysante provoque de graves allergies à la viande rouge
-  https://www.lemonde.fr/international/article/2026/12/30/en-australie-la-tique-paralysante-provoque-de-graves-allergies-a-la-viande-rouge_6826488_3210.html
-  Le nombre de cas de syndrome alpha-gal, qui peut provoquer un choc anaphylactique mortel après morsure de l’insecte et consommation de bœuf, de porc ou d’agneau, a plus que doublé en dix ans.
 - [30/12 02:14] Le Monde — Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition, graciées par le président, Denis Sassou Nguesso
   https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html
   Les deux hommes, respectivement ex-chef d’état-major et ancien ministre, tous deux candidats à l’élection présidentielle de 2016, avaient été condamnés en 2018 et 2019 à vingt ans de prison.
@@ -119,27 +118,45 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/12 16:00] franceinfo — Les réactions politiques françaises aux frappes américaines à Cuba
   https://www.franceinfo.fr/politique/les-reactions-politiques-francaises-aux-frappes-americaines-a-cuba_8348708.html#xtor=RSS-3-%5Bpolitique%5D
   En appelant à la retenue et au respect du droit international après l’attaque contre Cuba, Emmanuel Macron s’est attiré les foudres de Donald Trump. En France, ses opposants lui reprochent au contraire son manque de fer…
-- [29/12 08:46] franceinfo — REPORTAGE. "Un des axes majeurs dans les prochains mois" : après les frappes à Cuba, ces militants de gauche craignent la "soumission" de la France face aux Etats-Unis avant la présidentielle
-  https://www.franceinfo.fr/politique/parti-communiste-francais/la-question-de-la-soumission-face-aux-etats-unis-est-un-des-axes-majeurs-dans-les-prochains-mois-apres-les-frappes-a-cuba-ces-militants-de-gauche-s-interrogent-avant-la-presidentielle-en-france_8348168.html#xtor=RSS-3-%5Bpolitique%5D
-  Plus de 5 000 personnes étaient présentes sur la place de la République, à Paris, d'après le Parti communiste français, à l'initiative d'une mobilisation, lundi, aux côtés de la France insoumise. Dans la foule, des Cuba…
 - [29/12 08:23] franceinfo — "La preuve que notre réaction n'est pas si anodine" : après les critiques de Donald Trump, l'entourage d'Emmanuel Macron défend une position "très claire" sur Cuba
   https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/la-preuve-que-notre-reaction-n-est-pas-si-anodine-apres-les-critiques-de-donald-trump-l-entourage-d-emmanuel-macron-defend-une-position-tres-claire-sur-cuba_8348234.html#xtor=RSS-3-%5Bpolitique%5D
   Après les frappes américaines sur La Havane, le président américain a appelé le chef de l'Etat à "se concentrer" sur la France plutôt que sur Cuba.
 
 ## France
+- [30/12 11:47] Ouest-France — TÉMOIGNAGES. « Et là, il s’est mis à danser autour de sa voiture, fou de joie » : ce que ça fait de gagner au Loto
+  https://www.ouest-france.fr/societe/jeux-loteries/loto/temoignages-et-la-il-sest-mis-a-danser-autour-de-sa-voiture-fou-de-joie-ce-que-ca-fait-de-gagner-au-loto-010f8b54-f96e-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Conversation rare et à bâtons rompus avec l’équipe qui accompagne les grands gagnants FDJ United, néo millionnaires dont la vie vient de basculer pour toujours et dont ces dames sont les accompagnatrices exclusives. Ell…
+- [30/12 11:45] Ouest-France — Listeria : du saumon fumé rappelé dans toute la France en pleine période de fêtes
+  https://www.ouest-france.fr/societe/listeria-du-saumon-fume-rappele-dans-toute-la-france-en-pleine-periode-de-fetes-soyez-vigilants-7b7e0f70-0439-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Du saumon fumé Label Rouge de la marque Capitaine Cook est rappelé partout en France en raison de la présence de la bactérie Listeria. Ce produit a été vendu dans les magasins Intermarché jusqu’au 18 décembre.
+- [30/12 11:43] Ouest-France — Un mois après la découverte d’ossements dans une commune des Côtes-d’Armor, la victime a été identifiée
+  https://www.ouest-france.fr/societe/faits-divers/un-mois-apres-la-decouverte-dossements-dans-une-commune-des-cotes-darmor-la-victime-a-ete-identifiee-69981660-03bd-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Fin novembre 2026, des ossements ont été découverts à Caulnes, commune située au sud de Dinan, dans les Côtes-d’Armor. Une expertise était en cours pour identifier la victime. Ce mercredi 30 décembre, Fabrice Trémel, le…
+- [30/12 11:41] Le Figaro — Lyon : encagoulés, deux individus « activement recherchés » après avoir incendié le local d’une église
+  https://www.lefigaro.fr/lyon/lyon-encagoules-deux-individus-activement-recherches-apres-avoir-incendie-le-local-d-une-eglise-20261230
+  Deux hommes encagoulés ont incendié mardi soir le local poubelle d’une église située dans le 6e arrondissement de Lyon. Le sinistre a été rapidement maîtrisé et les deux suspects sont activement recherchés par les force…
+- [30/12 11:36] Le Figaro — Cinéma : avec 189,8 millions d’entrées en France, 2026 établit la meilleure fréquentation en salles depuis le Covid
+  https://www.lefigaro.fr/cinema/cinema-avec-189-8-millions-d-entrees-en-france-2026-etablit-la-meilleure-frequentation-en-salles-depuis-le-covid-20261230
+  Portées par des blockbusters comme Spider-Man et L’Odyssée cet été, ainsi que par les productions françaises, les salles de cinéma voient leur fréquentation progresser de 18,5 % par rapport à 2025.
+- [30/12 11:32] franceinfo — Cyberattaques : 449 incidents recensés par le site FrenchBreaches en décembre, plus du double par rapport à novembre
+  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-449-incidents-recenses-par-le-site-frenchbreaches-en-decembre-plus-du-double-par-rapport-a-novembre_8349764.html#xtor=RSS-3-[lestitres]
+  Parmi les dernières attaques recensées par FrenchBreaches, les sites de l'Assemblée nationale et des élections législatives sont inaccessibles. Le site du laboratoire d'analyses médicales Synlab a été piraté mardi.
+- [30/12 11:26] Le Figaro — Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse
+  https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229
+  PORTRAIT - L’homme, considéré pendant longtemps comme un membre éminent de la bande criminelle de la Brise de mer, a été assassiné mardi, à Cannes, alors qu’il était au volant de sa voiture.
+- [30/12 11:18] franceinfo — Des huîtres plus petites et plus rares… Frappés par la sécheresse et la baisse du pouvoir d'achat, les ostréiculteurs craignent "la double peine"
+  https://www.franceinfo.fr/sante/alimentation/des-huitres-plus-petites-et-moins-abrares-frappes-par-la-secheresse-et-la-baisse-du-pouvoir-d-achat-les-ostreiculteurs-craignent-la-double-peine_8348804.html#xtor=RSS-3-[lestitres]
+  Frappés par la sécheresse de l'été 2026, les éleveurs d'huîtres ont perdu jusqu'à 30% de leur production. Malgré les bonnes ventes des fêtes de fin d'année, le secteur peine à compenser ces pertes.
+- [30/12 11:14] Ouest-France — Limaces, taupes, mulots... Ces animaux mal-aimés des jardiniers sont-ils vraiment nuisibles à la santé des cultures et des sols ?
+  https://www.ouest-france.fr/environnement/biodiversite/limaces-taupes-mulots-ces-animaux-mal-aimes-des-jardiniers-sont-ils-vraiment-nuisibles-a-la-sante-des-cultures-et-des-sols-40cfbfcd-09e7-41fe-91d9-8bfad0120302?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Mulots, taupes, limaces, escargots, cloportes… À vue courte d’humain, voilà une belle bande de pieds nickelés, de pilleurs de salades et de casseurs de gazon. Malotrus ? Billevesée ! Ces animaux-là ont, comme tout le mo…
 - [30/12 11:01] Ouest-France — Présidentielle 2027. Marine Le Pen condamnée à gagner pour bénéficier de l’immunité judiciaire
   https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-condamnee-a-gagner-pour-beneficier-de-limmunite-judiciaire-9d2cd116-0433-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Marine Le Pen est actuellement la favorite des sondages pour l’élection présidentielle de 2027 avec 31 % à 35 % des voix. Elle fait face à un recours en cassation concernant l’affaire des assistants parlementaires europ…
 - [30/12 11:01] Le Monde — Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »
   https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html
-  Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chausures et linge de maison « ne faisant pas l’objet d’une coll…
-- [30/12 11:00] Ouest-France — Cyril Hanouna devient la personnalité télé préférée des Français, selon un classement du Figaro TV Magazine
-  https://programmetv.ouest-france.fr/personnalites/cyril-hanouna/cyril-hanouna-devient-la-personnalite-tele-preferee-des-francais-selon-un-classement-du-figaro-tv-magazine-6f4e709c-042e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’animateur du groupe M6 détrône Cyril Féraud de la place d’animateur préféré des Français. Il devance Karine Le Marchand (M6), avec qui il était jusque-là brouillé, et Jean-Luc Reichmann (TF1) dans un classement établi…
-- [30/12 10:57] franceinfo — Des huîtres plus petites et plus rares… Frappés par la sécheresse et la baisse du pouvoir d'achat, les ostréiculteurs craignent "la double peine"
-  https://www.franceinfo.fr/sante/alimentation/des-huitres-plus-petites-et-moins-abrares-frappes-par-la-secheresse-et-la-baisse-du-pouvoir-d-achat-les-ostreiculteurs-craignent-la-double-peine_8348804.html#xtor=RSS-3-[lestitres]
-  Frappés par la sécheresse de l'été 2026, les éleveurs d'huîtres ont perdu jusqu'à 30% de leur production. Malgré les bonnes ventes des fêtes de fin d'année, le secteur peine à compenser ces pertes.
-- [30/12 10:57] Le Monde — Un lot de saumon fumé vendu par Intermarché fait l’objet d’un rappel en raison de la présence possible de Listériose
+  Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une col…
+- [30/12 10:57] Le Monde — Un lot de saumon fumé vendu par Intermarché fait l’objet d’un rappel en raison d’un risque de listériose
   https://www.lemonde.fr/societe/article/2026/12/30/un-lot-de-saumon-fume-vendu-par-intermarche-fait-l-objet-d-un-rappel-en-raison-de-la-presence-possible-de-listeriose_6826570_3224.html
   Vendu sous la marque « Capitaine Cook » dans toutes les enseignes du magasin en France, le lot a été commercialisé entre le 2 et le 18 décembre.
 - [30/12 10:56] franceinfo — Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard
@@ -148,45 +165,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 10:43] Le Figaro — «Peu de ministères sont au niveau requis» : face à l’intensification des cyberattaques, les inquiétantes failles de l’État
   https://www.lefigaro.fr/conjoncture/l-etat-a-la-peine-pour-proteger-ses-administrations-contre-les-cyberattaques-20261229
   DÉCRYPTAGE - Plan d’investissement, loi spécifique, unité de cyberdéfense… Alors que les intrusions se multiplient, et que les ministères sont trop souvent visés, le gouvernement cherche la parade dans un contexte budgé…
-- [30/12 10:40] Le Figaro — Recyclage des vêtements : le gouvernement durcit la réglementation, le secteur perplexe
-  https://www.lefigaro.fr/sciences/recyclage-des-vetements-le-gouvernement-durcit-la-reglementation-le-secteur-perplexe-20261230
-  À compter du 1er janvier 2027, la filière textile devra respecter un nouveau cahier des charges durcissant ses obligations de collecte et de recyclage. Une mesure qui ne fait pas l’unanimité parmi les fédérations du sec…
+- [30/12 10:41] franceinfo — Des vents à 115 km/h attendus pour le Nouvel An sur le littoral de Vendée et de Loire-Atlantique en raison de la tempête Eric
+  https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/ile-d-yeu/tempete-eric-des-vents-a-115-km-h-annonces-pour-le-nouvel-an-sur-le-littoral-de-vendee-et-loire-atlantique-3472925.html#xtor=RSS-3-[lestitres]
+  Le temps se dégrade au fur et à mesure de la semaine : de la pluie, de la fraîcheur et surtout des vents qui forcissent. Des pointes sont attendues entre 110 et 115 km/h sur la façade Atlantique. Des rafales à 95 km/h s…
 - [30/12 10:23] franceinfo — Un lot de saumon fumé vendu par Intermarché rappelé pour risque de listériose
   https://www.franceinfo.fr/sante/alimentation/un-lot-de-saumon-fume-vendu-par-intermarche-rappele-pour-risque-de-listeriose_8349578.html#xtor=RSS-3-[lestitres]
   Le site appelle les consommateurs à "ne plus consommer" le lot et à "rapporter le produit au point de vente". Les personnes qui l'auraient consommé et qui présenteraient des symptômes "sont invitées à consulter leur méd…
-- [30/12 10:19] Ouest-France — Transports : la hausse des tarifs contenue à 1,5 % pour les TGV classiques Inoui, les tarifs des TGV Ouigo n’augmenteront pas
-  https://www.ouest-france.fr/economie/transports/sncf/transports-la-hausse-des-tarifs-contenue-a-1-5-pourcent-pour-les-tgv-classiques-inoui-les-tarifs-des-tgv-ouigo-naugmenteront-pas-d953bc4a-042e-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La SNCF a dévoilé mardi 29 décembre sa politique tarifaire pour l’année 2027. Les tarifs des TGV classiques Inoui augmenteront de 1,5 %, ceux des TGV Ouigo restent stables.
 - [30/12 10:18] franceinfo — Le site de télépaiement des contraventions de nouveau accessible, quelques jours après une suspicion de cyberattaque
   https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-telepaiement-des-contraventions-de-nouveau-accessible-quelques-jours-apres-une-suspicion-de-cyberattaque_8349647.html#xtor=RSS-3-[lestitres]
   Le site était inaccessible depuis le 24 décembre, après une suspicion de cyberattaque. Un "délai de tolérance" avait été mis en place pour le paiement en ligne des amendes.
-- [30/12 10:17] Ouest-France — En Bretagne, 20 000 boîtes à galettes Sarrazen vendues en un an : maintenant, les petits formats débarquent !
-  https://www.ouest-france.fr/economie/entreprises/en-bretagne-20-000-boites-a-galettes-sarrazen-vendues-en-un-an-maintenant-les-petits-formats-debarquent-c326c054-fe14-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Ces boîtes de conservation biosourcées et fabriquées en Bretagne ont été victimes de leur succès en 2026. La créatrice de Sarrazen en a vendu deux fois plus que prévu. Et ce n’est pas fini : les modèles pour crêpes et g…
 - [30/12 10:08] Le Figaro — Présidentielle 2027 : «Le moment Lisnard est déjà passé», selon Franck Allisio (RN)
   https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-le-moment-lisnard-est-deja-passe-selon-franck-allisio-rn-20261230
   Le député RN des Bouches-du-Rhône estime que le candidat Nouvelle Énergie s’inscrit dans la continuité du macronisme et lui prédit un score à la présidentielle «entre 10 et 15%».
-- [30/12 10:00] Ouest-France — Réveillon du Nouvel an : les Français prévoient de boire moins d’alcool qu’en 2025, sauf ceux qui prendront le volant
-  https://www.ouest-france.fr/societe/alcool/reveillon-du-nouvel-an-les-francais-prevoient-de-boire-moins-dalcool-quen-2025-sauf-ceux-qui-prendront-le-volant-258b3d4c-0379-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Selon le baromètre de l’association Prévention Routière, dévoilé ce mercredi 30 décembre, le nombre moyen de verres d’alcool que les Français prévoient de consommer au réveillon a diminué de près d’un quart en dix ans.…
-- [30/12 10:00] Ouest-France — La cuillère que bébé lance à terre ? Une vraie expérience scientifique
-  https://www.ouest-france.fr/education/parents-enfants/la-cuillere-que-bebe-lance-a-terre-une-vraie-experience-scientifique-4ebb238e-f254-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Une cuillère pleine de purée jetée au sol, c’est drôle un moment mais ça peut vite agacer. Pourtant, le jeu est une expérience scientifique à hauteur de bébé.
-- [30/12 09:54] Le Monde — Le patron de l’IA de Meta, Alexandr Wang, s’excuse après avoir qualifié les humains d’« attardés »
-  https://www.lemonde.fr/pixels/article/2026/12/30/le-patron-de-l-ia-de-meta-alexandr-wang-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_6826566_4408996.html
-  « On est vraiment des attardés. Les humains sont tellement stupides. L’IA sera à coup sûr meilleure que les humains pour monter des entreprises », avait lancé le dirigeant de 29 ans l’été dernier devant des fondateurs d…
 - [30/12 09:42] Le Figaro — Une consommation modérée d’alcool contribue-t-elle à vivre plus longtemps ?
   https://sante.lefigaro.fr/mieux-etre/nutrition-aliments/une-consommation-moderee-d-alcool-contribue-t-elle-a-vivre-plus-longtemps-20261230
   DÉCRYPTAGE - Une nouvelle étude suédoise suggère qu’une consommation modérée d’alcool pourrait avoir un effet protecteur sur la santé. Le Figaro a interrogé des spécialistes pour mieux comprendre ces résultats.
-- [30/12 09:35] franceinfo — "Le coût d'une attaque a drastiquement diminué" : pourquoi les cyberattaques se multiplient en cette fin d’année
-  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]
-  Entre le développement d'IA spécialisées en cyberattaques, la découverte régulière de failles de sécurité critiques et la persistance de vulnérabilités élémentaires, tous les ingrédients sont réunis pour un raz-de-marée…
-- [30/12 09:33] franceinfo — "Tout appareil connecté à internet peut servir de porte d'entrée à une attaque", alerte l'Agence européenne de cybersécurité à propos des cadeaux de Noël
-  https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html#xtor=RSS-3-[lestitres]
-  Quelques semaines après la cyberattaque qui a frappé les réfrigérateurs de supermarchés dans plusieurs pays européens, Dimitra Liveri, cheffe du département "Résilience des systèmes critiques" à l'Agence européenne de c…
-- [30/12 09:20] Le Figaro — Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse
-  https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229
-  PORTRAIT - L’homme, considéré pendant longtemps comme un membre éminent de la bande criminelle de la Brise de mer, a été assassiné mardi, à Cannes, alors qu’il était au volant de sa voiture.
 - [30/12 08:30] Le Monde — Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin
   https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html
   Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 2…
@@ -196,9 +189,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 08:00] Le Figaro — «Les Français ne veulent plus de nous !» : Stéphane Fouks, l’oracle des puissants à l’heure du crépuscule des élites
   https://www.lefigaro.fr/elections/presidentielles/les-francais-ne-veulent-plus-de-nous-stephane-fouks-l-oracle-des-puissants-a-l-heure-du-crepuscule-des-elites-20261230
   LES STRATÈGES DE L’OMBRE (3/5) - Selon le vice-PDG de Havas et ancien communicant de Jospin et de Strauss-Kahn, l’ancien monde, « celui des experts, des élites, de l’écrit et de l’entre-soi », a péri. Et les politiques…
-- [30/12 07:24] Le Figaro — Trente-cinq millions de propriétaires pourraient avoir été piratés après la cyberattaque des services du cadastre
-  https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229
-  Selon «un document technique» obtenu par le site spécialisé FrenchBreaches, un pirate a revendiqué le vol de 81 millions d’enregistrements du cadastre, parmi lesquels 35 millions «d’identifiants associés à des personnes…
 - [30/12 06:55] Le Monde — Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »
   https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html
   Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé…
@@ -208,9 +198,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 06:21] franceinfo — Les sites de l'Assemblée nationale et des élections législatives piratés
   https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-%5Bpolitique%5D
   Les deux sites ont été l'objet d'une cyberattaque dans la nuit de mardi à mercredi et sont depuis inaccessibles.
-- [30/12 06:00] Le Monde — A Aix-les-Bains, l’immobilier résiste en dépit de prix élevés
-  https://www.lemonde.fr/economie/article/2026/12/30/a-aix-les-bains-l-immobilier-resiste-en-depit-de-prix-eleves_6826554_3234.html
-  Les demandes d’acheteurs venus d’Annecy et de Chambéry soutiennent le marché de la commune savoyarde.
 - [30/12 05:30] Le Monde — Présidentielle 2027 : les contraintes que créent les nouvelles dates du scrutin
   https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html
   Au-delà des difficultés logistiques, l’avancement d’une semaine des dates du scrutin présidentiel, aux 11 et 25 avril, allonge le délai qui devrait séparer l’élection du successeur d’Emmanuel Macron de sa prise officiel…
@@ -220,9 +207,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 05:00] Le Monde — La France à l’heure du déclassement : le logement, pierre angulaire du sentiment de relégation
   https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html
   « La peur du déclassement français » (4/10). Taux d’intérêt, coût des constructions, fin des niches fiscales… il n’a jamais été aussi compliqué d’accéder à la propriété en France.
-- [29/12 21:37] Le Figaro — Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo
-  https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-soutien-de-david-lisnard-guillaume-kasbarian-fixe-une-ligne-rouge-au-ralliement-de-sarah-knafo-20261229
-  Le député macroniste, désormais en soutien de la candidature de David Lisnard à la présidentielle, a estimé que l’alliance européenne de Sarah Knafo avec l’AfD pourrait bloquer un ralliement au candidat Nouvelle Énergie.
 - [29/12 20:14] Le Figaro — Narcotrafiquant libéré par erreur : la mécanique d’un fiasco judiciaire
   https://www.lefigaro.fr/actualite-france/narcotrafiquant-libere-par-erreur-la-mecanique-d-un-fiasco-judiciaire-20261229
   RÉCIT - Une succession d’erreurs humaines a conduit Mouez Kattoursi dehors, alors qu’il était incarcéré dans l’une des prisons les plus sécurisées de France. Il s’est totalement volatilisé depuis.
@@ -241,6 +225,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/12 09:00] Le Figaro — Intelligence artificielle : quand la disparition annoncée des métiers paralyse les jeunes
   https://www.lefigaro.fr/actualite-france/intelligence-artificielle-quand-la-disparition-annoncee-des-metiers-paralyse-les-jeunes-20261229
   DÉCRYPTAGE - Avec le spectre des tâches, voire des métiers « automatisables », les jeunes peinent à se projeter dans le monde professionnel, d’autant que leur scolarité apparaît déconnectée de ces enjeux. Mais certains…
+- [29/12 08:46] franceinfo — REPORTAGE. "Un des axes majeurs dans les prochains mois" : après les frappes à Cuba, ces militants de gauche craignent la "soumission" de la France face aux Etats-Unis avant la présidentielle
+  https://www.franceinfo.fr/politique/parti-communiste-francais/la-question-de-la-soumission-face-aux-etats-unis-est-un-des-axes-majeurs-dans-les-prochains-mois-apres-les-frappes-a-cuba-ces-militants-de-gauche-s-interrogent-avant-la-presidentielle-en-france_8348168.html#xtor=RSS-3-%5Bpolitique%5D
+  Plus de 5 000 personnes étaient présentes sur la place de la République, à Paris, d'après le Parti communiste français, à l'initiative d'une mobilisation, lundi, aux côtés de la France insoumise. Dans la foule, des Cuba…
 - [29/12 08:00] Le Figaro — «À 3 mois, ce bébé regarde un écran 8 heures par jour» : à l’hôpital de Bondy, le pédiatre Sylvie Dieu Osika tente de sevrer les très jeunes addicts aux écrans
   https://www.lefigaro.fr/actualite-france/a-3-mois-ce-bebe-regarde-un-ecran-8-heures-par-jour-a-l-hopital-de-bondy-le-pediatre-sylvie-dieu-osika-tente-de-sevrer-les-tres-jeunes-addicts-aux-ecrans-20261229
   REPORTAGE VIDÉO - Le docteur Dieu Osika reçoit depuis 2019, à l’hôpital Jean-Verdier, de tout jeunes enfants dont une surexposition aux écrans est suspectée d’avoir créé des retards de développement. Le Figaro a suivi d…
@@ -252,6 +239,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   « La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de…
 
 ## Gendarmerie-police-justice
+- [30/12 11:42] franceinfo — Joseph Menconi, figure du banditisme corse, a été abattu dans les rues de Cannes
+  https://www.franceinfo.fr/france/corse/joseph-menconi-figure-du-banditisme-corse-a-ete-abattu-dans-les-rues-de-cannes_8349641.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Joseph Menconi, figure du grand banditisme corse, a été abattu au volant de sa voiture dans un règlement de comptes à Cannes, mardi 29 décembre. L’auteur des coups de feu serait également un membre du grand banditisme.
+- [30/12 11:29] franceinfo — Une jeune femme meurt écrasée par une porte de parking à Nantes, les pompiers impuissants
+  https://www.franceinfo.fr/faits-divers/une-jeune-femme-meurt-ecrasee-par-une-porte-de-parking-a-nantes-les-pompiers-impuissants_8349758.html#xtor=RSS-3-[lestitres]
+  Alors qu'elle quittait son lieu de travail en sortant par le parking, la victime s'est retrouvée coincée par la lourde porte se refermant latéralement. Une enquête est ouverte et l'inspection du travail a été saisie.
+- [30/12 11:27] Ouest-France — Après des insultes lors d’un live TikTok, un homme grièvement blessé au couteau et son agresseur recherché en Essonne
+  https://www.ouest-france.fr/faits-divers/agression/apres-des-insultes-lors-dun-live-tiktok-un-homme-grievement-blesse-au-couteau-et-son-agresseur-recherche-en-essonne-2b91e6fc-043a-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Un différend sur TikTok pourrait être à l’origine d’une agression au couteau, qui est survenue dimanche 27 décembre à Évry-Courcouronnes (Essonne). Un homme âgé de 27 ans a été hospitalisé dans un état critique. Son agr…
+- [30/12 11:15] Ouest-France — Féminicide de Laure Feuillet en Normandie : son ex-conjoint renonce à faire appel de sa condamnation à la réclusion criminelle à perpétuité
+  https://www.ouest-france.fr/faits-divers/feminicide/feminicide-de-laure-feuillet-en-normandie-son-ex-conjoint-renonce-a-faire-appel-de-sa-condamnation-a-la-reclusion-criminelle-a-perpetuite-31bc961c-0430-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Hugo Delperié a été reconnu coupable du féminicide de son ex-conjointe Laure Feuillet et condamné à la réclusion criminelle à perpétuité par la cour d’assises du Calvados, le 17 décembre 2026. Dix jours après son procès…
 - [30/12 09:54] franceinfo — Le navigateur Kevin Escoffier, condamné pour agressions sexuelles, renonce à faire appel
   https://www.franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-pour-agressions-sexuelles-renonce-a-faire-appel_8349056.html#xtor=RSS-3-%5Bfaits-divers%5D
   Le skippeur breton a été condamné mi-décembre à deux ans de prison avec sursis pour des agressions sexuelles sur deux femmes. A l'audience, il avait rejeté toutes les accusations portées contre lui.
@@ -303,15 +302,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [29/12 15:28] franceinfo — Disparition de Joy Valentin : l'autopsie confirme l'origine accidentelle de la mort, des analyses biologiques toujours en cours
   https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-des-analyses-biologiques-toujours-en-cours_8348651.html#xtor=RSS-3-%5Bfaits-divers%5D
   Les analyses complémentaires permettront de "confirmer de manière certaine que le corps retrouvé est bien celui de la jeune fille", annonce le parquet de Nancy.
-- [29/12 15:28] franceinfo — Mort de Joy Valentin : l'autopsie confirme son "origine accidentelle"
-  https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/mort-de-joy-valentin-l-autopsie-confirme-son-origine-accidentelle_8348681.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Les constatations sont "compatibles avec un déc*s par n0yade", a annoncé le parquet de Nancy mardi 29 décembre. "Le médecin légiste n’a constaté aucune lésion traumatique suspecte ce qui exclut l’intervention d’un tiers…
 - [29/12 15:11] Le Monde — Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy
   https://www.lemonde.fr/societe/article/2026/12/29/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-annonce-le-parquet-de-nancy_6826263_3224.html
   Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance…
-- [29/12 15:11] franceinfo — Figure importante du narcotrafic, détenu dans un quartier de haute sécurité… Qui est Mouez Kattoursi, qui s'est volatilisé après avoir été remis en liberté surveillée ?
-  https://www.franceinfo.fr/faits-divers/figure-importante-du-narcotrafic-detenu-dans-un-quartier-de-haute-securite-qui-est-mouez-kattoursi-qui-s-est-volatilise-apres-avoir-ete-remis-en-liberte-surveillee_8348540.html#xtor=RSS-3-%5Bfaits-divers%5D
-  L'un des plus importants narcotrafiquants français a été remis en liberté surveillée après une erreur de juges, le 10 décembre. Bien qu'équipé d'un bracelet électronique, il a disparu depuis le 26 décembre.
 - [29/12 15:08] Le Monde — « Erstein aux Ersteinois » : après un courrier raciste envoyé à un habitant d’une commune d’Alsace, le gouvernement saisit la justice
   https://www.lemonde.fr/societe/article/2026/12/29/un-habitant-d-une-commune-en-alsace-recoit-un-courrier-raciste-aurore-berge-saisit-la-justice_6826261_3224.html
   Un père de famille résidant à Erstein, dans le Bas-Rhin, a reçu, peu avant Noël, cette lettre anonyme. Selon une copie qui circule sur les réseaux sociaux, celle-ci commence par les mots « Sale nègre » et s’achève par u…
@@ -326,4 +319,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Les investigations menées par la DGSI ont par ailleurs montré que le jeune homme était aussi lié à deux attaques informatiques au préjudice du centre hospitalier de Perpignan et du lycée Jeanne-Delanoue de Cholet.
 
 ## Diagnostic
-- Tri : 15 article(s) écartés (sport, culture…), 2 renvoyé(s) vers International
+- Tri : 15 article(s) écartés (sport, culture…), 3 renvoyé(s) vers International
