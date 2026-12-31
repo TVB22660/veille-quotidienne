@@ -1,127 +1,112 @@
-VEILLE — généré le 2026-12-31 05:34 (heure de Paris)
+VEILLE — généré le 2026-12-31 09:43 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [31/12 05:32] Ouest-France — Au moins deux morts et plusieurs blessés en Équateur dans le crash d’un avion militaire
-  https://www.ouest-france.fr/monde/equateur/au-moins-deux-morts-et-plusieurs-blesses-en-equateur-dans-le-crash-dun-avion-militaire-3ae2d840-04cc-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un avion militaire équatorien s’est écrasé en sortie de l’aéroport de Cuenca, provoquant un incendie dans un quartier d’habitations. Des opérations de recherche et de sauvetage, mais au moins deux décès sont déjà à dépl…
+- [31/12 09:18] Le Monde — Réveillon du Nouvel An : 93 000 membres des forces de sécurité mobilisés, annonce Laurent Nuñez
+  https://www.lemonde.fr/politique/article/2026/12/31/reveillon-du-nouvel-an-93-000-membres-des-forces-de-securite-mobilises-annonce-laurent-nunez_6826956_823448.html
+  Le ministre de l’intérieur a mis en garde, sur BFM-TV, les éventuels fauteurs de troubles : « Le dispositif policier est très opérationnel et sera très réactif. »
+- [31/12 09:17] Le Figaro — Réveillon du Nouvel an : 93.000 forces de sécurité intérieure mobilisées en France ce jeudi soir, annonce Laurent Nunez
+  https://www.lefigaro.fr/actualite-france/reveillon-du-nouvel-an-93-000-forces-de-securite-interieure-mobilisees-en-france-ce-soir-annonce-laurent-nunez-20261231
+  Le ministre a mis en garde les «fauteurs de troubles» face à un dispositif «très important», supérieur à celui de l’an dernier.
+- [31/12 09:14] Le Figaro — À Sydney, ces touristes sont prêts à attendre seize heures pour admirer le feu d’artifice du Nouvel An
+  https://www.lefigaro.fr/voyages/a-sydney-ces-touristes-sont-prets-a-attendre-seize-heures-pour-admirer-le-feu-d-artifice-du-nouvel-an-20261231
+  Malgré la pluie, des milliers de visiteurs ont investi dès ce jeudi matin les rives de la baie de Sydney. Pour espérer photographier l’Opéra et le Harbour Bridge sous les feux de 2027, mieux vaut être matinal.
+- [31/12 09:12] franceinfo — Antonio Guterres, dont le mandat à l'ONU se termine, "a placé la barre très haut" en matière de lutte contre le réchauffement climatique, juge le Réseau action climat
+  https://www.franceinfo.fr/monde/onu/antonio-guterres-dont-le-mandat-a-l-onu-se-termine-a-place-la-barre-tres-haut-en-matiere-de-lutte-contre-le-rechauffement-climatique-juge-le-reseau-action-climat_8351012.html#xtor=RSS-3-[lestitres]
+  Le secrétaire général de l'ONU "a toujours politisé les rapports scientifiques du Giec ou les différents rapports qui nous rappelaient l'urgence climatique", salue Gaïa Febvre, porte-parole du Réseau action climat, jeud…
+- [31/12 09:11] Ouest-France — « C’est plus la fin d’un chapitre que d’une histoire » : Emmanuel Macron prononce ce jeudi soir ses derniers vœux du Nouvel An
+  https://www.ouest-france.fr/elections/presidentielle/cest-plus-la-fin-dun-chapitre-que-dune-histoire-emmanuel-macron-prononce-ce-jeudi-soir-ses-derniers-vux-du-nouvel-an-e6ba6a04-04ed-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Emmanuel Macron prononcera ses derniers vœux de Nouvel An ce jeudi à 20 h, marquant la fin de son mandat actuel. L’allocution devrait être concise et se projeter sur les défis futurs (Europe, Ukraine, économie) plutôt q…
+- [31/12 09:10] Le Figaro — Détroit d’Ormuz : l’Iran affirme que 13 navires ont heurté des mines ces deux dernières nuits
+  https://www.lefigaro.fr/international/detroit-d-ormuz-l-iran-affirme-que-13-navires-ont-heurte-des-mines-ces-deux-dernieres-nuits-20261231
+  Selon l’armée iranienne, les bâtiments concernés sont entrés dans un secteur interdit à la navigation sans coordination préalable avec ses forces, dans une zone située à l’est du détroit d’Ormuz.
+- [31/12 09:09] Le Figaro — Nouvel An : face aux risques de pillages et de violences urbaines, policiers et gendarmes mobilisés en nombre
+  https://www.lefigaro.fr/actualite-france/nouvel-an-90-000-policiers-et-gendarmes-mobilises-pour-securiser-le-reveillon-20261230
+  RÉCIT - Alors que les islamistes appellent à des « attaques solitaires » pour frapper la France, Laurent Nuñez a annoncé la mise en place d’un dispositif de sécurité «très important». Au total, 93.000 policiers et genda…
+- [31/12 09:05] Ouest-France — EN IMAGES. Inondations, forte chute de neige… Une tempête s’abat sur la Californie avant le Nouvel an
+  https://www.ouest-france.fr/meteo/tempete/en-images-inondations-forte-chute-de-neige-une-tempete-sabat-sur-la-californie-avant-le-nouvel-an-68cd18ac-04e9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Depuis le 29 décembre, une tempête parcourt la Californie. De fortes pluies et des tempêtes de neige en montagne se sont abattues mercredi 30 décembre sur de vastes régions de Californie, menaçant de gâcher les festivit…
+- [31/12 09:00] franceinfo — Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants d'envisager de quitter l'île
+  https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-[lestitres]
+  "Tous les citoyens américains présents à Cuba devraient limiter leur visibilité dans les lieux publics et envisager de rester chez eux", a aussi écrit l'ambassade américaine à Cuba sur le réseau social X.
+- [31/12 08:58] franceinfo — Nouvel An 2027 : 93 000 policiers et gendarmes mobilisés en France, annonce Laurent Nuñez, un peu plus que l'an dernier
+  https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-[lestitres]
+  Trois missions leur sont confiées : la "sécurisation" des "grands rassemblements de personnes dans l'espace public", la "lutte contre la délinquance", et la "lutte contre les violences urbaines dans certains quartiers",…
+- [31/12 08:56] Ouest-France — Réveillon du Nouvel An : Laurent Nuñez annonce un « gros dispositif » pour ce soir, avec le déploiement de 93 000 policiers et gendarmes
+  https://www.ouest-france.fr/politique/laurent-nunez/reveillon-du-nouvel-an-laurent-nunez-annonce-un-gros-dispositif-pour-ce-soir-avec-le-deploiement-de-93-000-policiers-et-gendarmes-261c5d6a-04ee-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le ministre de l’Intérieur a annoncé ce jeudi 31 décembre sur « BFMTV » que le dispositif de sécurité pour encadrer le réveillon de la Saint-Sylvestre serait « supérieur à celui de l’année dernière ». 93 000 membres des…
+- [31/12 08:55] franceinfo — Crans-Montana : "Il n'y a aucun risque" qu'un tel drame "arrive dans une discothèque" en France, estime l'Union des métiers et des industries de l'hôtellerie
+  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/crans-montana-il-n-y-a-aucun-risque-qu-un-tel-drame-arrive-dans-une-discotheque-en-france-estime-l-union-des-metiers-et-des-industries-de-l-hotellerie_8350997.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Tout est "survérifié et de manière périodique", assure Thierry Fontaine, président de la branche nationale cafés, bars, brasseries, établissements de nuit de l'Umih, jeudi sur franceinfo.
+- [31/12 08:47] Le Monde — En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés
+  https://www.lemonde.fr/international/article/2026/12/31/en-turquie-la-chute-d-un-autocar-de-tourisme-dans-un-ravin-fait-23-morts-et-25-blesses_6826954_3210.html
+  L’autocar, qui se rendait en Géorgie, tôt jeudi, pour célébrer le Nouvel An, a dérapé sur une route verglacée, quittant la chaussée.
+- [31/12 08:37] franceinfo — Un séisme de magnitude 6 s'est produit au large de Java, en Indonésie
+  https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-6-s-est-produit-au-large-de-java-en-indonesie_8350994.html#xtor=RSS-3-[lestitres]
+  Le tremblement de terre a endommagé plusieurs bureaux gouvernementaux dans les localités les plus proches de l'épicentre mais aucune victime n'a été signalée, a indiqué l'agence locale de gestion des catastrophes.
+- [31/12 08:08] franceinfo — Ukraine/Russie : Déluge de feu avant la trêve
+  https://www.franceinfo.fr/replay-magazine/franceinfo/le-22h-23h-info/ukraine-russie-deluge-de-feu-avant-la-treve_8350955.html#xtor=RSS-3-%5Bmonde%5D
+  La trêve va-t-elle tenir entre l'Ukraine et la Russie ? Un nouveau cessez-le-feu de 48 heures est entré en vigueur mercredi 30 décembre au soir pour le Nouvel An. Un répit pour des millions d'Ukrainiens alors que les de…
+- [31/12 08:06] Le Monde — Bases d’espionnage russes et chinoises à Cuba : l’argument peu étayé des frappes américaines
+  https://www.lemonde.fr/international/article/2026/12/31/bases-d-espionnage-russes-et-chinoises-a-cuba-l-argument-peu-etaye-des-frappes-americaines_6826953_3210.html
+  Washington accuse La Havane d’abriter des bases d’espionnage non loin de la Floride. Si un faisceau d’indices suggère le rôle de Pékin dans l’installation de sites d’écoute, rien ne permet de prouver de façon certaine,…
+- [31/12 08:00] franceinfo — La Grèce interdit les réseaux sociaux aux moins de 15 ans
+  https://www.franceinfo.fr/internet/reseaux-sociaux/la-grece-interdit-les-reseaux-sociaux-aux-moins-de-15-ans_8350559.html#xtor=RSS-3-%5Bmonde%5D
+  La Grèce va interdire les réseaux sociaux pour les moins de 15 ans. Comment le pays va-t-il procéder ?
+- [31/12 08:00] Le Figaro — La grande inquiétude des familles des prisonniers arméniens détenus à Bakou dans des conditions terribles
+  https://www.lefigaro.fr/international/la-grande-inquietude-des-familles-des-prisonniers-armeniens-detenus-a-bakou-dans-des-conditions-terribles-20261231
+  REPORTAGE - Depuis que son armée a chassé 100 000 Arméniens d’Artsakh-Haut Karabakh de leur pays en 2023, l’Azerbaïdjan affiche sa volonté d’avancer vers la paix avec l’Arménie. Dans leurs négociations, les dirigeants d…
+- [31/12 08:00] Le Figaro — «J’ai une revanche à prendre sur la vie» : l’inébranlable détermination d’Hugo Hare, footballeur grand brûlé de Crans-Montana
+  https://www.lefigaro.fr/actualite-france/j-ai-une-revanche-a-prendre-sur-la-vie-l-inebranlable-determination-d-hugo-hare-footballeur-grand-brule-de-crans-montana-20261231
+  PORTRAIT – Grièvement brûlé dans l’incendie du Constellation, Hugo Hare a vu son rêve de devenir footballeur professionnel brutalement contrarié. Un an après le drame, malgré les longues heures de rééducation et le trau…
+- [31/12 07:34] franceinfo — En Allemagne, une pétition pour interdire les feux d'artifice privés pendant le Nouvel An récolte plus de trois millions de signatures
+  https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-une-petition-pour-interdire-les-feux-d-artifice-prives-pendant-le-nouvel-an-recolte-plus-de-trois-millions-de-signatures_8350208.html#xtor=RSS-3-%5Bmonde%5D
+  Presque considérés comme une tradition, ces engins pyrotechniques sont jugés dangereux par le syndicat de police à l'origine de la pétition. Il réclame leur interdiction.
+- [31/12 07:06] franceinfo — "Toute sa carrière a été guidée par cette idée" : Marco Rubio, le secrétaire d'Etat américain d'origine cubaine qui rêve de renverser le régime castriste
+  https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/toute-sa-carriere-a-ete-guidee-par-cette-idee-marco-rubio-le-secretaire-d-etat-americain-d-origine-cubaine-qui-reve-de-renverser-le-regime-castriste_8349698.html#xtor=RSS-3-%5Bmonde%5D
+  Le chef de la diplomatie américaine, dont les parents ont fui l'île en 1956, a justifié les frappes de lundi au nom de la sécurité nationale des Etats-Unis. Elles pourraient aussi lui servir à assouvir des ambitions pol…
+- [31/12 07:05] franceinfo — "On ne peut plus rien nous rendre" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents
+  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/on-ne-peut-plus-rien-nous-rendre-un-an-apres-la-mort-de-leo-dans-l-incendie-de-crans-montana-l-impossible-deuil-de-ses-parents_8331675.html#xtor=RSS-3-%5Bfaits-divers%5D
+  Dominique et Anne-Martine Sanglard ont perdu leur fils de 21 ans dans l'incendie du bar Le Constellation, en Suisse, lors du réveillon du Nouvel An 2026. Ils racontent à franceinfo une année de douleur, de colère, mais…
+- [31/12 06:59] Le Monde — EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir
+  https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html
+  Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Il couvre « l’entièreté du territoire ukrainien et les eaux de la mer Noire », selon l’état-major ukraini…
+- [31/12 06:33] Le Monde — A Cuba, des opposants interpellés tandis que le président Miguel Diaz-Canel appelle à résister à Washington
+  https://www.lemonde.fr/international/article/2026/12/31/a-cuba-des-opposants-interpelles-tandis-que-miguel-diaz-canel-appelle-a-resister-a-washington_6826947_3210.html
+  Depuis les bombardements américains sur La Havane, lundi 28 décembre, l’arrestation de plusieurs figures de la dissidence fait craindre aux organisations de défense des droits humains un durcissement de la répression à…
+- [31/12 06:00] Le Monde — Les Bulgares et les Roumains se voient comme des « citoyens européens de seconde zone », vingt ans après leur entrée dans l’UE
+  https://www.lemonde.fr/international/article/2026/12/31/les-bulgares-et-les-roumains-se-voient-comme-des-citoyens-europeens-de-seconde-zone-vingt-ans-apres-leur-entree-dans-l-ue_6826852_3210.html
+  Membres de l’Union européenne depuis 2007, la Bulgarie et la Roumanie sont confrontées à l’euroscepticisme grandissant de leur population. A l’image de ce qu’éprouvent les habitants de Roussé et de Giurgiu, deux villes…
+- [31/12 06:00] Le Figaro — «Elle n’a pas atteint ses objectifs mais a été utile» : quel bilan pour la Finul, qui va disparaître après 48 ans de présence au Sud Liban ?
+  https://www.lefigaro.fr/international/elle-n-a-pas-atteint-ses-objectifs-mais-a-ete-utile-quel-bilan-pour-la-finul-qui-va-disparaitre-apres-48-ans-de-presence-au-sud-liban-20261231
+  ENTRETIEN - La force de maintien de la paix des Nations unies entame son retrait progressif du Liban ce jeudi 31 décembre 2026. Elle est arrivée au pays du Cèdre en 1978 après une invasion israélienne. Près de cinquante…
 - [31/12 05:30] Le Monde — Dans les Etats baltes, la menace russe soude de plus en plus les sociétés
   https://www.lemonde.fr/international/article/2026/12/31/dans-les-etats-baltes-la-menace-russe-soude-de-plus-en-plus-les-societes_6826783_3210.html
   « Les Baltes dans le viseur de Moscou » (2/3). La propagande active de Moscou vise surtout les russophones de Lettonie et d’Estonie et, dans une moindre mesure, ceux de Lituanie où ils sont moins nombreux, mais avec une…
-- [31/12 05:30] Le Monde — Décembre, le mois du Carpe diem en Afrique du Sud
-  https://www.lemonde.fr/afrique/article/2026/12/31/decembre-le-mois-du-carpe-diem-en-afrique-du-sud_6826784_3212.html
-  A l’approche de la fin de l’année, le pays entre dans un nouveau rythme, fait de calme dans la capitale et de mouvements intenses de population liés aux grandes vacances d’été dans l’hémisphère Sud.
 - [31/12 05:30] Le Monde — Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre »
   https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html
   La commune du Valais, meurtrie par l’incendie qui a fait 41 morts et plus d’une centaine de blessés au bar Le Constellation, affronte une chute de son activité hôtelière. Les acteurs locaux cherchent le ton juste pour r…
+- [31/12 05:30] Le Monde — « Ke Dezemba, boss ! » : en décembre, l’Afrique du Sud change de visage
+  https://www.lemonde.fr/afrique/article/2026/12/31/decembre-le-mois-du-carpe-diem-en-afrique-du-sud_6826784_3212.html
+  A l’approche de la fin de l’année, le pays entre dans un nouveau rythme, fait de calme à Johannesburg et de mouvements intenses de population liés aux grandes vacances d’été dans l’hémisphère Sud.
 - [31/12 05:29] Le Monde — « C’est presque de l’esclavage à rebours » : enquête sur les expulsions de migrants en Afrique par l’administration Trump
   https://www.lemonde.fr/afrique/article/2026/12/31/c-est-presque-de-l-esclavage-a-rebours-enquete-sur-les-expulsions-de-migrants-en-afrique-par-l-administration-trump_6826780_3212.html
   « Afrique, les expulsés de Trump » (1/4). En renvoyant des ressortissants étrangers vers des « pays tiers », Washington fabrique des clandestins d’Etat, privés de droits et dépouillés de leur identité. Objectif : décour…
-- [31/12 05:02] Ouest-France — Guerre en Ukraine. Début de la deuxième trêve, frappes dans les deux camps juste avant le cessez-le-feu… Le point sur la nuit
-  https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-deuxieme-treve-frappes-dans-les-deux-camps-juste-avant-le-cessez-le-feu-le-point-sur-la-nuit-37be51c6-0413-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Le deuxième cessez-le-feu conclu par ‌Moscou et Kiev ⁠sous l’égide des États-Unis est entré en vigueur mercredi soir, mais les belligérants ont indiqué qu’ils réagiraient « de manière appropriée » en cas de violation de…
-- [31/12 04:56] Le Figaro — EN DIRECT - Frappes à Cuba : les États-Unis suggèrent à leurs ressortissants d’envisager de quitter l’île
-  https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230
-  L’attaque américaine de lundi, la première contre Cuba depuis le débarquement raté de la baie des Cochons en 1961, a déclenché un tollé international.
-- [31/12 04:41] Le Figaro — Australie : les magasins Woolworths évaluent à 647 millions de dollars leur manque à gagner après la cyberattaque
-  https://www.lefigaro.fr/conjoncture/australie-les-magasins-woolworths-evaluent-a-647-millions-de-dollars-leur-manque-a-gagner-apres-la-cyberattaque-20261231
-  Le géant australien de la grande distribution a vu ses ventes en ligne paralysées et son approvisionnement perturbé à la suite d’une cyberattaque début décembre.
-- [31/12 04:21] Le Figaro — Indonésie : un séisme de magnitude 6,1 ressenti au large de Java, pas d'alerte au tsunami
-  https://www.lefigaro.fr/international/indonesie-un-seisme-de-magnitude-6-1-ressenti-au-large-de-java-pas-d-alerte-au-tsunami-20261231
-  Aucun dégât ni victime n’ont été signalés dans l’immédiat, mais la secousse a été fortement ressentie dans la grande ville de Yogyakarta.
-- [31/12 04:14] Le Figaro — Donald Trump oppose son veto à une loi protégeant des sites amérindiens
-  https://www.lefigaro.fr/international/donald-trump-oppose-son-veto-a-une-loi-protegeant-des-sites-amerindiens-20261231
-  Le président américain s’est opposé mercredi à un texte adopté à l’unanimité par les deux chambres du Congrès, à quelques jours de l’entrée en fonction de la nouvelle majorité démocrate.
-- [31/12 04:10] Ouest-France — Frappe de drones au Soudan sur un hôtel dans une ville près de la frontière éthiopienne, un caméraman tué
-  https://www.ouest-france.fr/monde/soudan/frappe-de-drones-au-soudan-sur-un-hotel-dans-une-ville-pres-de-la-frontiere-ethiopienne-un-cameraman-tue-ad6f26ae-04b6-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Un hôtel de la ville de Gedaref, dans l’est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, laquelle a aussi tué un caméraman de la chaîne Al Jazeera, alors que Khartoum reproche à l’…
-- [31/12 02:18] Le Monde — Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés
+- [31/12 02:18] Le Monde — Au moins 37 morts liées à une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés
   https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html
-  Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’au…
-- [31/12 02:16] Le Figaro — Guerre en Iran : Donald Trump réunit ses conseillers à Mar-a-Lago et envisage de nouvelles frappes
-  https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231
-  Selon Axios et CBS, le président américain a convoqué de hauts responsables, mercredi, en Floride. Aucune décision n’aurait encore été prise.
-- [31/12 00:51] Ouest-France — Explosion dans une usine en Serbie : le bilan humain s’alourdit à 21 morts
-  https://www.ouest-france.fr/europe/serbie/explosion-dans-une-usine-en-serbie-le-bilan-humain-salourdit-a-21-morts-a1bd1c92-04a9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Près de trois semaines après la série d’explosions dans une usine d’armement dans la banlieue de Belgrade, une vingt-et-unième victime a été ajoutée au bilan, lequel compte également 1 800 blessés.
-- [31/12 00:12] Ouest-France — Attaques djihadistes meurtrières au Mozambique contre des chrétiens, condamnations internationales
-  https://www.ouest-france.fr/monde/mozambique/attaques-djihadistes-meurtrieres-au-mozambique-contre-des-chretiens-condamnations-internationales-21a23af0-04a0-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Plusieurs attaques terroristes mortelles ont été menées, par des groupes affiliés au mouvement djihadiste État islamique, contre des communautés chrétiennes mozambicaines à l’occasion des fêtes de Noël.
+  Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures que l’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l…
 - [31/12 00:12] Le Monde — Philomena Lee, militante pour les droits des victimes d’adoptions forcées en Irlande, est morte
   https://www.lemonde.fr/international/article/2026/12/31/philomena-lee-militante-pour-les-droits-des-victimes-d-adoptions-forcees-en-irlande-est-morte-a-l-age-de-93-ans_6826647_3210.html
   Tombée enceinte à 18 ans, elle avait été envoyée dans un foyer pour mères célibataires, où son fils lui avait été retiré contre sa volonté puis remis à une famille catholique aux Etats-Unis. Son histoire avait été porté…
-- [30/12 23:55] franceinfo — Frappes américaines à Cuba : le président cubain, Miguel Diaz-Canel, assure que son pays n'est pas "disposé" à "s'agenouiller devant l'empire"
-  https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]
-  Deux jours après les frappes américaines sur des sites militaro-industriels en zone portuaire à La Havane, le président de Cuba a assuré que les drones cubains n'ont représenté une menace "à aucun moment".
-- [30/12 23:54] franceinfo — Guerre en Ukraine : le Kremlin envisage "un nouveau cycle de négociations" sous médiation américaine en janvier à Abou Dhabi
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-[lestitres]
-  Moscou a annoncé la tenue de ces nouvelles discussions à la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine qui a duré une quarantaine de minutes.
-- [30/12 23:50] franceinfo — Aux Etats-Unis : faire payer l'accès à Truth Social est probablement inconstitutionnel, selon un juge fédéral
-  https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html#xtor=RSS-3-[lestitres]
-  La plateforme de Donald Trump propose aux investisseurs de débourser jusqu'à 100 000 dollars par mois pour obtenir les messages du président américain, avec une légère avance sur le grand public.
-- [30/12 23:21] franceinfo — En 2027, la Grèce va serrer la vis face aux réseaux sociaux
-  https://www.franceinfo.fr/monde/grece/en-2027-la-grece-va-serrer-la-vis-face-aux-reseaux-sociaux_8350511.html#xtor=RSS-3-%5Bmonde%5D
-  À partir du 1er janvier 2027, la Grèce veut interdire les réseaux sociaux aux moins de 15 ans. Pour faire respecter cette mesure, le gouvernement a développé une application permettant de vérifier l’âge des utilisateurs…
-- [30/12 23:19] franceinfo — Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur
-  https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-[lestitres]
-  La journée avant la trêve a été marquée par de nombreuses frappes. L'Ukraine comme la Russie ont par ailleurs annoncé leur intention de répliquer en cas de violation par la partie adverse.
-- [30/12 23:16] franceinfo — "J'ai l'impression qu'on minimise jusqu'au bout mes blessures" : les victimes oubliées de Crans-Montana
-  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/j-ai-l-impression-qu-on-minimise-jusqu-au-bout-mes-blessures-les-victimes-oubliees-de-crans-montana_8350454.html#xtor=RSS-3-[lestitres]
+- [30/12 23:16] franceinfo — VIDEO. "J'ai l'impression qu'on minimise jusqu'au bout mes blessures" : les victimes oubliées de Crans-Montana
+  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/j-ai-l-impression-qu-on-minimise-jusqu-au-bout-mes-blessures-les-victimes-oubliees-de-crans-montana_8350454.html#xtor=RSS-3-%5Bfaits-divers%5D
   Un an après l’incendie du bar Le Constellation, à Crans-Montana, certaines victimes peinent encore à se reconstruire. Brûlée et toujours marquée physiquement et psychologiquement, Camille s’est vu refuser une aide d’urg…
-- [30/12 23:08] Ouest-France — La Cour suprême du Brésil rejette la demande de réduction de peine de Jair Bolsonaro
-  https://www.ouest-france.fr/monde/bresil/jair-bolsonaro/la-cour-supreme-du-bresil-rejette-la-demande-de-reduction-de-peine-de-jair-bolsonaro-03bad89c-0498-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Condamné en 2025 à 27 années et trois mois de prison à l’issue de son procès pour tentative de coup d’État, l’ancien président brésilien Jair Bolsonaro a vu la Cour suprême rejeter sa demande de réduction de peine.
-- [30/12 22:59] franceinfo — Une formation arabe israélienne réclame une enquête de la Fifa après des chants racistes venus de supporters de foot
-  https://www.franceinfo.fr/monde/israel/une-formation-arabe-israelienne-reclame-une-enquete-de-la-fifa-apres-des-chants-racistes-venus-de-supporters-de-foot_8350490.html#xtor=RSS-3-%5Bmonde%5D
-  La Liste unifiée affirme que des fans du Beitar Jerusalem ont proféré mardi des slogans tels que "mort aux Arabes" ou "Puisse votre village brûler".
-- [30/12 22:40] franceinfo — Donald Trump veut négocier avec Cuba : qui sont les héritiers de la famille Castro ?
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/donald-trump-veut-negocier-avec-cuba-qui-sont-les-heritiers-de-la-famille-castro_8350472.html#xtor=RSS-3-%5Bmonde%5D
-  Donald Trump répète qu'il va éradiquer le communisme à Cuba et qu'il est en discussion avec le régime. Quels sont ses interlocuteurs ? La famille Castro tient-elle toujours les rênes du pouvoir ?
-- [30/12 22:26] Le Monde — EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir
-  https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html
-  Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année, et couvre « l’entièreté du territoire ukrainien et les eaux de la mer Noire », selon l’état-major ukraini…
 - [30/12 21:59] franceinfo — Les victimes oubliées de Crans-Montana
   https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/les-victimes-oubliees-de-crans-montana_8350538.html#xtor=RSS-3-%5Bfaits-divers%5D
   Un an après l’incendie de Crans- Montana qui a fait 41 m0rts et 115 blessés, la colère des victimes qui se voient refuser leurs indemnisations par les autorités. Camille a été brûlée à la main et souffre de choc post-tr…
-- [30/12 21:49] franceinfo — Au Liban, Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément
-  https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html#xtor=RSS-3-[lestitres]
-  La cargaison d'armes "visait à renforcer les capacités opérationnelles" du mouvement pro-iranien, selon l'armée israélienne. De son côté, l'armée libanaise n'a trouvé "aucune arme ni munition à l'intérieur" du véhicule.
-- [30/12 21:08] franceinfo — Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français
-  https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html#xtor=RSS-3-%5Bmonde%5D
-  Le gouvernement s'était opposé au texte, mais les Sages ont validé la disposition prévoyant une présomption incontestable d'exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans…
-- [30/12 21:02] Le Monde — Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes
-  https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html
-  Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les p…
-- [30/12 20:55] Le Monde — Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure
-  https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html
-  Indemnités de licenciement, contrats solaires, arrêts de travail, donations, taxe lapins, prêt à taux zéro… Après le passage du projet de loi de finances et du projet de loi de financement de la Sécurité sociale par le…
-- [30/12 20:39] Le Monde — Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans
-  https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html
-  Dans ses décisions, rendues mercredi, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée…
-- [30/12 20:20] Le Figaro — Fiscalité des indemnités de licenciement: le Conseil constitutionnel valide la mesure controversée
-  https://www.lefigaro.fr/conjoncture/fiscalite-des-indemnites-de-licenciement-le-conseil-constitutionnel-valide-la-mesure-controversee-20261230
-  Les «Sages» se sont prononcés sur une série de saisines des parlementaires sur des mesures du budget 2027. Ils rejettent la «taxe lapin» pour les patients.
-- [30/12 19:58] Le Monde — L’Italie suspend ses livraisons d’armes à l’Ukraine
-  https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html
-  Sous la pression de ses partenaires de coalition et d’une opinion de plus en plus sceptique sur le soutien à Kiev, Giorgia Meloni a accepté de suspendre les livraisons d’armes à l’armée ukrainienne jusqu’à des élections…
-- [30/12 19:20] Le Monde — Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures
-  https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html
-  L’institution de la rue de Montpensier, saisie par le premier ministre et plusieurs parlementaires après l’adoption de ces textes par 49.3, à la fin de décembre, a retoqué plusieurs mesures sans toucher au cœur des deux…
-- [30/12 19:18] Le Monde — Au moins 4 400 hommes, femmes et enfants sont morts ou ont disparu sur les voies migratoires maritimes en 2026, selon le HCR
-  https://www.lemonde.fr/international/article/2026/12/30/au-moins-4-400-morts-ou-disparus-sur-les-voies-migratoires-maritimes-en-2026-selon-le-hcr_6826633_3210.html
-  Sur la voie de la Méditerranée orientale, le nombre de morts et de disparus a presque doublé entre janvier et novembre par rapport à 2025 pour la même période, atteignant son niveau le plus élevé depuis plus de dix ans.
-- [30/12 19:00] Le Monde — A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien
-  https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html
-  Les assassinats se poursuivent dans l’enclave palestinienne depuis l’investiture du successeur de Benyamin Nétanyahou, le 10 décembre. Plus de 75 000 Palestiniens y ont été tués depuis le 7 octobre 2023.
-- [30/12 19:00] franceinfo — G. Eisenkot à l'hôtel : B. Netanyahou squatte-t-il son logement officiel ?
-  https://www.franceinfo.fr/monde/israel/g-eisenkot-a-l-hotel-b-netanyahou-squatte-t-il-son-logement-officiel_8350343.html#xtor=RSS-3-%5Bmonde%5D
-  En Israël, Benjamin Netanyahou refuse de quitter la résidence officielle du premier ministre, son successeur Gadi Eisenkot est contraint de loger à l’hôtel. L’ex-Premier ministre invoque des raisons de sécurité.
 - [30/12 18:23] Le Figaro — «Une course contre la montre» : dans la ville natale de Zelensky, l’épineux sauvetage de 332 mineurs pris au piège après une frappe russe
   https://www.lefigaro.fr/international/une-course-contre-la-montre-dans-la-ville-natale-de-zelensky-l-epineux-sauvetage-de-332-mineurs-pris-au-piege-apres-une-frappe-russe-20261230
   RÉCIT - À Kryvyï Rih, les ouvriers se sont retrouvés sans courant, bloqués à plusieurs centaines de mètres sous terre après une attaque sur les centrales électriques.
-- [30/12 18:21] franceinfo — A Montauban, Pedro Sanchez se recueille sur la tombe du dernier président républicain espagnol
-  https://www.franceinfo.fr/monde/espagne/a-montauban-le-premier-ministre-espagnol-sortant-pedro-sanchez-se-recueille-sur-la-tombe-du-dernier-president-republicain-espagnol_8350253.html#xtor=RSS-3-%5Bmonde%5D
-  Le Premier ministre sortant n'a pas souhaité faire de déclaration à la presse. Il a déposé une gerbe sur la tombe, au nom du "président du gouvernement de l'Espagne".
 - [30/12 17:55] Le Figaro — En Israël, Netanyahou refuse de quitter la résidence officielle du premier ministre, Eisenkot logé à l’hôtel
   https://www.lefigaro.fr/international/en-israel-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-eisenkot-loge-a-l-hotel-20261230
   L’ancien chef du gouvernement battu aux élections invoque des travaux destinés à renforcer sa sécurité personnelle dans sa résidence privée. Son successeur est pour l’heure contraint de se contenter d’un hébergement pro…
@@ -137,92 +122,119 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 10:28] Le Figaro — « Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes
   https://www.lefigaro.fr/international/dans-quelques-mois-kramatorsk-sera-entierement-rasee-dans-le-donbass-les-ukrainiens-s-accrochent-aux-villes-forteresses-pilonnees-par-les-russes-20261229
   REPORTAGE - L’armée ukrainienne tient le front, mais, à coups de bombes, de missiles et de drones, la Russie étend de plus en plus loin les ravages de la guerre. Elle cherche à faire plier la population civile.
-- [30/12 02:14] Le Monde — Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition, graciées par le président, Denis Sassou Nguesso
-  https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html
-  Les deux hommes, respectivement ex-chef d’état-major et ancien ministre, tous deux candidats à l’élection présidentielle de 2016, avaient été condamnés en 2018 et 2019 à vingt ans de prison.
 
 ## France
-- [31/12 04:20] Le Monde — La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An
+- [31/12 09:39] Le Figaro — «J’arrête la politique pour l’instant»: la ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, quitte le gouvernement
+  https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230
+  Dans sa lettre de démission remise mercredi, elle remercie Emmanuel Macron pour la «confiance» qu’il lui a accordée depuis dix ans et annonce retourner «à la vie civile, à (son) métier de chef d’entreprise et à (sa) vie…
+- [31/12 09:37] franceinfo — "Il y aura bien un bulletin de vote Fabien Roussel au premier tour" de la présidentielle, assure Ian Brossat, directeur de campagne du communiste
+  https://www.franceinfo.fr/elections/presidentielle/candidats/il-y-aura-bien-un-bulletin-de-vote-fabien-roussel-au-premier-tour-assure-ian-brossat-directeur-de-campagne-du-communiste_8351018.html#xtor=RSS-3-[lestitres]
+  "Sur un certain nombre de sujets, nous ne pensons pas la même chose que Jean-Luc Mélenchon", justifie le sénateur PCF de Paris, jeudi sur franceinfo.
+- [31/12 09:36] Ouest-France — Le site de traitement des permis de conduire suspendu par prévention après une suspicion de cyberattaque
+  https://www.ouest-france.fr/societe/cyberattaque/le-site-de-traitement-des-permis-de-conduire-suspendu-par-prevention-apres-une-suspicion-de-cyberattaque-5c1893c0-04f3-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les demandes de permis de conduire ne sont plus possibles sur le site France titres depuis mercredi 30 décembre au soir, à la suite de la suspension du système. Une cyberattaque est suspectée, annonce Laurent Nuñez ce j…
+- [31/12 09:31] franceinfo — Bilan d'Emmanuel Macron : "Ce décennat, c'est plutôt un septennat, plus trois années" : analyse le politologue Mathieu Hocque
+  https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/bilan-d-emmanuel-macron-ce-decennat-c-est-plutot-un-septennat-plus-trois-annees-analyse-le-politologue-mathieu-hocque_8351009.html#xtor=RSS-3-[lestitres]
+  Mathieu Hocque, politologue et secrétaire général du think tank gaulliste Le Millénaire, était l'invité actu de franceinfo, jeudi 31 décembre. Il est notamment revenu sur le bilan d'Emmanuel Macron, après deux mandats e…
+- [31/12 09:30] Ouest-France — « Des, un tueur ordinaire » : une série Arte inspirée de « Jeffrey Dahmer britannique » avec David Tennant dans l’Angleterre de Thatcher
+  https://programmetv.ouest-france.fr/chaines/programme-tv-arte-111/des-un-tueur-ordinaire-une-serie-arte-inspiree-de-jeffrey-dahmer-britannique-avec-david-tennant-dans-langleterre-de-thatcher-7ed6400e-02e3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Inspirée d’une histoire vraie, « Des, un tueur ordinaire » revient sur l’édifiant parcours de Dennis Nilsen, condamné pour la mort d’au moins douze jeunes hommes en Angleterre entre la fin des années 1970 et le début de…
+- [31/12 09:30] Le Figaro — Plus de trente volontaires, huit heures de surveillance : à La Rochelle, des citoyens payés pour sillonner les rues la nuit du 31
+  https://www.lefigaro.fr/actualite-france/plus-de-trente-volontaires-huit-heures-de-surveillance-a-la-rochelle-des-citoyens-payes-pour-sillonner-les-rues-la-nuit-du-31-20261231
+  RÉCIT - Face à « une vive tension », la municipalité rochelaise a embauché des citoyens-relais qui auront pendant plusieurs heures un rôle de vigie lors de la nuit de la Saint-Sylvestre.
+- [31/12 09:27] franceinfo — Ian Brossat se dit "favorable à la réquisition provisoire" du bâtiment du BHV "par le préfet pour y faire de l'hébergement d'urgence"
+  https://www.franceinfo.fr/economie/commerce/ian-brossat-se-dit-favorable-a-la-requisition-provisoire-du-batiment-du-bhv-par-le-prefet-pour-y-faire-de-l-hebergement-d-urgence_8351033.html#xtor=RSS-3-[lestitres]
+  "On ne peut pas avoir autant de gens qui dorment dehors, y compris des familles, et ne pas utiliser des bâtiments vides", justifie le sénateur communiste, jeudi sur franceinfo. Le mythique magasin parisien a définitivem…
+- [31/12 09:23] Ouest-France — Éprouvées par une année noire, les quatre sœurs de la ferme d’Artaud en Maine-et-Loire n’ont pas baissé les bras
+  https://www.ouest-france.fr/economie/agriculture/eprouvees-par-une-annee-noire-les-quatre-surs-de-la-ferme-dartaud-en-maine-et-loire-nont-pas-baisse-les-bras-48f73548-fad6-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  RETOUR SUR ACTU. Après une année 2026 particulièrement éprouvante, marquée par des intempéries et un cambriolage qui leur a coûté plusieurs milliers d’euros de matériel, Hélène et ses trois sœurs ont retrouvé un peu de…
+- [31/12 09:19] Le Figaro — Washington interdit la vente de voitures chinoises jusqu’en 2042, Pékin exprime son «vif mécontentement»
+  https://www.lefigaro.fr/flash-eco/projet-de-loi-americain-interdisant-la-vente-de-voitures-chinoises-pekin-exprime-son-vif-mecontentement-20261231
+  Le projet de loi a été adopté le 17 décembre par le Congrès, avec un soutien bipartite écrasant. Il a été signé par Donald Trump cette semaine, selon des législateurs.
+- [31/12 09:03] Le Figaro — Après une «mauvaise» année 2026, les Français comptent sur Marine Le Pen ou David Lisnard pour inverser la tendance en 2027
+  https://www.lefigaro.fr/elections/presidentielles/sondages/apres-une-mauvaise-annee-2026-les-francais-comptent-sur-marine-le-pen-ou-david-lisnard-pour-inverser-la-tendance-en-2027-20261231
+  SONDAGE EXCLUSIF - Toujours marqué par les violentes émeutes du 17 octobre, le pays attend des candidats à la présidentielle une rapide reprise en main en matière de pouvoir d’achat, de sécurité et d’immigration notamme…
+- [31/12 09:03] Le Figaro — Quels sont les risques encourus par les propriétaires après le piratage du site du cadastre ?
+  https://immobilier.lefigaro.fr/article/quels-sont-les-risques-encourus-par-les-proprietaires-apres-le-piratage-du-site-du-cadastre-20261231
+  Dans la nuit du 23 au 24 décembre, le service de consultation du plan cadastral a été piraté. Les premières investigations menées ont identifié un vol des comptes utilisateurs, de la documentation portant sur les parcel…
+- [31/12 08:35] franceinfo — Avec la hausse des prix du gaz, une usine de pompes à chaleur à Chalon-sur-Saône compte multiplier par dix sa production
+  https://www.franceinfo.fr/environnement/energie/reportage-avec-la-hausse-des-prix-du-gaz-une-usine-de-pompes-a-chaleur-a-chalon-sur-saone-compte-multiplier-par-dix-sa-production_8350496.html#xtor=RSS-3-[lestitres]
+  Les ventes de pompes à chaleur ont augmenté de 26% en 2026. Pour tenir la cadence tout en restant compétitive, cette usine relocalise sa production et compte embaucher une centaine de salariés supplémentaires.
+- [31/12 08:33] franceinfo — A 11 ans, il est un possible successeur du Dalaï-lama
+  https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/a-11-ans-il-est-un-possible-successeur-du-dalai-lama_8350976.html#xtor=RSS-3-[lestitres]
+  En Mongolie, le nouveau chef spirituel du bouddhisme vient d'être intronisé et il n'a que onze ans. Adoubé par le Dalaï-lama, il pourrait même lui succéder. Il n'en fallait pas plus pour provoquer la colère de la Chine.
+- [31/12 07:31] Le Monde — Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel
+  https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html
+  En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d’année une loi spéciale, et les lois de finances n’avaient été promulguées qu’en février 2025 et 2026.
+- [31/12 07:20] Le Figaro — « On a peur de ces fameuses nuits qui sont interminables » : à Marseille, un appel à manifester ce soir inquiète les policiers
+  https://www.lefigaro.fr/marseille/on-a-peur-de-ces-fameuses-nuits-qui-sont-interminables-a-marseille-un-appel-a-manifester-ce-soir-inquiete-les-policiers-20261231
+  Moins de trois mois après les scènes de pillage qui ont marqué la cité phocéenne, l’extrême gauche appelle à descendre dans la rue le soir de la Saint-Sylvestre. La préfecture a prévu un dispositif de sécurité renforcé.
+- [31/12 07:04] franceinfo — "Dix ans après, on se pose toujours la question de la doctrine" : le macronisme pourra-t-il survivre au départ d'Emmanuel Macron de l'Elysée ?
+  https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D
+  Emmanuel Macron présente pour la dernière fois ses vœux aux Français, jeudi. Dans quelques mois, il devra céder sa place après dix années au pouvoir. Son héritage doctrinal perdurera-t-il ? Sera-t-il incarné par d'autre…
+- [31/12 07:00] Le Figaro — Pannes, cyberattaques… Quelle somme d’argent liquide faut-il vraiment garder chez soi pour faire face à une crise ?
+  https://www.lefigaro.fr/conjoncture/pannes-cyberattaques-quelle-somme-d-argent-liquide-faut-il-vraiment-garder-chez-soi-pour-faire-face-a-une-crise-20261231
+  Face à la multiplication des cyberattaques, une responsable de la BCE a récemment recommandé de conserver une réserve de liquidités de précaution chez soi. Mais combien, au juste ?
+- [31/12 06:55] Le Monde — Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation
+  https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html
+  Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays » tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.
+- [31/12 06:23] franceinfo — "Qu'il parte vite" : le Rassemblement national souhaite réduire le délai entre le second tour de la présidentielle et la passation de pouvoir
+  https://www.franceinfo.fr/elections/qu-il-parte-vite-le-rassemblement-national-souhaite-reduire-le-delai-entre-le-second-tour-de-la-presidentielle-et-la-passation-de-pouvoir_8350523.html#xtor=RSS-3-%5Bpolitique%5D
+  En 2027, 18 jours sépareront le second tour de la présidentielle de la passation de pouvoir. Une période de transition jugée trop longue par le Rassemblement national, qui demande à Emmanuel Macron de quitter l'Élysée d…
+- [31/12 06:20] Le Monde — Qui est mort en 2026 ? La liste des disparitions marquantes de l’année
+  https://www.lemonde.fr/disparitions/visuel/2026/12/31/les-morts-de-2026-notre-retrospective-des-disparitions-marquantes-de-l-annee_6826912_3382.html
+  Nathalie Baye, Lionel Jospin, Dolly Parton, Clint Eastwood… Responsables politiques, intellectuels, icônes du cinéma ou de la littérature : retrouvez les personnalités qui se sont éteintes durant l’année 2026.
+- [31/12 06:09] Le Monde — La France à l’heure du déclassement : les scientifiques à la recherche d’un nouveau souffle
+  https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html
+  « La peur du déclassement français » (6/10). En nombre d’articles publiés, la France a chuté de la sixième à la treizième place entre 2005 et 2024. Pour améliorer la situation, les spécialistes hésitent entre un approfo…
+- [31/12 06:01] Le Monde — « Bismillah, c’est les ténèbres », « Du balai les fachos »… A Montreuil, la deuxième vie des pancartes du mouvement lycéen
+  https://www.lemonde.fr/m-le-mag/article/2026/12/31/bismillah-c-est-les-tenebres-du-balai-les-fachos-a-montreuil-la-deuxieme-vie-des-pancartes-du-mouvement-lyceen_6826854_4500055.html
+  Inscrits sur des bouts de carton, les slogans des mobilisations de l’automne et leur imagerie rejoignent les collections du Musée de l’histoire vivante, situé à Montreuil, au côté de milliers d’archives de la mémoire mi…
+- [31/12 06:00] Le Monde — Quand la maison de vente aux enchères adjuge une fausse Rolex
+  https://www.lemonde.fr/argent/article/2026/12/31/quand-la-maison-de-vente-aux-encheres-adjuge-une-fausse-rolex_6826851_1657007.html
+  L’acheteur obtient l’annulation de l’achat : le vendeur doit rendre le prix, et l’intermédiaire sa commission.
+- [31/12 06:00] Le Monde — En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »
+  https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html
+  Reflets de la crise climatique et aggravées par le phénomène « super El Niño » en cours depuis mai, les anomalies de température à la surface de l’océan ont grimpé durant l’année, affectant à la fois les écosystèmes mar…
+- [31/12 06:00] Le Monde — Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir
+  https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html
+  Le chef de l’Etat adressera, jeudi 31 décembre, un dernier message à la nation. Un rendez-vous délicat pour un président de la République sortant, qui n’exclut pas de se porter candidat à un troisième mandat dans cinq a…
+- [31/12 06:00] Le Monde — A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »
+  https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html
+  Le climat, le prix de l’énergie et la faible distance de la capitale font de cette ville de Mongolie-Intérieure un lieu idéal pour la construction de data centers.
+- [31/12 04:20] Le Monde — La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An
   https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html
-  Le risque de crues soudaines et d’inondations urbaines « susceptibles de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.
-- [31/12 01:27] Le Figaro — IA : Anthropic a résisté à une cyberattaque, affirme son patron Dario Amodei, après le vol de code chez Google
-  https://www.lefigaro.fr/secteur/high-tech/ia-anthropic-a-resiste-a-une-cyberattaque-affirme-son-patron-dario-amodei-apres-le-vol-de-code-chez-google-20261231
-  Dario Amodei a toutefois reconnu la nécessité de renforcer sa sécurité informatique.
-- [30/12 23:42] Le Monde — Paula Jacques, les livres, la radio et l’Egypte au cœur
-  https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html
-  Elle avait obtenu le prix Femina en 1991 pour son roman « Deborah et les anges dissipés ». Elle est morte le 29 décembre à l’âge de 77 ans.
+  Le risque de crues soudaines et d’inondations urbaines « à même de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.
 - [30/12 23:36] franceinfo — La loi anti-fraude concernant les allocations chômage entre en vigueur
-  https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-%5Bpolitique%5D
   La loi adoptée en juin interdit le cumul de revenus issus d'activités illicites avec des allocations de chômage. Le montant des prestations peut être réduit à hauteur des revenus illicites perçus.
-- [30/12 23:15] Le Monde — Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission
+- [30/12 23:15] Le Monde — Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission ; vers un remaniement du gouvernement au cours des prochaines semaines
   https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html
   Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman ».
-- [30/12 23:09] Le Figaro — La ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, a présenté sa démission
-  https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230
-  Dans une lettre de démission remise mercredi, elle remercie Emmanuel Macron pour la «confiance» qu’il lui a accordée depuis dix ans et annonce retourner «à la vie civile, à (son) métier de chef d’entreprise et à (sa) vi…
-- [30/12 22:53] franceinfo — "Maison nuage" : à Londres, une demeure rose bonbon mise en vente à 3 millions d'euros
-  https://www.franceinfo.fr/replay-jt/france-2/20-heures/maison-nuage-a-londres-une-demeure-rose-bonbon-mise-en-vente-a-3-millions-d-euros_8350535.html#xtor=RSS-3-[lestitres]
-  C’est une maison rose perchée dans le nord de Londres (Royaume-Uni). On croirait habiter un nuage. Il s’agit du fruit de dix ans de travaux. Le prix va très vite vous faire redescendre sur terre : 3 millions d’euros.
 - [30/12 22:52] franceinfo — La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission à Emmanuel Macron
-  https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html#xtor=RSS-3-%5Bpolitique%5D
   La démission sera effective jeudi, annonce l'entourage d'Emmanuel Macron, confirmant une information du "Parisien".
-- [30/12 21:58] franceinfo — Pour le retour de vacances, la circulation sera difficile en Auvergne-Rhône-Alpes et dans l'est de la France samedi
-  https://www.franceinfo.fr/decouverte/vacances/pour-le-retour-de-vacances-la-circulation-sera-difficile-en-auvergne-rhone-alpes-et-dans-l-est-de-la-france-samedi_8350532.html#xtor=RSS-3-[lestitres]
-  Samedi, la journée sera classée rouge dans le sens des retours dans le Grand-Est et en Bourgogne-Franche-Comté notamment, annonce Bison Futé.
-- [30/12 21:44] franceinfo — La tempête Eric est "à prendre au sérieux", prévient Predict Services, la filiale "risques" de Météo-France
-  https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-est-a-prendre-au-serieux-previent-predict-services-la-filiale-risques-de-meteo-france_8350514.html#xtor=RSS-3-[lestitres]
-  Alix Roumagnac, président de Predict Services, explique mercredi sur franceinfo que des rafales allant jusqu'à 130 km/h sont attendues, avec l'arrivée de la tempête Eric.
-- [30/12 21:34] Le Figaro — SpaceX et Tesla privés d’accès aux IA d’Anthropic après leur utilisation clandestine par des ingénieurs
-  https://www.lefigaro.fr/secteur/high-tech/spacex-et-tesla-prives-d-acces-aux-ia-d-anthropic-apres-leur-utilisation-clandestine-par-des-ingenieurs-20261230
-  Pendant plus d’un an, des ingénieurs des firmes d’Elon Musk auraient exploité les capacités de Claude pour entraîner Grok, leur propre modèle. Une pratique interdite par Anthropic.
 - [30/12 21:30] Le Monde — Didier Lallement, ancien préfet de police de Paris, siégera en tant qu’expert à la commission de qualification des émeutes
   https://www.lemonde.fr/societe/article/2026/12/30/didier-lallement-ancien-prefet-de-police-de-paris-siegera-en-tant-qu-expert-a-la-commission-de-qualification-des-emeutes_6826642_3224.html
   Très critiqué pour sa gestion jugée brutale des manifestations à Paris, M. Lallement fait notamment l’objet de deux informations judiciaires au sujet du maintien de l’ordre pendant le mouvement des « gilets jaunes ».
-- [30/12 21:21] franceinfo — Affaire des actions Hermès : LVMH annonce la fin des procédures judiciaires avec l'héritier Nicolas Puech
-  https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html#xtor=RSS-3-[lestitres]
-  Nicolas Puech, arrière-petits-fils du fondateur d'Hermès, réclamait plus de 14 milliards d'euros au groupe de luxe français.
-- [30/12 20:43] Le Figaro — Des IA de plus en plus incontrôlables, des robots humanoïdes par milliers, des percées médicales majeures… Les 15 prédictions de Microsoft pour 2027
-  https://www.lefigaro.fr/secteur/high-tech/des-ia-de-plus-en-plus-incontrolables-des-robots-humanoides-par-milliers-des-percees-medicales-majeures-les-15-predictions-de-microsoft-pour-2027-20261230
-  DÉCRYPTAGE - Le patron de la branche IA de Microsoft a pronostiqué dans un texte ce que sera l’année 2027 pour le secteur de l’intelligence artificielle. Elle s’annonce digne d’un «récit de science-fiction».
-- [30/12 20:24] Le Monde — Affaire des actions Hermès disparues : LVMH et l’héritier Nicolas Puech annoncent la fin des procédures judiciaires
-  https://www.lemonde.fr/societe/article/2026/12/30/affaire-des-actions-hermes-disparues-lvmh-et-l-heritier-nicolas-puech-annoncent-la-fin-des-procedures-judiciaires_6826638_3224.html
-  Nicolas Puech avait assigné au civil LVMH et Bernard Arnault, auxquels il réclamait 14 milliards d’euros. Il accusait son ex-gestionnaire de fortune, mort en juillet 2025, de l’avoir spolié de ses actions, au profit du…
-- [30/12 20:02] Le Monde — Dans le Morbihan, la justice ordonne que l’enfant dont le retrait à ses parents avait entraîné des blocages soit pris en charge par sa tante
-  https://www.lemonde.fr/societe/article/2026/12/30/enfant-place-de-la-communaute-des-gens-du-voyage-le-tribunal-ordonne-le-placement-chez-sa-tante_6826637_3224.html
-  Le placement du garçon de 9 ans avait provoqué à la mi-décembre des blocages de routes du département. Les parents se disent satisfaits de cette décision.
-- [30/12 20:00] Le Figaro — Cyberattaque : vos coordonnées bancaires sont-elles vraiment à l’abri après une fuite, comme l’affirment les entreprises piratées ?
-  https://www.lefigaro.fr/secteur/high-tech/cyberattaque-vos-coordonnees-bancaires-sont-elles-vraiment-a-l-abri-apres-une-fuite-comme-l-affirment-les-entreprises-piratees-20261230
-  La France fait face à une vague inédite d’attaques informatiques dont beaucoup se traduisent par une fuite des données personnelles. Les informations bancaires sont plus rarement touchées, mais le risque est en constant…
+- [30/12 21:02] Le Monde — Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes
+  https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html
+  Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les p…
+- [30/12 20:55] Le Monde — Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure
+  https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html
+  Indemnités de licenciement, contrats solaires, arrêts de travail, donations, taxe lapins, prêt à taux zéro… Après le passage du projet de loi de finances et du projet de loi de financement de la Sécurité sociale par le…
+- [30/12 20:39] Le Monde — Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans
+  https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html
+  Dans ses décisions, rendues mercredi, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée…
 - [30/12 19:00] Le Figaro — Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique
   https://www.lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230
   RÉCIT - Le chef de l’État prononce ce jeudi la dixième et dernière allocution du Nouvel An de sa présidence. Un rituel dans lequel il s’est fondu sans chercher à le renouveler, et qui lui a servi à justifier d’année en…
-- [30/12 18:51] Le Figaro — Nouvel An : 90 000 policiers et gendarmes mobilisés pour sécuriser le réveillon
-  https://www.lefigaro.fr/actualite-france/nouvel-an-90-000-policiers-et-gendarmes-mobilises-pour-securiser-le-reveillon-20261230
-  RÉCIT - Alors que les islamistes appellent à des « attaques solitaires » pour frapper la France, les forces de l’ordre se préparent à faire face à des pillages et de possibles violences urbaines.
 - [30/12 18:35] Le Figaro — « On m’a menacée de me sabrer la tête » : ces figures du mouvement lycéen visées par des intimidations
   https://www.lefigaro.fr/actualite-france/on-m-a-menacee-de-me-sabrer-la-tete-ces-figures-du-mouvement-lyceen-visees-par-des-intimidations-20261230
   Exposés sur les réseaux sociaux et dans les médias, ces jeunes, en faveur ou non de la révolte lycéenne, sont la cible de menaces, parfois de mort, depuis trois mois. Certains ont déjà porté plainte, d’autres s’apprêten…
-- [30/12 18:00] Le Monde — « J’aperçois une toute petite boule de poils jaune entre mes poules » : le jour où David a pleuré de joie
-  https://www.lemonde.fr/intimites/article/2026/12/30/j-apercois-une-toute-petite-boule-de-poils-jaune-entre-mes-poules-le-jour-ou-david-a-pleure-de-joie_6826622_6190330.html
-  « Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. David, 47 ans, enseignant à Vendres, dans l’Hérault, se souvient d’une naissance inespérée…
-- [30/12 18:00] Le Monde — Un apéro avec Anna Roy, sage-femme : « Une chose dont je suis fière, c’est d’avoir contribué à faire reconnaître ma profession à sa juste valeur »
-  https://www.lemonde.fr/m-perso/article/2026/12/30/un-apero-avec-anna-roy-sage-femme-une-chose-dont-je-suis-fiere-c-est-d-avoir-contribue-a-faire-reconnaitre-ma-profession-a-sa-juste-valeur_6826620_4497916.html
-  Chaque semaine, « L’Epoque » paie son coup. Chroniqueuse de l’émission « La Maison des maternelles », sur France Télévisions, la maïeuticienne est l’autrice de plusieurs ouvrages, dont le dernier, « Stop », est consacré…
-- [30/12 17:44] Le Monde — La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France
-  https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html
-  Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse…
-- [30/12 17:00] Le Monde — La France à l’heure du déclassement : comment le modèle de l’« exception culturelle » a été sapé au fil des coupes budgétaires
-  https://www.lemonde.fr/politique/article/2026/12/30/la-france-a-l-heure-du-declassement-comment-le-modele-de-l-exception-culturelle-a-ete-sape-au-fil-des-coupes-budgetaires_6826610_823448.html
-  « La peur du déclassement français » (5/10). La France a longtemps fait de la création artistique une priorité et un symbole de son identité. Mais les récents gels et coupes des budgets de l’Etat et des collectivités lo…
-- [30/12 16:51] Le Monde — Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque
-  https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html
-  Le ministère de l’intérieur avait annoncé le 24 décembre, suspendre à titre conservatoire l’accès au site de l’Agence nationale de traitement automatisé des infractions (Antai).
 - [30/12 14:53] franceinfo — "Ça nous préoccupe", "il ne faut pas relâcher l'effort" sur la détection des cyberattaques, reconnaît la ministre déléguée aux Armées
   https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/ca-nous-preoccupe-il-ne-faut-pas-relacher-l-effort-sur-la-detection-des-cyberattaques-reconnait-la-ministre-deleguee-aux-armees_8350028.html#xtor=RSS-3-%5Bpolitique%5D
   Près de 450 cyberattaques ont été détectées depuis le mois de décembre. Alice Rufo promet mercredi sur France Inter que l'État va améliorer sa capacité de défense "face aux attaques".
-- [30/12 14:18] Le Monde — Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques
-  https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html
-  Le premier ministre, Sébastien Lecornu, a demandé à l’Anssi de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».
 - [30/12 13:00] Le Figaro — Faussaire de talent, l’IA défie le droit et la justice sur l’authenticité des preuves
   https://www.lefigaro.fr/actualite-france/faussaire-de-talent-l-ia-defie-le-droit-et-la-justice-sur-l-authenticite-des-preuves-20261230
   ENQUÊTE - Faciles à fabriquer, les faux documents atteignent aujourd’hui une sophistication et une volumétrie spectaculaires. Un danger qui bouscule tout l’écosystème judiciaire, au civil comme au pénal.
@@ -238,17 +250,20 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 11:26] Le Figaro — Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse
   https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229
   PORTRAIT - L’homme, considéré pendant longtemps comme un membre éminent de la bande criminelle de la Brise de mer, a été assassiné mardi, à Cannes, alors qu’il était au volant de sa voiture.
-- [30/12 10:56] franceinfo — Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard
-  https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D
-  En tête des sondages dans son camp, David Lisnard traverse pourtant une zone de turbulences. Entre ses explications confuses sur les retraites, son flou sur l'interdiction du voile et ses éloges envers Sarah Knafo, le m…
 
 ## Gendarmerie-police-justice
+- [31/12 06:00] Le Monde — Les mortiers d’artifice, crainte grandissante des autorités pour des fêtes de fin d’année
+  https://www.lemonde.fr/societe/article/2026/12/31/les-mortiers-d-artifice-crainte-grandissante-des-autorites-pour-des-fetes-de-fin-d-annee_6826848_3224.html
+  Les arrêtés préfectoraux se sont multipliés ces dernières semaines pour interdire la vente et le transport d’engins pyrotechniques de plus en plus détournés en projectiles, notamment contre les forces de l’ordre. La loi…
 - [30/12 22:55] franceinfo — Vols dans les exploitations agricoles : en Occitanie, les agriculteurs contraints de renforcer leur sécurité
   https://www.franceinfo.fr/faits-divers/vols-dans-les-exploitations-agricoles-en-occitanie-les-agriculteurs-contraints-de-renforcer-leur-securite_8350481.html#xtor=RSS-3-%5Bfaits-divers%5D
   Victimes de vols de matériel ou de carburant, les exploitations agricoles sont régulièrement la cible de cambrioleurs. En Haute-Garonne et dans le Gers, des agriculteurs qui ont été dérobés investissent dans des caméras…
-- [30/12 22:12] Le Figaro — Narcotrafiquant libéré par erreur : le ministère de la Justice juge les faits «incompréhensibles»
-  https://www.lefigaro.fr/faits-divers/narcotrafiquant-libere-par-erreur-le-ministere-de-la-justice-juge-les-faits-incomprehensibles-20261230
-  Mouez Kattoursi, l’un des plus gros narcotrafiquants français, avait été remis en liberté mi-décembre à la suite d’une erreur de la justice. Il est introuvable depuis le 25 décembre.
+- [30/12 20:24] Le Monde — Affaire des actions Hermès disparues : LVMH et l’héritier Nicolas Puech annoncent la fin des procédures judiciaires
+  https://www.lemonde.fr/societe/article/2026/12/30/affaire-des-actions-hermes-disparues-lvmh-et-l-heritier-nicolas-puech-annoncent-la-fin-des-procedures-judiciaires_6826638_3224.html
+  Nicolas Puech avait assigné au civil LVMH et Bernard Arnault, auxquels il réclamait 14 milliards d’euros. Il accusait son ex-gestionnaire de fortune, mort en juillet 2025, de l’avoir spolié de ses actions, au profit du…
+- [30/12 20:02] Le Monde — Dans le Morbihan, la justice ordonne que l’enfant dont le retrait à ses parents avait entraîné des blocages soit pris en charge par sa tante
+  https://www.lemonde.fr/societe/article/2026/12/30/enfant-place-de-la-communaute-des-gens-du-voyage-le-tribunal-ordonne-le-placement-chez-sa-tante_6826637_3224.html
+  Le placement du garçon de 9 ans avait provoqué à la mi-décembre des blocages de routes du département. Les parents se disent satisfaits de cette décision.
 - [30/12 19:15] Zone Militaire — Le Bangladesh commande six hélicoptères d’attaque T129 Atak auprès de la Turquie
   https://www.opex360.com/2026/12/30/le-bangladesh-commande-six-helicopteres-dattaque-t129-atak-aupres-de-la-turquie/
   Quelques jours après avoir confirmé la commande de vingt avions de combat Chengdu J-10CE auprès de la Chine, le Bangladesh vient de signer un accord intergouvernemental avec la Turquie pour se procurer ses premiers héli…
@@ -264,6 +279,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 16:59] franceinfo — Deux Français inculpés aux États-Unis, soupçonnés d’avoir massivement revendu des données dérobées lors de cyberattaques
   https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/deux-francais-inculpes-aux-etats-unis-soupconnes-d-avoir-massivement-revendu-des-donnees-derobees-lors-de-cyberattaques_8350160.html#xtor=RSS-3-%5Bfaits-divers%5D
   Ils sont aussi accusés d’avoir créé et exploité un forum qui figure parmi les principales plateformes consacrées aux activités cybercriminelles.
+- [30/12 16:51] Le Monde — Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque
+  https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html
+  Le ministère de l’intérieur avait annoncé le 24 décembre, suspendre à titre conservatoire l’accès au site de l’Agence nationale de traitement automatisé des infractions (Antai).
 - [30/12 16:46] franceinfo — Une femme reste bloquée six jours chez elle à cause d’une serrure défectueuse
   https://www.franceinfo.fr/faits-divers/une-femme-reste-bloquee-six-jours-chez-elle-a-cause-d-une-serrure-defectueuse_8350037.html#xtor=RSS-3-%5Bfaits-divers%5D
   Pendant six jours, Evelyne, 55 ans, est restée prisonnière de son appartement à cause d’une serrure défectueuse. Malgré ses alertes auprès de son bailleur, elle a dû attendre et trouver le moyen de s'approvisionner, ava…
@@ -285,15 +303,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [30/12 14:54] franceinfo — L'ex-maire de Saint-Etienne Gaël Perdriau, condamné à quatre ans de prison ferme pour chantage à la sextape, remis en liberté sous contrôle judiciaire
   https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-maire-de-saint-etienne-gael-perdriau-condamne-a-quatre-ans-de-prison-ferme-pour-chantage-a-la-sextape-remis-en-liberte-sous-controle-judiciaire_8350040.html#xtor=RSS-3-%5Bfaits-divers%5D
   Sa demande de mise en liberté a été acceptée en attendant que la Cour de cassation se prononce sur son pourvoi, formé après sa condamnation en appel dans l'affaire de chantage à la sextape.
-- [30/12 13:57] franceinfo — Cannes : une figure du banditisme corse a été abattue en pleine rue
-  https://www.franceinfo.fr/france/corse/cannes-une-figure-du-banditisme-corse-a-ete-abattue-en-pleine-rue_8349965.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Des tirs ont retenti en plein centre de Cannes, dans l'après-midi du mardi 29 décembre. L'homme visé, Joseph Menconi, figure du grand banditisme corse surnommé "le roi de l'évasion", a été abattu au volant de sa voiture…
-- [30/12 13:50] franceinfo — Nantes : une femme est morte écrasée par une porte de parking
-  https://www.franceinfo.fr/faits-divers/nantes-une-femme-est-morte-ecrasee-par-une-porte-de-parking_8349956.html#xtor=RSS-3-%5Bfaits-divers%5D
-  À Nantes, une jeune femme de 25 ans est morte dans la soirée du mardi 29 décembre, écrasée par la porte d'un parking. Elle sortait à pied de son travail, près de la Cité des congrès, quand elle s'est retrouvée coincée.…
-- [30/12 13:33] franceinfo — Mort de Joseph Menconi à Cannes : une enquête ouverte pour assassinat en bande organisée
-  https://www.franceinfo.fr/faits-divers/mort-de-joseph-menconi-a-cannes-une-enquete-ouverte-pour-assassinat-en-bande-organisee_8349944.html#xtor=RSS-3-%5Bfaits-divers%5D
-  Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes. La juridiction interrégionale spécialisée de Marseille s'est saisie de l'affaire.
 - [30/12 12:27] Zone Militaire — Deux F-16 taïwanais sont entrés en collision au sol à l’aéroport de Tucson, dans l’Arizona
   https://www.opex360.com/2026/12/30/deux-f-16-taiwanais-sont-entres-en-collision-au-sol-a-laeroport-de-tucson-dans-larizona/
   Dans le jargon aéronautique militaire, «casser du bois» signifie endommager, voire détruire, un avion, le plus souvent lors de l’atterrissage. Mais il faudra sans doute trouver une autre expression pour qualifier la col…
@@ -302,4 +311,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Le sexagénaire à l’abondante chevelure poivre et sel, proche de la bande criminelle de La Brise de mer, a été tué par balles, mardi, au volant de sa voiture.
 
 ## Diagnostic
-- Tri : 13 article(s) écartés (sport, culture…), 7 renvoyé(s) vers International
+- Tri : 13 article(s) écartés (sport, culture…), 12 renvoyé(s) vers International
