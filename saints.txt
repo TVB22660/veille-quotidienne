@@ -1,20 +1,26 @@
-SAINTS — généré le 2026-12-30 16:34 (heure de Paris)
-Date : mercredi 30 décembre 2026 (2026-12-30)
+SAINTS — généré le 2026-12-31 05:05 (heure de Paris)
+Date : jeudi 31 décembre 2026 (2026-12-31)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : 6ème jour dans l'octave de Noël
-- Ligne 1 : 6ème jour dans l'octave de Noël
+- Jour liturgique : 7ème jour dans l'octave de Noël
+- Fête / saint : S. Sylvestre Ier, pape
+- Ligne 1 : 7ème jour dans l'octave de Noël
+- Ligne 2 : S. Sylvestre Ier, pape
+- Ligne 3 : Mémoire facultative
 - Couleur liturgique : blanc
 - Temps liturgique : noel
-- Saint du jour (Nominis) : Saint Roger - Saint légendaire, vénéré à Barletta, dans les Pouilles (+ v. 1129)
+- Saint du jour (Nominis) : Saint Jean François Régis - Jésuite - apôtre du Vivarais (+ 1640)
+- Saint du jour (Nominis) : Sainte Famille - (I er siècle)
+- Saint du jour (Nominis) : Saint Sylvestre Ier - Pape (33 e ) de 314 à 335 (+ 335)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Die VI infra Octavam Nativitatis II. classis
-- Martyrologe : À Rome, l’anniversaire de saint Félix Ier, Pape et Martyr, qui gouverna l’Église sous l’empereur Aurélien. Sa fête se célèbre le 3 des calendes de juin (30 mai).
-- Martyrologe : À Spolète, l’anniversaire de saint Sabin, Évêque d’Assise, des Diacres Exupérance et Marcel, du gouverneur Vénustien avec sa femme et ses fils, sous l’empereur Maximien. Marcel et Exupérance furent d’abord tourmentés sur le che…
-- Martyrologe : À Alexandrie, les saints Mansuet, Sévère, Appien, Donat, Honorius, et leurs compagnons, Martyrs.
-- Martyrologe : À Thessalonique, sainte Anysie, Martyre.
-- Martyrologe : Dans la même ville, saint Anyse, qui en fut Évêque.
-- Martyrologe : À Milan, saint Eugène, Évêque et Confesseur.
-- Martyrologe : À Ravenne, saint Libère, Évêque.
-- Martyrologe : À Aquila dans les Abruzzes, saint Rainier, Évêque.
+- Jour : Die VII infra Octavam Nativitatis II. classis
+- Commemoratio : S. Silvestri Papæ et Confessoris
+- Martyrologe : À Rome, l’anniversaire de saint Silvestre Ier, Pape et Confesseur. Il baptisa l’empereur Constantin le Grand, confirma les décrets du concile de Nicée, et accomplit très saintement beaucoup d’autres œuvres, après lesquelles il…
+- Martyrologe : De plus à Rome, sur la voie Salaria, dans le cimetière de Priscille, les saintes Donate, Pauline, Rustique, Nominande, Sérotine, Hilarie, et leurs compagnes martyres.
+- Martyrologe : À Sens, les bienheureux Sabinien, Évêque, et Potentien. Envoyés dans cette ville par le Pontife romain pour y prêcher l’Évangile, ils honorèrent cette métropole par le témoignage de leur foi et de leur sang versé.
+- Martyrologe : À Catane, en Sicile, la passion des saints Étienne, Pontien, Attale, Fabien, Corneille, Sexte, Flore, Quintien, Minervin et Simplicien.
+- Martyrologe : À Sens, sainte Colombe, Vierge et Martyre, qui triompha du supplice du feu et fut mise à mort par le glaive, durant la persécution de l’empereur Aurélien.
+- Martyrologe : Le même jour, saint Zotique, Prêtre romain. Étant allé à Constantinople, il se chargea d’y nourrir les orphelins.
+- Martyrologe : À Ravenne, saint Barbatien, Prêtre et Confesseur.
+- Martyrologe : Au village de La Louvesc, au diocèse de Vienne en Dauphiné (aujourd’hui de Viviers), la mise au tombeau de saint Jean-François Régis, Prêtre de la Compagnie de Jésus, et Confesseur, homme d’une charité et d’une patience admirab…
