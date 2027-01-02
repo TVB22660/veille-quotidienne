@@ -1,10 +1,16 @@
-VEILLE — généré le 2027-01-02 08:39 (heure de Paris)
+VEILLE — généré le 2027-01-02 09:10 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [02/01 08:26] Le Figaro — Qui était Saïd Jalili, ancien négociateur du nucléaire iranien, tué dans les frappes américano-israéliennes ?
+- [02/01 08:56] Le Figaro — EN DIRECT - Guerre au Moyen-Orient : l’Iran promet à Israël une «réponse sans précédent» et jure de «mettre à genoux» Donald Trump
+  https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101
+  Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les É…
+- [02/01 08:42] Le Figaro — Qui était Saïd Jalili, ancien négociateur du nucléaire iranien, tué dans les frappes américano-israéliennes ?
   https://www.lefigaro.fr/international/qui-etait-said-jalili-ancien-negociateur-du-nucleaire-iranien-tue-dans-les-frappes-americano-israeliennes-20270102
   Figure de l’aile ultraconservatrice du régime iranien, cet homme de 61 ans représentait le guide suprême Mojtaba Khamenei au sein de la plus haute instance sécuritaire du pays.
+- [02/01 08:38] Le Monde — Israël : face à l’Iran, la première guerre de Gadi Eisenkot
+  https://www.lemonde.fr/international/article/2027/01/02/israel-face-a-l-iran-la-premiere-guerre-de-gadi-eisenkot_6827465_3210.html
+  Israël est de nouveau plongé dans un « état d’urgence », après la nouvelle offensive menée contre Téhéran dans la nuit du 1ᵉʳ au 2 janvier. Cette fois-ci davantage portée par Washington, cette opération est le premier g…
 - [02/01 08:24] Le Figaro — Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran
   https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102
   L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump.
@@ -14,9 +20,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 08:00] Ouest-France — Au Maroc, le gouvernement veut lutter contre le mariage des mineurs sans pour autant l’interdire
   https://www.ouest-france.fr/monde/maroc/au-maroc-le-gouvernement-veut-lutter-contre-le-mariage-des-mineurs-sans-pour-autant-linterdire-e1decfd0-047e-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Malgré l’âge légal fixé à 18 ans pour les hommes comme pour les femmes, près de 10 000 mineurs ont été mariés en 2025. Les jeunes filles sont particulièrement concernées.
-- [02/01 07:45] Le Figaro — EN DIRECT - Bombardements en Iran : le président Pezeshkian accuse les États-Unis et Israël de vouloir «soumettre» son pays
-  https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101
-  Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les É…
 - [02/01 07:26] franceinfo — Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe
   https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-[lestitres]
   Ces nouvelles frappes d'envergure surviennent près d'un an après le début de la guerre le 28 février 2026.
@@ -32,12 +35,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 06:30] Le Monde — L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle
   https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html
   « ONU, le multilatéralisme en crise » (2/5). Les Nations unies traversent la crise la plus grave de leur histoire, ce dont les guerres à Gaza et en Ukraine sont les symboles les plus criants. Malgré ce constat douloureu…
-- [02/01 06:30] Le Monde — Pourquoi les cours des cryptomonnaies ont plongé en 2026
-  https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html
-  Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’…
-- [02/01 06:19] Le Monde — EN DIRECT, Iran : ​les Etats-Unis et Israël bombardent l’Iran ; Téhéran menace de « coups dévastateurs » ; Donald Trump préfère « vaincre » que négocier ; les démocrates veulent « mettre fin à cette…
+- [02/01 06:19] Le Monde — EN DIRECT, Iran : ​Israël, l’Arabie saoudite, Bahreïn, Oman et Dubaï touchés par la riposte iranienne aux bombardements israélo-américains ; la région redoute une extension du conflit
   https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html
-  L’armée américaine a dit avoir largué sur une île iranienne sa bombe conventionnelle la plus puissante. Dans un message publié sur Truth Social, Donald Trump évoque « le comportement de plus en plus effronté de l’Iran »…
+  Les États-Unis et Israël ont lancé samedi une nouvelle série de bombardements contre l’Iran qui a aussitôt riposté sur les pays de la région, près d’un an après le début de la guerre au Moyen-Orient aux répercussions éc…
 - [02/01 06:06] Le Figaro — «Mère de toutes les bombes», guide suprême ciblé, pays du Golfe touchés : le récit de la nuit où la guerre en Iran a redémarré
   https://www.lefigaro.fr/international/mere-de-toutes-les-bombes-guide-supreme-cible-pays-du-golfe-touches-le-recit-de-la-nuit-ou-la-guerre-en-iran-a-redemarre-20270102
   Les États-Unis et Israël ont lancé l’opération «True Alliance» avec des bombardements massifs contre l’Iran dans la nuit de vendredi à samedi. Le régime a répliqué en ciblant tous les pays de la région.
@@ -80,9 +80,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/01 19:30] Le Figaro — En Pologne, la droitisation de Donald Tusk pour contrer les partis nationalistes
   https://www.lefigaro.fr/international/en-pologne-la-droitisation-de-donald-tusk-pour-contrer-les-partis-nationalistes-20270101
   DÉCRYPTAGE - Alors qu’il promettait de sortir le pays de la dérive conservatrice des années PiS, le premier ministre polonais, europhile, est contraint de durcir sa ligne.
-- [01/01 19:19] Le Monde — Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans
-  https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html
-  Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale d…
 - [01/01 18:53] franceinfo — L'hommage aux victimes de Crans-Montana était "bouleversant", raconte le directeur de la Fondation Beloved
   https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/l-hommage-aux-victimes-de-crans-montana-etait-bouleversant-raconte-le-directeur-de-la-fondation-beloved_8352767.html#xtor=RSS-3-%5Bfaits-divers%5D
   Des survivants et proches des 41 victimes et 115 blessés de l'incendie du Constellation à Crans-Montana ont pris la parole lors de ces commémorations. Christian Cardon se souvient vendredi sur franceinfo d'un moment " e…
@@ -133,39 +130,45 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   VIDÉO - Loin des festivités habituelles, la station suisse de Crans-Montana a vécu le passage à la nouvelle année dans le recueillement et l’émotion, un an après l’incendie du bar Le Constellation, qui a fait 41 morts e…
 
 ## France
-- [02/01 08:33] Le Figaro — EN DIRECT - Tempête Eric : fin de vigilance rouge en Gironde et dans les Landes, 13 départements en orange ce samedi
+- [02/01 09:06] Le Figaro — EN DIRECT - Tempête Eric : fin de vigilance rouge en Gironde et dans les Landes, 13 départements en orange ce samedi
   https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102
   Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric. «550.000 foyers sont actuellement privés d’électricité», a déclaré vendredi soir sur…
+- [02/01 09:00] Ouest-France — « Star Academy » : Mario, Georges-Alain, Enola… Que sont devenus les anciens candidats, de retour pour le prime des 25 ans ce samedi ?
+  https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-mario-georges-alain-enola-que-sont-devenus-les-anciens-candidats-de-retour-pour-le-prime-des-25-ans-ce-samedi-5bbc2e80-0527-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  L’émission née sur TF1 en 2001 célèbre ses 25 ans en grande pompe lors d’un prime exceptionnel, ce samedi 2 janvier 2027. D’anciens élèves et professeurs seront présents pour cette grande soirée sans élimination.
+- [02/01 08:42] franceinfo — Tempête Eric : les cumuls de pluie ont atteint entre 100 et 120 mm en 24 heures dans le sud de la Gironde, des communes évacuées cette nuit
+  https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]
+  Les Landes et la Gironde ne sont plus en vigilance rouge et passent en vigilance orange "pluie-inondation".
 - [02/01 08:29] Le Figaro — « Plus de temps à perdre, faisons bloc derrière David Lisnard… » : Daniel Fasquelle annonce son ralliement en appelant les LR à le suivre
   https://www.lefigaro.fr/elections/presidentielles/plus-de-temps-a-perdre-faisons-bloc-derriere-david-lisnard-daniel-fasquelle-annonce-son-ralliement-en-appelant-les-lr-a-le-suivre-20270102
   INFO LE FIGARO - Trésorier de la campagne de Bruno Retailleau, le maire du Touquet demande au patron des Républicains de s’engager sans attendre derrière le candidat de Nouvelle Énergie.
 - [02/01 08:16] franceinfo — Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février
   https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-%5Bpolitique%5D
   La démission de la ministre Sabrina Agresti-Roubache ne va pas entraîner d'autres départs dans l'immédiat.
-- [02/01 08:12] Le Monde — EN DIRECT, tempête Eric : Météo France annonce la fin de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en orange
+- [02/01 08:12] Le Monde — EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en vigilance orange
   https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html
-  Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.
+  Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.
 - [02/01 08:11] franceinfo — Tempête Eric : la Corse passe en vigilance orange “pluie-inondation”, comme la Gironde et les Landes, dont l’alerte rouge a été levée
   https://www.franceinfo.fr/environnement/meteo/tempete-eric-la-corse-passe-en-vigilance-orange-pluie-inondation-comme-la-gironde-et-les-landes-dont-l-alerte-rouge-a-ete-levee_8353304.html#xtor=RSS-3-[lestitres]
   Dans le sud-est de la France, six départements alpins demeurent en vigilance orange pour "neige-verglas" et "avalanches".
-- [02/01 08:00] Ouest-France — Le sol de ce département est traversé par des centaines de kilomètres de souterrains oubliés qui témoignent de l’histoire de France
-  https://www.ouest-france.fr/leditiondusoir/2026-12-31/le-sol-de-ce-departement-est-traverse-par-des-centaines-de-kilometres-de-souterrains-oublies-qui-temoignent-de-l-histoire-de-france-cc1d63fd-28ee-4caa-afe5-1c19184f35e0?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’édition du soir vous emmène dans la Somme, où des centaines de kilomètres de galeries souterraines parcourent les sous-sols crayeux. Ces muches, comme on les appelle ici, ont servi d’abris à la population locale entre…
-- [02/01 08:00] Ouest-France — Une fuite a fait exploser votre facture d’eau : êtes-vous contraint de payer le surplus de consommation ?
-  https://www.ouest-france.fr/economie/budget/une-fuite-a-fait-exploser-votre-facture-deau-etes-vous-contraint-de-payer-le-surplus-de-consommation-afbf5d00-0459-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Vous avez été victime d’une fuite d’eau ? En fonction de la situation, vous pouvez bénéficier d’un plafonnement lorsqu’après cette fuite, votre consommation dépasse le double de la consommation moyenne habituelle.
-- [02/01 07:34] Ouest-France — Tempête Éric : cinq blessés, des foyers privés d’électricité, les Landes et la Gironde en vigilance rouge
-  https://www.ouest-france.fr/meteo/tempete/tempete-eric-cinq-blesses-des-foyers-prives-delectricite-les-landes-et-la-gironde-en-vigilance-rouge-e9bceec4-066a-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La tempête Éric a fait cinq blessés en France, dont deux graves, vendredi 1er janvier 2027. Ce samedi matin, les Landes et la Gironde restent en vigilance rouge pluie-inondation, et onze départements en orange.
 - [02/01 07:30] Le Figaro — Piratages des banques et des transports dopés à l’IA, cybersécurité : 2027 sera-t-elle vraiment l’année de tous les dangers ?
   https://www.lefigaro.fr/secteur/high-tech/piratages-des-banques-et-des-transports-dopes-a-l-ia-cybersecurite-2027-sera-t-elle-vraiment-l-annee-de-tous-les-dangers-20270102
   DÉCRYPTAGE - Face aux alarmes qui se multiplient, l’Europe cherche la parade, prise en étau entre les géants américains et chinois. Même les experts s’inquiètent, mais les réponses existent.
-- [02/01 07:20] Le Figaro — À Nantes, le Pacs supplante largement le mariage : les ressorts d’une singularité locale
-  https://www.lefigaro.fr/nantes/a-nantes-le-pacs-supplante-largement-le-mariage-les-ressorts-d-une-singularite-locale-20270102
-  À rebours des tendances nationales, les Nantais privilégient largement le pacte civil de solidarité au mariage. Une singularité ancienne qui s’explique notamment par le profil sociologique de la population de la cité de…
 - [02/01 06:49] franceinfo — Visualisez les nouveaux tarifs des TGV qui entrent en vigueur en 2027
   https://www.franceinfo.fr/economie/transports/sncf/visualisez-les-nouveaux-tarifs-des-tgv-qui-entrent-en-vigueur-en-2027_8349848.html#xtor=RSS-3-[lestitres]
   La SNCF a annoncé une augmentation de 1,5% en moyenne des prix de ses trains Inoui. Ces tarifs entrent en vigueur dès le 2 janvier.
+- [02/01 06:30] Le Monde — Pourquoi les cours des cryptomonnaies ont plongé en 2026
+  https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html
+  Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’…
+- [02/01 06:15] Le Monde — En hébergement d’urgence, les durées de séjour s’allongent : « Je pensais rester ici six mois, et ça va faire trois ans »
+  https://www.lemonde.fr/societe/article/2027/01/02/en-hebergement-d-urgence-les-durees-de-sejour-s-allongent-je-pensais-rester-ici-six-mois-et-ca-va-faire-trois-ans_6827452_3224.html
+  Une enquête associative, publiée samedi, montre que la durée médiane dans un centre dépasse deux ans. Les personnes sans papiers y sont surreprésentées : lenteurs administratives, durcissement législatif et saturation d…
+- [02/01 06:00] Le Monde — Le transfert sans frais, un atout-clé du PER à exploiter
+  https://www.lemonde.fr/argent/article/2027/01/02/le-transfert-sans-frais-un-atout-cle-du-per-a-exploiter_6827450_1657007.html
+  Passé cinq ans d’immobilisation, chaque plan d’épargne-retraite peut être échangé contre une formule plus compétitive sans rien payer. Une démarche éclairée s’impose toutefois pour profiter pleinement de cet atout concu…
+- [02/01 06:00] Le Monde — A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS
+  https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html
+  Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes on…
 - [02/01 05:30] Le Monde — Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle
   https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html
   Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.
@@ -184,9 +187,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/01 20:02] franceinfo — "Je m'insurge complètement" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson "Le Chasseur" dans une vidéo
   https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-[lestitres]
   Emmanuel Macron a publié mercredi sur les réseaux sociaux sa rétrospective de l'année 2026 avec un extrait de cette chanson.
-- [01/01 19:43] franceinfo — Au moins deux blessés graves, des foyers privés d'électricité, des trains à l'arrêt… Les premiers dégâts et conséquences de la tempête Eric dans l'Hexagone
-  https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html#xtor=RSS-3-[lestitres]
-  Un homme a été grièvement blessé en tombant d'un toit dans la Manche. Une autre personne a également été blessée dans un accident causé par la chute d'un arbre.
 - [01/01 19:03] Le Monde — Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie
   https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html
   « Après quatorze jours sans train entre Antony et Le Guichet, je vous annonce que la ligne B rouvre samedi matin », avec « un service normal », a déclaré à des journalistes Yann Gérard, directeur du RER B.
@@ -222,6 +222,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   A partir du 1ᵉʳ janvier, un dispositif exceptionnel va permettre aux contribuables en situation irrégulière de déclarer leurs actifs cachés, notamment en cryptomonnaie. Le gouvernement espère récupérer 1 milliard d’euro…
 
 ## Gendarmerie-police-justice
+- [02/01 09:04] Ouest-France — Portée disparue depuis le 31 décembre, une jeune femme de 18 ans retrouvée morte par sa famille dans le Bas-Rhin
+  https://www.ouest-france.fr/faits-divers/disparition/portee-disparue-depuis-le-31-decembre-une-jeune-femme-de-18-ans-retrouvee-morte-par-sa-famille-dans-le-bas-rhin-5cb3aa90-067e-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le corps sans vie d’une jeune femme de 18 ans, portée disparue depuis le 31 décembre, a été retrouvé par sa famille vendredi 1er janvier 2027 à Duntzenheim, dans le Bas-Rhin (Alsace). Un appel à témoin pour disparition…
 - [01/01 22:45] franceinfo — Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue
   https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html#xtor=RSS-3-[lestitres]
   Les faits ont eu lieu après minuit dans l'appartement de la victime à Annemasse (Haute-Savoie), où elle se trouvait avec son conjoint.
@@ -248,6 +251,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   D’importants moyens de secours ont été déployés : plus d’une centaine de pompiers, une centaine de policiers, dont une compagnie républicaine de sécurité, ainsi que deux hélicoptères médicalisés du SAMU.
 
 ## Diagnostic
-- Tri : 15 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
-## Flux en erreur
-- Le Monde https://www.lemonde.fr/rss/une.xml : URLError <urlopen error _ssl.c:994: The handshake operation timed out>
+- Tri : 20 article(s) écartés (sport, culture…), 6 renvoyé(s) vers International
