@@ -1,22 +1,22 @@
-VEILLE — généré le 2027-01-02 13:13 (heure de Paris)
+VEILLE — généré le 2027-01-02 13:36 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [02/01 13:29] Le Figaro — «Appel à la désescalade» : la communauté internationale condamne fermement la reprise des hostilités au Moyen-Orient
+  https://www.lefigaro.fr/international/appel-a-la-desescalade-la-communaute-internationale-condamne-fermement-la-reprise-des-hostilites-au-moyen-orient-20270102
+  Alors que les États-Unis et Israël ont lancé dans la nuit de vendredi à samedi des frappes conjointes contre l’Iran, entraînant des représailles dans toute la région, la communauté internationale s’inquiète de l’escalad…
+- [02/01 13:19] franceinfo — Emmanuel Macron demande à l'Iran de "ne pas étendre davantage la guerre" et annonce un conseil de défense et de sécurité nationale "consacré à la situation" demain
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]
+  Dans un message publié sur X, le président de la République a déclaré que "les opérations militaires que les Etats-Unis et Israël "doivent cesser au plus vite".
 - [02/01 13:10] Ouest-France — Frappes américano-israéliennes en Iran : voici les principales réactions en France et à l’international
   https://www.ouest-france.fr/monde/iran/frappes-americano-israeliennes-en-iran-voici-les-principales-reactions-en-france-et-a-linternational-2deb3222-0698-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Les réactions, en France comme à l’international, se multiplient après les frappes menées conjointement par les États-Unis et Israël, et qui ont touché l’Iran vendredi 1er et ce samedi 2 janvier 2027. Voici un tour d’ho…
-- [02/01 13:10] franceinfo — Emmanuel Macron demande à l'Iran de "ne pas étendre davantage la guerre" et annonce un conseil de défense et de sécurité nationale "consacré à la situation" demain
-  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]
-  Le site nucléaire de "Natanz a de nouveau été attaqué", a déclaré la télévision d'Etat iranienne, sans fournir plus d'information.
 - [02/01 13:08] Le Figaro — EN DIRECT - Guerre au Moyen-Orient : Emmanuel Macron appelle les États-Unis et Israël à «cesser au plus vite» les opérations militaires
   https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101
   Le président demande également à l’Iran de «ne pas étendre davantage la guerre» et d’«entrer en négociation» et annonce qu’il tiendra ce dimanche un conseil de défense et de sécurité nationale.
-- [02/01 13:06] Le Monde — Bombardements en Iran : qu’est-ce que la GBU-43, la « mère de toutes les bombes », que les Etats-Unis disent avoir utilisée contre une île iranienne ?
+- [02/01 13:06] Le Monde — Bombardements en Iran : qu’est-ce que la GBU-43, dite MOAB, « mère de toutes les bombes », que les Etats-Unis disent avoir utilisée contre une île iranienne ?
   https://www.lemonde.fr/international/article/2027/01/02/bombardements-en-iran-qu-est-ce-que-la-gbu-43-la-mere-de-toutes-les-bombes-que-les-etats-unis-disent-avoir-utilisee-contre-une-ile-iranienne_6827477_3210.html
   Cet engin de près de 10 tonnes, que les Etats-Unis disent avoir largué samedi sur une île iranienne, est la plus puissante bombe non nucléaire de l’arsenal américain. Jusqu’ici, elle n’avait été utilisée qu’une seule fo…
-- [02/01 13:02] Le Figaro — «Appel à la désescalade» : la communauté internationale condamne fermement la reprise des hostilités au Moyen-Orient
-  https://www.lefigaro.fr/international/appel-a-la-desescalade-la-communaute-internationale-condamne-fermement-la-reprise-des-hostilites-au-moyen-orient-20270102
-  Alors que les États-Unis et Israël ont lancé dans la nuit de vendredi à samedi des frappes conjointes contre l’Iran, entraînant des représailles dans toute la région, la communauté internationale s’inquiète de l’escalad…
 - [02/01 12:48] franceinfo — Qu'est-ce que la "mère de toutes les bombes", utilisée par les Etats-Unis contre l'Iran ?
   https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-[lestitres]
   La GBU-43, la plus puissante bombe non nucléaire de l'arsenal américain, crée une explosion comparable à 11 tonnes de TNT pour dégager des zones en surface. Elle n'avait été utilisée qu'une fois, en 2017, avant les nouv…
@@ -62,7 +62,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 10:37] franceinfo — Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran
   https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-%5Bmonde%5D
   Il s'agit d'une mesure de "précaution", a fait savoir vendredi le ministère des Affaires étrangères britannique.
-- [02/01 10:20] Le Monde — EN DIRECT : l’Iran recense au moins 97 morts dans les attaques israélo-américaines ; des bombardements « de grande ampleur » menés sur le site d’enrichissement d’uranium de Natanz
+- [02/01 10:20] Le Monde — EN DIRECT, Iran : Téhéran recense au moins 97 morts ; Emmanuel Macron convoque un conseil de défense et appelle les États-Unis et Israël à « cesser au plus vite » les opérations militaires
   https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html
   Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans les bombardements israélo-américains, dont des femmes et enfants. Suivez les derniers développements.
 - [02/01 10:15] franceinfo — Frappes en Iran : "L'essentiel pour Donald Trump est de montrer que la puissance américaine est toujours aussi déterminante et aussi centrale dans le monde", estime Bertrand Badie
@@ -95,6 +95,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 06:30] Le Monde — L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle
   https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html
   « ONU, le multilatéralisme en crise » (2/5). Les Nations unies traversent la crise la plus grave de leur histoire, ce dont les guerres à Gaza et en Ukraine sont les symboles les plus criants. Malgré ce constat douloureu…
+- [02/01 06:30] Le Monde — Pourquoi les cours des cryptomonnaies ont plongé en 2026
+  https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html
+  Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’…
+- [02/01 06:00] Le Monde — Le Ghana, un « pays tiers » très arrangeant pour la politique d’expulsion massive de l’administration Trump
+  https://www.lemonde.fr/international/article/2027/01/02/le-ghana-un-pays-tiers-tres-arrangeant-pour-la-politique-d-expulsion-massive-de-l-administration-trump_6827448_3210.html
+  « Afrique, les expulsés de Trump » (3/4). Depuis la mi-2026, une fois par mois en moyenne, un vol atterrit à l’aéroport international d’Accra, avec à son bord des ressortissants étrangers envoyés par Washington. Malgré…
 - [01/01 22:34] franceinfo — Incendie mortel de Crans-Montana : le récit d’une nuit en enfer
   https://www.franceinfo.fr/replay-jt/france-2/20-heures/crans-montana-le-recit-d-une-nuit-en-enfer_8352881.html#xtor=RSS-3-%5Bfaits-divers%5D
   L'incendie s'était déclaré alors que la fête battait son plein dans un bar de Crans-Montana, le 1er janvier 2026. Le début d'un cauchemar, pour les victimes et leurs proches. Le récit de cette nuit tragique.
@@ -145,15 +151,21 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Emmanuel Macron a présenté ses dixième et derniers vœux ce jeudi 31 décembre 2026 dans un contexte particulier : le président ne sera plus au pouvoir dans quelques mois. Que retenir de cette allocution ?
 
 ## France
+- [02/01 13:35] Ouest-France — Tempête Éric : les trains repartent, les transports toujours perturbés dans les Alpes
+  https://www.ouest-france.fr/meteo/tempete/tempete-eric-les-trains-repartent-les-transports-toujours-perturbes-dans-les-alpes-c78080f2-06a4-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  En ce lendemain de Nouvel an, les retours de vacances ou de fêtes ont, pour certains, été perturbés par la tempête Éric, qui a frappé la France, le 1er janvier. La circulation des trains a repris progressivement. Les co…
+- [02/01 13:28] Le Monde — Nouvel An 2026 : un dispositif sécuritaire « très renforcé » et une nuit « moins agitée » qu’en 2025
+  https://www.lemonde.fr/societe/article/2027/01/02/nouvel-an-2026-un-dispositif-securitaire-tres-renforce-et-une-nuit-moins-agitee-qu-en-2025_6827479_3224.html
+  Le ministère de l’intérieur a communiqué, vendredi, le bilan des violences, interpellations et gardes à vue enregistrées durant la nuit du réveillon. Quelque 93 000 policiers et gendarmes ont été mobilisés.
+- [02/01 13:17] Le Figaro — EN DIRECT - Tempête Eric : 290.000 foyers restent privés d’électricité ce samedi à 12 heures, selon Enedis
+  https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102
+  Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.
 - [02/01 13:07] Le Figaro — Tempête Eric : plus de 500 arbres tombés sur les rails, les trains encore perturbés samedi
   https://www.lefigaro.fr/conjoncture/tempete-eric-plus-de-500-arbres-tombes-sur-les-rails-les-trains-encore-perturbes-samedi-20270102
   Les dégâts provoqués par les intempéries ont provoqué de nombreuses interruptions de trafic dans les régions touchées, indique la SNCF. Le trafic reprend progressivement.
 - [02/01 13:06] Le Monde — EN DIRECT, tempête Eric : de la Normandie à l’Auvergne en passant par le Grand Est, encore 290 000 foyers privés d’électricité à la mi-journée
   https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-de-la-normandie-a-l-auvergne-en-passant-par-le-grand-est-encore-290-000-foyers-prives-d-electricite-a-la-mi-journee_6827295_3244.html
   Treize départements étaient encore en vigilance orange samedi matin en raison de la tempête qui balaie la France depuis vingt-quatre heures.
-- [02/01 13:06] Le Figaro — EN DIRECT - Tempête Eric : 350.000 foyers toujours privés d’électricité ce samedi matin, selon Enedis
-  https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102
-  Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.
 - [02/01 13:00] Ouest-France — « Les 12 Coups de midi » : que devient Cyprien, huit mois après son départ volontaire de l’émission ?
   https://programmetv.ouest-france.fr/divers/jeu/les-douze-coups-de-midi-m95771292/les-12-coups-de-midi-que-devient-cyprien-huit-mois-apres-son-depart-volontaire-de-lemission-7a5af01a-02bb-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Le 19 avril, après 212 participations et plus de 860 000 euros de gains, Cyprien rendait de lui-même son titre de Maître de midi, un geste rare. Huit mois plus tard, entre études de musicologie, concerts et enregistreme…
@@ -178,18 +190,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 11:53] franceinfo — Tempête Eric : le Tarn et le Tarn-et-Garonne à leur tour placés en vigilance orange aux crues, les départements alpins en alerte pour neige, verglas et avalanches
   https://www.franceinfo.fr/environnement/meteo/tempete-eric-la-corse-passe-en-vigilance-orange-pluie-inondation-comme-la-gironde-et-les-landes-dont-l-alerte-rouge-a-ete-levee_8353304.html#xtor=RSS-3-[lestitres]
   Les Landes et la Gironde, un temps en vigilance rouge pluie-inondation, ont été rétrogradés en vigilance jaune, tandis que le niveau d'alerte orange est entré en vigueur dans les deux départements corses.
-- [02/01 11:03] Ouest-France — Tempête Éric. Annulations et retards de trains, quelques arbres couchés sur les routes … : le point dans l’est du Maine-et-Loire
-  https://www.ouest-france.fr/meteo/tempete/tempete-eric-annulations-et-retards-de-trains-quelques-arbres-couches-sur-les-routes-le-point-dans-lest-du-maine-et-loire-ed2b7c6e-068e-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  La tempête Éric qui a traversé le Maine-et-Loire pour ce premier jour de l’année 2027 n’a occasionné que des dégâts matériels. Dans la partie est du département, le Saumurois a été légèrement impacté.
 - [02/01 10:00] Le Monde — Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe
   https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html
   Plombés par la flambée des prix des puces mémoires, dont la demande va crescendo avec l’essor des centres de données pour l’intelligence artificielle, les Xiaomi et autres Oppo perdent des parts de marché sur le Vieux C…
 - [02/01 08:16] franceinfo — Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février
   https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-%5Bpolitique%5D
   La démission de la ministre Sabrina Agresti-Roubache ne va pas entraîner d'autres départs dans l'immédiat.
-- [02/01 06:30] Le Monde — Pourquoi les cours des cryptomonnaies ont plongé en 2026
-  https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html
-  Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’…
 - [02/01 05:30] Le Monde — Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle
   https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html
   Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.
@@ -205,9 +211,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/01 20:02] franceinfo — "Je m'insurge complètement" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson "Le Chasseur" dans une vidéo
   https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-%5Bpolitique%5D
   Emmanuel Macron a publié mercredi sur les réseaux sociaux sa rétrospective de l'année 2026 avec un extrait de cette chanson.
-- [01/01 19:03] Le Monde — Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie
-  https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html
-  « Après quatorze jours sans train entre Antony et Le Guichet, je vous annonce que la ligne B rouvre samedi matin », avec « un service normal », a déclaré à des journalistes Yann Gérard, directeur du RER B.
 - [01/01 18:50] Le Figaro — Nouvel an : 821 voitures brûlées et des violences urbaines lors de la nuit du réveillon
   https://www.lefigaro.fr/actualite-france/nouvel-an-821-voitures-brulees-et-des-violences-urbaines-lors-de-la-nuit-du-reveillon-20270101
   Si le nombre d’incendies de véhicules est en baisse, des incidents ont terni les festivités un peu partout en France. La mobilisation d’un dispositif massif des forces de l’ordre a cependant permis de contenir la vague…
@@ -235,7 +238,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lefigaro.fr/faits-divers/gironde-une-personne-agee-retrouvee-morte-chez-elle-apres-une-nuit-d-inondations-liee-a-la-tempete-eric-20270102
   La personne décédée, âgée de 80 à 85, a été retrouvée à son domicile par les sapeurs-pompiers. À ce stade, les circonstances de sa mort restent inconnues, et les autorités ne savent pas encore si elle est liée aux inond…
 - [02/01 11:00] franceinfo — Un sapeur-pompier professionnel est mort en Meurthe-et-Moselle lors d'une intervention sur un incendie à Longwy
-  https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-professionnel-est-mort-en-meurthe-et-moselle-lors-d-une-intervention-sur-un-incendie-a-longwy_8353391.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-professionnel-est-mort-en-meurthe-et-moselle-lors-d-une-intervention-sur-un-incendie-a-longwy_8353391.html#xtor=RSS-3-%5Bfaits-divers%5D
   Un autre sapeur-pompier a été hospitalisé, grièvement intoxiqué lors de la même intervention.
 - [01/01 22:45] franceinfo — Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue
   https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html#xtor=RSS-3-%5Bfaits-divers%5D
@@ -255,9 +258,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/01 11:33] Zone Militaire — Meilleurs vœux pour 2027 !
   https://www.opex360.com/2027/01/01/meilleurs-voeux-pour-2027/
   Voici donc 2027, qui promet d’être tout aussi agitée que l’année que nous venons de quitter : celle-ci a eu le mauvais goût de ne rien finir. Conflits qui s’éternisent, trêves qui n’ont de cesse de se rompre, tensions p…
-- [01/01 07:24] Le Monde — A Montataire, dans l’Oise, plus de 20 blessés dont six graves à la suite de l’explosion d’un feu de joie pour le réveillon du Nouvel An
-  https://www.lemonde.fr/societe/article/2027/01/01/a-montataire-dans-l-oise-plus-de-vingt-blesses-dont-six-graves-apres-l-explosion-d-un-feu-de-joie-pour-le-reveillon-du-nouvel-an_6827278_3224.html
-  D’importants moyens de secours ont été déployés : plus d’une centaine de pompiers, une centaine de policiers, dont une compagnie républicaine de sécurité, ainsi que deux hélicoptères médicalisés du SAMU.
 
 ## Diagnostic
 - Tri : 18 article(s) écartés (sport, culture…), 10 renvoyé(s) vers International
