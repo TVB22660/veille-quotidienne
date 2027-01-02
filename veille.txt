@@ -1,10 +1,13 @@
-VEILLE — généré le 2027-01-02 12:13 (heure de Paris)
+VEILLE — généré le 2027-01-02 12:19 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
 - [02/01 12:09] Le Figaro — Tentatives d’assassinat de Trump, attentats en Europe… Ce que révèle le renseignement américain pour justifier l’offensive contre l’Iran
   https://www.lefigaro.fr/international/tentatives-d-assassinat-de-trump-attentats-en-europe-ce-que-revelent-les-rapports-americains-pour-justifier-l-offensive-contre-l-iran-20270102
   DÉCRYPTAGE - Pour le président américain, ces rapports déclassifiés sur l’«appareil terroriste» et les «complots meurtriers» de Téhéran doivent prouver que les nouveaux bombardements massifs de vendredi soir étaient un…
+- [02/01 12:08] franceinfo — Qu'est-ce que la "mère de toutes les bombes", utilisée par les Etats-Unis contre l'Iran ?
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-[lestitres]
+  La GBU-43, la plus puissante bombe non-nucléaire de l'arsenal américain, crée une explosion comparable à 11 tonnes de TNT pour dégager des zones en surface. Elle n'avait été utilisée qu'une fois, en 2017, avant les nouv…
 - [02/01 12:05] franceinfo — Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient après les frappes américano-israéliennes en Iran
   https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-[lestitres]
   Les frappes israéliennes et américaines ont par ailleurs entraîné la fermeture d'espaces aériens au Moyen-Orient et des dizaines d'annulations et de déroutements de vols.
@@ -33,7 +36,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]
   En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.
 - [02/01 11:14] franceinfo — Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe
-  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-%5Bmonde%5D
   Ces nouvelles frappes d'envergure surviennent près d'un an après le début de la guerre déclenchée par les Américains et les Israéliens fin février.
 - [02/01 11:01] franceinfo — Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu
   https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-[lestitres]
@@ -104,9 +107,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/01 18:15] franceinfo — Cuba reconnaît avoir fabriqué des drones "défensifs" sur les installations bombardées par les Etats-Unis
   https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-%5Bmonde%5D
   "Nous ne travaillons pas avec un armement offensif", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse.
-- [01/01 17:31] franceinfo — Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès
-  https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html#xtor=RSS-3-%5Bmonde%5D
-  Désormais majoritaires au Congrès américain, qui entre en fonction dimanche, les démocrates comptent limiter les pouvoirs du président américain.
 - [01/01 17:30] Le Figaro — En Italie, le souverainisme modéré de Giorgia Meloni à l’épreuve des urnes en 2027
   https://www.lefigaro.fr/international/en-italie-le-souverainisme-modere-de-giorgia-meloni-a-l-epreuve-des-urnes-en-2027-20270101
   DÉCRYPTAGE - Créditée de 27 % dans les sondages, la présidente du Conseil est concurrencée sur sa droite et au centre, pour les élections législatives qui doivent se tenir cette année.
@@ -127,7 +127,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   VIDÉO - Loin des festivités habituelles, la station suisse de Crans-Montana a vécu le passage à la nouvelle année dans le recueillement et l’émotion, un an après l’incendie du bar Le Constellation, qui a fait 41 morts e…
 
 ## France
-- [02/01 12:10] Le Figaro — EN DIRECT - Tempête Eric : 350.000 foyers toujours privés d’électricité ce samedi matin, selon Enedis
+- [02/01 12:14] Le Figaro — EN DIRECT - Tempête Eric : 350.000 foyers toujours privés d’électricité ce samedi matin, selon Enedis
   https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102
   Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.
 - [02/01 12:00] Le Monde — Un sapeur-pompier meurt dans un incendie à Longwy, en Meurthe-et-Moselle, un autre grièvement blessé ; « la nation tout entière est à leurs côtés », réagit Laurent Nuñez
