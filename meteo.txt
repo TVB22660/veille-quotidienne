@@ -1,6 +1,6 @@
-MÉTÉO — généré le 2027-01-02 09:11 (heure de Paris)
+MÉTÉO — généré le 2027-01-02 09:39 (heure de Paris)
 Source : open-meteo
 issy 2027-01-02 code=80 min=2.3 max=6.9 pluie=15 vent=14.8 rafales=33.8 src=open-meteo
 issy 2027-01-03 code=3 min=1.2 max=6.1 pluie=15 vent=14.2 rafales=32.8 src=open-meteo
-trelevern 2027-01-02 code=55 min=7 max=9.4 pluie=100 vent=45.9 rafales=77 src=open-meteo
+trelevern 2027-01-02 code=55 min=7 max=9.5 pluie=100 vent=47.3 rafales=77 src=open-meteo
 trelevern 2027-01-03 code=61 min=5 max=8.8 pluie=90 vent=38.4 rafales=51.5 src=open-meteo
