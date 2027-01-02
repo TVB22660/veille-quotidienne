@@ -1,16 +1,25 @@
-VEILLE — généré le 2027-01-02 15:01 (heure de Paris)
+VEILLE — généré le 2027-01-02 15:14 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [02/01 15:11] Ouest-France — Bombardements massifs, ripostes… : les États-Unis et Israël relancent la guerre contre l’Iran, la France appelle à cesser les hostilités
+  https://www.ouest-france.fr/monde/proche-orient/bombardements-massifs-ripostes-les-etats-unis-et-israel-relancent-la-guerre-contre-liran-la-france-appelle-a-cesser-les-hostilites-38bcf5c4-06ab-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  C’est le retour de la guerre dans le Golfe. Ce samedi 2 janvier, les États-Unis et Israël ont bombardé l’Iran qui a riposté contre ses voisins. Emmanuel Macron a appelé samedi les États-Unis et Israël à « cesser au plus…
+- [02/01 15:10] franceinfo — Guerre au Moyen-Orient : Donald Trump va s'exprimer après les frappes américaines et israéliennes menées sur l'Iran
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]
+  Ces frappes ont fait 97 morts et 389 blessés en Iran, selon un bilan du ministère de la Santé. Le bilan s'est également alourdi en Irak où des frappes, imputées aux Etats-Unis et à Israël par la coalition majoritaire au…
+- [02/01 15:06] Le Figaro — Guerre en Ukraine : la Russie prépare de nouvelles frappes «massives» après la trêve du Nouvel an, affirme Zelensky
+  https://www.lefigaro.fr/international/guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-massives-apres-la-treve-du-nouvel-an-affirme-zelensky-20270102
+  Alors que la pause entre Moscou et Kiev s’est achevée vendredi soir, les hostilités ont repris quelques heures seulement après l’expiration de la trêve.
+- [02/01 15:05] Le Figaro — «Feux d’artifice de bombes et de sang»: un militant propalestinien asperge de peinture un tableau de Van Gogh au MoMa de New York
+  https://www.lefigaro.fr/international/feux-d-artifice-de-bombes-et-de-sang-un-militant-propalestinien-asperge-de-peinture-un-tableau-de-van-gogh-au-moma-de-new-york-20270102
+  Un homme de 27 ans a été placé en garde à vue après avoir jeté de la peinture rouge sur le tableau La Nuit étoilée de Vincent van Gogh. Il a revendiqué son acte dans une vidéo.
 - [02/01 14:50] franceinfo — La riposte iranienne embrase la région
   https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/la-riposte-iranienne-embrase-la-region_8353589.html#xtor=RSS-3-%5Bmonde%5D
   En réponse aux frappes israélo-américaines, qui ont fait au moins 97 m0rts et 389 blessés en Iran selon le ministère de la Santé iranien, Téhéran a riposté contre Israël et ciblé des installations américaines dans plusi…
 - [02/01 14:49] franceinfo — Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu
   https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-[lestitres]
   Son père, l'ancien guide Ali Khamenei, avait été tué dans les premières heures de la guerre en Iran déclenchée par les Etats-Unis et Israël fin février.
-- [02/01 14:43] franceinfo — Guerre au Moyen-Orient : les frappes israélo-américaines en Iran ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé du régime
-  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]
-  Le bilan s'est également alourdi en Irak, où des frappes, imputées aux Etats-Unis et à Israël par la coalition majoritaire au Parlement, ont fait 42 morts et 165 blessés depuis minuit.
 - [02/01 14:35] franceinfo — L'Iran riposte aux attaques des Etats-Unis et d'Israël en visant ses voisins du Golfe et l'Etat hébreu
   https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-riposte-aux-attaques-des-etats-unis-et-d-israel-en-visant-ses-voisins-du-golfe-et-l-etat-hebreu_8353508.html#xtor=RSS-3-[lestitres]
   Les Gardiens de la Révolution, puissante force armée du régime iranien, ont affirmé samedi avoir visé le Koweït, le Qatar, l'Arabie saoudite, les Emirats arabes unis, Bahreïn, Oman et Israël.
@@ -48,7 +57,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lemonde.fr/international/article/2027/01/02/bombardements-en-iran-qu-est-ce-que-la-gbu-43-la-mere-de-toutes-les-bombes-que-les-etats-unis-disent-avoir-utilisee-contre-une-ile-iranienne_6827477_3210.html
   Cet engin de près de 10 tonnes, que les Etats-Unis disent avoir largué samedi sur une île iranienne, est la plus puissante bombe non nucléaire de l’arsenal américain. Jusqu’ici, elle n’avait été utilisée qu’une seule fo…
 - [02/01 12:48] franceinfo — Qu'est-ce que la "mère de toutes les bombes", utilisée par les Etats-Unis contre l'Iran ?
-  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-%5Bmonde%5D
   La GBU-43, la plus puissante bombe non nucléaire de l'arsenal américain, crée une explosion comparable à 11 tonnes de TNT pour dégager des zones en surface. Elle n'avait été utilisée qu'une fois, en 2017, avant les nouv…
 - [02/01 12:42] Le Figaro — Tentatives d’assassinat de Trump, attentats en Europe… Ce que révèle le renseignement américain pour justifier l’offensive contre l’Iran
   https://www.lefigaro.fr/international/tentatives-d-assassinat-de-trump-attentats-en-europe-ce-que-revelent-les-rapports-americains-pour-justifier-l-offensive-contre-l-iran-20270102
@@ -57,7 +66,7 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-un-general-aux-commandes-contre-l-iran-20270102
   L’État hébreu a attaqué pour la troisième fois le régime des mollahs, sous la direction cette fois-ci du nouveau premier ministre et ex-chef d’état-major de Tsahal, au pouvoir depuis moins d’un mois.
 - [02/01 12:33] franceinfo — L'Iran dément tout projet d'assassinat et d'attaque sur le sol américain, comme l'affirme Donald Trump pour justifier les nouvelles frappes israélo-américaines
-  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/accuse-par-donald-trump-de-projeter-des-assassinats-et-des-attaques-sur-le-sol-americain-avec-des-armes-chimiques-sur-le-sol-americain-l-iran-dement_8353454.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/accuse-par-donald-trump-de-projeter-des-assassinats-et-des-attaques-sur-le-sol-americain-avec-des-armes-chimiques-sur-le-sol-americain-l-iran-dement_8353454.html#xtor=RSS-3-%5Bmonde%5D
   Dans un communiqué, les Gardiens de la Révolution ont qualifié samedi ces accusations de "nouveaux mensonges" des Etats-Unis.
 - [02/01 12:27] franceinfo — Frappes sur l’Iran : les États-Unis utilisent la “mère de toutes les bombes”
   https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/frappes-sur-l-iran-les-etats-unis-utilisent-la-mere-de-toutes-les-bombes_8353484.html#xtor=RSS-3-%5Bmonde%5D
@@ -139,6 +148,18 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   VIDÉO - Loin des festivités habituelles, la station suisse de Crans-Montana a vécu le passage à la nouvelle année dans le recueillement et l’émotion, un an après l’incendie du bar Le Constellation, qui a fait 41 morts e…
 
 ## France
+- [02/01 15:09] franceinfo — Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis
+  https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]
+  La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.
+- [02/01 15:06] franceinfo — En Isère, une voiture se fait emporter par une avalanche
+  https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/avalanches/en-isere-une-voiture-se-fait-emporter-par-une-avalanche_8353598.html#xtor=RSS-3-[lestitres]
+  En Isère, une voiture a été emportée par une avalanche dans la matinée du vendredi 1er janvier, piégeant une jeune femme de 22 ans, retrouvée vivante mais en urgence absolue. En Savoie, les chutes de neige ont provoqué…
+- [02/01 15:04] franceinfo — Après le passage de la tempête Eric, une femme retrouvée morte à son domicile en Gironde, les causes exactes de son décès restent à établir
+  https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/apres-le-passage-de-la-tempete-eric-une-femme-retrouvee-morte-a-son-domicile-en-gironde-les-causes-exactes-de-son-deces-restent-a-etablir_8353577.html#xtor=RSS-3-[lestitres]
+  Une personne est également portée disparue dans le Lot-et-Garonne et une enquête pour disparition inquiétante a été ouverte, a annoncé samedi la préfecture.
+- [02/01 14:54] franceinfo — Électricité, transports... La tempête Eric paralyse une partie de la France
+  https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/electricite-transports-la-tempete-eric-paralyse-une-partie-de-la-france_8353580.html#xtor=RSS-3-[lestitres]
+  Dans la nuit du vendredi 1er au samedi 2 janvier, la tempête Eric a provoqué des centaines de chutes d’arbres, perturbant la circulation des trains et privant plusieurs foyers d’électricité. De l’Oise à la Bretagne, les…
 - [02/01 14:51] Ouest-France — Tempête Eric : un automobiliste recherché dans le Lot-et-Garonne, une enquête pour disparition inquiétante a été ouverte
   https://www.ouest-france.fr/meteo/tempete/tempete-eric-un-automobiliste-recherche-dans-le-lot-et-garonne-une-enquete-pour-disparition-inquietante-a-ete-ouverte-ba1bdd9c-06b0-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Ce samedi 2 janvier, une enquête pour disparition inquiétante a été ouverte dans le Lot-et-Garonne, après le passage de la tempête Eric après la découverte d’un « véhicule sans occupant » en pleine vigilance pluie-inond…
@@ -157,9 +178,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 14:00] Le Monde — Les derniers chantiers de Sébastien Lecornu avant un remaniement repoussé à février
   https://www.lemonde.fr/politique/article/2027/01/02/les-derniers-chantiers-de-sebastien-lecornu-avant-un-remaniement-repousse-a-fevrier_6827482_823448.html
   Le gouvernement entend faire aboutir quelques derniers textes, comme l’interdiction des réseaux sociaux aux moins de 15 ans et la proposition de loi intégrale contre les violences sexuelles, avant de remanier une ultime…
-- [02/01 13:59] franceinfo — Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis
-  https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]
-  La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.
 - [02/01 13:48] Ouest-France — Circulation presque à l’arrêt sur l’autoroute A10 en Deux-Sèvres : ça bouchonne sur la route du retour des vacances
   https://www.ouest-france.fr/economie/transports/autoroute/circulation-presque-a-larret-sur-lautoroute-a10-en-deux-sevres-ca-bouchonne-sur-la-route-du-retour-depuis-ce-samedi-matin-cc378e2c-069c-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Les vacances s’achèvent et de nombreux vacanciers ont pris la route du retour à la vie quotidienne ce samedi matin 2 janvier 2026. Résultat : la circulation est presque à l’arrêt sur l’autoroute A10 près de Niort, où la…
@@ -169,9 +187,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 13:37] Le Monde — Journalistes matraqués en 2020 : procès requis contre le commissaire S., haut gradé de la Préfecture de police de Paris, pour violences aggravées
   https://www.lemonde.fr/societe/article/2027/01/02/journalistes-matraques-en-2020-proces-requis-contre-le-commissaire-s-haut-grade-de-la-prefecture-de-police-de-paris-pour-violences-aggravees_6827480_3224.html
   Le parquet demande un procès contre ce fonctionnaire toujours en poste, acteur-clé des réformes du maintien de l’ordre dans la capitale, accusé de violences contre quatre journalistes en marge d’une manifestation, en no…
-- [02/01 13:35] Ouest-France — Tempête Éric : les trains repartent, les transports toujours perturbés dans les Alpes
-  https://www.ouest-france.fr/meteo/tempete/tempete-eric-les-trains-repartent-les-transports-toujours-perturbes-dans-les-alpes-c78080f2-06a4-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  En ce lendemain de Nouvel an, les retours de vacances ou de fêtes ont, pour certains, été perturbés par la tempête Éric, qui a frappé la France, le 1er janvier. La circulation des trains a repris progressivement. Les co…
 - [02/01 13:28] Le Monde — Nouvel An 2026 : un dispositif sécuritaire « très renforcé » et une nuit « moins agitée » qu’en 2025
   https://www.lemonde.fr/societe/article/2027/01/02/nouvel-an-2026-un-dispositif-securitaire-tres-renforce-et-une-nuit-moins-agitee-qu-en-2025_6827479_3224.html
   Le ministère de l’intérieur a communiqué, vendredi, le bilan des violences, interpellations et gardes à vue enregistrées durant la nuit du réveillon. Quelque 93 000 policiers et gendarmes ont été mobilisés.
@@ -231,9 +246,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 14:59] Zone Militaire — L’Ukraine négocie l’achat de 100 chasseurs-bombardiers F-16 «Viper» avec les États-Unis
   https://www.opex360.com/2027/01/02/lukraine-negocie-lachat-de-100-chasseurs-bombardiers-f-16-viper-avec-les-etats-unis/
   Le maintien en condition opérationnelle [MCO] des chasseurs-bombardiers F-16 ukrainiens s’avère compliqué. Ayant servi pendant des dizaines d’années sous les couleurs des Pays-Bas, du Danemark, de la Belgique et de la N…
-- [02/01 14:32] Le Figaro — Essonne : un bébé de huit mois en réanimation après avoir avalé un comprimé d’ecstasy au domicile familial
-  https://www.lefigaro.fr/faits-divers/essonne-un-bebe-de-huit-mois-en-reanimation-apres-avoir-avale-un-comprime-d-ecstasy-au-domicile-familial-20270102
-  Le jeune nourrisson a été transféré en réanimation à l’hôpital Necker de Paris. Une enquête aurait été ouverte.
 - [02/01 12:27] Zone Militaire — Les forces américaines ont largué la «mère de toutes les bombes» sur une base navale iranienne
   https://www.opex360.com/2027/01/02/les-forces-americaines-ont-largue-la-mere-de-toutes-les-bombes-sur-une-base-navale-iranienne/
   Négocié avec la médiation du Pakistan et signé par le président Trump au Château de Versailles, lors du sommet du G7 en juin dernier, le mémorandum d’Islamabad avait mis un terme à l’opération «Fureur épique», lancée, q…
@@ -263,4 +275,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Voici donc 2027, qui promet d’être tout aussi agitée que l’année que nous venons de quitter : celle-ci a eu le mauvais goût de ne rien finir. Conflits qui s’éternisent, trêves qui n’ont de cesse de se rompre, tensions p…
 
 ## Diagnostic
-- Tri : 18 article(s) écartés (sport, culture…), 8 renvoyé(s) vers International
+- Tri : 17 article(s) écartés (sport, culture…), 8 renvoyé(s) vers International
