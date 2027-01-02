@@ -1,22 +1,23 @@
-SAINTS — généré le 2027-01-01 17:03 (heure de Paris)
-Date : vendredi 1 janvier 2027 (2027-01-01)
+SAINTS — généré le 2027-01-02 05:06 (heure de Paris)
+Date : samedi 2 janvier 2027 (2027-01-02)
 
 ## Calendrier romain actuel (AELF, France)
-- Jour liturgique : Sainte Marie, Mère de Dieu
-- Fête / saint : Solennité
-- Rang : Solennité de la Vierge Marie
-- Ligne 1 : Sainte Marie, Mère de Dieu
-- Ligne 2 : Solennité
+- Jour liturgique : 2 janvier
+- Fête / saint : S. Basile le Grand et S. Grégoire de Nazianze, évêques et docteurs de l'Eglise
+- Rang : Férie du temps de Noël
+- Ligne 1 : 2 janvier
+- Ligne 2 : S. Basile le Grand et S. Grégoire de Nazianze, évêques et docteurs de l'Eglise
+- Ligne 3 : Mémoire
 - Couleur liturgique : blanc
-- Saint du jour (Nominis) : Sainte Marie, mère de Dieu - (I er siècle)
+- Saint du jour (Nominis) : Saint Basile le Grand - Moine, évêque de Césarée de Cappadoce, docteur de l'Église (+ 379)
+- Saint du jour (Nominis) : Saint Grégoire de Nazianze - Patriarche de Constantinople, docteur de l'Église (+ 390)
 
 ## Calendrier traditionnel de 1962 (Divinum Officium, rubriques de 1960)
-- Jour : Die Octavæ Nativitatis Domini I. classis
-- Martyrologe : L’Octave de la Nativité et la Circoncision de Notre Seigneur Jésus-Christ.
-- Martyrologe : À Rome, la passion de sainte Martine, Vierge et Martyre. Sous l’empereur Alexandre, elle endura divers genres de tourments, et, finalement frappée par le glaive, elle obtint la palme du martyre. Sa fête se célèbre le 3 des cale…
-- Martyrologe : À Césarée de Cappadoce, la mise au tombeau de saint Basile, surnommé le Grand, Évêque, Confesseur et Docteur de l’Église, qui, au temps de l’empereur Valens, remarquable par sa science et par sa sagesse et orné de toutes les ve…
-- Martyrologe : Au mont Sénario, en Toscane, l’anniversaire de saint Bonfils, Confesseur, l’un des sept fondateurs de l’Ordre des Servites de la Bienheureuse Vierge Marie. Après avoir honoré cette même Vierge avec un zèle ardent, il fut par el…
-- Martyrologe : À Rome, saint Almaque, Martyr. Au moment où il disait : « C’est aujourd’hui l’octave du jour du Seigneur, renoncez aux superstitions des idoles et aux sacrifices impurs », il fut, pour ce motif et par ordre du préfet Alypius, m…
-- Martyrologe : À Rome encore, sur la voie Appia, trente bienheureux soldats, sous l’empereur Dioclétien, remportèrent la couronne du martyre.
-- Martyrologe : À Spolète, saint Concorde, Prêtre et Martyr. Sous l’empereur Antonin, il fut d’abord frappé à coups de matraques, puis étendu sur le chevalet et torturé dans sa prison où un Ange vint le réconforter. Il termina sa vie sous le g…
-- Martyrologe : Le même jour, saint Magne, Martyr.
+- Jour : Sanctæ Mariæ Sabbato IV. classis
+- Martyrologe : À Rome, la mémoire de nombreux saints Martyrs. Méprisant l’édit de l’empereur Dioclétien qui ordonnait de livrer les Livres saints, ils préférèrent abandonner leurs corps aux bourreaux plutôt que de donner aux chiens les choses…
+- Martyrologe : À Antioche, la passion du bienheureux Évêque Isidore.
+- Martyrologe : À Tomi, dans le Pont, les saints frères Argée, Narcisse et Marcellin encore enfant. Ce dernier, sous le prince Licinius, avait été saisi au milieu des nouvelles recrues et refusait de combattre. Il fut frappé à mort, longtemps…
+- Martyrologe : À Milan, saint Martinien, Évêque.
+- Martyrologe : En Nitrie, en Égypte, le bienheureux Isidore, Évêque et Confesseur.
+- Martyrologe : Le même jour, saint Siridion, Évêque.
+- Martyrologe : En Thébaïde, saint Macaire d’Alexandrie, Prêtre et Abbé.
