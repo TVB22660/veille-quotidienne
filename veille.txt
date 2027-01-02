@@ -1,10 +1,28 @@
-VEILLE — généré le 2027-01-02 15:47 (heure de Paris)
+VEILLE — généré le 2027-01-02 16:14 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
-- [02/01 15:44] Le Figaro — EN DIRECT - Frappes en Iran : «Nous n’abandonnerons aucune guerre», lance Trump au nouveau Congrès démocrate
+- [02/01 16:07] Le Figaro — Ambassades, communauté juive… Laurent Nuñez appelle les forces de sécurité intérieure à la «vigilance» après la reprise des hostilités au Moyen-Orient
+  https://www.lefigaro.fr/actualite-france/ambassades-communaute-juive-laurent-nunez-appelle-les-forces-de-securite-interieure-a-la-vigilance-apres-la-reprise-des-hostilites-au-moyen-orient-20270102
+  INFO LE FIGARO - Cette consigne préventive figure dans un message adressé samedi au préfet de police, aux directeurs de la gendarmerie et de la police et aux préfets, dans la foulée de la nouvelle offensive des États-Un…
+- [02/01 16:03] Le Figaro — EN DIRECT - Guerre au Moyen-Orient : Trump dit que le conflit se poursuivra jusqu’à la «destruction de la machine de guerre iranienne»
   https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101
-  Donald Trump a affirmé samedi que la nouvelle offensive lancée contre l’Iran a «écrasé» par son envergure les frappes israélo-américaines initiales de février 2026 contre Téhéran.
+  Les bombardements massifs relancés par les États-Unis et Israël samedi ont «écrasé nos frappes initiales» de l’opération baptisée «Fureur épique», qui avait marqué le début de la guerre le 28 février 2026, a déclaré le…
+- [02/01 15:57] franceinfo — Sucré, salé, parfumé... En Italie, le panettone se déguste à toutes les sauces
+  https://www.franceinfo.fr/monde/italie/en-italie-le-panettone-se-deguste-a-toutes-les-sauces_8353607.html#xtor=RSS-3-%5Bmonde%5D
+  En Italie, le panettone est devenu bien plus qu’un gâteau de Noël. Décliné en versions sucrées originales ou salées, comme à la carbonara, il séduit les gourmands, malgré des prix parfois élevés. Derrière ce succès, une…
+- [02/01 15:56] Ouest-France — « Le gazole à 1,60 €, on ne le verra plus » : la guerre reprend en Iran, des automobilistes s’attendent à une flambée des prix à la pompe
+  https://www.ouest-france.fr/economie/transports/carburants-essence-diesel/le-gazole-a-1-60-euros-on-ne-le-verra-plus-la-guerre-reprend-en-iran-des-automobilistes-sattendent-a-une-flambee-des-prix-a-la-pompe-2551306c-06b1-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les prix des carburants risquent de s’envoler après de nouvelles frappes américaines et Israéliennes en Iran, dans la nuit du vendredi 1er au samedi 2 janvier 2027. Dans cette station-service d’Angers, les automobiliste…
+- [02/01 15:56] franceinfo — Frappes en Iran : "Nous poursuivrons jusqu'à ce que tous les objectifs militaires soient atteints", prévient Donald Trump
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]
+  Ces bombardements ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé iranien. En Irak, des frappes imputées aux Etats-Unis et à Israël ont fait 42 morts et 165 blessés.
+- [02/01 15:55] Le Monde — EN DIRECT, guerre en Ukraine : le deuxième cessez-le-feu a pris fin, suivez nos dernières informations
+  https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-le-deuxieme-cessez-le-feu-a-pris-fin-suivez-nos-dernieres-informations_6825724_3210.html
+  La Russie avait enfreint ce deuxième cessez-le-feu près de 10 000 fois, selon Kiev. Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.
+- [02/01 15:51] franceinfo — Des "centaines" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]
+  Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé "une vaste campagne meurtrière de complots et d'assassinats". Téhéran a répliqué en lançant des missi…
 - [02/01 15:37] franceinfo — Après les frappes américaines, la riposte iranienne embrase la région
   https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/apres-les-frappes-americaines-la-riposte-iranienne-embrase-la-region_8353562.html#xtor=RSS-3-%5Bmonde%5D
   En réponses aux frappes sur son sol, l'Iran a répliqué dans la nuit du 1er au 2 janvier en envoyant des dizaines de missiles sur Israël, faisant des blessés et des dégâts matériels. La riposte du régime s’est également…
@@ -14,18 +32,12 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 15:33] franceinfo — "La mère de toutes les bombes" : la GBU-43, l'arme des États-Unis contre le régime iranien
   https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/la-mere-de-toutes-les-bombes-la-gbu-43-l-arme-des-etats-unis-contre-le-regime-iranien_8353550.html#xtor=RSS-3-%5Bmonde%5D
   Surnommée "la mère de toutes les bombes", la GBU-43, la plus puissante bombe non nucléaire américaine, a été utilisée contre une île iranienne du golfe Persique. Une frappe spectaculaire dont l'étendue des dégâts reste…
-- [02/01 15:33] franceinfo — Guerre au Moyen-Orient : Donald Trump s'exprime après les frappes américaines et israéliennes menées en Iran
-  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]
-  Ces bombardements ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé iranien. En Irak, des frappes imputées aux Etats-Unis et à Israël ont fait 42 morts et 165 blessés.
 - [02/01 15:31] Ouest-France — « Internet n’a heureusement pas été coupé » par les bombardements : sa famille vit en Iran où les États-Unis et Israël ont de nouveau frappé
   https://www.ouest-france.fr/monde/proche-orient/internet-na-heureusement-pas-ete-coupe-par-les-bombardements-sa-famille-vit-en-iran-ou-les-etats-unis-et-israel-ont-de-nouveau-frappe-3a07e480-06af-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   Né en Iran, naturalisé français et âgé de 68 ans, Reza a très peu fermé l’œil dans la nuit de ce vendredi 1er à ce samedi 2 janvier 2027. Il suit en direct les conséquences des derniers bombardements israéliens et états…
 - [02/01 15:29] franceinfo — L'Iran visé par des frappes massives américaines et israéliennes, plusieurs hauts responsables tués
   https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/l-iran-vise-par-des-frappes-massives-americaines-et-israeliennes-plusieurs-hauts-responsables-tues_8353541.html#xtor=RSS-3-%5Bmonde%5D
   Dans la nuit du vendredi 1er au samedi 2 janvier, les États-Unis et Israël ont lancé une vaste offensive contre l’Iran, frappant des dizaines de sites militaires et nucléaires. Les autorités iraniennes font état de diza…
-- [02/01 15:19] franceinfo — En Italie, le panettone se déguste à toutes les sauces
-  https://www.franceinfo.fr/monde/italie/en-italie-le-panettone-se-deguste-a-toutes-les-sauces_8353607.html#xtor=RSS-3-%5Bmonde%5D
-  En Italie, le panettone est devenu bien plus qu’un gâteau de Noël. Décliné en versions sucrées originales ou salées, comme à la carbonara, il séduit les gourmands malgré des prix parfois élevés. Derrière ce succès, une…
 - [02/01 15:19] Le Monde — Les frappes américano-isaéliennes causent de nouvelles perturbations majeures du trafic aérien au Moyen-Orient
   https://www.lemonde.fr/economie/article/2027/01/02/les-frappes-americano-isaeliennes-causent-de-nouvelles-perturbations-majeures-du-trafic-aerien-au-moyen-orient_6827487_3234.html
   Des milliers de vols ont été annulés ou retardés dans la région samedi 2 janvier. Un nouveau coup dur pour les grands hubs aériens de Dubaï, Doha et Abou Dhabi, qui se relevaient à peine des premières attaques contre l’…
@@ -38,9 +50,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 15:11] Ouest-France — Bombardements massifs, ripostes… : les États-Unis et Israël relancent la guerre contre l’Iran, la France appelle à cesser les hostilités
   https://www.ouest-france.fr/monde/proche-orient/bombardements-massifs-ripostes-les-etats-unis-et-israel-relancent-la-guerre-contre-liran-la-france-appelle-a-cesser-les-hostilites-38bcf5c4-06ab-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   C’est le retour de la guerre dans le Golfe. Ce samedi 2 janvier, les États-Unis et Israël ont bombardé l’Iran qui a riposté contre ses voisins. Emmanuel Macron a appelé samedi les États-Unis et Israël à « cesser au plus…
-- [02/01 15:05] Le Figaro — «Feux d’artifice de bombes et de sang»: un militant propalestinien asperge de peinture un tableau de Van Gogh au MoMa de New York
-  https://www.lefigaro.fr/international/feux-d-artifice-de-bombes-et-de-sang-un-militant-propalestinien-asperge-de-peinture-un-tableau-de-van-gogh-au-moma-de-new-york-20270102
-  Un homme de 27 ans a été placé en garde à vue après avoir jeté de la peinture rouge sur le tableau La Nuit étoilée de Vincent van Gogh. Il a revendiqué son acte dans une vidéo.
 - [02/01 14:50] franceinfo — La riposte iranienne embrase la région
   https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/la-riposte-iranienne-embrase-la-region_8353589.html#xtor=RSS-3-%5Bmonde%5D
   En réponse aux frappes israélo-américaines, qui ont fait au moins 97 m0rts et 389 blessés en Iran selon le ministère de la Santé iranien, Téhéran a riposté contre Israël et ciblé des installations américaines dans plusi…
@@ -51,14 +60,11 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-riposte-aux-attaques-des-etats-unis-et-d-israel-en-visant-ses-voisins-du-golfe-et-l-etat-hebreu_8353508.html#xtor=RSS-3-[lestitres]
   Les Gardiens de la Révolution, puissante force armée du régime iranien, ont affirmé samedi avoir visé le Koweït, le Qatar, l'Arabie saoudite, les Emirats arabes unis, Bahreïn, Oman et Israël.
 - [02/01 14:27] franceinfo — Emmanuel Macron demande à l'Iran de "ne pas étendre davantage la guerre" et annonce un conseil de défense et de sécurité nationale "consacré à la situation" dimanche
-  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/emmanuel-macron-demande-a-l-iran-de-ne-pas-etendre-davantage-la-guerre-et-annonce-un-conseil-de-defense-et-de-securite-nationale-consacre-a-la-situation-demain_8353532.html#xtor=RSS-3-[lestitres]
+  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/emmanuel-macron-demande-a-l-iran-de-ne-pas-etendre-davantage-la-guerre-et-annonce-un-conseil-de-defense-et-de-securite-nationale-consacre-a-la-situation-demain_8353532.html#xtor=RSS-3-%5Bmonde%5D
   Le président de la République a déclaré samedi que "les opérations militaires que les Etats-Unis et Israël mènent actuellement" contre le régime iranien "ajoutent à l'instabilité au Moyen-Orient" et "doivent cesser au p…
-- [02/01 14:22] Le Monde — EN DIRECT, Iran : « Nous avons frappé plus fort que la première fois », affirme Donald Trump, après la reprise des bombardements israélo-américains
+- [02/01 14:22] Le Monde — EN DIRECT, Iran : Donald Trump assure que l’Iran a « développé des armes chimiques et biologiques » pour justifier la reprise des bombardements, sans avancer de nouvelles preuves
   https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-teheran-recense-pres-de-100-morts-apres-les-bombardements-americains-et-israeliens-incertitude-autour-du-sort-du-guide-supreme-iranien-mojtaba-khamenei_6827344_3210.html
-  Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans ces bombardements. Suivez les derniers développements.
-- [02/01 14:20] franceinfo — Des "centaines" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran
-  https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]
-  Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé "une vaste campagne meurtrière de complots et d'assassinats". Téhéran a répliqué en lançant des missi…
+  Au moins 161 personnes ont été tuées et plusieurs centaines blessées dans les frappes américano-israéliennes lancées contre l’Iran, a annoncé samedi un responsable médical iranien. Suivez les derniers événements
 - [02/01 13:58] Le Monde — Les premières images de l’attaque des Etats-Unis et d’Israël en Iran
   https://www.lemonde.fr/international/video/2027/01/02/les-premieres-images-de-l-attaque-des-etats-unis-et-d-israel-en-iran_6827481_3210.html
   Dans la nuit du 1ᵉʳ au 2 janvier, les deux Etats ont mené une nouvelle attaque en Iran, près d’un an après le début de la guerre.
@@ -80,9 +86,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 11:32] Le Figaro — Jared Kushner, gendre du président américain et «envoyé spécial pour la paix» et les bonnes affaires
   https://www.lefigaro.fr/international/jared-kushner-gendre-du-president-americain-et-envoye-special-pour-la-paix-et-les-bonnes-affaires-20270102
   PORTRAIT - Sans rôle officiel à la Maison Blanche, le mari d’Ivanka Trump s’est pourtant imposé comme l’une des principales figures de l’administration et n’hésite pas à mêler ses intérêts personnels ainsi que ceux de l…
-- [02/01 10:40] Le Monde — EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev
-  https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html
-  Deuxième pause de quarante-huit heures pour les fêtes de fin d’année, ce cessez-le-feu, entré en vigueur mercredi soir, se terminait à 22 h 01 vendredi (heure de Paris). Il doit être suivi d’une troisième trêve, du 6 au…
 - [02/01 10:00] Le Monde — Retour sur 2026, l’année où la social-démocratie a été balayée du pouvoir en Europe
   https://www.lemonde.fr/international/article/2027/01/02/retour-sur-2026-l-annee-ou-la-social-democratie-a-ete-balayee-du-pouvoir-en-europe_6827468_3210.html
   A la fin de l’année 2026, les sociaux-démocrates n’étaient ainsi plus que trois autour de la table du Conseil des 27 chefs d’Etat et de gouvernement de l’UE. Un quart des gouvernements du Vieux Continent sont gérés par…
@@ -148,30 +151,27 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   VIDÉO - Loin des festivités habituelles, la station suisse de Crans-Montana a vécu le passage à la nouvelle année dans le recueillement et l’émotion, un an après l’incendie du bar Le Constellation, qui a fait 41 morts e…
 
 ## France
+- [02/01 16:02] Ouest-France — EN IMAGES. Des blessés, un disparu, des inondations et des coupures d’électricité après la tempête Éric
+  https://www.ouest-france.fr/meteo/tempete/en-images-des-blesses-un-disparu-des-inondations-et-des-coupures-delectricite-apres-la-tempete-eric-2d7e671e-06b1-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Au lendemain du passage de la tempête Éric en France au Nouvel an, l’heure est au bilan samedi 2 janvier. Les rafales, dont certaines ont dépassé les dépassant les 130 km/h, ont arraché certaines toitures et fait tomber…
+- [02/01 16:01] Le Figaro — EN DIRECT - Tempête Eric : un automobiliste recherché dans le Lot-et-Garonne, enquête ouverte pour disparition inquiétante
+  https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102
+  Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.
+- [02/01 15:58] franceinfo — "C'est le bazar" : en Savoie, la circulation toujours compliquée après le passage de la tempête Eric
+  https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/reportage-c-est-le-bazar-en-savoie-la-circulation-toujours-compliquee-apres-le-passage-de-la-tempete-eric_8353583.html#xtor=RSS-3-[lestitres]
+  La circulation sur les routes des Alpes reste perturbée par de nouvelles fortes chutes de neige, samedi au lendemain d'importantes difficultés causées par la météo.
+- [02/01 15:41] franceinfo — "Latresne a toujours été inondée, (...) mais comme ça, jamais" : en Gironde, une commune envahie par les eaux
+  https://www.franceinfo.fr/france/nouvelle-aquitaine/gironde/latresne-une-commune-envahie-par-les-eaux_8353568.html#xtor=RSS-3-[lestitres]
+  Après de fortes pluies dans la nuit du 1er au 2 janvier, deux secteurs de Latresne, en Gironde, ont été inondés. Environ 250 habitants ont dû être évacués, et certains ont tout perdu. Si le niveau de l’eau commence à ba…
 - [02/01 15:40] Ouest-France — « Une naissance mouvementée » : en Bretagne, Loan a vu le jour le 1er janvier à la maison, dans les bras de son papa
   https://www.ouest-france.fr/insolite/une-naissance-mouvementee-en-bretagne-loan-a-vu-le-jour-le-1er-janvier-a-la-maison-dans-les-bras-de-son-papa-93849d80-06b6-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   En pleine tempête Éric, le petit Loan a pointé le nez avec un peu d’avance. Il est né à la maison, dans son domicile de Locmaria-Plouzané (Finistère).
 - [02/01 15:33] franceinfo — Après le passage de la tempête Eric, une femme retrouvée morte à son domicile en Gironde, les causes exactes de son décès restent à établir
   https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/apres-le-passage-de-la-tempete-eric-une-femme-retrouvee-morte-a-son-domicile-en-gironde-les-causes-exactes-de-son-deces-restent-a-etablir_8353577.html#xtor=RSS-3-[lestitres]
   Une personne est également portée disparue dans le Lot-et-Garonne et une enquête pour disparition inquiétante a été ouverte, a annoncé samedi la préfecture.
-- [02/01 15:31] Le Figaro — EN DIRECT - Tempête Eric : un automobiliste recherché dans le Lot-et-Garonne, enquête ouverte pour disparition inquiétante
-  https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102
-  Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.
 - [02/01 15:18] franceinfo — Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis
   https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]
   La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.
-- [02/01 15:06] franceinfo — En Isère, une voiture se fait emporter par une avalanche
-  https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/avalanches/en-isere-une-voiture-se-fait-emporter-par-une-avalanche_8353598.html#xtor=RSS-3-[lestitres]
-  En Isère, une voiture a été emportée par une avalanche dans la matinée du vendredi 1er janvier, piégeant une jeune femme de 22 ans, retrouvée vivante mais en urgence absolue. En Savoie, les chutes de neige ont provoqué…
-- [02/01 15:04] Ouest-France — Tempête Eric : en Normandie, le trafic a repris sur la quasi-totalité des lignes SNCF, celle reliant Alençon au Mans attendra demain
-  https://www.ouest-france.fr/meteo/tempete/tempete-eric-en-normandie-le-trafic-a-repris-sur-la-quasi-totalite-des-lignes-sncf-celle-reliant-alencon-au-mans-attendra-demain-b4aca646-06b2-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Les équipes SNCF sont mobilisées au lendemain de la tempête Eric pour rétablir la circulation des trains sur les lignes en Normandie. La quasi-totalité des trains circule dans la région depuis 14 h ce samedi 2 janvier 2…
-- [02/01 14:54] franceinfo — Électricité, transports... La tempête Eric paralyse une partie de la France
-  https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/electricite-transports-la-tempete-eric-paralyse-une-partie-de-la-france_8353580.html#xtor=RSS-3-[lestitres]
-  Dans la nuit du vendredi 1er au samedi 2 janvier, la tempête Eric a provoqué des centaines de chutes d’arbres, perturbant la circulation des trains et privant plusieurs foyers d’électricité. De l’Oise à la Bretagne, les…
-- [02/01 14:51] Ouest-France — Tempête Eric : un automobiliste recherché dans le Lot-et-Garonne, une enquête pour disparition inquiétante a été ouverte
-  https://www.ouest-france.fr/meteo/tempete/tempete-eric-un-automobiliste-recherche-dans-le-lot-et-garonne-une-enquete-pour-disparition-inquietante-a-ete-ouverte-ba1bdd9c-06b0-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  Ce samedi 2 janvier, une enquête pour disparition inquiétante a été ouverte dans le Lot-et-Garonne, après le passage de la tempête Eric après la découverte d’un « véhicule sans occupant » en pleine vigilance pluie-inond…
 - [02/01 14:48] Le Figaro — «La France doit marquer sans ambiguïté sa distance avec les États-Unis» : la classe politique française condamne l’offensive israélo-américaine en Iran
   https://www.lefigaro.fr/politique/la-france-doit-marquer-sans-ambiguite-sa-distance-avec-les-etats-unis-la-classe-politique-francaise-condamne-l-offensive-israelo-americaine-en-iran-20270102
   Alors que les États-Unis et Israël ont lancé une nouvelle offensive contre le régime iranien, entraînant des représailles dans toute la région, les politiques français déplorent l’effondrement du droit international et…
@@ -240,6 +240,9 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   ENTRETIEN – De la Bretagne au Grand Est, en passant par le Bassin parisien, la tempête Éric frappera l’Hexagone vendredi 1er janvier. Le directeur de l’information de la Chaîne Météo évalue sa dangerosité.
 
 ## Gendarmerie-police-justice
+- [02/01 16:01] Zone Militaire — Après plus de deux ans de blocage, le Brésil a commandé des canons automoteurs ATMOS à l’israélien Elbit Systems
+  https://www.opex360.com/2027/01/02/apres-plus-de-deux-ans-de-blocage-le-bresil-a-commande-des-canons-automoteurs-atmos-a-lisraelien-elbit-systems/
+  En mai 2024, le commandement de la logistique [Comando Logistico – COLOG] de l’armée brésilienne [Exército Brasileiro] fit savoir qu’il avait retenu le canon automoteur ATMOS 2000 de l’israélien Elbit Systems dans le ca…
 - [02/01 14:59] Zone Militaire — L’Ukraine négocie l’achat de 100 chasseurs-bombardiers F-16 «Viper» avec les États-Unis
   https://www.opex360.com/2027/01/02/lukraine-negocie-lachat-de-100-chasseurs-bombardiers-f-16-viper-avec-les-etats-unis/
   Le maintien en condition opérationnelle [MCO] des chasseurs-bombardiers F-16 ukrainiens s’avère compliqué. Ayant servi pendant des dizaines d’années sous les couleurs des Pays-Bas, du Danemark, de la Belgique et de la N…
@@ -269,4 +272,4 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   Voici donc 2027, qui promet d’être tout aussi agitée que l’année que nous venons de quitter : celle-ci a eu le mauvais goût de ne rien finir. Conflits qui s’éternisent, trêves qui n’ont de cesse de se rompre, tensions p…
 
 ## Diagnostic
-- Tri : 18 article(s) écartés (sport, culture…), 8 renvoyé(s) vers International
+- Tri : 18 article(s) écartés (sport, culture…), 9 renvoyé(s) vers International
