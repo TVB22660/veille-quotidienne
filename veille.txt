@@ -1,13 +1,19 @@
-VEILLE — généré le 2027-01-02 09:41 (heure de Paris)
+VEILLE — généré le 2027-01-02 10:12 (heure de Paris)
 Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 
 ## International
+- [02/01 10:10] Le Figaro — EN DIRECT - Frappes en Iran : Israël confirme avoir visé Mojtaba Khamenei et cherche à savoir s’il est mort
+  https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101
+  Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les É…
+- [02/01 10:00] Le Monde — Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe
+  https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html
+  Plombés par la flambée des prix des puces mémoires, dont la demande va crescendo avec l’essor des centres de données pour l’intelligence artificielle, les Xiaomi et autres Oppo perdent des parts de marché sur le Vieux C…
+- [02/01 10:00] Le Monde — Retour sur 2026, l’année où la social-démocratie a été balayée du pouvoir en Europe
+  https://www.lemonde.fr/international/article/2027/01/02/retour-sur-2026-l-annee-ou-la-social-democratie-a-ete-balayee-du-pouvoir-en-europe_6827468_3210.html
+  A la fin de l’année 2026, les sociaux-démocrates n’étaient ainsi plus que trois autour de la table du Conseil des 27 chefs d’Etat et de gouvernement de l’UE. Un quart des gouvernements du Vieux Continent sont gérés par…
 - [02/01 09:31] Le Figaro — Pensée pour des «opérations psychologiques» : qu’est-ce que la GBU-43, la «mère de toutes les bombes» utilisée par Donald Trump en Iran ?
   https://www.lefigaro.fr/international/pensee-pour-des-operations-psychologiques-qu-est-ce-que-la-gbu-43-la-mere-de-toutes-les-bombes-que-trump-menace-d-utiliser-en-iran-20261015
   DÉCRYPTAGE - Le président américain avait déjà été le premier, en 2017, à faire usage de cette ogive, la plus puissante de l’arsenal conventionnel américain. L’armée a indiqué ce samedi l’avoir lancée pour frapper une î…
-- [02/01 09:31] Le Figaro — EN DIRECT - Guerre au Moyen-Orient : l’Iran promet à Israël une «réponse sans précédent» et jure de «mettre à genoux» Donald Trump
-  https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101
-  Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les É…
 - [02/01 09:20] Le Figaro — Salle de bal, arc de triomphe, terrain de golf de luxe… Washington abîmée par l’obsession des « grands travaux » de Donald Trump
   https://www.lefigaro.fr/international/salle-de-bal-arc-de-triomphe-terrain-de-golf-de-luxe-washington-abimee-par-l-obsession-des-grands-travaux-de-donald-trump-20270101
   RÉCIT - Une réunion de dernière minute, qui s’est prolongée pendant la nuit du Nouvel An, a autorisé plusieurs projets d’urbanisme du président américain dans la capitale.
@@ -29,9 +35,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 08:38] Le Monde — Israël : face à l’Iran, la première guerre de Gadi Eisenkot
   https://www.lemonde.fr/international/article/2027/01/02/israel-face-a-l-iran-la-premiere-guerre-de-gadi-eisenkot_6827465_3210.html
   Israël est de nouveau plongé dans un « état d’urgence », après la nouvelle offensive menée contre Téhéran dans la nuit du 1ᵉʳ au 2 janvier. Cette fois-ci davantage portée par Washington, cette opération est le premier g…
-- [02/01 08:24] Le Figaro — Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran
-  https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102
-  L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump.
 - [02/01 08:03] franceinfo — "C'est de pire en pire" : après de nouvelles frappes américaines et israéliennes en Iran, les villes d'Israël sous la menace des missiles iraniens
   https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/c-est-de-pire-en-pire-apres-de-nouvelles-frappes-americaines-et-israeliennes-en-iran-les-villes-d-israel-sous-la-menace-des-missiles-iraniens_7999868.html#xtor=RSS-3-[lestitres]
   C'est la plus importante campagne de frappes depuis février 2026. Donald Trump prévient qu'elle durera "longtemps" et que les négociations ne sont plus à l'ordre du jour. Téhéran a commencé à riposter en visant Israël e…
@@ -41,8 +44,8 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [02/01 06:54] Le Monde — Les Etats-Unis et Israël lancent une nouvelle série de bombardements massifs contre l’Iran
   https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html
   Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ». Téhéran a répliqué avec…
-- [02/01 06:52] franceinfo — "Faites vivre la mémoire de ces 41 étoiles" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation
-  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]
+- [02/01 06:52] franceinfo — REPORTAGE. "Faites vivre la mémoire de ces 41 étoiles" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation
+  https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-%5Bfaits-divers%5D
   Les familles endeuillées et les rescapés de l'incendie qui a fait 41 morts et 115 blessés lors du réveillon du Nouvel An 2026 ont livré de poignants témoignages devant les plus hautes autorités suisses, à l'occasion d'u…
 - [02/01 06:30] Le Monde — Dans le sud du Liban, les restes explosifs de la guerre font peser un danger mortel : « Si je passe un appel, est-ce que je ne risque pas de déclencher la bombe ? »
   https://www.lemonde.fr/international/article/2027/01/02/dans-le-sud-du-liban-les-restes-explosifs-de-la-guerre-font-peser-un-danger-mortel-si-je-passe-un-appel-est-ce-que-je-ne-risque-pas-de-declencher-la-bombe_6827458_3210.html
@@ -77,9 +80,6 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
 - [01/01 20:07] Le Monde — L’élection controversée d’Israël au conseil d’administration de l’Unicef
   https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html
   L’Etat hébreu siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation qui suscite la polémique pour un pays dont les opérations militaires ont coûté…
-- [01/01 20:00] Le Monde — A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vra…
-  https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html
-  Au cours des trois derniers jours de l’année 2026, « Le Monde » a sillonné les rues de la capitale ukrainienne, en guerre depuis près de cinq ans. Rencontre avec des habitants d’une ville plongée dans le noir, à la suit…
 - [01/01 19:30] Le Figaro — En Pologne, la droitisation de Donald Tusk pour contrer les partis nationalistes
   https://www.lefigaro.fr/international/en-pologne-la-droitisation-de-donald-tusk-pour-contrer-les-partis-nationalistes-20270101
   DÉCRYPTAGE - Alors qu’il promettait de sortir le pays de la dérive conservatrice des années PiS, le premier ministre polonais, europhile, est contraint de durcir sa ligne.
@@ -130,31 +130,40 @@ Articles publiés depuis moins de 30 h, du plus récent au plus ancien.
   VIDÉO - Loin des festivités habituelles, la station suisse de Crans-Montana a vécu le passage à la nouvelle année dans le recueillement et l’émotion, un an après l’incendie du bar Le Constellation, qui a fait 41 morts e…
 
 ## France
+- [02/01 10:05] Le Figaro — Tempête Eric : 350.000 foyers toujours privés d’électricité samedi matin
+  https://www.lefigaro.fr/conjoncture/tempete-eric-350-000-foyers-toujours-prives-d-electricite-samedi-matin-20270102
+  Les réparations effectuées dans la nuit par les techniciens d’Enedis ont toutefois permis de rétablir le courant chez près de 200.000 clients.
+- [02/01 10:00] Ouest-France — Ces sept habitudes peuvent réduire votre espérance de vie, il est encore temps de s’en débarrasser
+  https://www.ouest-france.fr/leditiondusoir/2026-12-31/ces-sept-habitudes-peuvent-reduire-votre-esperance-de-vie-il-est-encore-temps-de-s-en-debarrasser-a1db4d82-61cd-4b56-9324-ed818bb9a886?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Le tabagisme, une alimentation déséquilibrée, la sédentarité et la consommation d’alcool sont les facteurs liés aux modes de vie qui ont le plus d’impact sur la santé et la mortalité. Voici sept mauvaises habitudes à ba…
+- [02/01 09:57] franceinfo — Les engrais chimiques désormais interdits aux particuliers
+  https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/pesticides/les-engrais-chimiques-desormais-interdits-aux-particuliers_8352923.html#xtor=RSS-3-[lestitres]
+  Depuis le 1er janvier, les engrais chimiques disparaissent des jardineries. Leur achat et leur détention sont désormais interdits aux particuliers, encouragés à adopter des alternatives naturelles.
+- [02/01 09:54] Le Figaro — « Plus de temps à perdre, faisons bloc derrière David Lisnard… » : Daniel Fasquelle annonce son ralliement en appelant les LR à le suivre
+  https://www.lefigaro.fr/elections/presidentielles/plus-de-temps-a-perdre-faisons-bloc-derriere-david-lisnard-daniel-fasquelle-annonce-son-ralliement-en-appelant-les-lr-a-le-suivre-20270102
+  INFO LE FIGARO - Trésorier de la campagne de Bruno Retailleau, le maire du Touquet demande au patron des Républicains de s’engager sans attendre derrière le candidat de Nouvelle Énergie.
+- [02/01 09:45] Ouest-France — « Moi, j’ai une sensation de bien-être » : près d’Angers, huit personnes téméraires se baignent dans une eau à 8°C ce jour du nouvel An
+  https://www.ouest-france.fr/pays-de-la-loire/angers-49000/moi-jai-une-sensation-de-bien-etre-pres-dangers-huit-personnes-temeraires-se-baignent-dans-une-eau-a-8c-ce-jour-du-nouvel-an-96bcd722-05fa-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
+  Les Givrés d’Anjou constituent une communauté de bain froid qui se retrouve chaque dimanche, de novembre à avril, pour des immersions en eau froide à Écouflant, près d’Angers (Maine-et-Loire). Chaque année, ils s’immerg…
+- [02/01 09:43] franceinfo — Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis
+  https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]
+  Les Landes et la Gironde ne sont plus en vigilance rouge et passent en vigilance orange "pluie-inondation".
 - [02/01 09:40] Le Figaro — EN DIRECT - Tempête Eric : 350.000 foyers toujours privés d’électricité ce samedi matin, selon Enedis
   https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102
   Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.
 - [02/01 09:28] Ouest-France — Tempête Éric : fin de vigilance rouge en Gironde et dans les Landes, mais la prudence est de mise avec 13 départements en orange
   https://www.ouest-france.fr/meteo/tempete/tempete-eric-fin-de-vigilance-rouge-en-gironde-et-dans-les-landes-mais-la-prudence-est-de-mise-avec-13-departements-en-orange-fdc5918c-0683-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   La vigilance rouge émise par Météo France pour les départements de la Gironde et des Landes a été levée ce samedi 2 janvier 2027. Mais la prudence reste de mise pour 13 départements français, alors que la tempête Eric c…
-- [02/01 09:25] franceinfo — Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis
-  https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]
-  Les Landes et la Gironde ne sont plus en vigilance rouge et passent en vigilance orange "pluie-inondation".
 - [02/01 09:23] Le Figaro — «Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron
   https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231
   Pour sa dernière allocution du Nouvel An, le chef de l’État a dressé un bilan de ses dix années passées au pouvoir. Pas de quoi attendrir ses opposants qui ont fait feu de tout bois.
 - [02/01 09:12] Ouest-France — Trafic des trains, foyers sans électricité, force des rafales… Ce qu’il faut savoir après le passage de la tempête Éric en Maine-et-Loire
   https://www.ouest-france.fr/meteo/tempete/circulation-des-trains-foyers-prives-delectricite-ce-quil-faut-savoir-apres-le-passage-de-la-tempete-eric-en-maine-et-loire-25315216-0601-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
   La tempête Éric qui a traversé le Maine-et-Loire pour ce premier jour de l’année 2027 n’a occasionné que des dégâts matériels. La SNCF assure que les trains – TER et TGV – circuleront à nouveau ce samedi 2 janvier dans…
-- [02/01 09:00] Ouest-France — « Star Academy » : Mario, Georges-Alain, Enola… Que sont devenus les anciens candidats, de retour pour le prime des 25 ans ce samedi ?
-  https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-mario-georges-alain-enola-que-sont-devenus-les-anciens-candidats-de-retour-pour-le-prime-des-25-ans-ce-samedi-5bbc2e80-0527-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu
-  L’émission née sur TF1 en 2001 célèbre ses 25 ans en grande pompe lors d’un prime exceptionnel, ce samedi 2 janvier 2027. D’anciens élèves et professeurs seront présents pour cette grande soirée sans élimination.
-- [02/01 08:29] Le Figaro — « Plus de temps à perdre, faisons bloc derrière David Lisnard… » : Daniel Fasquelle annonce son ralliement en appelant les LR à le suivre
-  https://www.lefigaro.fr/elections/presidentielles/plus-de-temps-a-perdre-faisons-bloc-derriere-david-lisnard-daniel-fasquelle-annonce-son-ralliement-en-appelant-les-lr-a-le-suivre-20270102
-  INFO LE FIGARO - Trésorier de la campagne de Bruno Retailleau, le maire du Touquet demande au patron des Républicains de s’engager sans attendre derrière le candidat de Nouvelle Énergie.
 - [02/01 08:16] franceinfo — Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février
   https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-[lestitres]
   La démission de la ministre Sabrina Agresti-Roubache ne va pas entraîner d'autres départs dans l'immédiat.
-- [02/01 08:12] Le Monde — EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en vigilance orange
+- [02/01 08:12] Le Monde — EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité
   https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html
   Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.
 - [02/01 08:11] franceinfo — Tempête Eric : la Corse passe en vigilance orange “pluie-inondation”, comme la Gironde et les Landes, dont l’alerte rouge a été levée
